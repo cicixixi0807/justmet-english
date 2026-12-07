@@ -155,8 +155,10 @@ def main():
                 empty_zh += 1
             elif not re.search(r"[\u4e00-\u9fffA-Za-z0-9]", zh):
                 punct_only_zh += 1
-            if spoken_dur > max(6.0, wc * 0.85 + 3.0):
+            if spoken_dur > max(7.0, wc * 0.55 + 4.5):
                 bgm_bloated += 1
+                if bgm_bloated <= 10:
+                    failures.append(f"{ep['number']} #{s['id']} [{s_start:.2f}, {s_end:.2f}] 疑似句内吞纯音乐/长空镜 ({spoken_dur:.1f}s / {wc}词)")
             if re.match(r"^[a-z]", en):
                 low_starts += 1
             if not re.search(r'[.?!\"\'\)”’]$', en):

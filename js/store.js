@@ -1,5 +1,5 @@
 // 本地持久化状态管理（登录信息、学习进度、生词本、收藏句、评测记录、偏好设置）
-import { THEMES } from './data.js';
+import { THEMES } from './data.js?v=20261206o';
 
 export const USER_AVATARS = [
   './assets/avatars/animal_01.png?v=3',
@@ -16,7 +16,8 @@ const STORAGE_KEY = 'justmet_universe_state_v1';
 
 const defaultState = {
   user: null, // { name, email, avatar }
-  themeId: 'justmet-blush',
+  themeId: 'talktalk-clean-day',
+  themeManual: false,
   fontSize: 18,
   showIpa: false,
   autoContinue: true,
@@ -35,9 +36,25 @@ const defaultState = {
   episodeProgress: {},
   favoriteEpisodes: {},
   evalScores: {}, // `${epId}:${sentenceId}` -> evalResult
+  studyDates: {}, // 'YYYY-MM-DD' -> true
   credits: 5, // AI 发音评测积分余额
   unlockedPremium: false, // 是否已解锁进阶专享剧集
-  redeemedCodes: []
+  redeemedCodes: [],
+  pet: {
+    onboardingSeen: false,
+    optedIn: false,
+    breedId: 'schnauzer',
+    customName: '',
+    points: 15,
+    selectedFoodId: 'daily-bowl',
+    pantry: { 'daily-bowl': 1, 'window-biscuits': 0, 'cottage-treats': 0 },
+    fullness: 80,
+    lastDecayAt: 0,
+    reminderIdx: 0,
+    lastRemindedAt: 0,
+    lastSentencePointAt: 0,
+    dailyCheckinPointDate: ''
+  }
 };
 
 class Store {
@@ -50,9 +67,29 @@ class Store {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return structuredClone(defaultState);
-      return { ...structuredClone(defaultState), ...JSON.parse(raw) };
+      const parsed = { ...structuredClone(defaultState), ...JSON.parse(raw) };
+      parsed.pet = {
+        ...structuredClone(defaultState.pet),
+        ...(parsed.pet || {}),
+        pantry: {
+          ...structuredClone(defaultState.pet.pantry),
+          ...(parsed.pet?.pantry || {})
+        }
+      };
+      if (!parsed.themeId || parsed.themeId === 'justmet-blush') {
+        parsed.themeId = 'talktalk-clean-day';
+      }
+      // Auto-sync Day/Night strictly with Beijing Time (UTC+8: 19:00–05:59 Night, 06:00–18:59 Day) unless user manually toggled
+      if (!parsed.themeManual) {
+        const bjHour = (new Date().getUTCHours() + 8) % 24;
+        parsed.themeId = (bjHour >= 19 || bjHour < 6) ? 'talktalk-clean-night' : 'talktalk-clean-day';
+      }
+      return parsed;
     } catch {
-      return structuredClone(defaultState);
+      const fallback = structuredClone(defaultState);
+      const bjHour = (new Date().getUTCHours() + 8) % 24;
+      fallback.themeId = (bjHour >= 19 || bjHour < 6) ? 'talktalk-clean-night' : 'talktalk-clean-day';
+      return fallback;
     }
   }
 
@@ -84,6 +121,9 @@ class Store {
       email: email?.trim() || 'guest@justmet.universe',
       avatar: safeAvatar
     };
+    if (!this.getPetState().onboardingSeen) {
+      this.pendingPetOnboarding = true;
+    }
     this.notify();
   }
 
@@ -152,6 +192,81 @@ class Store {
     }
   }
 
+  getLocalDateKey(dateObj = new Date()) {
+    const y = dateObj.getFullYear();
+    const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+    const d = String(dateObj.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  recordStudyDate(dateKey, silent = false) {
+    const key = dateKey || this.getLocalDateKey();
+    if (!this.state.studyDates) this.state.studyDates = {};
+    const isNewDay = !this.state.studyDates[key];
+    if (isNewDay) {
+      this.state.studyDates[key] = true;
+    }
+    // Award study points for pet companion on valid check-in / sentence completion
+    const pet = this.getPetState();
+    const now = Date.now();
+    let awarded = 0;
+    if (pet.dailyCheckinPointDate !== key) {
+      pet.dailyCheckinPointDate = key;
+      awarded += 20;
+    }
+    if (now - (pet.lastSentencePointAt || 0) >= 8000) {
+      pet.lastSentencePointAt = now;
+      awarded += 5;
+    }
+    if (awarded > 0) {
+      pet.points = (pet.points || 0) + awarded;
+    }
+    if ((isNewDay || awarded > 0) && !silent) this.notify();
+    return { isNewDay, awarded };
+  }
+
+  getPetState() {
+    if (!this.state.pet) {
+      this.state.pet = structuredClone(defaultState.pet);
+    }
+    const pet = this.state.pet;
+    const now = Date.now();
+    if (!pet.lastDecayAt) {
+      pet.lastDecayAt = now;
+    } else if (pet.optedIn) {
+      // Gentle 24h fullness decay: ~2.5% per hour, floor at 15% (never sick / never dies)
+      const elapsedHrs = (now - pet.lastDecayAt) / 3600000;
+      if (elapsedHrs >= 0.5) {
+        const drop = Math.floor(elapsedHrs * 2.5);
+        if (drop > 0) {
+          pet.fullness = Math.max(15, Math.min(100, (pet.fullness ?? 80) - drop));
+          pet.lastDecayAt = now;
+          this.save();
+        }
+      }
+    }
+    return pet;
+  }
+
+  updatePet(patch) {
+    const pet = this.getPetState();
+    Object.assign(pet, patch);
+    this.notify();
+    return pet;
+  }
+
+  // F1: 日历仅展示连打色带，禁止手动点击记/取消打卡
+  toggleStudyDate() {
+    return false;
+  }
+
+  toggleDayNight() {
+    const nextId = this.getTheme().dark ? 'talktalk-clean-day' : 'talktalk-clean-night';
+    this.set({ themeId: nextId, themeManual: true });
+    applyThemeVars(this.getTheme());
+    return this.getTheme();
+  }
+
   saveEvalScore(epId, sentenceId, evalResult) {
     this.state.evalScores[`${epId}:${sentenceId}`] = evalResult;
     this.notify();
@@ -207,6 +322,9 @@ export function applyThemeVars(theme) {
   root.style.setProperty('--accent', theme.accent);
   root.style.setProperty('--accent-soft', theme.accentSoft);
   root.dataset.dark = theme.dark ? 'true' : 'false';
+  if (document.body) {
+    document.body.dataset.theme = theme.dark ? 'night' : 'day';
+  }
 }
 
 export function showToast(message) {

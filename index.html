@@ -4,16 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Justmet · TalkTalk</title>
-  <link rel="icon" type="image/png" href="./assets/favicon-32.png" />
+  <script>
+    if (!location.hash || location.hash === '#' || location.hash === '#/' || location.hash === '#/login') {
+      location.replace('./design_preview_transition.html');
+    }
+  </script>
+  <link rel="icon" type="image/png" sizes="256x256" href="./assets/jm-icon-256.png" />
+  <link rel="apple-touch-icon" sizes="256x256" href="./assets/jm-icon-256.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261207b" />
 </head>
-<body>
+<body data-theme="day">
+  <canvas id="tt-snow-canvas" aria-hidden="true"></canvas>
   <div id="app"></div>
   <div id="modal-root"></div>
   <div id="toast-root" class="toast-root" aria-live="polite"></div>
-  <script type="module" src="./js/app.js"></script>
+  <script type="module" src="./js/app.js?v=20261207c"></script>
 </body>
 </html>

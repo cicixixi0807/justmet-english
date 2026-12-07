@@ -346,6 +346,6 @@ class ReusableThreadingHTTPServer(ThreadingHTTPServer):
 if __name__ == "__main__":
     import sys
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 4174
-    server = ReusableThreadingHTTPServer(("127.0.0.1", port), RangeHTTPRequestHandler)
-    print(f"Serving Range + Live Dictionary HTTP on http://127.0.0.1:{port}/ ...", flush=True)
+    server = ReusableThreadingHTTPServer(("0.0.0.0", port), RangeHTTPRequestHandler)
+    print(f"Serving Range + Live Dictionary HTTP on http://0.0.0.0:{port}/ (local: http://127.0.0.1:{port}/) ...", flush=True)
     server.serve_forever()

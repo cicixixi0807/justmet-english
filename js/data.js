@@ -1,7 +1,9 @@
 // Just Met 宇宙 — 精选日常与职场英语听说课程库与词典数据
-import { LOCAL_EPISODES } from './local_episodes.js';
+import { LOCAL_EPISODES } from './local_episodes.js?v=20261206o';
 
 export const THEMES = [
+  { id: 'talktalk-clean-day', name: '清爽浅灰白（日间）', bg: '#F6F9FA', card: '#FFFFFF', border: 'rgba(15, 23, 42, 0.08)', text: '#0F172A', muted: '#475569', accent: '#3B82F6', accentSoft: '#EBF4FF', dark: false },
+  { id: 'talktalk-clean-night', name: '柔和暮蓝（夜间雪景）', bg: '#232F42', card: '#2B394F', border: 'rgba(255, 255, 255, 0.09)', text: '#F1F5F9', muted: '#CBD5E1', accent: '#74B3FF', accentSoft: 'rgba(116, 179, 255, 0.18)', dark: true },
   { id: 'justmet-blush', name: 'Just Met 柔粉奶油', bg: '#FBF7F2', card: '#FFFFFF', border: '#EAD8D1', text: '#2B1F1B', muted: '#755E57', accent: '#C86A5B', accentSoft: '#F6E3DE', dark: false },
   { id: 'warm-ivory', name: 'Warm Ivory 暖象牙', bg: '#F7F2E8', card: '#FBF8F1', border: '#E4D9C8', text: '#2B2118', muted: '#6E5D4F', accent: '#C67D38', accentSoft: '#F3E3CF', dark: false },
   { id: 'oat-linen', name: '燕麦亚麻', bg: '#F4F1EC', card: '#FCFBF9', border: '#E0DAD0', text: '#2C2A27', muted: '#6F6B64', accent: '#8E6B4E', accentSoft: '#EAE0D5', dark: false },
@@ -488,7 +490,7 @@ export const LIBRARIES = [
     id: 'justmet-english-1',
     title: '刚认识小屋 · 英语自习室',
     subtitle: 'cici · Eddie 主理精选 · 共 300 期持续更新',
-    description: '由 cici · Eddie 主理严选，持续更新 300 期高口碑英文精听跟读视频。覆盖日常对话、生活英语、美食、旅行、购物、名人访谈与个人成长，1–5 星科学难度分级，每天 10 分钟自然练出地道口语。',
+    description: '由 cici · Eddie 主理严选，持续更新 300 期高口碑英文精听跟读视频。覆盖日常对话、生活英语、美食、旅行、购物、名人访谈与个人成长，初级 / 中级 / 高级科学难度分级，每天 10 分钟自然练出地道口语。',
     type: '情景对话 & 精听',
     coverGradient: 'linear-gradient(135deg, #F6E3DE 0%, #E8B4A6 55%, #C86A5B 100%)',
     updatedAt: '2026/11/26',
@@ -506,8 +508,23 @@ export function findEpisodeById(episodeId) {
   return { library: LIBRARIES[0], episode: LIBRARIES[0].episodes[0] };
 }
 
-// 自动把外接硬盘同步生成的真实剧集载入资料库
+// 自动把外接硬盘同步生成的真实剧集载入资料库（线上环境自动切到 Cloudflare R2 公网域名 media.justmetquiz.com）
+const IS_PROD_MEDIA_HOST =
+  typeof window !== 'undefined' &&
+  !['127.0.0.1', 'localhost', ''].includes(window.location.hostname) &&
+  !window.location.hostname.startsWith('192.168.');
+const R2_MEDIA_ORIGIN = 'https://media.justmetquiz.com';
+const resolveProdMedia = (u) =>
+  IS_PROD_MEDIA_HOST && typeof u === 'string' && u.startsWith('./content/')
+    ? R2_MEDIA_ORIGIN + u.slice(1)
+    : u;
+
 if (Array.isArray(LOCAL_EPISODES) && LOCAL_EPISODES.length > 0) {
+  LOCAL_EPISODES.forEach((ep) => {
+    ep.mediaUrl = resolveProdMedia(ep.mediaUrl);
+    ep.audioUrl = resolveProdMedia(ep.audioUrl);
+    ep.coverImage = resolveProdMedia(ep.coverImage);
+  });
   LIBRARIES[0].episodes.push(...LOCAL_EPISODES);
 }
 

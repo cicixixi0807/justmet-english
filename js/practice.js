@@ -1,8 +1,32 @@
 // 沉浸式英语精听与跟读工作台（完整复刻 SayBreeze 全部核心交互）
-import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js';
-import { store, applyThemeVars, showToast } from './store.js';
-import { speechEngine } from './speech.js';
-import { openUpsellModal } from './views.js';
+import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261206o';
+import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261206o';
+import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261206o';
+import { store, applyThemeVars, showToast } from './store.js?v=20261206o';
+
+function resolveHighlightLookupKey(h) {
+  const rawKey = String(h?.key || '').trim();
+  const rawText = String(h?.text || '').trim();
+  // 修复部分旧数据把 highlight.key 写成中文导致词典 miss 的问题：含非 ASCII 时优先用英文 text
+  if (rawKey && !/[^\x00-\x7F]/.test(rawKey)) return rawKey;
+  return rawText || rawKey;
+}
+
+function lookupHighlightWord(h) {
+  const primary = resolveHighlightLookupKey(h);
+  const byPrimary = primary ? lookupWord(primary) : null;
+  if (byPrimary) return byPrimary;
+  if (h?.text && h.text !== primary) {
+    const byText = lookupWord(h.text);
+    if (byText) return byText;
+  }
+  if (h?.key && h.key !== primary) {
+    return lookupWord(h.key);
+  }
+  return null;
+}
+import { speechEngine } from './speech.js?v=20261206o';
+import { openUpsellModal } from './views.js?v=20261206o';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -77,34 +101,49 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     }
   }
 
+  function safeSetCurrentTime(el, sec) {
+    if (!el) return;
+    if (el.readyState >= 1) {
+      try { el.currentTime = sec; } catch {}
+    } else if (sec > 0.15) {
+      const onMeta = () => {
+        try { el.currentTime = sec; } catch {}
+      };
+      el.addEventListener('loadedmetadata', onMeta, { once: true });
+    }
+  }
+
   function seekMediaTo(targetSec, autoPlay = true) {
     const clockEl = getClockEl();
     if (!clockEl) return;
     const rate = store.state.playbackRate;
     const safeSec = Math.max(0, targetSec);
-    seekGuardUntil = Date.now() + 480;
+    seekGuardUntil = Date.now() + 550;
     clearStallTimer();
 
     if (isAudioClockMode()) {
       // 纯音频主钟模式：仅驱动 companionAudioEl，保持隐藏 video 暂停不拖累性能
       if (mediaEl && !mediaEl.paused) mediaEl.pause();
       companionAudioEl.playbackRate = rate;
-      companionAudioEl.currentTime = safeSec;
       if (autoPlay) companionAudioEl.play().catch(() => {});
+      safeSetCurrentTime(companionAudioEl, safeSec);
       return;
     }
 
+    // iOS Safari / 微信 WebView 必须在用户点击同步栈里先调用 play() 解锁音视频，再在 readyState>=1 时设置 currentTime
     mediaEl.playbackRate = rate;
-    mediaEl.currentTime = safeSec;
     if (companionAudioEl) {
       companionAudioEl.playbackRate = rate;
-      companionAudioEl.currentTime = safeSec;
     }
     if (autoPlay) {
-      mediaEl.play().catch(() => {});
-      if (companionAudioEl && mediaEl.readyState >= 2) {
+      if (companionAudioEl) {
         companionAudioEl.play().catch(() => {});
       }
+      mediaEl.play().catch(() => {});
+    }
+    safeSetCurrentTime(mediaEl, safeSec);
+    if (companionAudioEl) {
+      safeSetCurrentTime(companionAudioEl, safeSec);
     }
   }
 
@@ -136,6 +175,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     mediaEl = document.createElement(episode.mediaKind === 'audio' ? 'audio' : 'video');
     mediaEl.src = episode.mediaUrl;
     mediaEl.playsInline = true;
+    mediaEl.setAttribute('playsinline', '');
+    mediaEl.setAttribute('webkit-playsinline', '');
+    mediaEl.setAttribute('x5-playsinline', 'true');
     mediaEl.preload = 'auto';
     mediaEl.playbackRate = store.state.playbackRate;
 
@@ -146,29 +188,31 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       companionAudioEl.volume = 1.0;
       companionAudioEl.playbackRate = store.state.playbackRate;
       mediaEl.muted = true; // 声音由独立音轨负责，防止浏览器静音策略拦截
+      mediaEl.setAttribute('muted', '');
 
-      // 视频真正持续卡顿超过 240ms 才暂停伴音，避免句首解码短暂 waiting 导致“复读杂音”
-      mediaEl.addEventListener('waiting', () => {
-        if (isAudioClockMode() || !companionAudioEl || companionAudioEl.paused) return;
-        clearStallTimer();
-        stallPauseTimer = setTimeout(() => {
-          if (!isAudioClockMode() && mediaEl && (mediaEl.readyState < 3 || mediaEl.paused) && companionAudioEl && !companionAudioEl.paused) {
-            companionAudioEl.pause();
-          }
-        }, 240);
-      });
-
+      // 音轨为主时钟（Audio-Master）：绝不在视频缓冲/waiting 时暂停或频繁 seek 音轨，彻底消除手机端音频卡顿
       mediaEl.addEventListener('playing', () => {
         if (isAudioClockMode()) return;
         clearStallTimer();
         if (isPlaying && companionAudioEl) {
           companionAudioEl.playbackRate = store.state.playbackRate;
-          if (Math.abs(companionAudioEl.currentTime - mediaEl.currentTime) > 0.35) {
-            companionAudioEl.currentTime = mediaEl.currentTime;
-          }
           if (companionAudioEl.paused) {
             companionAudioEl.play().catch(() => {});
           }
+          if (Math.abs(mediaEl.currentTime - companionAudioEl.currentTime) > 0.45) {
+            mediaEl.currentTime = companionAudioEl.currentTime;
+          }
+        }
+      });
+
+      // iOS / 微信双轨修复：若伴音已在播但静音视频仍在缓冲或被系统暂停，canplay 时立即同步并拉起视频画面
+      mediaEl.addEventListener('canplay', () => {
+        if (isDisposed || !isPlaying || isAudioClockMode()) return;
+        if (companionAudioEl && !companionAudioEl.paused && mediaEl.paused) {
+          if (Math.abs(mediaEl.currentTime - companionAudioEl.currentTime) > 0.35) {
+            safeSetCurrentTime(mediaEl, companionAudioEl.currentTime);
+          }
+          mediaEl.play().catch(() => {});
         }
       });
 
@@ -183,6 +227,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     }
 
     let lastDriftFixAt = 0;
+    let lastVideoKickAt = 0;
     const resolveSentenceIndexAtTime = (sents, t, current) => {
       if (!sents.length) return 0;
       if (t < sents[0].start) return 0;
@@ -203,19 +248,40 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       if (isDisposed || !isPlaying || !clockEl) return;
       if (clockEl.paused || clockEl.seeking || clockEl.readyState < 2) return;
       const now = Date.now();
-      // 画面可见时严格以视频帧时间（mediaEl.currentTime）为准；纯音频模式以伴音为准
-      const t = clockEl.currentTime;
+      // 音轨为主时钟：优先以伴音 currentTime 为准，只对静音视频做低频漂移修正（>0.45s 且每 2.5s 最多一次），彻底杜绝音频卡顿
+      const t = (companionAudioEl && !companionAudioEl.paused) ? companionAudioEl.currentTime : clockEl.currentTime;
 
-      // 双轨视频模式下收紧伴音漂移阈值（>0.18s 即拉齐到视频帧），防止伴音/视频漂移带动字幕错位
+      // 若伴音正常播放但静音视频被 iOS 暂停/卡在首帧，每 1.5s 尝试自动拉起视频画面
       if (
         !isAudioClockMode() &&
         companionAudioEl &&
         !companionAudioEl.paused &&
+        mediaEl &&
+        mediaEl.paused &&
+        mediaEl.readyState >= 2 &&
         now > seekGuardUntil &&
-        now - lastDriftFixAt > 1200 &&
-        Math.abs(companionAudioEl.currentTime - t) > 0.18
+        now - lastVideoKickAt > 1500
       ) {
-        companionAudioEl.currentTime = t;
+        if (Math.abs(mediaEl.currentTime - t) > 0.4) {
+          safeSetCurrentTime(mediaEl, t);
+        }
+        mediaEl.play().catch(() => {});
+        lastVideoKickAt = now;
+      }
+
+      if (
+        !isAudioClockMode() &&
+        companionAudioEl &&
+        !companionAudioEl.paused &&
+        mediaEl &&
+        mediaEl.readyState >= 3 &&
+        !mediaEl.paused &&
+        !mediaEl.seeking &&
+        now > seekGuardUntil &&
+        now - lastDriftFixAt > 8000 &&
+        Math.abs(mediaEl.currentTime - t) > 1.8
+      ) {
+        mediaEl.currentTime = t;
         lastDriftFixAt = now;
       }
 
@@ -246,6 +312,8 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
       // 3) 检查当前句结束边界（严格到达 curSent.end 后才处理，绝不提前 40ms 抢切）
       if (curSent && now > seekGuardUntil && t >= curSent.end) {
+        // F2: 完整听完一句有效句子才自动记录当天打卡
+        store.recordStudyDate();
         if (currentLoopRemaining > 1) {
           currentLoopRemaining -= 1;
           seekMediaTo(curSent.start, true);
@@ -356,15 +424,136 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   const seenKeys = new Set();
   episode.sentences.forEach((s) => {
     (s.highlights || []).forEach((h) => {
-      if (!seenKeys.has(h.key)) {
-        seenKeys.add(h.key);
-        allEpisodeKeywords.push({ ...h, sentenceId: s.id, dict: lookupWord(h.key) });
+      const normId = (h.text || h.key || '').trim().toLowerCase();
+      if (normId && !seenKeys.has(normId)) {
+        seenKeys.add(normId);
+        allEpisodeKeywords.push({
+          ...h,
+          lookupKey: resolveHighlightLookupKey(h),
+          sentenceId: s.id,
+          dict: lookupHighlightWord(h)
+        });
       }
     });
   });
 
+  // Whole-word dynamic subtitle highlight synced to media clock (no single-letter flicker)
+  let sweepRafId = null;
+  const prefersReducedMotion = () =>
+    typeof window !== 'undefined' &&
+    window.matchMedia &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function resetCardWordSweep(cardEl) {
+    if (!cardEl) return;
+    cardEl.querySelectorAll('.wd').forEach((w) => w.classList.remove('is-word-passed', 'is-word-now'));
+    cardEl.querySelectorAll('.kw-pill').forEach((p) => p.classList.remove('is-kw-active'));
+  }
+
+  function resolveCurrentWordIndex(words, sent, currentTime, progress) {
+    if (!words.length) return -1;
+    // 1) 优先使用真实词级时间轴（sent.words 或 WORD_TIMINGS_SIDECAR[episode.id][sent.id]）
+    const wordTimings =
+      (Array.isArray(sent?.words) && sent.words.length > 0 ? sent.words : null) ||
+      WORD_TIMINGS_SIDECAR[episode.id]?.[String(sent?.id)] ||
+      null;
+    if (Array.isArray(wordTimings) && wordTimings.length > 0) {
+      if (currentTime < wordTimings[0].s) return -1;
+      let matched = 0;
+      for (let i = 0; i < wordTimings.length; i++) {
+        if (currentTime >= wordTimings[i].s) matched = i;
+        else break;
+      }
+      return Math.min(words.length - 1, matched);
+    }
+    // 2) 无词级时间轴时：按词长 + 标点停顿加权估算（避免短词 I/to 与长词平分时长导致明显拖后）
+    let totalWeight = 0;
+    const weights = new Array(words.length);
+    for (let i = 0; i < words.length; i++) {
+      const txt = words[i].textContent || '';
+      const alphaLen = txt.replace(/[^a-zA-Z0-9]/g, '').length;
+      const punctPause = /[.!?]$/.test(txt) ? 4.5 : /[,;:—-]$/.test(txt) ? 2.6 : 0;
+      const w = Math.max(1.4, alphaLen * 0.85 + 1.2) + punctPause;
+      weights[i] = w;
+      totalWeight += w;
+    }
+    const target = progress * totalWeight;
+    let acc = 0;
+    for (let i = 0; i < weights.length; i++) {
+      acc += weights[i];
+      if (target <= acc) return i;
+    }
+    return words.length - 1;
+  }
+
+  function applyWordSweepToEl(containerEl, progress, sent = null, currentTime = 0) {
+    if (!containerEl) return;
+    const words = containerEl.querySelectorAll('.wd');
+    if (!words.length) return;
+    const reduced = prefersReducedMotion();
+    const currentWi = reduced ? -1 : resolveCurrentWordIndex(words, sent, currentTime, progress);
+
+    for (let i = 0; i < words.length; i++) {
+      words[i].classList.toggle('is-word-passed', !reduced && i < currentWi);
+      words[i].classList.toggle('is-word-now', !reduced && i === currentWi);
+    }
+    containerEl.querySelectorAll('.kw-pill').forEach((pill) => {
+      const s = Number(pill.dataset.kwStart);
+      const e = Number(pill.dataset.kwEnd);
+      pill.classList.toggle('is-kw-active', !reduced && currentWi >= s && currentWi <= e);
+    });
+  }
+
+  function updateCleanProgressBar(progressInSent = 0) {
+    const fill = document.getElementById('clean-prog-fill');
+    const timeEl = document.getElementById('clean-prog-time');
+    const curSent = episode.sentences[currentIdx];
+    const total = Math.max(1, episode.sentences.length);
+    const pct = ((currentIdx + Math.max(0, Math.min(1, progressInSent))) / total) * 100;
+    if (fill) fill.style.width = `${Math.min(100, Math.max(2, pct))}%`;
+    if (timeEl && curSent) {
+      const clockEl = getClockEl();
+      const curSec = clockEl && isPlaying ? clockEl.currentTime : curSent.start;
+      timeEl.textContent = `${formatTime(curSec)} / ${episode.durationLabel}`;
+    }
+  }
+
+  function updateSubtitleSweep() {
+    if (isDisposed) return;
+    if (!isPlaying || mode !== 'bilingual' || langDisplay === 'zh' || prefersReducedMotion()) {
+      sweepRafId = null;
+      return;
+    }
+    const clockEl = getClockEl();
+    const sent = episode.sentences[currentIdx];
+    if (clockEl && sent) {
+      const dur = Math.max(0.25, sent.end - sent.start);
+      const progress = Math.max(0, Math.min(1, (clockEl.currentTime - sent.start) / dur));
+      const activeCard = root.querySelector(`.sentence-card[data-idx="${currentIdx}"]`);
+      const curCard = root.querySelector('.current-sentence-card');
+      applyWordSweepToEl(activeCard, progress, sent, clockEl.currentTime);
+      applyWordSweepToEl(curCard, progress, sent, clockEl.currentTime);
+      updateCleanProgressBar(progress);
+    }
+    sweepRafId = requestAnimationFrame(updateSubtitleSweep);
+  }
+
+  function startSweepLoop() {
+    if (prefersReducedMotion()) return;
+    if (sweepRafId) cancelAnimationFrame(sweepRafId);
+    sweepRafId = requestAnimationFrame(updateSubtitleSweep);
+  }
+
+  function stopSweepLoop() {
+    if (sweepRafId) {
+      cancelAnimationFrame(sweepRafId);
+      sweepRafId = null;
+    }
+  }
+
   function stopPlayback() {
     isPlaying = false;
+    stopSweepLoop();
     clearStallTimer();
     if (mediaEl) {
       mediaEl.pause();
@@ -382,12 +571,20 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
     // 轻量原地切换高亮 class（绝不重建 .subtitle-list）
     const prevCard = root.querySelector(`.sentence-card[data-idx="${prevIdx}"]`);
-    if (prevCard && prevIdx !== currentIdx) prevCard.classList.remove('active');
+    if (prevCard && prevIdx !== currentIdx) {
+      prevCard.classList.remove('active');
+      resetCardWordSweep(prevCard);
+    }
     const nextCard = root.querySelector(`.sentence-card[data-idx="${currentIdx}"]`);
-    if (nextCard) nextCard.classList.add('active');
+    if (nextCard) {
+      nextCard.classList.add('active');
+      if (prevIdx !== currentIdx) resetCardWordSweep(nextCard);
+    }
 
     renderCurrentSentenceAreas();
+    updateCleanProgressBar(0);
     scrollActiveCardIntoView(forceScroll);
+    if (isPlaying) startSweepLoop();
   }
 
   function playSentenceAt(idx, resetLoop = true, forceScroll = false) {
@@ -408,6 +605,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
     if (mediaEl) {
       seekMediaTo(sent.start, true);
+      startSweepLoop();
       return;
     }
 
@@ -415,6 +613,8 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       rate: store.state.playbackRate,
       onEnd: () => {
         if (!isPlaying) return;
+        // F2: 完整播放完一句后记录当天打卡
+        store.recordStudyDate();
         currentLoopRemaining -= 1;
         if (currentLoopRemaining > 0) {
           playSentenceAt(currentIdx, false);
@@ -452,19 +652,14 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   function scrollActiveCardIntoView(force = false) {
     if (!force && Date.now() < userManualScrollUntil) return;
     requestAnimationFrame(() => {
-      const list = root.querySelector('.subtitle-list');
       const activeEl = root.querySelector(`.sentence-card[data-idx="${currentIdx}"]`);
-      if (!list || !activeEl) return;
-      const listRect = list.getBoundingClientRect();
-      const cardRect = activeEl.getBoundingClientRect();
-      const margin = 48;
-      // 只有当当前句真正滚出可视区域时才轻柔定位；用户手动翻页期间绝不抢回
-      if (cardRect.top < listRect.top + margin || cardRect.bottom > listRect.bottom - margin) {
-        const targetTop = activeEl.offsetTop - list.offsetTop - list.clientHeight * 0.25;
-        isProgrammaticScroll = true;
-        list.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
-        setTimeout(() => { isProgrammaticScroll = false; }, 500);
-      }
+      if (!activeEl) return;
+      isProgrammaticScroll = true;
+      activeEl.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'start'
+      });
+      setTimeout(() => { isProgrammaticScroll = false; }, prefersReducedMotion() ? 60 : 480);
     });
   }
 
@@ -491,7 +686,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
         if (renderMode === 'cloze') {
           const isOpen = revealedCloze.has(clozeKey);
           const replacement = isOpen
-            ? `<span class="chip-pill chip-${h.chip || 'orange'}" data-word="${escapeHtml(h.key)}">${escapedTarget}</span>`
+            ? `<span class="kw-pill" data-word="${escapeHtml(resolveHighlightLookupKey(h))}">${escapedTarget}</span>`
             : `<button class="cloze-btn" data-cloze="${clozeKey}" style="width:${widthCh}ch;" title="点击揭示单词" aria-label="点击揭示单词">&nbsp;</button>`;
           html = html.replace(escapedTarget, replacement);
         } else if (renderMode === 'dictation-preview') {
@@ -510,7 +705,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       return html;
     }
 
-    // Bilingual / Shadowing: replace highlight phrases first, then clickable words
+    // Bilingual / Shadowing: whole-word tokenization + protected soft pink-berry .kw-pill
     let segments = [{ type: 'plain', text }];
     highlights.forEach((h) => {
       const nextSegments = [];
@@ -519,13 +714,13 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
           nextSegments.push(seg);
           return;
         }
-        const pos = seg.text.indexOf(h.text);
+        const pos = seg.text.toLowerCase().indexOf(h.text.toLowerCase());
         if (pos === -1) {
           nextSegments.push(seg);
           return;
         }
         if (pos > 0) nextSegments.push({ type: 'plain', text: seg.text.slice(0, pos) });
-        nextSegments.push({ type: 'chip', text: h.text, key: h.key, chip: h.chip || 'orange' });
+        nextSegments.push({ type: 'chip', text: seg.text.slice(pos, pos + h.text.length), key: h.key });
         if (pos + h.text.length < seg.text.length) {
           nextSegments.push({ type: 'plain', text: seg.text.slice(pos + h.text.length) });
         }
@@ -533,50 +728,70 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       segments = nextSegments;
     });
 
+    let wordGlobal = 0;
+    const wrapWords = (str, insideChip = false) =>
+      str
+        .split(/(\s+)/)
+        .map((tok) => {
+          if (!tok || /^\s+$/.test(tok)) return tok;
+          const wi = wordGlobal++;
+          const clean = tok.replace(/[^a-zA-Z'-]/g, '');
+          if (!insideChip && clean.length > 2) {
+            return `<span class="wd word-token" data-wi="${wi}" data-word="${escapeHtml(clean)}">${escapeHtml(tok)}</span>`;
+          }
+          return `<span class="wd" data-wi="${wi}">${escapeHtml(tok)}</span>`;
+        })
+        .join('');
+
     return segments
       .map((seg) => {
         if (seg.type === 'chip') {
-          return `<span class="chip-pill chip-${seg.chip}" data-word="${escapeHtml(seg.key)}">${escapeHtml(seg.text)}</span>`;
+          const startWi = wordGlobal;
+          const inner = wrapWords(seg.text, true);
+          const endWi = Math.max(startWi, wordGlobal - 1);
+          return `<span class="kw-pill" data-kw-start="${startWi}" data-kw-end="${endWi}" data-word="${escapeHtml(resolveHighlightLookupKey(seg))}">${inner}</span>`;
         }
-        return seg.text
-          .split(/(\s+)/)
-          .map((tok) => {
-            if (/^\s+$/.test(tok)) return tok;
-            const clean = tok.replace(/[^a-zA-Z'-]/g, '');
-            if (clean.length <= 2) return escapeHtml(tok);
-            return `<span class="word-token" data-word="${escapeHtml(clean)}">${escapeHtml(tok)}</span>`;
-          })
-          .join('');
+        return wrapWords(seg.text, false);
       })
       .join('');
   }
 
   // ===== Granular DOM updaters (ZERO full-page root.innerHTML rebuilds after mountShell) =====
 
+  const PLAY_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="display:block;margin-left:2px;"><path d="M7.5 5.2v13.6L19 12 7.5 5.2z"/></svg>';
+  const PAUSE_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="display:block;"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
+
   function syncPlayStateUI() {
     const stage = document.getElementById('media-stage');
     if (stage) stage.classList.toggle('playing', isPlaying);
 
+    const iconSvg = isPlaying ? PAUSE_SVG : PLAY_SVG;
+
     const stagePlayBtn = document.getElementById('stage-play-btn');
     if (stagePlayBtn) {
-      stagePlayBtn.textContent = isPlaying ? '⏸' : '▶';
+      stagePlayBtn.innerHTML = iconSvg;
       stagePlayBtn.title = isPlaying ? '暂停' : '播放';
     }
 
     const ctlPlay = document.getElementById('ctl-play');
     if (ctlPlay) {
-      ctlPlay.innerHTML = `<span class="dock-circle">${isPlaying ? '⏸' : '▶'}</span><span>${isPlaying ? '暂停' : '播放'}</span>`;
+      ctlPlay.innerHTML = `<span class="dock-circle">${iconSvg}</span><span>${isPlaying ? '暂停' : '播放'}</span>`;
     }
 
     const shPlay = document.getElementById('sh-play-video');
     if (shPlay) {
-      shPlay.innerHTML = `<span class="shadow-circle-icon">${isPlaying ? '⏸' : '▶'}</span>`;
+      shPlay.innerHTML = `<span class="shadow-circle-icon">${iconSvg}</span>`;
     }
 
     const ttMpPlay = document.getElementById('tt-mp-play');
     if (ttMpPlay) {
-      ttMpPlay.textContent = isPlaying ? '⏸ 暂停' : '▶ 播放';
+      ttMpPlay.textContent = isPlaying ? '暂停' : '播放';
     }
+
+    const playCircleIco = document.getElementById('clean-play-ico');
+    const playMainLbl = document.getElementById('clean-play-lbl');
+    if (playCircleIco) playCircleIco.innerHTML = iconSvg;
+    if (playMainLbl) playMainLbl.textContent = isPlaying ? '暂停' : '播放';
   }
 
   function syncChromeUI() {
@@ -618,6 +833,37 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     }
     const railVocabBadge = document.getElementById('rail-vocab-badge');
     if (railVocabBadge) railVocabBadge.textContent = String(s.vocabBook.length);
+
+    // Sync top overlay & bottom 4-entry bar + 7-key player dock
+    const topStudied = document.getElementById('top-studied-btn');
+    if (topStudied) topStudied.classList.toggle('is-done', isLearned);
+    const topFav = document.getElementById('top-fav-btn');
+    if (topFav) topFav.textContent = isFav ? '★' : '☆';
+
+    const botStudied = document.getElementById('bot-studied-btn');
+    const botStudiedLbl = document.getElementById('bot-studied-lbl');
+    if (botStudied) botStudied.classList.toggle('is-done', isLearned);
+    if (botStudiedLbl) botStudiedLbl.textContent = isLearned ? '✓ 已学习' : '已学习';
+
+    const botVocabCount = document.getElementById('bot-vocab-count');
+    if (botVocabCount) botVocabCount.textContent = String(s.vocabBook.length);
+
+    const speedTxt = `${s.playbackRate.toFixed(1)}x`;
+    const cSpdIco = document.getElementById('clean-speed-ico');
+    const cSpdMini = document.getElementById('clean-speed-mini');
+    if (cSpdIco) cSpdIco.textContent = speedTxt;
+    if (cSpdMini) cSpdMini.textContent = speedTxt;
+
+    document.getElementById('clean-blind-btn')?.classList.toggle('is-on', !!s.blindListening);
+    document.getElementById('clean-ab-btn')?.classList.toggle('is-on', !!abRange);
+    document.getElementById('tool-ipa-btn')?.classList.toggle('is-on', !!s.showIpa);
+    document.getElementById('tool-autocont-btn')?.classList.toggle('is-on', !!s.autoContinue);
+    document.getElementById('tool-audioonly-btn')?.classList.toggle('is-on', !!s.audioOnly);
+    document.getElementById('tool-font-btn')?.classList.toggle('is-on', s.fontSize >= 20);
+    document.getElementById('tool-subpos-btn')?.classList.toggle('is-on', !!s.inVideoSubtitle);
+    document.getElementById('tool-night-btn')?.classList.toggle('is-on', store.getTheme().dark);
+    const nightBtn = document.getElementById('tool-night-btn');
+    if (nightBtn) nightBtn.textContent = store.getTheme().dark ? '夜间' : '日间';
 
     const ttMpSpeed = document.getElementById('tt-mp-speed');
     if (ttMpSpeed) ttMpSpeed.textContent = `${s.playbackRate}x`;
@@ -701,12 +947,53 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
     const vocabSlot = document.getElementById('stage-vocab-slot');
     if (vocabSlot) {
-      vocabSlot.innerHTML =
-        s.screenVocab && (curSent.highlights || []).length > 0
-          ? `<div class="stage-vocab-float">
-               ${curSent.highlights.map((h) => `<span class="stage-vocab-tag" data-word="${escapeHtml(h.key)}">✨ ${escapeHtml(h.text)}</span>`).join('')}
-             </div>`
-          : '';
+      const kws = curSent.highlights || [];
+      const isSpotlightWorthy = (kw, curated) => {
+        if (!curated || (!curated.formula && !curated.meaning)) return false;
+        if (curated.spotlight === true) return true;
+        if (curated.spotlight === false) return false;
+        const words = String(kw.text || '').trim().split(/\s+/).filter(Boolean);
+        // 1) 地道短语 / 固定句型（2 词及以上且含结构公式）
+        if (words.length >= 2 && /[+…=]|\.\.\./.test(curated.formula || '')) return true;
+        // 2) 容易理解错的特殊语境 / 文化特指 / 俚语用法点拨
+        if (/不是|特指|这里指|站姿|俚语|双关|反语|用法|结构|固定搭配/.test(curated.meaning || '')) return true;
+        return false;
+      };
+      // 盲听 / 挖空 / 听写模式下完全隐藏；普通模式下仅对有结构公式或特殊用法点拨的特定句子展示，其余句子不强上解析条
+      if (!s.blindListening && (mode === 'bilingual' || mode === 'shadow') && kws.length > 0) {
+        let matchedKw = null;
+        let curated = null;
+        for (let i = 0; i < kws.length; i++) {
+          const kw = kws[i];
+          const hit =
+            kw.analysis ||
+            VOCAB_ANALYSIS_SIDECAR[episode.id]?.[String(kw.text || '').toLowerCase()] ||
+            VOCAB_ANALYSIS_SIDECAR[episode.id]?.[String(kw.key || '').toLowerCase()] ||
+            null;
+          if (isSpotlightWorthy(kw, hit)) {
+            matchedKw = kw;
+            curated = hit;
+            break;
+          }
+        }
+        if (matchedKw && curated) {
+          const lookupKey = resolveHighlightLookupKey(matchedKw);
+          vocabSlot.innerHTML = `
+            <button type="button" class="below-vocab-card jelly" data-word="${escapeHtml(lookupKey)}">
+              <span class="below-vocab-pill">💡 ${escapeHtml(matchedKw.text)}</span>
+              <span class="below-vocab-desc">
+                ${curated.formula ? `<strong>${escapeHtml(curated.formula)}</strong>` : ''}
+                ${curated.formula && curated.meaning ? ' · ' : ''}
+                ${curated.meaning ? escapeHtml(curated.meaning) : ''}
+              </span>
+            </button>
+          `;
+        } else {
+          vocabSlot.innerHTML = '';
+        }
+      } else {
+        vocabSlot.innerHTML = '';
+      }
     }
 
     const overlaySlot = document.getElementById('stage-overlay-sub-slot');
@@ -725,7 +1012,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       curCardSlot.innerHTML =
         !s.inVideoSubtitle && mode !== 'shadow'
           ? `<div class="current-sentence-card">
-               ${s.blindListening ? `<div class="blind-overlay"><span class="blind-pill">🙈 盲听中 · 点击底部盲听按钮揭示</span></div>` : ''}
+               ${s.blindListening ? `<div class="blind-overlay"><span class="blind-pill">🙈 盲听中</span></div>` : ''}
                <div>
                  ${s.showIpa && mode === 'bilingual' && langDisplay !== 'zh' ? `<div class="sentence-ipa">${escapeHtml(curSent.ipa)}</div>` : ''}
                  ${
@@ -790,11 +1077,8 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
             </button>
             <button class="shadow-circle-btn" id="sh-play-rec" title="播放我的录音" ${hasCurRec ? '' : 'style="opacity:0.42;"'}><span class="shadow-circle-icon">🎧</span></button>
             <button class="shadow-circle-btn" id="sh-next" title="下一句"><span class="shadow-circle-icon">›</span></button>
+            <button class="shadow-circle-btn" id="sh-eval" title="AI 口语评分（待上线）"><span class="shadow-circle-icon">🤖</span></button>
           </div>
-
-          <button class="sent-act-btn" id="sh-eval" title="AI 发音评测" style="width:42px;height:42px;font-size:20px;border:1px solid var(--border);background:var(--card);">
-            🤖<span class="score-mini-badge">${curEval ? curEval.overall : 0}</span>
-          </button>
 
           <span class="pill" style="background:var(--card);border:1px solid var(--border);color:var(--muted);font-weight:500;">
             #${curSent.id} · ${formatTime(curSent.start)} - ${formatTime(curSent.end)} · ${(curSent.end - curSent.start).toFixed(1)}s
@@ -812,7 +1096,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       const ok = speechEngine.playRecording(`${episode.id}:${episode.sentences[currentIdx].id}`);
       if (!ok) showToast('请先点击「开始录音」录制你的跟读音频');
     });
-    document.getElementById('sh-eval')?.addEventListener('click', () => openEvalDrawer(episode, episode.sentences[currentIdx], handleRecordToggle));
+    document.getElementById('sh-eval')?.addEventListener('click', () => showToast('AI 口语评分功能待上线，敬请期待'));
   }
 
   function renderSubtitleList(forceRebuild = false) {
@@ -968,6 +1252,8 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       (rec) => {
         recordingSentenceId = null;
         store.saveEvalScore(episode.id, sent.id, rec.evalResult);
+        // F2: 完成一句跟读录音计为有效学习打卡
+        store.recordStudyDate();
         showToast(`录音完成！AI 发音综合得分：${rec.evalResult.overall} 分`);
         refreshUI(true);
       },
@@ -985,88 +1271,60 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     const s = store.state;
     const curSent = episode.sentences[currentIdx];
 
+    const epNumRaw = String(episode.number || '').replace(/^EP\s*/i, '');
+    const epNumLabel = /^\d+$/.test(epNumRaw) ? `第 ${Number(epNumRaw)} / ${library.totalPlanned || 300} 期` : episode.number;
+
     root.innerHTML = `
-      <div class="practice-shell">
+      <div class="study-loading-veil" id="study-loading-veil" aria-live="polite">
+        <div class="slv-card">
+          <img class="slv-darcy" src="./assets/hosts/darcy_loading.webp" alt="Darcy" />
+          <div class="slv-title">自习室正在开启</div>
+          <div class="slv-bar"><span></span></div>
+        </div>
+      </div>
+      <div class="practice-shell tt-clean-practice">
         <div id="top-nav-slot"></div>
 
-        <!-- 移动端顶部精简栏（对照 04_screen_practice.png） -->
-        <div class="tt-mobile-practice-head">
-          <button class="tt-mp-back" id="tt-mp-back" title="返回课程列表">‹</button>
-          <div class="tt-mp-title">${escapeHtml(episode.speaker)}</div>
-          <div class="tt-mp-right">
-            <span class="tt-mp-dur">${episode.durationLabel}</span>
-            <button class="tt-mp-more-icon" id="tt-mp-more-top" title="全部学习工具">⋯</button>
-          </div>
-        </div>
-
-        <div class="practice-top-collapse">
-          <button class="collapse-nav-btn" id="toggle-top-nav" title="展开/收起顶部导航">
-            ▼ 导航 / 返回英语自习室
-          </button>
-        </div>
-
-        <div class="practice-body">
-          <!-- 左侧学习工具栏 -->
-          <aside class="tool-rail">
-            <button class="rail-btn" id="rail-keywords">
-              <span class="rail-badge">${allEpisodeKeywords.length}</span>
-              <span class="rail-icon">🔖</span>
-              <span>重点词</span>
-            </button>
-            <button class="rail-btn" id="rail-learned">
-              <span class="rail-icon">+</span>
-              <span>标记已学</span>
-            </button>
-            <button class="rail-btn" id="rail-vocab">
-              <span class="rail-badge" id="rail-vocab-badge">${s.vocabBook.length}</span>
-              <span class="rail-icon">📒</span>
-              <span>生词本</span>
-            </button>
-            <button class="rail-btn" id="rail-catalog">
-              <span class="rail-icon">☰</span>
-              <span>目录</span>
-            </button>
-          </aside>
-
-          <!-- 中左媒体区 + 当前句卡片 -->
-          <section class="media-column">
-            <div class="ep-title-bar">
-              <span class="ep-pill-tag">${episode.number}</span>
-              <h1 class="ep-title-text" title="${escapeHtml(episode.title)}">${escapeHtml(episode.title)}</h1>
-              <button class="icon-circle-sm" id="ep-mark-learned" title="标记已学">+</button>
-              <button class="icon-circle-sm" id="ep-fav-btn" title="收藏剧集">☆</button>
-            </div>
-
-            <div class="media-stage" id="media-stage" style="background:${episode.coverGradient};">
+        <div class="practice-body tt-clean-practice-body">
+          <!-- 中左媒体区 -->
+          <section class="media-column tt-clean-video-col">
+            <div class="media-stage tt-clean-video-box" id="media-stage" style="background:${episode.coverGradient};">
               ${hasRealMedia ? `<div class="media-mount-slot" id="media-mount"></div>` : ''}
-              <div class="media-stage-header">
-                <span class="stage-pill" id="stage-scene-pill">${episode.sceneBadge}</span>
-                <span class="stage-pill" id="stage-meta-pill">${curSent.speaker} · #${curSent.id}/${episode.sentences.length}</span>
+              <div class="jm-video-watermark" aria-hidden="true">JustMet</div>
+              <div class="video-top-overlay">
+                <div class="overlay-btn-group">
+                  <button class="glass-circle jelly" id="top-back-btn" title="返回课程库">✕</button>
+                  <button class="glass-circle jelly" id="top-catalog-btn" title="课程目录">⊞</button>
+                </div>
+                <span class="ep-overlay-title">${escapeHtml(epNumLabel)}</span>
+                <div class="overlay-btn-group">
+                  <button class="glass-circle jelly" id="top-studied-btn" title="标记已学习">✓</button>
+                  <button class="glass-circle jelly" id="top-fav-btn" title="收藏本集">☆</button>
+                </div>
               </div>
 
               <div class="stage-center">
-                <button class="stage-play-btn" id="stage-play-btn" title="播放">▶</button>
+                <button class="stage-play-btn jelly" id="stage-play-btn" title="播放">▶</button>
                 <div class="waveform-bars">
                   <span></span><span></span><span></span><span></span><span></span><span></span>
                 </div>
               </div>
 
-              <div id="stage-vocab-slot"></div>
               <div id="stage-overlay-sub-slot"></div>
             </div>
 
-            <div id="current-sentence-slot"></div>
+            <div id="stage-vocab-slot" class="below-vocab-slot"></div>
+            <div id="current-sentence-slot" class="tt-desktop-cur-sent"></div>
           </section>
 
-          <!-- 右侧动态字幕面板 -->
-          <section class="subtitle-panel">
-            <div class="subtitle-panel-header">
-              <span class="panel-heading">动态字幕</span>
+          <!-- 右侧动态字幕面板（紧贴视频下方模式条 + 字幕列表） -->
+          <section class="subtitle-panel tt-clean-subtitle-col">
+            <div class="subtitle-panel-header mode-strip">
               <div class="mode-tabs">
-                <button class="mode-tab active" data-mode="bilingual" title="再次点击切换：双语 / EN / ZH">⇄ 双语</button>
-                <button class="mode-tab" data-mode="shadow">跟读</button>
-                <button class="mode-tab" data-mode="cloze">挖空</button>
-                <button class="mode-tab" data-mode="dictation">听写词</button>
+                <button class="mode-tab jelly active" data-mode="bilingual" title="再次点击切换：双语 / EN / ZH">⇄ 双语</button>
+                <button class="mode-tab jelly" data-mode="shadow">跟读</button>
+                <button class="mode-tab jelly" data-mode="cloze">挖空</button>
+                <button class="mode-tab jelly" data-mode="dictation">⇄ 听写词</button>
               </div>
             </div>
 
@@ -1075,52 +1333,74 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
           </section>
         </div>
 
-        <!-- 底部全宽 17 项播放控制栏 -->
-        <footer class="player-dock">
-          <div class="scrubber-row">
-            <span id="scrubber-time">${formatTime(curSent.start)} / ${episode.durationLabel}</span>
-            <input class="scrubber-range" id="dock-scrubber" type="range" min="0" max="${episode.sentences.length - 1}" value="${currentIdx}" />
-            <span id="scrubber-speed">${s.playbackRate.toFixed(1)}x</span>
+        <!-- 播放控制栏（位于底部四入口上方：进度条 + 7 键位 + 「更多」完整工具抽屉） -->
+        <div class="tt-clean-player-dock">
+          <div class="more-tools-drawer" id="more-tools-drawer">
+            <button class="tool-chip-btn jelly is-on" id="tool-autocont-btn">⏭ 自动连播</button>
+            <button class="tool-chip-btn jelly" id="tool-audioonly-btn">🎧 纯音频</button>
+            <button class="tool-chip-btn jelly" id="tool-loop-btn">🔁 单句循环</button>
+            <button class="tool-chip-btn jelly" id="tool-pdf-btn">🖨 PDF 讲义</button>
           </div>
 
-          <div class="dock-controls">
-            <div class="dock-group">
-              <button class="dock-btn" id="ctl-pip"><span class="dock-circle">❐</span><span>小窗</span></button>
-              <button class="dock-btn" id="ctl-full"><span class="dock-circle">⛶</span><span>全屏</span></button>
-              <button class="dock-btn" id="ctl-subpos"><span class="dock-circle">▤</span><span>字幕</span></button>
-              <button class="dock-btn" id="ctl-ab"><span class="dock-circle">AB</span><span>复读</span></button>
-              <button class="dock-btn" id="ctl-speed"><span class="dock-circle">${s.playbackRate}x</span><span>倍速</span></button>
-              <button class="dock-btn" id="ctl-blind"><span class="dock-circle">👁</span><span>盲听</span></button>
-              <button class="dock-btn" id="ctl-loop"><span class="dock-circle">1x</span><span>循环</span></button>
+          <div class="tt-progress-row">
+            <span class="tt-progress-time mono" id="clean-prog-time">${formatTime(curSent.start)} / ${episode.durationLabel}</span>
+            <div class="tt-progress-track" id="clean-prog-track" title="点击跳转到对应位置">
+              <div class="tt-progress-fill" id="clean-prog-fill">
+                <span class="tt-progress-thumb"></span>
+              </div>
             </div>
-
-            <div class="dock-group">
-              <button class="dock-btn" id="ctl-prev"><span class="dock-circle">←</span><span>上句</span></button>
-              <button class="dock-btn play-main" id="ctl-play"><span class="dock-circle">▶</span><span>播放</span></button>
-              <button class="dock-btn" id="ctl-next"><span class="dock-circle">→</span><span>下句</span></button>
-            </div>
-
-            <div class="dock-group">
-              <button class="dock-btn" id="ctl-ipa"><span class="dock-circle">音</span><span>音标</span></button>
-              <button class="dock-btn" id="ctl-autocont"><span class="dock-circle">▶</span><span>连播</span></button>
-              <button class="dock-btn" id="ctl-screenvocab"><span class="dock-circle">词</span><span>屏词</span></button>
-              <button class="dock-btn" id="ctl-font"><span class="dock-circle">T+</span><span>字号</span></button>
-              <button class="dock-btn" id="ctl-cache"><span class="dock-circle">↓</span><span>缓存</span></button>
-              <button class="dock-btn" id="ctl-theme"><span class="dock-circle">🎨</span><span>主题</span></button>
-              <button class="dock-btn" id="ctl-pdf"><span class="dock-circle">🖨</span><span>PDF</span></button>
-            </div>
+            <span class="tt-speed-mini mono" id="clean-speed-mini">${s.playbackRate.toFixed(1)}x</span>
           </div>
-        </footer>
 
-        <!-- 移动端底部精简主控条（对照 04_screen_practice.png：播放 / 倍速 / 跟读 / 挖空 / 听写 + 更多全功能面板） -->
-        <div class="tt-mobile-practice-bar" id="tt-mobile-practice-bar">
-          <button class="tt-mp-pill primary" id="tt-mp-play">▶ 播放</button>
-          <button class="tt-mp-pill" id="tt-mp-speed">${s.playbackRate}x</button>
-          <button class="tt-mp-pill" id="tt-mp-shadow">跟读</button>
-          <button class="tt-mp-pill" id="tt-mp-cloze">挖空</button>
-          <button class="tt-mp-pill" id="tt-mp-dict">听写</button>
-          <button class="tt-mp-pill more" id="tt-mp-more">更多</button>
+          <div class="player-controls-row">
+            <button class="p-ctrl-btn jelly" id="clean-speed-btn">
+              <span class="p-ico mono" id="clean-speed-ico">${s.playbackRate.toFixed(1)}x</span>
+              <span class="p-lbl">倍速</span>
+            </button>
+            <button class="p-ctrl-btn jelly" id="clean-blind-btn">
+              <span class="p-ico">👁</span>
+              <span class="p-lbl">盲听</span>
+            </button>
+            <button class="p-ctrl-btn jelly" id="clean-prev-btn">
+              <span class="p-ico">←</span>
+              <span class="p-lbl">上句</span>
+            </button>
+            <button class="p-play-main jelly" id="clean-play-btn">
+              <span class="p-play-circle" id="clean-play-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="display:block;margin-left:2px;"><path d="M7.5 5.2v13.6L19 12 7.5 5.2z"/></svg></span>
+              <span class="p-lbl" id="clean-play-lbl">播放</span>
+            </button>
+            <button class="p-ctrl-btn jelly" id="clean-next-btn">
+              <span class="p-ico">→</span>
+              <span class="p-lbl">下句</span>
+            </button>
+            <button class="p-ctrl-btn jelly" id="clean-ab-btn">
+              <span class="p-ico mono">AB</span>
+              <span class="p-lbl">复读</span>
+            </button>
+            <button class="p-ctrl-btn jelly" id="clean-more-btn">
+              <span class="p-ico">···</span>
+              <span class="p-lbl">更多</span>
+            </button>
+          </div>
         </div>
+
+        <!-- 最底部固定 4 入口（点击区 >= 44x44） -->
+        <nav class="practice-bottom-bar" aria-label="练习页底部工具">
+          <button class="bottom-entry jelly" id="bot-keywords-btn">
+            <span>重点词</span>
+            <span class="bottom-badge mono">${allEpisodeKeywords.length}</span>
+          </button>
+          <button class="bottom-entry jelly" id="bot-studied-btn">
+            <span id="bot-studied-lbl">已学习</span>
+          </button>
+          <button class="bottom-entry jelly" id="bot-vocab-btn">
+            <span>生词本</span>
+            <span class="bottom-badge mono" id="bot-vocab-count">${s.vocabBook.length}</span>
+          </button>
+          <button class="bottom-entry jelly" id="bot-catalog-btn">
+            <span>目录</span>
+          </button>
+        </nav>
       </div>
     `;
 
@@ -1143,28 +1423,202 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       syncChromeUI();
     });
 
-    // Left rail
-    document.getElementById('rail-keywords')?.addEventListener('click', () => openKeywordsModal(allEpisodeKeywords, episode, episode.sentences[currentIdx]));
+    // Top video overlay & bottom 4-entry bar
+    const goBackToLibrary = () => {
+      stopPlayback();
+      navigate('#/library');
+    };
+    const openKw = () => openKeywordsModal(allEpisodeKeywords, episode, episode.sentences[currentIdx], (sentIdx) => {
+      closeModal();
+      playSentenceAt(sentIdx, true, true);
+    }, () => syncChromeUI());
     const toggleLearned = () => {
       const done = store.toggleLearnedEpisode(episode.id);
       showToast(done ? '已标记本集为已学完 🎉' : '已取消已学标记');
       syncChromeUI();
     };
-    document.getElementById('rail-learned')?.addEventListener('click', toggleLearned);
-    document.getElementById('ep-mark-learned')?.addEventListener('click', toggleLearned);
-    document.getElementById('ep-fav-btn')?.addEventListener('click', () => {
+    const toggleFav = () => {
       const f = store.toggleFavoriteEpisode(episode.id);
       showToast(f ? '已收藏本集' : '已取消收藏');
       syncChromeUI();
-    });
-    document.getElementById('rail-vocab')?.addEventListener('click', () => openVocabModal(() => syncChromeUI()));
-    document.getElementById('rail-catalog')?.addEventListener('click', () => openCatalogDrawer(library, episode.id, (nextEpId) => {
+    };
+    const openVb = () => openVocabModal(() => syncChromeUI());
+    const openCat = () => openCatalogDrawer(library, episode.id, (nextEpId) => {
       stopPlayback();
       navigate(`#/episode/${nextEpId}`);
+    });
+
+    document.getElementById('top-back-btn')?.addEventListener('click', goBackToLibrary);
+    document.getElementById('top-catalog-btn')?.addEventListener('click', openCat);
+    document.getElementById('top-studied-btn')?.addEventListener('click', toggleLearned);
+    document.getElementById('top-fav-btn')?.addEventListener('click', toggleFav);
+
+    document.getElementById('bot-keywords-btn')?.addEventListener('click', openKw);
+    document.getElementById('bot-studied-btn')?.addEventListener('click', toggleLearned);
+    document.getElementById('bot-vocab-btn')?.addEventListener('click', openVb);
+    document.getElementById('bot-catalog-btn')?.addEventListener('click', openCat);
+
+    // 7-key player dock + clickable progress bar + expandable More tools drawer
+    document.getElementById('clean-play-btn')?.addEventListener('click', togglePlay);
+    document.getElementById('clean-prev-btn')?.addEventListener('click', () => playSentenceAt(Math.max(0, currentIdx - 1), true, true));
+    document.getElementById('clean-next-btn')?.addEventListener('click', () => playSentenceAt(Math.min(episode.sentences.length - 1, currentIdx + 1), true, true));
+
+    document.getElementById('clean-prog-track')?.addEventListener('click', (e) => {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const targetIdx = Math.min(episode.sentences.length - 1, Math.floor(ratio * episode.sentences.length));
+      if (isPlaying) playSentenceAt(targetIdx, true, true);
+      else setActiveIndex(targetIdx, true);
+    });
+
+    const speedPresets = [0.75, 1.0, 1.25, 1.5];
+    document.getElementById('clean-speed-btn')?.addEventListener('click', () => {
+      const cur = store.state.playbackRate;
+      const next = speedPresets[(speedPresets.findIndex((x) => Math.abs(x - cur) < 0.05) + 1) % speedPresets.length];
+      store.set({ playbackRate: next });
+      syncChromeUI();
+      showToast(`已切换倍速 ${next.toFixed(1)}x`);
+    });
+
+    document.getElementById('clean-blind-btn')?.addEventListener('click', () => {
+      store.set({ blindListening: !store.state.blindListening });
+      showToast(store.state.blindListening ? '已开启盲听模式' : '已关闭盲听模式');
+      refreshUI(false);
+    });
+
+    document.getElementById('clean-ab-btn')?.addEventListener('click', () => openABLoopModal(episode, abRange, (nextRange) => {
+      abRange = nextRange;
+      if (abRange) playSentenceAt(abRange.startIdx, true, true);
+      else refreshUI(false);
     }));
 
+    document.getElementById('clean-more-btn')?.addEventListener('click', (e) => {
+      const drawer = document.getElementById('more-tools-drawer');
+      if (!drawer) return;
+      drawer.classList.toggle('open');
+      e.currentTarget.classList.toggle('is-on', drawer.classList.contains('open'));
+    });
+
+    document.getElementById('tool-ipa-btn')?.addEventListener('click', () => {
+      store.set({ showIpa: !store.state.showIpa });
+      refreshUI(true);
+    });
+    document.getElementById('tool-autocont-btn')?.addEventListener('click', () => {
+      store.set({ autoContinue: !store.state.autoContinue });
+      showToast(store.state.autoContinue ? '已开启自动连播' : '已切换为逐句暂停');
+      syncChromeUI();
+    });
+    document.getElementById('tool-audioonly-btn')?.addEventListener('click', () => {
+      store.set({ audioOnly: !store.state.audioOnly });
+      handleAudioOnlyModeChange();
+      refreshUI(false);
+      showToast(store.state.audioOnly ? '已开启纯音频模式 🎧' : '已切回视频画面');
+    });
+    document.getElementById('tool-font-btn')?.addEventListener('click', () => {
+      const nextSize = store.state.fontSize >= 20 ? 16 : 20;
+      store.set({ fontSize: nextSize });
+      refreshUI(true);
+    });
+    document.getElementById('tool-subpos-btn')?.addEventListener('click', () => {
+      store.set({ inVideoSubtitle: !store.state.inVideoSubtitle });
+      showToast(store.state.inVideoSubtitle ? '已开启画面内字幕' : '已关闭画面内字幕');
+      refreshUI(false);
+    });
+    document.getElementById('tool-loop-btn')?.addEventListener('click', () => openLoopModal(() => {
+      handleAudioOnlyModeChange();
+      syncChromeUI();
+    }));
+    document.getElementById('tool-night-btn')?.addEventListener('click', () => {
+      const theme = store.toggleDayNight();
+      showToast(theme.dark ? '已切换夜间雪景模式 ❄️' : '已切换日间清爽模式 ☀️');
+      syncChromeUI();
+    });
+    document.getElementById('tool-pdf-btn')?.addEventListener('click', () => openPdfPreviewModal(episode));
+
     // Play controls
-    document.getElementById('stage-play-btn')?.addEventListener('click', togglePlay);
+    document.getElementById('stage-play-btn')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      togglePlay();
+    });
+    let overlayHideTimer = null;
+    const scheduleOverlayHide = (ms = 2400) => {
+      if (overlayHideTimer) clearTimeout(overlayHideTimer);
+      overlayHideTimer = setTimeout(() => {
+        document.getElementById('media-stage')?.classList.add('overlay-hidden');
+      }, ms);
+    };
+    const revealVideoOverlay = (ms = 3200) => {
+      document.getElementById('media-stage')?.classList.remove('overlay-hidden');
+      scheduleOverlayHide(ms);
+    };
+    scheduleOverlayHide(2000);
+
+    document.getElementById('media-stage')?.addEventListener('click', (e) => {
+      if (e.target.closest('button')) {
+        revealVideoOverlay(3200);
+        return;
+      }
+      const st = document.getElementById('media-stage');
+      if (st?.classList.contains('overlay-hidden')) {
+        revealVideoOverlay(3200);
+        return;
+      }
+      togglePlay();
+      revealVideoOverlay(2800);
+    });
+
+    // 高清锁屏封面与媒体元信息（避免 iOS 锁屏回退到 32x32 模糊 favicon）
+    try {
+      if ('mediaSession' in navigator && typeof MediaMetadata !== 'undefined') {
+        const coverAbs = episode.coverImage ? new URL(episode.coverImage, window.location.href).href : '';
+        const logoAbs = new URL('./assets/jm-icon-256.png', window.location.href).href;
+        const artwork = [];
+        if (coverAbs) artwork.push({ src: coverAbs, sizes: '640x360', type: 'image/jpeg' });
+        artwork.push({ src: logoAbs, sizes: '256x256', type: 'image/png' });
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: episode.title || 'Justmet · TalkTalk',
+          artist: episode.speaker || 'Justmet · TalkTalk',
+          album: 'Justmet · TalkTalk',
+          artwork,
+        });
+      }
+    } catch {}
+
+    // 自习室开启转场画面：等待音视频均缓冲就绪（canplay）且至少展示 1.8s，最长兜底 5.5s
+    const veilMountedAt = Date.now();
+    const dismissStudyLoadingVeil = () => {
+      const veil = document.getElementById('study-loading-veil');
+      if (!veil || veil.dataset.closed) return;
+      veil.dataset.closed = '1';
+      veil.classList.add('is-hidden');
+      setTimeout(() => { veil.remove(); }, 380);
+    };
+    const scheduleDismiss = () => {
+      const elapsed = Date.now() - veilMountedAt;
+      const waitMs = Math.max(0, 1800 - elapsed);
+      setTimeout(dismissStudyLoadingVeil, waitMs);
+    };
+    if (!mediaEl) {
+      setTimeout(dismissStudyLoadingVeil, 900);
+    } else {
+      let vidReady = mediaEl.readyState >= 3;
+      let audReady = !companionAudioEl || companionAudioEl.readyState >= 3;
+      const checkBothReady = () => {
+        if (vidReady && audReady) scheduleDismiss();
+      };
+      if (!vidReady) {
+        mediaEl.addEventListener('canplay', () => { vidReady = true; checkBothReady(); }, { once: true });
+        mediaEl.addEventListener('canplaythrough', () => { vidReady = true; checkBothReady(); }, { once: true });
+        mediaEl.addEventListener('error', () => { vidReady = true; checkBothReady(); }, { once: true });
+      }
+      if (!audReady && companionAudioEl) {
+        companionAudioEl.addEventListener('canplay', () => { audReady = true; checkBothReady(); }, { once: true });
+        companionAudioEl.addEventListener('canplaythrough', () => { audReady = true; checkBothReady(); }, { once: true });
+        companionAudioEl.addEventListener('error', () => { audReady = true; checkBothReady(); }, { once: true });
+      }
+      checkBothReady();
+      setTimeout(dismissStudyLoadingVeil, 5500);
+    }
     document.getElementById('ctl-play')?.addEventListener('click', togglePlay);
     document.getElementById('tt-mp-back')?.addEventListener('click', () => {
       stopPlayback();
@@ -1290,6 +1744,8 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       if (clozeBtn) {
         e.stopPropagation();
         revealedCloze.add(clozeBtn.dataset.cloze);
+        // F2: 完成挖空练习计为有效学习打卡
+        store.recordStudyDate();
         refreshUI(true);
         return;
       }
@@ -1326,7 +1782,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
           const ok = speechEngine.playRecording(`${episode.id}:${sent.id}`);
           if (!ok) showToast('请先录制该句的跟读音频');
         } else if (act === 'eval') {
-          openEvalDrawer(episode, sent, () => handleRecordToggle(idx));
+          showToast('AI 口语评分功能待上线，敬请期待');
         }
         return;
       }
@@ -1399,6 +1855,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
   return () => {
     isDisposed = true;
+    stopSweepLoop();
     stopPlayback();
     if (precisionTimer) clearInterval(precisionTimer);
     if (mediaEl) {
@@ -1550,7 +2007,6 @@ async function openWordDictionaryModal(rawWord, episode, onUpdate, ctxSent = nul
 
   const renderBadgesHtml = (entry) => `
     ${entry?.pos ? `<span class="pill">${escapeHtml(entry.pos)}</span>` : ''}
-    ${entry?.level ? `<span class="tag-chip">${escapeHtml(entry.level)}</span>` : ''}
   `;
 
   const renderMeaningsHtml = (entry) =>
@@ -1575,20 +2031,7 @@ async function openWordDictionaryModal(rawWord, episode, onUpdate, ctxSent = nul
          </div>`
       : '';
 
-  const renderStatusHtml = (statusMode, note = '') => {
-    if (statusMode === 'syncing') {
-      return `<div style="background:var(--bg);padding:8px 12px;border-radius:10px;border:1px solid var(--border);font-size:12px;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px;">
-                <span>✨ 已先展示语境兜底，正在后台补充音标与详细释义…</span>
-              </div>`;
-    }
-    if (statusMode === 'error') {
-      return `<div style="background:var(--accent-soft);padding:10px 12px;border-radius:10px;border:1px dashed var(--accent);font-size:12px;color:var(--text);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-                <span>⚠️ ${escapeHtml(note)}</span>
-                <button class="btn btn-outline" id="retry-define-btn" style="padding:4px 10px;font-size:12px;">🔄 重新查询</button>
-              </div>`;
-    }
-    return '';
-  };
+  const renderStatusHtml = () => '';
 
   let currentEntry = lookupWord(cleanWord) || clientDictCache[cacheKey];
   const isCacheHit = Boolean(currentEntry && isCleanDictEntry(currentEntry));
@@ -1693,75 +2136,197 @@ async function openWordDictionaryModal(rawWord, episode, onUpdate, ctxSent = nul
   }
 }
 
-function openKeywordsModal(keywords, episode, curSent) {
-  let scope = 'all';
-  let typeFilter = 'all';
-  let showMeaning = true;
-  let query = '';
+function classifyKeywordCategory(k, d) {
+  const words = String(k.text || '').trim().split(/\s+/).filter(Boolean);
+  if (d?.type === 'expression' || words.length >= 4) return 'expr';
+  if (words.length >= 2 || k.text.includes('-')) return 'phrase';
+  return 'word';
+}
+
+function buildVocabAnalysis(k, d, cat, episodeId) {
+  // 1) 优先读取挂载在 highlight.analysis 或精修 Sidecar（按 episodeId -> term/key 精确匹配）
+  const epSidecar = VOCAB_ANALYSIS_SIDECAR[episodeId] || null;
+  const textLower = String(k.text || '').trim().toLowerCase();
+  const keyLower = String(k.key || '').trim().toLowerCase();
+  const curated = k.analysis || epSidecar?.[textLower] || epSidecar?.[keyLower] || null;
+  if (curated && curated.formula && curated.meaning) {
+    return {
+      formula: curated.formula,
+      meaning: curated.meaning,
+      examples: Array.isArray(curated.examples) ? curated.examples.filter(Boolean).slice(0, 2) : []
+    };
+  }
+
+  // 2) 回退到真实词典条目（同时兼容 d.examples[] 与 DICTIONARY.exampleEn）
+  const pos = d?.pos || d?.meanings?.[0]?.pos || '';
+  const zh = d?.meanings?.[0]?.zh || '';
+  const enDef = d?.meanings?.[0]?.en || '';
+  const term = k.text;
+
+  const formula = pos ? `${term}（${pos}）` : term;
+  const meaning = zh || enDef || '';
+
+  const examples = [];
+  if (Array.isArray(d?.examples)) {
+    d.examples.forEach((ex) => {
+      const s = typeof ex === 'string' ? ex : ex?.en;
+      if (s) examples.push(s);
+    });
+  }
+  if (examples.length === 0 && d?.exampleEn) {
+    examples.push(d.exampleEn);
+  }
+
+  return { formula, meaning, examples: examples.slice(0, 2) };
+}
+
+function openKeywordsModal(keywords, episode, curSent, onPlaySentence, onVocabChange) {
+  let currentVtab = 'word'; // word | phrase | expr
+  let hideAllZh = false;
+  let hideAllEn = false;
+
+  const sentMap = new Map();
+  episode.sentences.forEach((s, idx) => sentMap.set(s.id, { sent: s, idx }));
+
+  const enriched = keywords.map((k) => {
+    const d = lookupHighlightWord(k);
+    const cat = classifyKeywordCategory(k, d);
+    const meta = sentMap.get(k.sentenceId) || { sent: curSent, idx: 0 };
+    const analysis = buildVocabAnalysis(k, d, cat, episode.id);
+    const lookupKey = resolveHighlightLookupKey(k);
+    return { ...k, lookupKey, dict: d, cat, sent: meta.sent, sentIdx: meta.idx, analysis };
+  });
+
+  const byCat = {
+    word: enriched.filter((k) => k.cat === 'word'),
+    phrase: enriched.filter((k) => k.cat === 'phrase'),
+    expr: enriched.filter((k) => k.cat === 'expr')
+  };
+  if (byCat.word.length === 0 && byCat.phrase.length > 0) currentVtab = 'phrase';
+  else if (byCat.word.length === 0 && byCat.expr.length > 0) currentVtab = 'expr';
 
   const renderModal = () => {
-    let list = keywords;
-    if (scope === 'current') list = list.filter((k) => k.sentenceId === curSent.id);
-    if (typeFilter !== 'all') list = list.filter((k) => k.dict?.type === typeFilter);
-    if (query.trim()) list = list.filter((k) => k.text.toLowerCase().includes(query.trim().toLowerCase()));
+    const list = byCat[currentVtab] || [];
 
     document.getElementById('modal-root').innerHTML = `
       <div class="modal-backdrop" id="m-bg">
-        <div class="modal-card">
-          <div class="modal-header">
-            <h3>本集重点词汇 (${list.length})</h3>
-            <button class="icon-circle-sm" id="m-close">✕</button>
+        <div class="modal-card tt-vocab-sheet">
+          <div class="sheet-header">
+            <div class="sheet-title">重点词汇 · ${escapeHtml(episode.number)}</div>
+            <button class="icon-circle jelly" id="m-close" title="返回练习">✕</button>
           </div>
-          <div class="modal-body">
-            <input class="filter-input" id="kw-q" placeholder="搜索重点词汇..." value="${escapeHtml(query)}" />
-            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;">
-              <div style="display:flex;gap:6px;">
-                <button class="mode-tab ${scope === 'all' ? 'active' : ''}" id="kw-all">全部</button>
-                <button class="mode-tab ${scope === 'current' ? 'active' : ''}" id="kw-cur">当前句</button>
-              </div>
-              <div style="display:flex;gap:6px;">
-                <button class="mode-tab ${typeFilter === 'all' ? 'active' : ''}" data-tf="all">全部</button>
-                <button class="mode-tab ${typeFilter === 'vocab' ? 'active' : ''}" data-tf="vocab">词汇</button>
-                <button class="mode-tab ${typeFilter === 'expression' ? 'active' : ''}" data-tf="expression">表达</button>
-                <button class="mode-tab ${showMeaning ? 'active' : ''}" id="kw-meaning">释义</button>
-              </div>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:10px;">
-              ${
-                list.length === 0
-                  ? `<div style="text-align:center;color:var(--muted);padding:20px;">当前筛选下暂无重点词</div>`
-                  : list
-                      .map(
-                        (k) => {
-                          const d = lookupWord(k.key);
-                          return `
-                        <div class="kw-row-item" data-kw-word="${escapeHtml(k.text)}" style="background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;">
-                          <div>
-                            <div style="font-weight:700;color:var(--accent);">${escapeHtml(k.text)} <span style="font-size:12px;color:var(--muted);font-weight:400;">${escapeHtml(d?.us || '')}</span></div>
-                            ${showMeaning ? `<div style="font-size:13px;color:var(--muted);margin-top:3px;">${escapeHtml(d?.meanings?.[0]?.zh || '点击查看详细释义与双语例句 →')}</div>` : ''}
+
+          <div class="vocab-tabs" id="vocabTabs">
+            <button class="vocab-tab jelly ${currentVtab === 'word' ? 'active' : ''}" data-vtab="word">单词 (${byCat.word.length})</button>
+            <button class="vocab-tab jelly ${currentVtab === 'phrase' ? 'active' : ''}" data-vtab="phrase">短语 (${byCat.phrase.length})</button>
+            <button class="vocab-tab jelly ${currentVtab === 'expr' ? 'active' : ''}" data-vtab="expr">表达 (${byCat.expr.length})</button>
+          </div>
+
+          <div class="vocab-controls">
+            <button class="ctrl-pill jelly" id="toggleAllZhBtn">${hideAllZh ? '👁 显示释义' : '👁 隐藏释义'}</button>
+            <button class="ctrl-pill jelly" id="toggleAllEnBtn">${hideAllEn ? '👁 显示英文' : '👁 隐藏英文'}</button>
+          </div>
+
+          <div class="vocab-scroll">
+            ${
+              list.length === 0
+                ? `<div style="text-align:center;color:var(--ink-3, var(--muted));padding:32px 12px;font-size:13.5px;">暂无重点词</div>`
+                : list
+                    .map((item) => {
+                      const isSaved = store.hasVocab(item.lookupKey);
+                      const ipa = item.dict?.us || item.dict?.uk || '';
+                      const exList = item.analysis.examples || [];
+                      return `
+                        <article class="vocab-card">
+                          <div class="vocab-card-head">
+                            <div>
+                              <div class="vocab-term" data-kw-word="${escapeHtml(item.lookupKey)}" style="cursor:pointer;">${hideAllEn ? '••••••' : escapeHtml(item.text)}</div>
+                              ${ipa ? `<div class="vocab-ipa mono">${escapeHtml(ipa)}</div>` : ''}
+                            </div>
+                            <button class="vocab-fav-btn jelly ${isSaved ? 'saved' : ''}" data-save-term="${escapeHtml(item.lookupKey)}">
+                              ${isSaved ? '★ 已在生词本' : '☆ 生词本'}
+                            </button>
                           </div>
-                          <button class="icon-circle-sm kw-play" data-speak="${escapeHtml(k.text)}">🔊</button>
-                        </div>
+
+                          <div class="vocab-section-label">📝 字幕原句</div>
+                          <div class="vocab-quote-box">
+                            <div>${hideAllEn ? '（英文已隐藏）' : `"${escapeHtml(item.sent?.en || '')}"`}</div>
+                            <div class="vocab-quote-zh">${hideAllZh ? '（释义已隐藏）' : escapeHtml(item.sent?.zh || '')}</div>
+                          </div>
+
+                          <div class="vocab-section-label">💡 表达解析</div>
+                          <div class="vocab-analysis">
+                            <div><strong>1) 结构解析</strong></div>
+                            <div>公式：${escapeHtml(item.analysis.formula)}</div>
+                            <div>意思：${hideAllZh ? '••••••' : escapeHtml(item.analysis.meaning)}</div>
+                            ${
+                              exList.length > 0
+                                ? `<div style="margin-top:6px;"><strong>2) 举一反三</strong></div>
+                                   ${exList.map((ex, ei) => `<div>例 ${ei + 1}：${hideAllEn ? '（英文已隐藏）' : escapeHtml(ex)}</div>`).join('')}`
+                                : ''
+                            }
+                          </div>
+
+                          <div class="vocab-card-foot">
+                            <button class="play-origin-btn jelly" data-jump-sent="${item.sentIdx}">→ 播放原文</button>
+                            <button class="toggle-mini-btn jelly" data-mini-en="1">EN</button>
+                            <button class="toggle-mini-btn jelly" data-mini-zh="1">释义</button>
+                          </div>
+                        </article>
                       `;
-                        }
-                      )
-                      .join('')
-              }
-            </div>
+                    })
+                    .join('')
+            }
           </div>
         </div>
       </div>
     `;
 
-    document.getElementById('m-close').addEventListener('click', closeModal);
-    document.getElementById('m-bg').addEventListener('click', (e) => { if (e.target.id === 'm-bg') closeModal(); });
-    document.getElementById('kw-q').addEventListener('input', (e) => { query = e.target.value; renderModal(); });
-    document.getElementById('kw-all').addEventListener('click', () => { scope = 'all'; renderModal(); });
-    document.getElementById('kw-cur').addEventListener('click', () => { scope = 'current'; renderModal(); });
-    document.getElementById('kw-meaning').addEventListener('click', () => { showMeaning = !showMeaning; renderModal(); });
-    document.querySelectorAll('[data-tf]').forEach((b) => b.addEventListener('click', () => { typeFilter = b.dataset.tf; renderModal(); }));
-    document.querySelectorAll('.kw-play').forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); speechEngine.speak(b.dataset.speak); }));
-    document.querySelectorAll('.kw-row-item').forEach((row) => row.addEventListener('click', () => openWordDictionaryModal(row.dataset.kwWord, episode, () => {}, curSent)));
+    document.getElementById('m-close')?.addEventListener('click', closeModal);
+    document.getElementById('m-bg')?.addEventListener('click', (e) => { if (e.target.id === 'm-bg') closeModal(); });
+    document.querySelectorAll('.vocab-tab').forEach((tab) =>
+      tab.addEventListener('click', () => {
+        currentVtab = tab.dataset.vtab;
+        renderModal();
+      })
+    );
+    document.getElementById('toggleAllZhBtn')?.addEventListener('click', () => {
+      hideAllZh = !hideAllZh;
+      renderModal();
+    });
+    document.getElementById('toggleAllEnBtn')?.addEventListener('click', () => {
+      hideAllEn = !hideAllEn;
+      renderModal();
+    });
+    document.querySelectorAll('[data-mini-en]').forEach((b) =>
+      b.addEventListener('click', () => {
+        hideAllEn = !hideAllEn;
+        renderModal();
+      })
+    );
+    document.querySelectorAll('[data-mini-zh]').forEach((b) =>
+      b.addEventListener('click', () => {
+        hideAllZh = !hideAllZh;
+        renderModal();
+      })
+    );
+    document.querySelectorAll('[data-save-term]').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const added = store.toggleVocab(btn.dataset.saveTerm);
+        showToast(added ? `已将 "${btn.dataset.saveTerm}" 加入生词本` : `已从生词本移除 "${btn.dataset.saveTerm}"`);
+        onVocabChange?.();
+        renderModal();
+      })
+    );
+    document.querySelectorAll('[data-jump-sent]').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.jumpSent);
+        if (!Number.isNaN(idx) && onPlaySentence) onPlaySentence(idx);
+      })
+    );
+    document.querySelectorAll('.vocab-term[data-kw-word]').forEach((el) =>
+      el.addEventListener('click', () => openWordDictionaryModal(el.dataset.kwWord, episode, () => onVocabChange?.(), curSent))
+    );
   };
   renderModal();
 }
@@ -1779,7 +2344,7 @@ function openVocabModal(onUpdate) {
           <div class="modal-body">
             ${
               list.length === 0
-                ? `<p style="text-align:center;color:var(--muted);padding:24px;">暂无收藏生词，点击字幕中的任意单词即可收藏</p>`
+                ? `<p style="text-align:center;color:var(--muted);padding:24px;">暂无收藏生词</p>`
                 : list
                     .map((item) => {
                       const d = lookupWord(item.key) || { headword: item.key, us: '', meanings: [{ zh: '点击原句中该词可补全释义' }] };

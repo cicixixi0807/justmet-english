@@ -1,0 +1,20 @@
+name = "talktalk-auth"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+APP_ORIGIN = "https://talktalk.justmetquiz.com"
+SESSION_DAYS = "30"
+MAX_CONCURRENT_DEVICES = "2"
+
+# 部署前运行: npx wrangler d1 create talktalk-auth-db
+# 然后把输出的 database_id 填到下面即可
+[[d1_databases]]
+binding = "DB"
+database_name = "talktalk-auth-db"
+database_id = "76966bd6-4bbe-47db-958d-757440f61f3e"
+
+# 在 Cloudflare Dashboard 或此处绑定到 talktalk.justmetquiz.com/api/*
+# [[routes]]
+# pattern = "talktalk.justmetquiz.com/api/*"
+# zone_name = "justmetquiz.com"

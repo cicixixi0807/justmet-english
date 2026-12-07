@@ -1,6 +1,6 @@
 // Just Met 宇宙登录页、宇宙大厅、资料库详情页与素材导入弹窗
-import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js';
-import { store, showToast, USER_AVATARS } from './store.js';
+import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261206o';
+import { store, showToast, USER_AVATARS } from './store.js?v=20261206o';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -12,29 +12,30 @@ function escapeHtml(str = '') {
 
 export function renderHeader(activeRoute) {
   const user = store.state.user;
+  const isNight = store.getTheme().dark;
   return `
     <header class="site-header">
       <div class="site-header-inner">
         <a href="#/universe" class="brand-lockup">
-          <img class="brand-icon" src="./assets/icon-192.png" alt="Just met" />
+          <img class="brand-icon" src="./assets/icon-192.png" alt="Justmet · TalkTalk" />
           <div>
-            <div class="brand-title">刚认识不久 Just met</div>
-            <div class="brand-sub">cici · Eddie 刚认识小屋</div>
+            <div class="brand-title">Justmet · TalkTalk</div>
+            <div class="brand-sub">英语自习室</div>
           </div>
         </a>
         <nav class="site-nav">
           <a href="#/universe" class="nav-link ${activeRoute === 'universe' ? 'active' : ''}">小屋大厅</a>
           <a href="#/library" class="nav-link ${activeRoute === 'library' ? 'active' : ''}">英语自习室</a>
           <a href="#/vocab" class="nav-link ${activeRoute === 'vocab' ? 'active' : ''}">生词本 (${store.state.vocabBook.length})</a>
-          <a href="#/membership" class="nav-link ${activeRoute === 'membership' ? 'active' : ''}">✦ 进阶权益与积分</a>
+          <a href="#/membership" class="nav-link ${activeRoute === 'membership' ? 'active' : ''}">✦ 进阶权益</a>
           <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="nav-link">恋综模拟器 ↗</a>
         </nav>
         <div class="header-right">
-          <a href="#/membership" class="pill" title="AI 评测积分余额与进阶权益">💎 积分 ${store.state.credits}${store.state.unlockedPremium ? ' · PRO' : ''}</a>
+          <button type="button" class="ctrl-pill jelly header-theme-toggle-btn">${isNight ? '夜间' : '日间'}</button>
           ${
             user
               ? `<div class="user-chip">
-                   <img src="${user.avatar}" alt="avatar" />
+                   <img src="./assets/pets/schnauzer.png" alt="Darcy" style="object-fit:cover;background:#F3EDF2;" />
                    <span>${escapeHtml(user.name)}</span>
                  </div>
                  <button class="btn btn-outline" id="btn-logout" style="padding:7px 14px;font-size:12px;">退出</button>`
@@ -49,9 +50,9 @@ export function renderHeader(activeRoute) {
 function renderMobileBottomNav(activeKey) {
   return `
     <nav class="tt-bottom-nav" aria-label="移动端底部导航">
-      <a class="tt-bnav-item ${activeKey === 'studio' ? 'active' : ''}" href="#/studio">
+      <a class="tt-bnav-item ${activeKey === 'universe' ? 'active' : ''}" href="#/universe">
         <span class="tt-bnav-ic">⌂</span>
-        <span>自习室</span>
+        <span>大厅</span>
       </a>
       <a class="tt-bnav-item ${activeKey === 'library' ? 'active' : ''}" href="#/library">
         <span class="tt-bnav-ic">▤</span>
@@ -61,9 +62,9 @@ function renderMobileBottomNav(activeKey) {
         <span class="tt-bnav-ic">🔖</span>
         <span>生词</span>
       </a>
-      <a class="tt-bnav-item ${activeKey === 'membership' ? 'active' : ''}" href="#/membership">
-        <span class="tt-bnav-ic">☺</span>
-        <span>我的</span>
+      <a class="tt-bnav-item" href="https://justmet.pages.dev" target="_blank" rel="noopener">
+        <span class="tt-bnav-ic">💌</span>
+        <span>恋综</span>
       </a>
     </nav>
   `;
@@ -99,8 +100,8 @@ export function renderLoginPage(root, navigate) {
         <div class="brand-lockup">
           <img class="brand-icon" src="./assets/icon-192.png" alt="Just met logo" />
           <div>
-            <div class="brand-title">刚认识不久 Just met</div>
-            <div class="brand-sub">JUST MET UNIVERSE · 播客 · 恋综 · 英语听说</div>
+            <div class="brand-title">Justmet · TalkTalk</div>
+            <div class="brand-sub">刚认识小屋 · 播客 · 恋综 · 英语听说</div>
           </div>
         </div>
         <div style="display:flex;gap:10px;align-items:center;">
@@ -111,10 +112,10 @@ export function renderLoginPage(root, navigate) {
 
       <main class="login-grid">
         <section>
-          <div class="universe-hero-tag">✦ 刚认识不久 Just met · 专属内容与工具宇宙</div>
+          <div class="universe-hero-tag">✦ 刚认识小屋 · Justmet · TalkTalk</div>
           <h1 class="universe-headline">
             从一场轻松的对话开始，<br />
-            探索 <span>Just met 宇宙</span> 的全部可能
+            探索 <span>刚认识小屋</span> 的全部可能
           </h1>
           <p class="universe-lead">
             由 <strong>cici · Eddie</strong> 共同主理，小屋管家 <strong>Darcy</strong> 陪伴。在这里，你可以体验沉浸式《重生之我上恋综了》互动测评，也可以在全新上线的「刚认识小屋 · 英语自习室」里每天精听、跟读、练就地道口语。
@@ -163,10 +164,10 @@ export function renderLoginPage(root, navigate) {
             <article class="product-card product-card-wide">
               <div>
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
-                  <span class="pill">播客宇宙</span>
-                  <strong style="font-family:var(--font-serif);font-size:15px;">《刚认识不久 Just met》播客 &amp; 更多新产品</strong>
+                  <span class="pill">小屋播客</span>
+                  <strong style="font-family:var(--font-serif);font-size:15px;">《刚认识不久 Just met》播客 &amp; 更多新内容</strong>
                 </div>
-                <p class="product-desc">探讨个人成长、亲密关系与都市职场表达；更多 Just met 宇宙成员产品将持续入驻这里。</p>
+                <p class="product-desc">探讨个人成长、亲密关系与都市职场表达；更多刚认识小屋成员内容将持续入驻这里。</p>
               </div>
               <button class="btn btn-soft" id="card-enter-universe" style="flex-shrink:0;padding:8px 14px;font-size:13px;">浏览小屋大厅</button>
             </article>
@@ -198,7 +199,7 @@ export function renderLoginPage(root, navigate) {
           </div>
 
           <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:16px;">
-            cici · Eddie · 学习进度与生词本将自动保存在本地浏览器中
+            cici · Eddie
           </p>
         </section>
       </main>
@@ -414,250 +415,456 @@ export function renderUniverseHub(root, navigate) {
 export function renderLibraryPage(root, navigate) {
   const lib = LIBRARIES[0];
   let filterText = '';
-  let filterDifficulty = 'all';
-  let filterTag = 'all';
-  let filterSpeaker = 'all';
-  let filterDuration = 'all';
-  let sortBy = 'latest';
+  let filterLevel = '全部'; // 全部 | 初级(1-2) | 中级(3) | 高级(4-5)
+  let filterDuration = '全部'; // 全部 | 5分钟内 | 5-15分钟 | 15分钟以上
+  let filterSpeaker = '全部';
+  let filterTopic = '全部';
+  let sortBy = 'latest'; // latest | earliest
+  let showMoreSpeakers = false;
+  let filterSheetOpen = false;
+  let mobileCalExpanded = false;
+  let isFirstRender = true;
 
-  const allTags = Array.from(
-    new Set(['日常对话', '生活英语', '美食', '旅行', '名人访谈', '购物', '个人成长', '生活', ...lib.episodes.flatMap((e) => e.tags)])
-  );
-  const allSpeakers = Array.from(new Set(lib.episodes.map((e) => e.speaker)));
+  const today = new Date();
+  let calYear = today.getFullYear();
+  let calMonth = today.getMonth();
 
-  const renderInner = () => {
-    const avgProg = Math.round(
-      lib.episodes.reduce((sum, ep) => sum + (store.state.episodeProgress[ep.id] || 0), 0) / lib.episodes.length
-    );
+  const speakerFreq = {};
+  lib.episodes.forEach((e) => {
+    speakerFreq[e.speaker] = (speakerFreq[e.speaker] || 0) + 1;
+  });
+  const sortedSpeakers = Object.entries(speakerFreq)
+    .sort((a, b) => b[1] - a[1])
+    .map(([name]) => name);
 
+  const TOPIC_RENAME_MAP = {
+    '美食': '美食探店',
+    '购物': '商场购物',
+    '旅行': '文化体验',
+    '个人成长': '人生感悟',
+    '名人访谈': '访谈演讲',
+    '生活': '居家生活',
+    '日常对话': '日常对话',
+    '生活英语': '生活英语'
+  };
+  const normalizeTopic = (t) => TOPIC_RENAME_MAP[t] || t;
+
+  const allTopics = [
+    '生活英语',
+    '日常对话',
+    '美食探店',
+    '文化体验',
+    '居家生活',
+    '商场购物',
+    '人生感悟',
+    '访谈演讲'
+  ];
+
+  const getLevelLabel = (ep) => {
+    if (ep && (ep.level === '初级' || ep.level === '中级' || ep.level === '高级')) return ep.level;
+    const diff = Number(ep?.difficulty ?? ep ?? 2);
+    return diff <= 2 ? '初级' : diff === 3 ? '中级' : '高级';
+  };
+
+  const getFilteredEpisodes = () => {
     let list = [...lib.episodes];
-    if (filterText.trim()) {
-      const q = filterText.trim().toLowerCase();
+    const q = filterText.trim().toLowerCase();
+    if (q) {
       list = list.filter(
         (ep) =>
           ep.title.toLowerCase().includes(q) ||
           ep.speaker.toLowerCase().includes(q) ||
-          ep.tags.some((t) => t.toLowerCase().includes(q))
+          ep.tags.some((t) => t.toLowerCase().includes(q) || normalizeTopic(t).toLowerCase().includes(q))
       );
     }
-    if (filterDifficulty !== 'all') {
-      list = list.filter((ep) => String(ep.difficulty) === filterDifficulty);
+    if (filterLevel !== '全部') {
+      list = list.filter((ep) => getLevelLabel(ep) === filterLevel);
     }
-    if (filterTag !== 'all') {
-      list = list.filter((ep) => ep.tags.includes(filterTag));
+    if (filterDuration === '5分钟内') {
+      list = list.filter((ep) => ep.durationSec < 300);
+    } else if (filterDuration === '5-15分钟') {
+      list = list.filter((ep) => ep.durationSec >= 300 && ep.durationSec <= 900);
+    } else if (filterDuration === '15分钟以上') {
+      list = list.filter((ep) => ep.durationSec > 900);
     }
-    if (filterSpeaker !== 'all') {
+    if (filterSpeaker !== '全部') {
       list = list.filter((ep) => ep.speaker === filterSpeaker);
     }
-    if (filterDuration === 'short') {
-      list = list.filter((ep) => ep.durationSec <= 180);
-    } else if (filterDuration === 'medium') {
-      list = list.filter((ep) => ep.durationSec > 180 && ep.durationSec <= 420);
-    } else if (filterDuration === 'long') {
-      list = list.filter((ep) => ep.durationSec > 420);
+    if (filterTopic !== '全部') {
+      list = list.filter((ep) => ep.tags.some((t) => normalizeTopic(t) === filterTopic));
     }
-    if (sortBy === 'difficulty') {
-      list.sort((a, b) => b.difficulty - a.difficulty);
-    } else if (sortBy === 'duration') {
-      list.sort((a, b) => b.durationSec - a.durationSec);
+    if (sortBy === 'earliest') {
+      list.reverse();
     }
+    return list;
+  };
+
+  const computeCurrentStreak = (studyDates) => {
+    let streak = 0;
+    const cursor = new Date();
+    const todayKey = store.getLocalDateKey(cursor);
+    if (!studyDates[todayKey]) {
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    while (studyDates[store.getLocalDateKey(cursor)]) {
+      streak += 1;
+      cursor.setDate(cursor.getDate() - 1);
+    }
+    return streak;
+  };
+
+  const buildFilterPillsHtml = () => {
+    const levels = ['全部', '初级', '中级', '高级'];
+    const durations = ['全部', '5分钟内', '5-15分钟', '15分钟以上'];
+    const baseSpeakers = ['全部', ...sortedSpeakers.slice(0, 7)];
+    const speakers = showMoreSpeakers ? ['全部', ...sortedSpeakers] : baseSpeakers;
+    const hasMoreSpk = !showMoreSpeakers && sortedSpeakers.length > 7;
+    const topics = ['全部', ...allTopics];
+
+    return `
+      <div class="filter-sec">
+        <div class="filter-sec-title">课程难度</div>
+        <div class="pill-grid-4">
+          ${levels.map((x) => `<button type="button" class="f-pill jelly ${filterLevel === x ? 'active' : ''}" data-f-level="${x}">${x}</button>`).join('')}
+        </div>
+      </div>
+
+      <div class="filter-sec">
+        <div class="filter-sec-title">课程时长</div>
+        <div class="pill-grid-4">
+          ${durations.map((x) => `<button type="button" class="f-pill jelly ${filterDuration === x ? 'active' : ''}" data-f-dur="${x}">${x}</button>`).join('')}
+        </div>
+      </div>
+
+      <div class="filter-sec">
+        <div class="filter-sec-title">课程话题</div>
+        <div class="pill-grid-3">
+          ${topics.map((x) => `<button type="button" class="f-pill jelly ${filterTopic === x ? 'active' : ''}" data-f-topic="${escapeHtml(x)}">${escapeHtml(x)}</button>`).join('')}
+        </div>
+      </div>
+
+      <div class="filter-sec">
+        <div class="filter-sec-title">课程讲者</div>
+        <div class="pill-grid-3">
+          ${speakers.map((x) => `<button type="button" class="f-pill jelly ${filterSpeaker === x ? 'active' : ''}" data-f-spk="${escapeHtml(x)}">${escapeHtml(x)}</button>`).join('')}
+          ${hasMoreSpk ? `<button type="button" class="f-pill more-btn jelly" data-f-more-spk="1">更多 ›</button>` : ''}
+        </div>
+      </div>
+
+      <div class="filter-sec" style="margin-bottom:4px;">
+        <div class="filter-sec-title">排序</div>
+        <div class="pill-grid-2">
+          <button type="button" class="f-pill jelly ${sortBy === 'latest' ? 'active' : ''}" data-f-sort="latest">↓ 最新</button>
+          <button type="button" class="f-pill jelly ${sortBy === 'earliest' ? 'active' : ''}" data-f-sort="earliest">↑ 最早</button>
+        </div>
+      </div>
+    `;
+  };
+
+  const buildCalendarHtml = (compact = false) => {
+    const studyDates = store.state.studyDates || {};
+    const firstDay = new Date(calYear, calMonth, 1);
+    const daysInMonth = new Date(calYear, calMonth + 1, 0).getDate();
+    const startOffset = (firstDay.getDay() + 6) % 7; // Mon=0..Sun=6
+    const prevMonthLast = new Date(calYear, calMonth, 0).getDate();
+
+    const cells = [];
+    for (let i = startOffset - 1; i >= 0; i--) {
+      cells.push({ outside: true, day: prevMonthLast - i });
+    }
+    let monthChecked = 0;
+    for (let d = 1; d <= daysInMonth; d++) {
+      const key = `${calYear}-${String(calMonth + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+      const studied = !!studyDates[key];
+      if (studied) monthChecked += 1;
+      cells.push({ outside: false, day: d, key, studied });
+    }
+
+    const cellsHtml = cells
+      .map((cell, idx) => {
+        if (cell.outside) {
+          return `<div class="cal-cell"><span class="cal-day-btn is-outside">${cell.day}</span></div>`;
+        }
+        const col = idx % 7;
+        const prev = col > 0 ? cells[idx - 1] : null;
+        const next = col < 6 ? cells[idx + 1] : null;
+        const prevStudied = !!(cell.studied && prev && !prev.outside && prev.studied);
+        const nextStudied = !!(cell.studied && next && !next.outside && next.studied);
+        let cls = 'cal-day-btn is-readonly';
+        if (cell.studied) {
+          cls += ' is-studied';
+          if (prevStudied && nextStudied) cls += ' streak-mid';
+          else if (prevStudied) cls += ' streak-end';
+          else if (nextStudied) cls += ' streak-start';
+          else cls += ' streak-single';
+        }
+        return `<div class="cal-cell"><span class="${cls}" data-day="${cell.day}">${cell.day}</span></div>`;
+      })
+      .join('');
+
+    const favCount = Object.values(store.state.favoriteEpisodes || {}).filter(Boolean).length;
+    const streakCount = computeCurrentStreak(studyDates);
+
+    return `
+      <section class="calendar-card ${compact ? 'is-compact' : ''}">
+        <div class="cal-head">
+          <div style="display:flex;align-items:center;justify-content:space-between;width:100%;gap:6px;">
+            <button type="button" class="icon-circle-sm jelly cal-prev-m-btn" aria-label="上个月">‹</button>
+            <div class="cal-title">${calYear}年 ${calMonth + 1}月</div>
+            <button type="button" class="icon-circle-sm jelly cal-next-m-btn" aria-label="下个月">›</button>
+          </div>
+        </div>
+        <div class="summary-row">
+          <div class="sum-box"><div class="sum-num mono" style="color:var(--accent)">${lib.episodes.length}</div><div class="sum-lbl">总期数</div></div>
+          <div class="sum-box"><div class="sum-num mono" style="color:var(--streak-cap)">${monthChecked}</div><div class="sum-lbl">本月打卡</div></div>
+          <div class="sum-box"><div class="sum-num mono" style="color:#5B9BF3">${streakCount}</div><div class="sum-lbl">连打</div></div>
+          <div class="sum-box"><div class="sum-num mono" style="color:#C8436D">${favCount}</div><div class="sum-lbl">收藏</div></div>
+        </div>
+        <div class="cal-weekdays">
+          <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+        </div>
+        <div class="cal-grid">${cellsHtml}</div>
+      </section>
+    `;
+  };
+
+  const renderInner = () => {
+    const list = getFilteredEpisodes();
+    const isNight = store.getTheme().dark;
+    const resumeEp =
+      lib.episodes.find((ep) => (store.state.episodeProgress[ep.id] || 0) > 0 && !store.state.learnedEpisodes[ep.id]) ||
+      lib.episodes[0];
+
+    const animateEnter = isFirstRender;
+    isFirstRender = false;
 
     root.innerHTML = `
       <div class="tt-desktop-only-header">${renderHeader('library')}</div>
-      <main class="page-container tt-courses-page">
-        <div class="tt-mobile-courses-head">
-          <div class="tt-brand-overline">Justmet · TalkTalk</div>
-          <h1 class="tt-courses-title">英语自习室</h1>
+      <div class="tt-clean-lib-shell ${animateEnter ? 'tt-lib-enter' : ''}">
+        <!-- Mobile-only top header (desktop uses unified top-header + inline toolbar) -->
+        <div class="lib-header tt-mobile-only-lib-header">
+          <div class="lib-top-row">
+            <div>
+              <div class="lib-brand">Justmet · TalkTalk</div>
+              <div class="lib-sub">英语自习室</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <button type="button" class="ctrl-pill jelly lib-theme-toggle-btn">${isNight ? '夜间' : '日间'}</button>
+              <button type="button" class="ctrl-pill primary jelly lib-resume-btn">继续学习</button>
+            </div>
+          </div>
+          <div class="lib-search-row">
+            <div class="search-input-wrap">
+              <span>🔍</span>
+              <input class="lib-search-input" type="text" placeholder="搜索课程标题、讲者或话题关键词" value="${escapeHtml(filterText)}" />
+            </div>
+            <button type="button" class="icon-circle jelly" id="lib-open-filter" title="筛选课程">⛛</button>
+          </div>
         </div>
-        <section class="library-hero">
-          <div class="library-cover" style="background:linear-gradient(145deg, #F6E3DE 0%, #E7B3A4 55%, #C86A5B 100%);">
-            <div style="display:flex;align-items:center;justify-content:space-between;z-index:2;">
-              <span class="ep-badge">Just met 严选</span>
-              <img src="./assets/icon-192.png" alt="JM" style="width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,0.8);" />
-            </div>
-            <div style="z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;">
-              <div>
-                <div style="font-size:11px;opacity:0.92;letter-spacing:0.04em;">JUST MET HOUSE</div>
-                <div style="font-family:var(--font-serif);font-size:20px;font-weight:700;margin-top:2px;">英语自习室</div>
+
+        <div class="lib-layout">
+          <aside class="desktop-sidebar" id="desktop-filter-sidebar">
+            ${buildCalendarHtml(true)}
+            <div class="sidebar-filter-card">
+              <div style="margin-bottom:14px;">
+                <span style="font-size:14.5px;font-weight:700;">筛选课程</span>
               </div>
-              <img src="./assets/icon-dog-180.png" alt="Darcy" style="width:54px;height:54px;border-radius:50%;border:2px solid rgba(255,255,255,0.88);box-shadow:0 4px 12px rgba(43,31,27,0.22);object-fit:cover;" />
+              ${buildFilterPillsHtml()}
+              <button type="button" class="btn-reset jelly" id="sidebar-reset-btn" style="width:100%;margin-top:12px;height:38px;font-size:13px;">重置筛选</button>
+            </div>
+          </aside>
+
+          <main class="lib-main tt-courses-page">
+            <!-- Unified Desktop Action & Search Bar seamlessly aligned with course grid -->
+            <div class="tt-desktop-inline-toolbar">
+              <div class="search-input-wrap tt-inline-search">
+                <span>🔍</span>
+                <input id="lib-search" class="lib-search-input" type="text" placeholder="搜索课程标题、讲者或话题关键词" value="${escapeHtml(filterText)}" />
+              </div>
+              <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
+                <button type="button" class="ctrl-pill primary jelly lib-resume-btn">继续学习 →</button>
+              </div>
+            </div>
+
+            <!-- Mobile-only Compact Collapsible Calendar (F4: keeps EP 83 & EP 82 visible on first screen) -->
+            <div class="tt-mobile-only-cal">
+              <button type="button" class="tt-mobile-cal-toggle jelly" id="mobile-cal-toggle">
+                <span>📅 学习记录 · 本月 ${Object.keys(store.state.studyDates || {}).filter((k) => k.startsWith(`${calYear}-${String(calMonth + 1).padStart(2, '0')}`)).length} 天 · 连打 ${computeCurrentStreak(store.state.studyDates || {})} 天</span>
+                <span>${mobileCalExpanded ? '收起 ▴' : '展开 ▾'}</span>
+              </button>
+              ${mobileCalExpanded ? `<div style="margin-top:8px;">${buildCalendarHtml(true)}</div>` : ''}
+            </div>
+
+            <section class="course-grid">
+              ${
+                list.length === 0
+                  ? `<div style="grid-column:1/-1;padding:36px;text-align:center;color:var(--ink-3);font-size:13.5px;">暂无匹配课程</div>`
+                  : list
+                      .map((ep, cardIdx) => {
+                        const prog = store.state.episodeProgress[ep.id] || 0;
+                        const isLearned = !!store.state.learnedEpisodes[ep.id];
+                        const isFav = !!store.state.favoriteEpisodes[ep.id];
+                        const isLocked = !!ep.premium && !store.state.unlockedPremium;
+                        const epNum = String(ep.number || '').replace(/^EP\s*/i, '');
+                        const epBadgeLabel = /^\d+$/.test(epNum) ? `EP ${Number(epNum)}` : ep.number;
+                        const levelLbl = getLevelLabel(ep);
+                        const primaryTopic = Array.from(new Set(ep.tags.map(normalizeTopic)))[0] || '';
+                        const delayMs = animateEnter ? Math.min(cardIdx, 11) * 40 : 0;
+                        return `
+                          <article class="course-card jelly" data-ep-id="${ep.id}" data-locked="${isLocked ? '1' : '0'}" style="${animateEnter ? `--card-delay:${delayMs}ms;` : ''}">
+                            <div class="course-cover">
+                              ${ep.coverImage
+                                ? `<img class="course-cover-bg course-cover-img" src="${ep.coverImage}" loading="lazy" decoding="async" alt="" />`
+                                : `<div class="course-cover-bg" style="background:${ep.coverGradient};"></div>`
+                              }
+                              <div class="course-hover-play" aria-hidden="true">▶</div>
+                              <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px;">
+                                <span class="course-ep-num mono">${epBadgeLabel}${isLocked ? ' · 🔒' : isLearned ? ' · ✓' : ''}</span>
+                                <button type="button" class="icon-circle-sm fav-ep-btn jelly ${isFav ? 'active' : ''}" data-fav-ep="${ep.id}" title="收藏课程" style="width:28px;height:28px;background:rgba(15,23,42,0.38);color:#fff;border-color:rgba(255,255,255,0.24);">${isFav ? '★' : '☆'}</button>
+                              </div>
+                              <span class="course-dur mono" style="position:relative;z-index:2;">${ep.durationLabel}</span>
+                              ${
+                                prog > 0
+                                  ? `<div class="course-cover-prog" style="z-index:2;" title="学习进度 ${prog}%"><span style="width:${prog}%;"></span></div>`
+                                  : ''
+                              }
+                            </div>
+                            <div class="course-body">
+                              <div class="course-title">${escapeHtml(ep.title)}</div>
+                              <div class="course-meta-line">
+                                <span class="course-speaker-txt">${escapeHtml(ep.speaker)}</span>
+                                <div class="course-meta-right">
+                                  <span class="course-level-badge level-${levelLbl === '初级' ? 'easy' : levelLbl === '中级' ? 'mid' : 'hard'}">${levelLbl}</span>
+                                  ${primaryTopic ? `<span class="course-topic-txt">${escapeHtml(primaryTopic)}</span>` : ''}
+                                </div>
+                              </div>
+                            </div>
+                          </article>
+                        `;
+                      })
+                      .join('')
+              }
+            </section>
+          </main>
+        </div>
+
+        <!-- 筛选弹层（分区胶囊网格 + 底部重置/粉蓝确定） -->
+        <div class="filter-backdrop ${filterSheetOpen ? 'open' : ''}" id="filter-backdrop">
+          <div class="filter-sheet">
+            <div class="filter-sheet-head">
+              <button type="button" class="icon-circle jelly" id="close-filter-btn">✕</button>
+              <span class="filter-sheet-title">筛选课程</span>
+              <span class="filter-sheet-count mono">${list.length} 个</span>
+            </div>
+            <div class="filter-sheet-body" id="sheet-filter-body">
+              ${buildFilterPillsHtml()}
+            </div>
+            <div class="filter-sheet-foot">
+              <button type="button" class="btn-reset jelly" id="reset-filter-btn">重置</button>
+              <button type="button" class="btn-confirm jelly" id="confirm-filter-btn">确定</button>
             </div>
           </div>
-          <div>
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-              <div>
-                <span class="pill" style="margin-bottom:6px;">✦ ${lib.subtitle}</span>
-                <h1 style="font-family:var(--font-serif);font-size:24px;">${lib.title}</h1>
-              </div>
-            </div>
-            <p style="font-size:14px;color:var(--muted);margin:10px 0 16px;">${lib.description}</p>
-            <div style="display:grid;grid-template-columns:repeat(4,minmax(100px,1fr));gap:12px;">
-              <div class="kpi-card" style="padding:12px 14px;">
-                <div class="kpi-label">学习进度</div>
-                <div class="kpi-value" style="font-size:20px;">${avgProg}%</div>
-              </div>
-              <div class="kpi-card" style="padding:12px 14px;">
-                <div class="kpi-label">已更新剧集</div>
-                <div class="kpi-value" style="font-size:20px;">${lib.episodes.length}/${lib.totalPlanned}期</div>
-              </div>
-              <div class="kpi-card" style="padding:12px 14px;">
-                <div class="kpi-label">最近更新</div>
-                <div class="kpi-value" style="font-size:16px;padding-top:4px;">${lib.updatedAt}</div>
-              </div>
-              <div class="kpi-card" style="padding:12px 14px;">
-                <div class="kpi-label">生词本</div>
-                <div class="kpi-value" style="font-size:20px;">${store.state.vocabBook.length} 词</div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="darcy-banner">
-          <div class="darcy-banner-left">
-            <img src="./assets/hosts/darcy_round.webp" alt="Darcy" />
-            <div style="font-size:13px;">
-              <strong>小屋管家 Darcy 陪读中：</strong>
-              <span style="color:var(--muted);">每天精听 1 期 + 跟读 5 句，不知不觉就能开口说地道英语。学累了也可以去隔壁</span>
-              <a href="https://justmet.pages.dev" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600;text-decoration:underline;">《重生之我上恋综了》</a>
-              <span style="color:var(--muted);">放松一下～</span>
-            </div>
-          </div>
-          <button class="btn btn-soft" id="open-darcy-banner-btn" style="flex-shrink:0;padding:7px 14px;font-size:12px;">
-            🐾 打开 Darcy 小窝
-          </button>
-        </section>
-
-        <section class="filter-bar">
-          <input id="lib-search" class="filter-input" type="text" placeholder="搜索剧集标题、博主或话题标签..." value="${escapeHtml(filterText)}" />
-          <select id="lib-dur" class="filter-select">
-            <option value="all" ${filterDuration === 'all' ? 'selected' : ''}>全部时长</option>
-            <option value="short" ${filterDuration === 'short' ? 'selected' : ''}>3 分钟以内</option>
-            <option value="medium" ${filterDuration === 'medium' ? 'selected' : ''}>3 – 7 分钟</option>
-            <option value="long" ${filterDuration === 'long' ? 'selected' : ''}>7 分钟以上</option>
-          </select>
-          <select id="lib-diff" class="filter-select">
-            <option value="all" ${filterDifficulty === 'all' ? 'selected' : ''}>全部难度（1–5星）</option>
-            <option value="1" ${filterDifficulty === '1' ? 'selected' : ''}>★ 1星 · 零基础入门</option>
-            <option value="2" ${filterDifficulty === '2' ? 'selected' : ''}>★★ 2星 · 生活轻松听</option>
-            <option value="3" ${filterDifficulty === '3' ? 'selected' : ''}>★★★ 3星 · 日常进阶</option>
-            <option value="4" ${filterDifficulty === '4' ? 'selected' : ''}>★★★★ 4星 · 访谈/演讲</option>
-            <option value="5" ${filterDifficulty === '5' ? 'selected' : ''}>★★★★★ 5星 · 深度挑战</option>
-          </select>
-          <select id="lib-tag" class="filter-select">
-            <option value="all">全部标签</option>
-            ${allTags.map((t) => `<option value="${escapeHtml(t)}" ${filterTag === t ? 'selected' : ''}>${escapeHtml(t)}</option>`).join('')}
-          </select>
-          <select id="lib-speaker" class="filter-select">
-            <option value="all">全部博主</option>
-            ${allSpeakers.map((sp) => `<option value="${escapeHtml(sp)}" ${filterSpeaker === sp ? 'selected' : ''}>${escapeHtml(sp)}</option>`).join('')}
-          </select>
-          <select id="lib-sort" class="filter-select">
-            <option value="latest" ${sortBy === 'latest' ? 'selected' : ''}>最新优先</option>
-            <option value="difficulty" ${sortBy === 'difficulty' ? 'selected' : ''}>难度从高到低</option>
-            <option value="duration" ${sortBy === 'duration' ? 'selected' : ''}>时长从长到短</option>
-          </select>
-          <button class="btn btn-outline" id="lib-reset" style="padding:8px 14px;font-size:13px;">重置</button>
-        </section>
-
-        <section class="episode-grid">
-          ${list
-            .map((ep) => {
-              const prog = store.state.episodeProgress[ep.id] || 0;
-              const isLearned = !!store.state.learnedEpisodes[ep.id];
-              const isFav = !!store.state.favoriteEpisodes[ep.id];
-              const isLocked = !!ep.premium && !store.state.unlockedPremium;
-              const stars = '★'.repeat(ep.difficulty) + '☆'.repeat(5 - ep.difficulty);
-              const epNum = ep.number.replace(/^EP\s*/i, '');
-              const epBadgeLabel = /^\d+$/.test(epNum) ? `第 ${Number(epNum)} 期` : ep.number;
-              const speakerInitial = (ep.speaker || 'J').trim().charAt(0).toUpperCase();
-              return `
-                <article class="episode-card" data-ep-id="${ep.id}" data-locked="${isLocked ? '1' : '0'}">
-                  <div class="episode-thumb" style="background:${ep.coverImage ? `url('${ep.coverImage}') center/cover no-repeat` : ep.coverGradient};overflow:hidden;">
-                    ${
-                      !ep.coverImage && ep.mediaUrl && ep.mediaKind !== 'audio'
-                        ? `<video src="${ep.mediaUrl}#t=4" muted playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:brightness(0.86);"></video>`
-                        : ''
-                    }
-                    <div class="episode-thumb-top" style="position:relative;z-index:2;">
-                      <span class="ep-badge">${epBadgeLabel}${isLocked ? ' · 🔒' : ''}</span>
-                      <div style="display:flex;gap:6px;align-items:center;">
-                        <button class="icon-circle-sm fav-ep-btn ${isFav ? 'active' : ''}" data-fav-ep="${ep.id}" title="收藏剧集">${isFav ? '★' : '☆'}</button>
-                        <span class="ep-status ${isLearned ? 'done' : ''}">${isLocked ? '需解锁' : isLearned ? '已学完' : prog > 0 ? '学习中' : '未开始'}</span>
-                      </div>
-                    </div>
-                    <div style="display:flex;align-items:center;justify-content:flex-start;font-size:12px;position:relative;z-index:2;">
-                      <span class="stage-pill">${ep.region}</span>
-                    </div>
-                  </div>
-                  <div class="episode-body">
-                    <h3 class="episode-title">${escapeHtml(ep.title)}</h3>
-                    <div class="episode-meta">
-                      <span style="color:var(--accent);letter-spacing:1.5px;font-size:13px;">${stars}</span>
-                      <div class="speaker-row">
-                        <span class="creator-monogram">${escapeHtml(speakerInitial)}</span>
-                        <span>${escapeHtml(ep.speaker)} · ${escapeHtml(ep.region)}</span>
-                      </div>
-                    </div>
-                    <div class="tag-row">
-                      ${ep.tags.slice(0, 3).map((t) => `<span class="tag-chip">${escapeHtml(t)}</span>`).join('')}
-                      ${ep.tags.length > 3 ? `<span class="tag-chip">+${ep.tags.length - 3}</span>` : ''}
-                    </div>
-                    <div class="episode-meta episode-meta-duration">
-                      <span>${ep.durationLabel}</span>
-                    </div>
-                    <div class="ep-progress-row">
-                      <div class="progress-track">
-                        <div class="progress-fill" style="width:${prog}%;"></div>
-                      </div>
-                      <span class="ep-progress-pct">${prog}%</span>
-                    </div>
-                  </div>
-                </article>
-              `;
-            })
-            .join('')}
-        </section>
-      </main>
+        </div>
+      </div>
       ${renderMobileBottomNav('library')}
     `;
 
     bindHeaderEvents(navigate);
     document.getElementById('btn-open-import')?.addEventListener('click', () => openImportModal(navigate));
-    document.getElementById('lib-search')?.addEventListener('input', (e) => {
-      filterText = e.target.value;
+
+    root.querySelectorAll('.lib-theme-toggle-btn, .header-theme-toggle-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const theme = store.toggleDayNight();
+        showToast(theme.dark ? '已切换夜间模式' : '已切换日间模式');
+        renderInner();
+      })
+    );
+    document.getElementById('mobile-cal-toggle')?.addEventListener('click', () => {
+      mobileCalExpanded = !mobileCalExpanded;
       renderInner();
     });
-    document.getElementById('lib-dur')?.addEventListener('change', (e) => {
-      filterDuration = e.target.value;
-      renderInner();
-    });
-    document.getElementById('lib-diff')?.addEventListener('change', (e) => {
-      filterDifficulty = e.target.value;
-      renderInner();
-    });
-    document.getElementById('lib-tag')?.addEventListener('change', (e) => {
-      filterTag = e.target.value;
-      renderInner();
-    });
-    document.getElementById('lib-speaker')?.addEventListener('change', (e) => {
-      filterSpeaker = e.target.value;
-      renderInner();
-    });
-    document.getElementById('lib-sort')?.addEventListener('change', (e) => {
-      sortBy = e.target.value;
-      renderInner();
-    });
-    document.getElementById('lib-reset')?.addEventListener('click', () => {
+    root.querySelectorAll('.lib-resume-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        if (resumeEp) navigate(`#/episode/${resumeEp.id}`);
+      })
+    );
+    root.querySelectorAll('.lib-search-input').forEach((inp) =>
+      inp.addEventListener('input', (e) => {
+        const pos = e.target.selectionStart;
+        const isDesktopInp = e.target.id === 'lib-search';
+        filterText = e.target.value;
+        renderInner();
+        const nextInput = isDesktopInp
+          ? document.getElementById('lib-search')
+          : root.querySelector('.tt-mobile-only-lib-header .lib-search-input');
+        if (nextInput) {
+          nextInput.focus();
+          if (pos !== null) nextInput.setSelectionRange(pos, pos);
+        }
+      })
+    );
+
+    const resetAllFilters = () => {
       filterText = '';
-      filterDifficulty = 'all';
-      filterTag = 'all';
-      filterSpeaker = 'all';
-      filterDuration = 'all';
+      filterLevel = '全部';
+      filterDuration = '全部';
+      filterSpeaker = '全部';
+      filterTopic = '全部';
       sortBy = 'latest';
       renderInner();
-    });
+    };
 
-    root.querySelectorAll('.episode-card').forEach((card) => {
+    document.getElementById('lib-open-filter')?.addEventListener('click', () => {
+      filterSheetOpen = true;
+      renderInner();
+    });
+    document.getElementById('close-filter-btn')?.addEventListener('click', () => {
+      filterSheetOpen = false;
+      renderInner();
+    });
+    document.getElementById('confirm-filter-btn')?.addEventListener('click', () => {
+      filterSheetOpen = false;
+      renderInner();
+    });
+    document.getElementById('filter-backdrop')?.addEventListener('click', (e) => {
+      if (e.target.id === 'filter-backdrop') {
+        filterSheetOpen = false;
+        renderInner();
+      }
+    });
+    document.getElementById('reset-filter-btn')?.addEventListener('click', resetAllFilters);
+    document.getElementById('sidebar-reset-btn')?.addEventListener('click', resetAllFilters);
+
+    const bindFilterControls = (container) => {
+      if (!container) return;
+      container.querySelectorAll('[data-f-level]').forEach((b) => b.addEventListener('click', () => { filterLevel = b.dataset.fLevel; renderInner(); }));
+      container.querySelectorAll('[data-f-dur]').forEach((b) => b.addEventListener('click', () => { filterDuration = b.dataset.fDur; renderInner(); }));
+      container.querySelectorAll('[data-f-spk]').forEach((b) => b.addEventListener('click', () => { filterSpeaker = b.dataset.fSpk; renderInner(); }));
+      container.querySelectorAll('[data-f-topic]').forEach((b) => b.addEventListener('click', () => { filterTopic = b.dataset.fTopic; renderInner(); }));
+      container.querySelectorAll('[data-f-sort]').forEach((b) => b.addEventListener('click', () => { sortBy = b.dataset.fSort; renderInner(); }));
+      container.querySelectorAll('[data-f-more-spk]').forEach((b) => b.addEventListener('click', () => { showMoreSpeakers = true; renderInner(); }));
+    };
+    bindFilterControls(document.getElementById('desktop-filter-sidebar'));
+    bindFilterControls(document.getElementById('sheet-filter-body'));
+
+    // Calendar events (desktop sidebar & mobile)
+    root.querySelectorAll('.cal-prev-m-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        calMonth -= 1;
+        if (calMonth < 0) { calMonth = 11; calYear -= 1; }
+        renderInner();
+      })
+    );
+    root.querySelectorAll('.cal-next-m-btn').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        calMonth += 1;
+        if (calMonth > 11) { calMonth = 0; calYear += 1; }
+        renderInner();
+      })
+    );
+    // F1: 日历仅展示自动打卡记录，不可手动点击记/取消打卡
+
+    root.querySelectorAll('.course-card').forEach((card) => {
       card.addEventListener('click', (e) => {
         if (e.target.closest('.fav-ep-btn')) return;
         if (card.dataset.locked === '1') {
@@ -672,67 +879,151 @@ export function renderLibraryPage(root, navigate) {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const added = store.toggleFavoriteEpisode(btn.dataset.favEp);
-        showToast(added ? '已收藏该剧集' : '已取消收藏');
+        showToast(added ? '已收藏该课程' : '已取消收藏');
         renderInner();
       });
     });
   };
 
   renderInner();
+
+  // 推门入室转场落定动效（从 Darcy 主页进入时平滑滑入）
+  try {
+    if (sessionStorage.getItem('jm_enter_curtain') === '1') {
+      sessionStorage.removeItem('jm_enter_curtain');
+      const shell = root.querySelector('.tt-clean-lib-shell');
+      if (shell && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+        shell.classList.add('curtain-arrive');
+        requestAnimationFrame(() => shell.classList.add('curtain-arrive-done'));
+      }
+    }
+  } catch {}
 }
 
-// 4. 全局生词本页面
+// 4. 全局生词本页面（按 单词 / 词组 / 句子 分类）
 export function renderVocabPage(root, navigate) {
+  let activeTab = 'all'; // all | word | phrase | sentence
+  const lib = LIBRARIES[0];
+
+  const resolveStarredSentences = () => {
+    const starred = store.state.starredSentences || {};
+    const epMap = new Map(lib.episodes.map((ep) => [ep.id, ep]));
+    const list = [];
+    Object.keys(starred).forEach((k) => {
+      if (!starred[k]) return;
+      const idx = k.lastIndexOf(':');
+      if (idx === -1) return;
+      const epId = k.slice(0, idx);
+      const sentId = Number(k.slice(idx + 1));
+      const ep = epMap.get(epId);
+      const sent = ep?.sentences?.find((s) => s.id === sentId);
+      if (ep && sent) {
+        list.push({ ep, sent, key: k });
+      }
+    });
+    return list;
+  };
+
+  const isPhraseKey = (key) => {
+    const parts = String(key || '').trim().split(/\s+/).filter(Boolean);
+    return parts.length >= 2;
+  };
+
   const renderInner = () => {
-    const items = store.state.vocabBook;
+    const items = store.state.vocabBook || [];
+    const wordItems = items.filter((it) => !isPhraseKey(it.key));
+    const phraseItems = items.filter((it) => isPhraseKey(it.key));
+    const sentenceItems = resolveStarredSentences();
+    const totalCount = wordItems.length + phraseItems.length + sentenceItems.length;
+
+    const showWords = activeTab === 'all' || activeTab === 'word';
+    const showPhrases = activeTab === 'all' || activeTab === 'phrase';
+    const showSentences = activeTab === 'all' || activeTab === 'sentence';
+
+    const renderVocabCard = (item, kindLabel) => {
+      const entry = lookupWord(item.key) || {
+        headword: item.key,
+        pos: kindLabel,
+        us: '',
+        meanings: [{ zh: '已收藏词条' }],
+        exampleEn: ''
+      };
+      return `
+        <article class="vocab-page-card">
+          <div class="vp-head">
+            <strong class="vp-word">${escapeHtml(entry.headword)}</strong>
+            <span class="vp-badge">${escapeHtml(kindLabel)}</span>
+          </div>
+          <div class="vp-meta">${entry.us ? `US ${escapeHtml(entry.us)} · ` : ''}收藏于 ${item.addedAt}</div>
+          <p class="vp-meaning">${escapeHtml(entry.meanings[0]?.zh || '')}</p>
+          ${entry.exampleEn ? `<p class="vp-example">"${escapeHtml(entry.exampleEn)}"</p>` : ''}
+          <div class="vp-actions">
+            <button type="button" class="ctrl-pill jelly remove-vocab-btn" data-key="${escapeHtml(item.key)}">移出生词本</button>
+          </div>
+        </article>
+      `;
+    };
+
+    const renderSentenceCard = ({ ep, sent }) => `
+      <article class="vocab-page-card">
+        <div class="vp-head">
+          <span class="vp-ep-tag mono">${escapeHtml(ep.number)} · #${sent.id}</span>
+          <span class="vp-badge sentence">表达</span>
+        </div>
+        <p class="vp-sent-en">${escapeHtml(sent.en)}</p>
+        <p class="vp-sent-zh">${escapeHtml(sent.zh)}</p>
+        <div class="vp-actions">
+          <button type="button" class="ctrl-pill primary jelly jump-sent-ep-btn" data-ep-id="${escapeHtml(ep.id)}">→ 回到原集</button>
+          <button type="button" class="ctrl-pill jelly remove-sent-btn" data-ep-id="${escapeHtml(ep.id)}" data-sent-id="${sent.id}">取消收藏</button>
+        </div>
+      </article>
+    `;
+
+    const cardsHtml = [
+      ...(showWords ? wordItems.map((it) => renderVocabCard(it, '单词')) : []),
+      ...(showPhrases ? phraseItems.map((it) => renderVocabCard(it, '词组')) : []),
+      ...(showSentences ? sentenceItems.map(renderSentenceCard) : [])
+    ].join('');
+
     root.innerHTML = `
       <div class="tt-desktop-only-header">${renderHeader('vocab')}</div>
       <main class="page-container tt-mobile-padded-page">
         <div class="tt-mobile-courses-head">
           <div class="tt-brand-overline">Justmet · TalkTalk</div>
         </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
           <div>
-            <h1 style="font-family:var(--font-serif);font-size:26px;">我的生词本</h1>
-            <p style="font-size:14px;color:var(--muted);">共收藏 ${items.length} 个重点词汇与地道表达</p>
+            <h1 style="font-family:var(--font-serif);font-size:26px;color:var(--ink);">我的生词本</h1>
+            <p style="font-size:13.5px;color:var(--ink-2);margin-top:4px;">单词 ${wordItems.length} · 词组 ${phraseItems.length} · 表达 ${sentenceItems.length}</p>
           </div>
-          <a href="#/library" class="btn btn-primary">返回英语自习室</a>
+          <a href="#/library" class="ctrl-pill primary jelly" style="padding:8px 16px;font-size:13px;">返回英语自习室</a>
         </div>
-        <div class="product-showcase-grid">
+
+        <div class="vp-tabs" role="tablist">
+          <button type="button" class="vp-tab jelly ${activeTab === 'all' ? 'active' : ''}" data-vptab="all">全部 <span class="mono">${totalCount}</span></button>
+          <button type="button" class="vp-tab jelly ${activeTab === 'word' ? 'active' : ''}" data-vptab="word">单词 <span class="mono">${wordItems.length}</span></button>
+          <button type="button" class="vp-tab jelly ${activeTab === 'phrase' ? 'active' : ''}" data-vptab="phrase">词组 <span class="mono">${phraseItems.length}</span></button>
+          <button type="button" class="vp-tab jelly ${activeTab === 'sentence' ? 'active' : ''}" data-vptab="sentence">表达 <span class="mono">${sentenceItems.length}</span></button>
+        </div>
+
+        <div class="vp-grid">
           ${
-            items.length === 0
-              ? `<div class="kpi-card" style="grid-column:1/-1;text-align:center;padding:40px;">还没有收藏生词，去精听工作台点击任意单词即可加入生词本！</div>`
-              : items
-                  .map((item) => {
-                    const entry = lookupWord(item.key) || {
-                      headword: item.key,
-                      pos: 'word',
-                      us: '',
-                      meanings: [{ zh: '已收藏词条' }],
-                      exampleEn: ''
-                    };
-                    return `
-                      <article class="product-card">
-                        <div class="product-badge-row">
-                          <strong style="font-size:18px;color:var(--accent);">${escapeHtml(entry.headword)}</strong>
-                          <span class="pill">${escapeHtml(entry.pos)}</span>
-                        </div>
-                        <div style="font-size:12px;color:var(--muted);">US ${escapeHtml(entry.us)} · 收藏于 ${item.addedAt}</div>
-                        <p class="product-desc">${escapeHtml(entry.meanings[0]?.zh || '')}</p>
-                        ${entry.exampleEn ? `<p style="font-size:12px;color:var(--muted);font-style:italic;">"${escapeHtml(entry.exampleEn)}"</p>` : ''}
-                        <div class="product-actions">
-                          <button class="btn btn-outline remove-vocab-btn" data-key="${escapeHtml(item.key)}" style="padding:6px 12px;font-size:12px;">移出生词本</button>
-                        </div>
-                      </article>
-                    `;
-                  })
-                  .join('')
+            cardsHtml ||
+            `<div class="vocab-page-card" style="grid-column:1/-1;text-align:center;padding:40px;color:var(--ink-2);">
+               暂无收藏
+             </div>`
           }
         </div>
       </main>
       ${renderMobileBottomNav('vocab')}
     `;
     bindHeaderEvents(navigate);
+    root.querySelectorAll('.vp-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.vptab;
+        renderInner();
+      });
+    });
     root.querySelectorAll('.remove-vocab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         store.toggleVocab(btn.dataset.key);
@@ -740,8 +1031,30 @@ export function renderVocabPage(root, navigate) {
         renderInner();
       });
     });
+    root.querySelectorAll('.remove-sent-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        store.toggleStarSentence(btn.dataset.epId, Number(btn.dataset.sentId));
+        showToast('已取消收藏该句');
+        renderInner();
+      });
+    });
+    root.querySelectorAll('.jump-sent-ep-btn').forEach((btn) => {
+      btn.addEventListener('click', () => navigate(`#/episode/${btn.dataset.epId}`));
+    });
   };
   renderInner();
+
+  // 推门入室转场落定动效（从 Darcy 主页进入时平滑滑入）
+  try {
+    if (sessionStorage.getItem('jm_enter_curtain') === '1') {
+      sessionStorage.removeItem('jm_enter_curtain');
+      const shell = root.querySelector('.tt-clean-lib-shell');
+      if (shell && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+        shell.classList.add('curtain-arrive');
+        requestAnimationFrame(() => shell.classList.add('curtain-arrive-done'));
+      }
+    }
+  } catch {}
 }
 
 // 5. 自有素材导入弹窗（支持粘贴双语台词快速生成新剧集）
@@ -885,6 +1198,7 @@ export function openImportModal(navigate) {
       speaker: store.state.user?.name || 'Just Met',
       speakerAvatar: './assets/hosts/cici_round.webp',
       region: mediaUrl ? '本地视频' : '自定义素材',
+      level: '中级',
       difficulty: 3,
       durationSec: durSec,
       durationLabel: `${String(Math.floor(durSec / 60)).padStart(2, '0')}:${String(durSec % 60).padStart(2, '0')}`,
@@ -912,89 +1226,31 @@ function bindHeaderEvents(navigate) {
 
 // 6. 二次付费：Just Met 宇宙进阶权益与 AI 评测积分中心
 export function renderMembershipPage(root, navigate) {
-  const renderInner = () => {
-    root.innerHTML = `
-      <div class="tt-desktop-only-header">${renderHeader('membership')}</div>
-      <main class="page-container tt-mobile-padded-page">
-        <div class="tt-mobile-courses-head">
-          <div class="tt-brand-overline">Justmet · TalkTalk</div>
+  root.innerHTML = `
+    <div class="tt-desktop-only-header">${renderHeader('membership')}</div>
+    <main class="page-container tt-mobile-padded-page" style="min-height:calc(100vh - 120px);display:flex;align-items:center;justify-content:center;padding:36px 20px;">
+      <section class="kpi-card" style="max-width:540px;width:100%;padding:44px 32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;">
+        <img src="./assets/pets/schnauzer.png" alt="Darcy" style="width:88px;height:88px;border-radius:50%;object-fit:cover;background:var(--accent-soft);border:3px solid var(--border);box-shadow:0 10px 26px rgba(15,23,42,.12);" />
+        <span class="pill">✦ 敬请期待</span>
+        <h1 style="font-family:var(--font-serif);font-size:28px;color:var(--text);margin:0;">进阶权益 · 待上线</h1>
+        <p style="font-size:14px;color:var(--muted);line-height:1.7;margin:0;">
+          全部 300 期精听跟读课程均已包含在基础权益中，无需额外解锁。<br/>
+          AI 口语评分、专属陪读小宠等进阶玩法正在紧锣密鼓筹备中，敬请期待！
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:4px;">
+          <span class="pill">AI 口语发音评分（待上线）</span>
+          <span class="pill">陪读小宠养成（待上线）</span>
         </div>
-        <section style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:24px;">
-          <div>
-            <span class="pill" style="margin-bottom:8px;">✦ 300 期精听课程已包含在基础权益 · 以下为进阶提效增值服务</span>
-            <h1 style="font-family:var(--font-serif);font-size:28px;">Just Met 进阶功能与积分中心</h1>
-            <p style="font-size:14px;color:var(--muted);margin-top:4px;">300 期精听跟读内容无需二次解锁；可按需加购 AI 精评、1v1 口语陪练与深度精讲工具</p>
-          </div>
-          <div class="kpi-card" style="padding:12px 18px;display:flex;align-items:center;gap:16px;">
-            <div>
-              <div class="kpi-label">当前 AI 评测积分</div>
-              <div class="kpi-value" style="font-size:22px;color:var(--accent);">${store.state.credits} 点</div>
-            </div>
-            <div style="width:1px;height:32px;background:var(--border);"></div>
-            <div>
-              <div class="kpi-label">进阶提效插件</div>
-              <div style="font-size:14px;font-weight:700;color:${store.state.unlockedPremium ? '#166534' : 'var(--muted)'};">
-                ${store.state.unlockedPremium ? '✓ 已激活 PRO 提效' : '标准版（已享全部 300 期）'}
-              </div>
-            </div>
-          </div>
-        </section>
+        <button type="button" class="btn btn-primary" id="btn-back-library" style="margin-top:10px;padding:10px 26px;">
+          返回英语自习室
+        </button>
+      </section>
+    </main>
+    ${renderMobileBottomNav('membership')}
+  `;
 
-        <section class="episode-grid" style="margin-bottom:26px;">
-          ${UPSELL_PACKS.map(
-            (p) => `
-            <article class="product-card ${p.id === 'pack-ai-coach' ? 'featured' : ''}" style="padding:24px;">
-              <div class="product-badge-row">
-                <span class="pill">${escapeHtml(p.badge)}</span>
-                <span style="font-size:12px;color:var(--muted);">演示码：${escapeHtml(p.demoCode)}</span>
-              </div>
-              <h3 class="product-title" style="font-size:19px;">${escapeHtml(p.title)}</h3>
-              <div style="margin:6px 0;">
-                <span style="font-family:var(--font-serif);font-size:30px;font-weight:700;color:var(--accent);">${escapeHtml(p.price)}</span>
-                <span style="font-size:13px;color:var(--muted);">${escapeHtml(p.unit)}</span>
-              </div>
-              <p class="product-desc">${escapeHtml(p.desc)}</p>
-              <ul style="list-style:none;display:flex;flex-direction:column;gap:6px;margin:8px 0 14px;font-size:13px;">
-                ${p.perks.map((perk) => `<li>✓ ${escapeHtml(perk)}</li>`).join('')}
-              </ul>
-              <div class="product-actions">
-                <button class="btn btn-primary demo-redeem-btn" data-code="${escapeHtml(p.demoCode)}" style="width:100%;">
-                  立即体验兑换解锁（${escapeHtml(p.demoCode)}）
-                </button>
-              </div>
-            </article>
-          `
-          ).join('')}
-        </section>
-
-        <section class="kpi-card" style="padding:24px;">
-          <h3 style="font-family:var(--font-serif);font-size:18px;margin-bottom:6px;">已有小红书橱窗 / 官方权益兑换码？</h3>
-          <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">输入兑换码立即激活对应进阶剧集或 AI 评测积分（演示体验码：<code>JM-PRO-2026</code> / <code>JM-AI-30</code> / <code>JM-VIP-2026</code>）</p>
-          <div style="display:flex;gap:10px;max-width:520px;">
-            <input class="form-input" id="redeem-input" placeholder="输入权益兑换码，例如 JM-PRO-2026" />
-            <button class="btn btn-primary" id="redeem-submit" style="flex-shrink:0;">立即兑换</button>
-          </div>
-        </section>
-      </main>
-      ${renderMobileBottomNav('membership')}
-    `;
-
-    bindHeaderEvents(navigate);
-    root.querySelectorAll('.demo-redeem-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const res = store.redeemCode(btn.dataset.code);
-        showToast(res.message);
-        renderInner();
-      });
-    });
-    document.getElementById('redeem-submit')?.addEventListener('click', () => {
-      const val = document.getElementById('redeem-input').value;
-      const res = store.redeemCode(val);
-      showToast(res.message);
-      if (res.ok) renderInner();
-    });
-  };
-  renderInner();
+  bindHeaderEvents(navigate);
+  document.getElementById('btn-back-library')?.addEventListener('click', () => navigate('#/library'));
 }
 
 export function openUpsellModal(onUnlocked) {
