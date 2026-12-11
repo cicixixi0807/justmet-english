@@ -1,8 +1,8 @@
 // 沉浸式英语精听与跟读工作台（完整复刻 SayBreeze 全部核心交互）
-import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261206o';
-import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261206o';
-import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261206o';
-import { store, applyThemeVars, showToast } from './store.js?v=20261206o';
+import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261211a';
+import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261211a';
+import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261211a';
+import { store, applyThemeVars, showToast } from './store.js?v=20261211a';
 
 function resolveHighlightLookupKey(h) {
   const rawKey = String(h?.key || '').trim();
@@ -25,8 +25,8 @@ function lookupHighlightWord(h) {
   }
   return null;
 }
-import { speechEngine } from './speech.js?v=20261206o';
-import { openUpsellModal } from './views.js?v=20261206o';
+import { speechEngine } from './speech.js?v=20261211a';
+import { openUpsellModal } from './views.js?v=20261211a';
 
 function escapeHtml(str = '') {
   return String(str)

@@ -1,5 +1,5 @@
 // 本地持久化状态管理（登录信息、学习进度、生词本、收藏句、评测记录、偏好设置）
-import { THEMES } from './data.js?v=20261206o';
+import { THEMES } from './data.js?v=20261211a';
 
 export const USER_AVATARS = [
   './assets/avatars/animal_01.png?v=3',

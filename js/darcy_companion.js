@@ -1,5 +1,5 @@
 // Darcy 雪纳瑞悬浮陪读球 + 陪读小窝 + 拍立得打卡图（无人物头像，统一暖奶油珊瑚红风格）
-import { store, showToast } from './store.js?v=20261206o';
+import { store, showToast } from './store.js?v=20261211a';
 
 const DARCY_STORAGE_KEY = 'justmet_darcy_companion_v1';
 

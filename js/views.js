@@ -1,6 +1,6 @@
 // Just Met 宇宙登录页、宇宙大厅、资料库详情页与素材导入弹窗
-import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261206o';
-import { store, showToast, USER_AVATARS } from './store.js?v=20261206o';
+import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261211a';
+import { store, showToast, USER_AVATARS } from './store.js?v=20261211a';
 
 function escapeHtml(str = '') {
   return String(str)

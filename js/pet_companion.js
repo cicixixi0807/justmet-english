@@ -1,5 +1,5 @@
 // 陪读小宠物模块（猫狗 4 选 1，自愿领养，注册/首次进入自动弹出，温柔型饥饿提醒）
-import { store } from './store.js?v=20261206o';
+import { store } from './store.js?v=20261211a';
 
 export const PET_BREEDS = [
   {

@@ -1,8 +1,8 @@
 // Just Met 宇宙路由与应用启动入口
-import { store, applyThemeVars } from './store.js?v=20261206o';
-import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20261207c';
-import { renderPracticeWorkspace } from './practice.js?v=20261207b';
-import { mountDarcyCompanion } from './darcy_companion.js?v=20261206o';
+import { store, applyThemeVars } from './store.js?v=20261211a';
+import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20261211a';
+import { renderPracticeWorkspace } from './practice.js?v=20261211a';
+import { mountDarcyCompanion } from './darcy_companion.js?v=20261211a';
 
 const appRoot = document.getElementById('app');
 let cleanupCurrentView = null;
