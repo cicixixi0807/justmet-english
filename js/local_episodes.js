@@ -2,7 +2,7 @@
 export const LOCAL_EPISODES = [
   {
     "id": "local-90-jennie-wired-autocomplete-p1",
-    "number": "EP 126",
+    "number": "EP 125",
     "title": "Jennie 自答热搜：出道、纽西兰口音与 Marmite",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -849,7 +849,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s3-friday",
-    "number": "EP 125",
+    "number": "EP 124",
     "title": "周五晚约闺蜜小聚：独处后的社交平衡与收尾",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -1476,7 +1476,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s2-ordering",
-    "number": "EP 124",
+    "number": "EP 123",
     "title": "让服务员推荐披萨与精酿生啤：完整点单对话",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -2798,7 +2798,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s2-soho",
-    "number": "EP 123",
+    "number": "EP 122",
     "title": "逛 SoHo 中古店、丢戒指插曲与给新手博主建议",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -3666,7 +3666,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s2-study",
-    "number": "EP 122",
+    "number": "EP 121",
     "title": "进门书房、样板间道具与美式半卫浴 Half Bath",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -4047,7 +4047,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s3-avocado",
-    "number": "EP 121",
+    "number": "EP 120",
     "title": "回家做酸面包牛油果吐司：配辣蜂蜜神仙吃法",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -4543,7 +4543,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s3-kitchen",
-    "number": "EP 120",
+    "number": "EP 119",
     "title": "参观高挑客厅与美式开放式厨房全套家电词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -5484,7 +5484,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-s2-prbox",
-    "number": "EP 119",
+    "number": "EP 118",
     "title": "整理品牌 PR 礼盒与粉丝抽奖开箱分享",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -6386,7 +6386,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s3-tipping",
-    "number": "EP 118",
+    "number": "EP 117",
     "title": "等餐闲聊：在餐厅打工的趣事与美国小费文化",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -7364,7 +7364,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-s2-centralpark",
-    "number": "EP 117",
+    "number": "EP 116",
     "title": "漫步中央公园、写五分钟日记与回应社恐粉丝",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -8387,7 +8387,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-28-s2-sidewalk",
-    "number": "EP 116",
+    "number": "EP 115",
     "title": "纽约人行道、路缘石、9/11 纪念广场与单车道",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -8994,7 +8994,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s3-breakfast",
-    "number": "EP 115",
+    "number": "EP 114",
     "title": "酒店自助早餐、自动售货机与退房告别词汇",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -9684,7 +9684,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s2-cafe",
-    "number": "EP 114",
+    "number": "EP 113",
     "title": "去最爱咖啡馆办公 & 聊聊自创饰品品牌日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10170,7 +10170,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-26-s2-toppings",
-    "number": "EP 113",
+    "number": "EP 112",
     "title": "Chipotle 柜台选底料、肉类、配菜与加料计价",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10559,7 +10559,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s3-dinner",
-    "number": "EP 112",
+    "number": "EP 111",
     "title": "居家健康晚餐碗 & 逛二手网站网购高尔夫裙",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11154,7 +11154,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s2-gym",
-    "number": "EP 111",
+    "number": "EP 110",
     "title": "酒店健身房与室内泳池：跑步机与泳池安全标识",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11577,7 +11577,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s2-elevator",
-    "number": "EP 110",
+    "number": "EP 109",
     "title": "坐电梯找房间与刷房卡开门：酒店楼层英文表达",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11922,7 +11922,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-22-s2-produce",
-    "number": "EP 109",
+    "number": "EP 108",
     "title": "挑成熟香蕉牛油果、青红苹果与超市礼貌问路",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12450,7 +12450,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s3-laundry",
-    "number": "EP 108",
+    "number": "EP 107",
     "title": "洗衣服与叠衣服实战：洗衣机、烘干机与衣服穿反",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12752,7 +12752,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-sydney-cozy-fall-park-advice",
-    "number": "EP 107",
+    "number": "EP 106",
     "title": "上西城网红咖啡馆测评：南瓜拿铁与杏仁可颂",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13462,7 +13462,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s4-iron",
-    "number": "EP 106",
+    "number": "EP 105",
     "title": "熨衣服必备词汇：去褶皱、熨衣板与整理完成",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13971,7 +13971,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s4-bakery",
-    "number": "EP 105",
+    "number": "EP 104",
     "title": "早起自制果昔 & 约闺蜜打卡 Radio Bakery 测评",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -14795,7 +14795,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s3-room",
-    "number": "EP 104",
+    "number": "EP 103",
     "title": "酒店客房设施全介绍：双床、耳塞、客房服务与房价",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -15508,7 +15508,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-s2-kidsroom",
-    "number": "EP 103",
+    "number": "EP 102",
     "title": "主卧全卫浴、独立洗衣房与三楼上下铺儿童房",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16022,7 +16022,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s5-market",
-    "number": "EP 102",
+    "number": "EP 101",
     "title": "偶遇纽约街头市集：巴西芝士球与 Cava 晚餐",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16637,7 +16637,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s2-host",
-    "number": "EP 101",
+    "number": "EP 100",
     "title": "餐厅进门领位实战：有预约和没预约怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -17131,7 +17131,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-88-eileen-gu-third-culture-kid",
-    "number": "EP 100",
+    "number": "EP 99",
     "title": "谷爱凌谈第三文化：在两种文化之间长大",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -17958,7 +17958,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s3-drinks",
-    "number": "EP 99",
+    "number": "EP 98",
     "title": "入座点饮品实战：还没想好吃什么怎么优雅说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -18466,7 +18466,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-94-sydney-cozy-fall-morning",
-    "number": "EP 98",
+    "number": "EP 97",
     "title": "纽约秋日早晨：牛油果吐司、乔迁礼物与出门穿搭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -19592,7 +19592,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-84-sydney-store-ask-outfit",
-    "number": "EP 97",
+    "number": "EP 96",
     "title": "店里怎么开口请人帮我挑衣服",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -19790,7 +19790,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-47-trimmed-47-part2",
-    "number": "EP 96",
+    "number": "EP 95",
     "title": "候机吃冰淇淋 & 按登机分组排队刷登机牌登机",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -20189,7 +20189,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-51-trimmed-51-part2",
-    "number": "EP 95",
+    "number": "EP 94",
     "title": "独居公寓采购日：超市买菜、万圣节街景与睡前复盘",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21175,7 +21175,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-45-trimmed-45-part2",
-    "number": "EP 94",
+    "number": "EP 93",
     "title": "礼貌叫服务员、素食区别与剩菜打包怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21635,7 +21635,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-trimmed-61-part2",
-    "number": "EP 93",
+    "number": "EP 92",
     "title": "居家吃沙拉、突击大扫除与晚间点涂祛痘日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22158,7 +22158,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-49-trimmed-49-part2",
-    "number": "EP 92",
+    "number": "EP 91",
     "title": "吃撑怎么地道表达？科普美式 Drive-thru 文化",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22414,7 +22414,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s2-datenight",
-    "number": "EP 91",
+    "number": "EP 90",
     "title": "周六约会之夜与母亲节见家人：Tribeca 餐厅与鲜花",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22795,7 +22795,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s4-menu",
-    "number": "EP 90",
+    "number": "EP 89",
     "title": "看懂英文菜单：食物过敏怎么说与牛排五种熟度",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -23222,7 +23222,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s2-todo",
-    "number": "EP 89",
+    "number": "EP 88",
     "title": "晒太阳情绪变化、写今日 To-do 清单与咖啡馆办公",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -23845,7 +23845,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s3-checkout",
-    "number": "EP 88",
+    "number": "EP 87",
     "title": "超市结账实战：人工收银 vs 自助结账与装车",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -24193,7 +24193,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-4-What-is-imposter-syndrome-and-ho",
-    "number": "EP 87",
+    "number": "EP 86",
     "title": "什么是冒充者综合征？TED-Ed 教你摆脱自我怀疑",
     "speaker": "Elizabeth Cox",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -25310,7 +25310,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s2-mop",
-    "number": "EP 86",
+    "number": "EP 85",
     "title": "扫地拖地地道表达：先 Sweep 再 Mop 与湿拖布",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -25657,7 +25657,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s3-unbox",
-    "number": "EP 85",
+    "number": "EP 84",
     "title": "回家开箱 Rare Beauty 礼盒：腮红、唇线笔与唇蜜",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -26000,7 +26000,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-19-trimmed-19-part3",
-    "number": "EP 84",
+    "number": "EP 83",
     "title": "逛乐高旗舰店 & Bath & Body Works 买香薰结账",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -26602,7 +26602,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-92-blackpink-coachella-stage",
-    "number": "EP 83",
+    "number": "EP 82",
     "title": "BLACKPINK 谈科切拉：台上那一小时有多疯",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28074,7 +28074,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s5-ordering",
-    "number": "EP 82",
+    "number": "EP 81",
     "title": "西餐厅正式点餐实战：前菜主菜配菜与一起上菜",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28406,7 +28406,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-85-sydney-second-outfit-ask",
-    "number": "EP 81",
+    "number": "EP 80",
     "title": "逛街请路人帮挑穿搭：偶遇粉丝的真实社交对话",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28716,7 +28716,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s6-utensils",
-    "number": "EP 80",
+    "number": "EP 79",
     "title": "餐桌餐具词汇与上菜互动：Silverware vs Utensils",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29284,7 +29284,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-80-Art-Deco-downtown_micro1",
-    "number": "EP 79",
+    "number": "EP 78",
     "title": "漫步美国小镇市中心：建筑风格与街景实用词汇",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29533,7 +29533,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-86-sydney-bagel-taste-ask",
-    "number": "EP 78",
+    "number": "EP 77",
     "title": "纽约买南瓜贝果：怎么用英语问店员口味与点配料",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29659,7 +29659,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-27-s3-utensils",
-    "number": "EP 77",
+    "number": "EP 76",
     "title": "快餐店免费水杯、餐具、吸管杯盖与辣酱词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -30048,7 +30048,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-89-eileen-gu-olympics-failure-try",
-    "number": "EP 76",
+    "number": "EP 75",
     "title": "谷爱凌复盘冬奥：最大的失败是不敢尝试",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -31471,7 +31471,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s3-brunch",
-    "number": "EP 75",
+    "number": "EP 74",
     "title": "免费咖啡、朋友惊喜生日早午餐与健身房解压",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -32033,7 +32033,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-43-trimmed-43-part2",
-    "number": "EP 74",
+    "number": "EP 73",
     "title": "美式街头俚语精讲：正式说法与地道口语对比",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34064,7 +34064,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s4-grocery",
-    "number": "EP 73",
+    "number": "EP 72",
     "title": "Dunkin' 蛋白拿铁与 Whole Foods 150 刀超市大采购",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34731,7 +34731,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-7-s3-green",
-    "number": "EP 72",
+    "number": "EP 71",
     "title": "为什么这天不穿绿色会被捏？街头绿色穿搭采访",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -35307,7 +35307,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-9-Learn-How-To-Talk-About-Your-Dai",
-    "number": "EP 71",
+    "number": "EP 70",
     "title": "沉浸式学日常作息英语：跟 Bob 从早到晚演一遍",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37142,7 +37142,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s5-movie",
-    "number": "EP 70",
+    "number": "EP 69",
     "title": "曼哈顿露天电影院之夜：27 美元升级爆米花体验",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37449,7 +37449,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s6-recap",
-    "number": "EP 69",
+    "number": "EP 68",
     "title": "纽约一周开销大复盘：不含房租竟花掉 533 美元",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37970,7 +37970,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-48-s3-counter",
-    "number": "EP 68",
+    "number": "EP 67",
     "title": "麦当劳柜台点套餐实战：For here or to go?",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -38377,7 +38377,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s4-laundry",
-    "number": "EP 67",
+    "number": "EP 66",
     "title": "第一次去纽约自助洗衣店：把琐事过出浪漫感",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -39071,7 +39071,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-91-jennie-wired-autocomplete-p2",
-    "number": "EP 66",
+    "number": "EP 65",
     "title": "Jennie 自答热搜：昵称、爱犬 Kuma 与走秀初体验",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -39901,7 +39901,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s2-snack",
-    "number": "EP 65",
+    "number": "EP 64",
     "title": "远离手机心情变好：分享最爱零食与聊聊社媒攀比",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40510,7 +40510,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s3-bookstore",
-    "number": "EP 64",
+    "number": "EP 63",
     "title": "纽约最酷的剧本小书店 & 超市买沙拉碗回家做饭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40886,7 +40886,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s2-dairy",
-    "number": "EP 63",
+    "number": "EP 62",
     "title": "超市乳制品与冷冻区：全脂/2%/无乳糖牛奶怎么挑",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -41299,7 +41299,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-20-trimmed-20-part1",
-    "number": "EP 62",
+    "number": "EP 61",
     "title": "逛美国超市前半程：散装区、果蔬与生鲜海产",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -43097,7 +43097,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-93-blackpink-trainee-formed",
-    "number": "EP 61",
+    "number": "EP 60",
     "title": "BLACKPINK 谈成团：练习生岁月与回到韩国",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -44476,7 +44476,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-trimmed-60-part1",
-    "number": "EP 60",
+    "number": "EP 59",
     "title": "独处不等于孤独：去咖啡店偶遇粉丝与戒断社媒",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -45233,968 +45233,6 @@ export const LOCAL_EPISODES = [
       }
     ],
     "level": "中级"
-  },
-  {
-    "id": "local-58-trimmed-58-part1",
-    "number": "EP 59",
-    "title": "宅女的夏日海岛假期：出发、美食与悠闲时光",
-    "speaker": "Michelle Choi",
-    "speakerAvatar": "./assets/hosts/cici_round.webp",
-    "region": "美国",
-    "difficulty": 2,
-    "durationSec": 218,
-    "durationLabel": "03:38",
-    "date": "2026/09/29",
-    "tags": [
-      "文化体验",
-      "美食探店"
-    ],
-    "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%201%29.jpg",
-    "mediaUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%201%29.clean.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%201%29.clean.trimmed.m4a",
-    "mediaKind": "video",
-    "sceneBadge": "文化体验",
-    "skipRanges": [],
-    "sentences": [
-      {
-        "id": 1,
-        "start": 0.0,
-        "end": 1.87,
-        "speaker": "Speaker",
-        "en": "I'm with Blurry Salman and this will be our first time.",
-        "ipa": "/aɪm wɪð ˈblɜːri sælˈmɑːn ænd ðɪs wɪl bi ˈaʊər fɜːrst taɪm/",
-        "zh": "我和 Blurry Salman 在一起，这将是我们的第一次（旅行）。",
-        "highlights": [
-          {
-            "text": "first time",
-            "key": "first time",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "start": 1.91,
-        "end": 8.66,
-        "speaker": "Speaker",
-        "en": "I am with Blurry Salman.",
-        "ipa": "/aɪ æm wɪð ˈblɜːri sælˈmɑːn/",
-        "zh": "我和 Blurry Salman 在一起。",
-        "highlights": [
-          {
-            "text": "Blurry",
-            "key": "blurry",
-            "chip": "orange"
-          },
-          {
-            "text": "Salman",
-            "key": "salman",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "start": 8.66,
-        "end": 11.66,
-        "speaker": "Speaker",
-        "en": "This is the start of our Euro summer.",
-        "ipa": "/ðɪs ɪz ðə stɑːrt əv ˈaʊər ˈjʊroʊ ˈsʌmər/",
-        "zh": "这是我们欧洲之夏的开始。",
-        "highlights": [
-          {
-            "text": "Euro summer",
-            "key": "Euro summer",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "start": 11.7,
-        "end": 15.58,
-        "speaker": "Speaker",
-        "en": "Hopefully everything goes smoothly.",
-        "ipa": "/ˈhoʊpfəli ˈevriθɪŋ ɡoʊz ˈsmuːðli/",
-        "zh": "希望一切顺利。",
-        "highlights": [
-          {
-            "text": "goes smoothly",
-            "key": "goes smoothly",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "start": 15.62,
-        "end": 22.85,
-        "speaker": "Speaker",
-        "en": "Just made it to our hotel.",
-        "ipa": "/dʒʌst meɪd ɪt tu ˈaʊər hoʊˈtel/",
-        "zh": "刚到酒店。",
-        "highlights": [
-          {
-            "text": "made it to",
-            "key": "made it to",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "start": 22.85,
-        "end": 24.76,
-        "speaker": "Speaker",
-        "en": "It's so beautiful.",
-        "ipa": "/ɪts soʊ ˈbjuːtɪfl/",
-        "zh": "这儿太美了。",
-        "highlights": [
-          {
-            "text": "beautiful",
-            "key": "beautiful",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "start": 24.8,
-        "end": 30.41,
-        "speaker": "Speaker",
-        "en": "Before all the madness happens, quick hotel tour.",
-        "ipa": "/bɪˈfɔːr ɔːl ðə ˈmædnəs ˈhæpənz, kwɪk hoʊˈtel tʊr/",
-        "zh": "在一切忙乱开始前，先来个快速酒店导览。",
-        "highlights": [
-          {
-            "text": "madness",
-            "key": "madness",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "start": 30.45,
-        "end": 35.9,
-        "speaker": "Speaker",
-        "en": "So nice.",
-        "ipa": "/soʊ naɪs/",
-        "zh": "真不错。",
-        "highlights": []
-      },
-      {
-        "id": 9,
-        "start": 35.9,
-        "end": 36.6,
-        "speaker": "Speaker",
-        "en": "We're staying at the Madame Rêve Hotel.",
-        "ipa": "/wɪr ˈsteɪɪŋ æt ðə məˈdæm rɛv hoʊˈtel/",
-        "zh": "我们住在 Madame Rêve 酒店。",
-        "highlights": [
-          {
-            "text": "staying",
-            "key": "staying",
-            "chip": "orange"
-          },
-          {
-            "text": "Madame",
-            "key": "madame",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "start": 36.64,
-        "end": 42.73,
-        "speaker": "Speaker",
-        "en": "Oh, there's another bathroom closet.",
-        "ipa": "/oʊ, ðɛrz əˈnʌðər ˈbæθruːm ˈklɑːzɪt/",
-        "zh": "噢，还有一个洗手间衣帽间。",
-        "highlights": [
-          {
-            "text": "bathroom",
-            "key": "bathroom",
-            "chip": "orange"
-          },
-          {
-            "text": "closet",
-            "key": "closet",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "start": 42.73,
-        "end": 48.68,
-        "speaker": "Speaker",
-        "en": "Good morning from Paris.",
-        "ipa": "/ɡʊd ˈmɔːrnɪŋ frəm ˈpærɪs/",
-        "zh": "早安，来自巴黎。",
-        "highlights": [
-          {
-            "text": "morning",
-            "key": "morning",
-            "chip": "orange"
-          },
-          {
-            "text": "Paris",
-            "key": "paris",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "start": 48.68,
-        "end": 51.05,
-        "speaker": "Speaker",
-        "en": "It is our first official day.",
-        "ipa": "/ɪt ɪz ˈaʊər fɜːrst əˈfɪʃl deɪ/",
-        "zh": "这是我们正式的第一天。",
-        "highlights": [
-          {
-            "text": "official",
-            "key": "official",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "start": 51.09,
-        "end": 56.8,
-        "speaker": "Speaker",
-        "en": "Oh, I'm so thirsty.",
-        "ipa": "/oʊ, aɪm soʊ ˈθɜːrsti/",
-        "zh": "噢，我好渴。",
-        "highlights": [
-          {
-            "text": "thirsty",
-            "key": "thirsty",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "start": 56.84,
-        "end": 61.74,
-        "speaker": "Speaker",
-        "en": "It's also Salman's and my first time in Paris and just Europe in general.",
-        "ipa": "/ɪts ˈɔːlsoʊ ˈsælmənz ænd maɪ fɜːrst taɪm ɪn ˈpærɪs ænd dʒʌst ˈjʊrəp ɪn ˈdʒenrəl/",
-        "zh": "这也是 Salman 和我第一次来巴黎，甚至可以说是第一次来欧洲。",
-        "highlights": [
-          {
-            "text": "in general",
-            "key": "in general",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "start": 61.74,
-        "end": 68.0,
-        "speaker": "Speaker",
-        "en": "So, we're really excited to be here.",
-        "ipa": "/soʊ, wɪr ˈrɪli ɪkˈsaɪtɪd tu bi hɪr/",
-        "zh": "所以，我们真的很兴奋能来到这里。",
-        "highlights": [
-          {
-            "text": "excited to be here",
-            "key": "excited to be here",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 16,
-        "start": 68.04,
-        "end": 70.27,
-        "speaker": "Speaker",
-        "en": "I really wanted to visit the Memo Paris flagship store.",
-        "ipa": "/aɪ ˈrɪli ˈwɑːntɪd tu ˈvɪzɪt ðə ˈmemoʊ ˈpærɪs ˈflæɡʃɪp stɔːr/",
-        "zh": "我真的很想去逛逛 Memo Paris 的旗舰店。",
-        "highlights": [
-          {
-            "text": "flagship store",
-            "key": "flagship store",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 17,
-        "start": 70.31,
-        "end": 77.76,
-        "speaker": "Speaker",
-        "en": "I'm a huge fan of the brand.",
-        "ipa": "/aɪm ə hjuːdʒ fæn əv ðə brænd/",
-        "zh": "我是这个品牌的忠实粉丝。",
-        "highlights": [
-          {
-            "text": "huge fan",
-            "key": "huge fan",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "start": 77.8,
-        "end": 83.25,
-        "speaker": "Speaker",
-        "en": "Smells so strong.",
-        "ipa": "/smɛlz soʊ strɔːŋ/",
-        "zh": "味道好浓。",
-        "highlights": [
-          {
-            "text": "Smells",
-            "key": "smells",
-            "chip": "orange"
-          },
-          {
-            "text": "strong",
-            "key": "strong",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "start": 83.25,
-        "end": 90.0,
-        "speaker": "Speaker",
-        "en": "Straight up tastes like tequila.",
-        "ipa": "/streɪt ʌp teɪsts laɪk təˈkiːlə/",
-        "zh": "简直尝起来像龙舌兰酒。",
-        "highlights": [
-          {
-            "text": "Straight",
-            "key": "straight",
-            "chip": "orange"
-          },
-          {
-            "text": "tequila",
-            "key": "tequila",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "start": 90.0,
-        "end": 94.38,
-        "speaker": "Speaker",
-        "en": "Hello from Paris.",
-        "ipa": "/həˈloʊ frəm ˈpærɪs/",
-        "zh": "巴黎问候。",
-        "highlights": [
-          {
-            "text": "Paris",
-            "key": "paris",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 21,
-        "start": 94.38,
-        "end": 94.99,
-        "speaker": "Speaker",
-        "en": "We just came back from the Memo Paris flagship store",
-        "ipa": "/wi dʒʌst keɪm bæk frəm ðə ˈmemoʊ ˈpærɪs ˈflæɡʃɪp stɔːr/",
-        "zh": "我们刚从 Memo Paris 旗舰店回来，",
-        "highlights": []
-      },
-      {
-        "id": 22,
-        "start": 94.99,
-        "end": 95.49,
-        "speaker": "Speaker",
-        "en": "and I wanted to introduce to you guys Memo.",
-        "ipa": "/ænd aɪ ˈwɑːntɪd tu ˌɪntrəˈduːs tu ju ɡaɪz ˈmemoʊ/",
-        "zh": "想向大家介绍一下 Memo 这个品牌。",
-        "highlights": [
-          {
-            "text": "introduce to you guys",
-            "key": "introduce to you guys",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "start": 95.53,
-        "end": 102.5,
-        "speaker": "Speaker",
-        "en": "They're a niche fragrance brand and all of their scents are inspired by travel.",
-        "ipa": "/ðɛr ə niːʃ ˈfreɪɡrəns brænd ænd ɔːl əv ðɛr sɛnts ɑːr ɪnˈspaɪərd baɪ ˈtrævl/",
-        "zh": "他们是一个小众香水品牌，所有的香氛灵感都源于旅行。",
-        "highlights": [
-          {
-            "text": "niche",
-            "key": "niche",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 24,
-        "start": 102.54,
-        "end": 107.22,
-        "speaker": "Speaker",
-        "en": "So, I thought what better scent to introduce to you guys than Odeon.",
-        "ipa": "/soʊ, aɪ θɔːt wʌt ˈbetər sɛnt tu ˌɪntrəˈduːs tu ju ɡaɪz ðæn oʊˈdiːən/",
-        "zh": "所以，我想还有什么比 Odeon 更适合介绍给大家的香水呢。",
-        "highlights": [
-          {
-            "text": "thought",
-            "key": "thought",
-            "chip": "pink"
-          },
-          {
-            "text": "introduce",
-            "key": "introduce",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 25,
-        "start": 107.26,
-        "end": 111.24,
-        "speaker": "Speaker",
-        "en": "This is a scent inspired by the Odeon district here in Paris.",
-        "ipa": "/ðɪs ɪz ə sɛnt ɪnˈspaɪərd baɪ ðə oʊˈdiːən ˈdɪstrɪkt hɪr ɪn ˈpærɪs/",
-        "zh": "这款香水的灵感来源于巴黎的奥德翁区。",
-        "highlights": [
-          {
-            "text": "inspired",
-            "key": "inspired",
-            "chip": "orange"
-          },
-          {
-            "text": "district",
-            "key": "district",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "start": 111.28,
-        "end": 115.61,
-        "speaker": "Speaker",
-        "en": "Odeon is inspired by the creativity, the arts, and culture of the Odeon district.",
-        "ipa": "/oʊˈdiːən ɪz ɪnˈspaɪərd baɪ ðə ˌkriːeɪˈtɪvəti, ðə ɑːrts, ænd ˈkʌltʃər əv ðə oʊˈdiːən ˈdɪstrɪkt/",
-        "zh": "Odeon 的灵感源于奥德翁区的创造力、艺术和文化。",
-        "highlights": [
-          {
-            "text": "creativity",
-            "key": "creativity",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "start": 115.65,
-        "end": 120.73,
-        "speaker": "Speaker",
-        "en": "There are three key notes.",
-        "ipa": "/ðɛr ɑːr θriː kiː noʊts/",
-        "zh": "它有三个核心香调。",
-        "highlights": [
-          {
-            "text": "key notes",
-            "key": "key notes",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "start": 120.77,
-        "end": 122.42,
-        "speaker": "Speaker",
-        "en": "Turkish rose, which is inspired by the red curtains in the Odeon theater.",
-        "ipa": "/ˈtɜːrkɪʃ roʊz, wɪtʃ ɪz ɪnˈspaɪərd baɪ ðə red ˈkɜːrtnz ɪn ðə oʊˈdiːən ˈθiːətər/",
-        "zh": "土耳其玫瑰，灵感来自奥德翁剧院的红色幕布。",
-        "highlights": [
-          {
-            "text": "inspired",
-            "key": "inspired",
-            "chip": "orange"
-          },
-          {
-            "text": "curtains",
-            "key": "curtains",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 29,
-        "start": 122.46,
-        "end": 126.49,
-        "speaker": "Speaker",
-        "en": "Second one is patchouli, which is inspired by the Luxembourg Garden.",
-        "ipa": "/ˈsekənd wʌn ɪz pəˈtʃuːli, wɪtʃ ɪz ɪnˈspaɪərd baɪ ðə ˈlʌksəmbɜːrɡ ˈɡɑːrdn/",
-        "zh": "第二个是广藿香，灵感来自卢森堡公园。",
-        "highlights": [
-          {
-            "text": "inspired",
-            "key": "inspired",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 30,
-        "start": 126.53,
-        "end": 130.55,
-        "speaker": "Speaker",
-        "en": "Lastly, there's tonka beans, which is inspired by the cafes that are all around the area.",
-        "ipa": "/ˈlæstli, ðɛrz ˈtɑːŋkə biːnz, wɪtʃ ɪz ɪnˈspaɪərd baɪ ðə kæˈfeɪz ðæt ɑːr ɔːl əˈraʊnd ði ˈeriə/",
-        "zh": "最后是零陵香豆，灵感来自该地区周围的咖啡馆。",
-        "highlights": [
-          {
-            "text": "inspired",
-            "key": "inspired",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "start": 130.59,
-        "end": 132.64,
-        "speaker": "Speaker",
-        "en": "To me, I think this smells very like amber floral;",
-        "ipa": "/tu mi, aɪ θɪŋk ðɪs smɛlz ˈvɛri laɪk ˈæmbər ˈflɔːrəl;/",
-        "zh": "对我来说，我觉得这闻起来很像琥珀花香调，",
-        "highlights": []
-      },
-      {
-        "id": 32,
-        "start": 132.64,
-        "end": 135.89,
-        "speaker": "Speaker",
-        "en": "the perfect evening date night scent, which is the scent I'm wearing for today.",
-        "ipa": "/ðə ˈpɜːrfɪkt ˈiːvnɪŋ deɪt naɪt sɛnt, wɪtʃ ɪz ðə sɛnt aɪm ˈwɛrɪŋ fɔːr təˈdeɪ/",
-        "zh": "是完美的约会之夜香水，也是我今天用的香水。",
-        "highlights": [
-          {
-            "text": "date night",
-            "key": "date night",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 33,
-        "start": 135.93,
-        "end": 142.68,
-        "speaker": "Speaker",
-        "en": "This one is so good.",
-        "ipa": "/ðɪs wʌn ɪz soʊ ɡʊd/",
-        "zh": "这款真的太棒了。",
-        "highlights": []
-      },
-      {
-        "id": 34,
-        "start": 142.68,
-        "end": 144.07,
-        "speaker": "Speaker",
-        "en": "This is Oud Memo.",
-        "ipa": "/ðɪs ɪz uːd ˈmemoʊ/",
-        "zh": "这是 Oud Memo。",
-        "highlights": []
-      },
-      {
-        "id": 35,
-        "start": 144.11,
-        "end": 145.49,
-        "speaker": "Speaker",
-        "en": "This is a good memo.",
-        "ipa": "/ðɪs ɪz ə gʊd ˈmɛmoʊ/",
-        "zh": "这是一份很好的备忘录。",
-        "highlights": [
-          {
-            "text": "good memo",
-            "key": "good memo",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 36,
-        "start": 145.53,
-        "end": 148.72,
-        "speaker": "Speaker",
-        "en": "Oh my gosh, this is so beautiful.",
-        "ipa": "/oʊ maɪ ɡɑʃ, ðɪs ɪz soʊ ˈbjuːtəfəl./",
-        "zh": "天哪，这太美了。",
-        "highlights": [
-          {
-            "text": "Oh my gosh",
-            "key": "感叹词",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 37,
-        "start": 148.76,
-        "end": 149.43,
-        "speaker": "Speaker",
-        "en": "Green tea.",
-        "ipa": "/ɡrin ti./",
-        "zh": "绿茶味。",
-        "highlights": [
-          {
-            "text": "Green",
-            "key": "green",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 149.47,
-        "end": 155.21,
-        "speaker": "Speaker",
-        "en": "It has the green tea and I love tea scents.",
-        "ipa": "/ɪt hæz ðə ɡrin ti ænd aɪ lʌv ti sɛnts./",
-        "zh": "它有绿茶成分，我超爱茶香调。",
-        "highlights": [
-          {
-            "text": "scents",
-            "key": "香气/香调",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 155.25,
-        "end": 156.56,
-        "speaker": "Speaker",
-        "en": "Oh, smells so good.",
-        "ipa": "/oʊ, smɛlz soʊ ɡʊd./",
-        "zh": "噢，闻起来真香。",
-        "highlights": [
-          {
-            "text": "smells so good",
-            "key": "闻起来很棒",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 156.6,
-        "end": 157.13,
-        "speaker": "Speaker",
-        "en": "So nice.",
-        "ipa": "/soʊ naɪs./",
-        "zh": "太棒了。",
-        "highlights": []
-      },
-      {
-        "id": 41,
-        "start": 157.17,
-        "end": 158.08,
-        "speaker": "Speaker",
-        "en": "Love this one.",
-        "ipa": "/lʌv ðɪs wʌn./",
-        "zh": "喜欢这款。",
-        "highlights": []
-      },
-      {
-        "id": 42,
-        "start": 158.12,
-        "end": 159.09,
-        "speaker": "Speaker",
-        "en": "It's powdery.",
-        "ipa": "/ɪts ˈpaʊdəri./",
-        "zh": "它是粉质感的。",
-        "highlights": [
-          {
-            "text": "powdery",
-            "key": "粉质的（形容香水）",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 159.13,
-        "end": 164.62,
-        "speaker": "Speaker",
-        "en": "Like if I can be known for a scent, I feel like I would want to be known for a memo.",
-        "ipa": "/laɪk ɪf aɪ kæn bi noʊn fɔr ə sɛnt, aɪ fil laɪk aɪ wʊd wɑnt tu bi noʊn fɔr ə ˈmɛmoʊ./",
-        "zh": "如果我能有一种标志性香水，我觉得我会选 Memo 这个牌子。",
-        "highlights": [
-          {
-            "text": "known for",
-            "key": "因……而闻名",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 164.66,
-        "end": 166.09,
-        "speaker": "Speaker",
-        "en": "Smelling good, people.",
-        "ipa": "/ˈsmɛlɪŋ ɡʊd, ˈpipəl./",
-        "zh": "大家，要香香的哦。",
-        "highlights": [
-          {
-            "text": "Smelling",
-            "key": "smelling",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 166.13,
-        "end": 167.71,
-        "speaker": "Speaker",
-        "en": "I've been smelling good.",
-        "ipa": "/aɪv bin ˈsmɛlɪŋ ɡʊd./",
-        "zh": "我一直都香香的。",
-        "highlights": [
-          {
-            "text": "smelling",
-            "key": "smelling",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 46,
-        "start": 167.75,
-        "end": 171.66,
-        "speaker": "Speaker",
-        "en": "I will say that about to go to Italy.",
-        "ipa": "/aɪ wɪl seɪ ðæt əˈbaʊt tu ɡoʊ tu ˈɪtəli./",
-        "zh": "我得说，马上就要去意大利了。",
-        "highlights": [
-          {
-            "text": "about to",
-            "key": "即将",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 171.7,
-        "end": 175.99,
-        "speaker": "Speaker",
-        "en": "I was in Paris for a little trip with Blair Salsa Man.",
-        "ipa": "/aɪ wʌz ɪn ˈpærɪs fɔr ə ˈlɪtəl trɪp wɪð blɛr ˈsɑlsə mæn./",
-        "zh": "我之前和 Blair Salsa Man 去巴黎做了一次短途旅行。",
-        "highlights": [
-          {
-            "text": "Paris",
-            "key": "paris",
-            "chip": "orange"
-          },
-          {
-            "text": "Blair",
-            "key": "blair",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 48,
-        "start": 176.03,
-        "end": 177.93,
-        "speaker": "Speaker",
-        "en": "I just landed.",
-        "ipa": "/aɪ dʒʌst ˈlændəd./",
-        "zh": "我刚落地。",
-        "highlights": [
-          {
-            "text": "landed",
-            "key": "着陆/到达",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 49,
-        "start": 177.97,
-        "end": 183.1,
-        "speaker": "Speaker",
-        "en": "Guess who I found in the office.",
-        "ipa": "/ɡɛs hu aɪ faʊnd ɪn ði ˈɔfɪs./",
-        "zh": "猜猜我在办公室发现了谁。",
-        "highlights": [
-          {
-            "text": "Guess who",
-            "key": "猜猜看",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 183.14,
-        "end": 184.93,
-        "speaker": "Speaker",
-        "en": "Good morning.",
-        "ipa": "/ɡʊd ˈmɔrnɪŋ./",
-        "zh": "早上好。",
-        "highlights": [
-          {
-            "text": "morning",
-            "key": "morning",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 184.97,
-        "end": 185.77,
-        "speaker": "Speaker",
-        "en": "Hello.",
-        "ipa": "/həˈloʊ./",
-        "zh": "你好。",
-        "highlights": []
-      },
-      {
-        "id": 52,
-        "start": 185.81,
-        "end": 186.5,
-        "speaker": "Speaker",
-        "en": "All right.",
-        "ipa": "/ɔl raɪt./",
-        "zh": "好了。",
-        "highlights": []
-      },
-      {
-        "id": 53,
-        "start": 186.54,
-        "end": 192.17,
-        "speaker": "Speaker",
-        "en": "Just landed here in Sicily and we got our rental car.",
-        "ipa": "/dʒʌst ˈlændəd hir ɪn ˈsɪsəli ænd wi ɡɑt ˈaʊər ˈrɛntəl kɑr./",
-        "zh": "刚到西西里岛，我们租的车也拿到了。",
-        "highlights": [
-          {
-            "text": "rental car",
-            "key": "租来的车",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 192.21,
-        "end": 197.66,
-        "speaker": "Speaker",
-        "en": "At BMW.",
-        "ipa": "/æt bi-ɛm-ˈdʌbəlju./",
-        "zh": "是宝马。",
-        "highlights": []
-      },
-      {
-        "id": 55,
-        "start": 197.66,
-        "end": 203.11,
-        "speaker": "Speaker",
-        "en": "So cool.",
-        "ipa": "/soʊ kul./",
-        "zh": "太酷了。",
-        "highlights": []
-      },
-      {
-        "id": 56,
-        "start": 203.11,
-        "end": 205.28,
-        "speaker": "Speaker",
-        "en": "Wait.",
-        "ipa": "/weɪt./",
-        "zh": "等等。",
-        "highlights": []
-      },
-      {
-        "id": 57,
-        "start": 205.32,
-        "end": 208.83,
-        "speaker": "Speaker",
-        "en": "Perfect.",
-        "ipa": "/ˈpɜrfɪkt./",
-        "zh": "完美。",
-        "highlights": [
-          {
-            "text": "Perfect",
-            "key": "perfect",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 58,
-        "start": 208.87,
-        "end": 210.08,
-        "speaker": "Speaker",
-        "en": "Oh my god.",
-        "ipa": "/oʊ maɪ ɡɑd./",
-        "zh": "天哪。",
-        "highlights": []
-      },
-      {
-        "id": 59,
-        "start": 210.12,
-        "end": 211.83,
-        "speaker": "Speaker",
-        "en": "Oh, my laptop.",
-        "ipa": "/oʊ, maɪ ˈlæptɑp./",
-        "zh": "噢，我的笔记本电脑。",
-        "highlights": [
-          {
-            "text": "laptop",
-            "key": "laptop",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 60,
-        "start": 211.87,
-        "end": 214.97,
-        "speaker": "Speaker",
-        "en": "Oh I'm so sorry.",
-        "ipa": "/oʊ aɪm soʊ ˈsɑri./",
-        "zh": "噢，真抱歉。",
-        "highlights": []
-      },
-      {
-        "id": 61,
-        "start": 215.01,
-        "end": 217.66,
-        "speaker": "Speaker",
-        "en": "It's okay.",
-        "ipa": "/ɪts oʊˈkeɪ./",
-        "zh": "没关系。",
-        "highlights": []
-      }
-    ],
-    "level": "初级"
   },
   {
     "id": "local-52-trimmed-52-part1",
