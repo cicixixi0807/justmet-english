@@ -275,7 +275,7 @@
     font-size: clamp(54px, 11.2vw, 156px);
     line-height: 0.9; letter-spacing: 0.015em; color: var(--berry);
     opacity: 0;
-    transition: transform 0.65s var(--ease), opacity 0.55s ease, color 0.5s ease;
+    transition: transform 0.8s var(--ease), opacity 0.7s ease, color 0.5s ease;
   }
   body.theme-night .word { color: #F7F1EB; text-shadow: 0 10px 34px rgba(10, 18, 32, 0.55); }
   .word-l { transform: translateX(46px); }
@@ -299,7 +299,7 @@
     opacity: 0; transform: scale(0.2); pointer-events: none;
   }
   body.theme-night .bump-ring { border-color: rgba(242, 184, 102, 0.78); }
-  .bump-ring.pop { animation: bumpRipple 0.95s var(--ease) forwards; }
+  .bump-ring.pop { animation: bumpRipple 1.1s var(--ease) forwards; }
   @keyframes bumpRipple {
     0%   { transform: scale(0.25); opacity: 0.9; }
     100% { transform: scale(2.4); opacity: 0; }
@@ -481,8 +481,8 @@
 <div class="letterbox-top" id="lbTop"></div>
 <div class="letterbox-bot" id="lbBot"></div>
 
-<!-- SCENE 2: LOCKED 48-FRAME DARCY MODULE PAGE -->
-<section class="scene-modules" id="sceneModules">
+<!-- SCENE 2: hidden in production to prevent 1-frame flash of legacy preview before redirecting -->
+<section class="scene-modules" id="sceneModules" style="display:none !important;">
   <div class="mod-night-echo"></div>
   <div class="mod-glow" id="modGlow"></div>
   <canvas id="modSnowCanvas"></canvas>
@@ -582,12 +582,10 @@ function resetOverlays() {
 
 function enterModules() {
   resetOverlays();
-  targetNX = -0.35;
-  setTimeout(() => { targetNX = 0; }, 650);
   document.body.classList.add('in-modules');
   setTimeout(() => {
     window.location.href = './design_preview_modules.html';
-  }, 760);
+  }, 420);
 }
 
 function backToHome() {
@@ -721,15 +719,15 @@ function loop(now) {
   t += dt;
 
   if (headL && headR) {
-    const maxTravel = Math.min(W * 0.24, 220);
+    const maxTravel = Math.min(W * 0.28, 260);
     if (animState === 'walking') {
       animT += dt;
-      const walkDur = 0.95;
+      const walkDur = 1.40;
       const p = Math.min(1, animT / walkDur);
       const e = 1 - Math.pow(1 - p, 3);
       const dist = (1 - e) * maxTravel;
-      const walkBobL = Math.sin(animT * 11) * 4 * (1 - p);
-      const walkBobR = Math.sin(animT * 11 + 1.2) * 4 * (1 - p);
+      const walkBobL = Math.sin(animT * 9.0) * 4.2 * (1 - p);
+      const walkBobR = Math.sin(animT * 9.0 + 1.2) * 4.2 * (1 - p);
       const lean = (1 - p) * 5;
       headL.style.transform = 'translate3d(' + (-dist).toFixed(1) + 'px,' + walkBobL.toFixed(1) + 'px,0) rotate(' + (-lean).toFixed(1) + 'deg)';
       headR.style.transform = 'translate3d(' + dist.toFixed(1) + 'px,' + walkBobR.toFixed(1) + 'px,0) rotate(' + lean.toFixed(1) + 'deg)';
@@ -738,7 +736,7 @@ function loop(now) {
       }
     } else if (animState === 'bumping') {
       animT += dt;
-      const bumpDur = 0.55;
+      const bumpDur = 0.64;
       const p = Math.min(1, animT / bumpDur);
       let shift = 0, rot = 0, scY = 1;
       if (p < 0.42) {
