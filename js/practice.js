@@ -78,6 +78,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   const skipRanges = Array.isArray(episode.skipRanges) ? episode.skipRanges : [];
   let mediaEl = null;
   let companionAudioEl = null;
+  let audioUnlocked = false;
 
   // 纯音频模式下以伴音 companionAudioEl 作为主时钟，彻底与隐藏视频解耦（即使视频卡顿也不影响纯音频播放）
   function isAudioClockMode() {
@@ -124,26 +125,51 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     if (isAudioClockMode()) {
       // 纯音频主钟模式：仅驱动 companionAudioEl，保持隐藏 video 暂停不拖累性能
       if (mediaEl && !mediaEl.paused) mediaEl.pause();
+      companionAudioEl.muted = false;
       companionAudioEl.playbackRate = rate;
       if (autoPlay) companionAudioEl.play().catch(() => {});
       safeSetCurrentTime(companionAudioEl, safeSec);
       return;
     }
 
-    // iOS Safari / 微信 WebView 必须在用户点击同步栈里先调用 play() 解锁音视频，再在 readyState>=1 时设置 currentTime
+    // 视频主钟模式（Video-Master）：绝不反向 seek 视频，彻底杜绝 iOS Safari 无限重缓冲卡在首帧！
     mediaEl.playbackRate = rate;
-    if (companionAudioEl) {
-      companionAudioEl.playbackRate = rate;
-    }
-    if (autoPlay) {
-      if (companionAudioEl) {
-        companionAudioEl.play().catch(() => {});
-      }
-      mediaEl.play().catch(() => {});
-    }
     safeSetCurrentTime(mediaEl, safeSec);
     if (companionAudioEl) {
+      companionAudioEl.playbackRate = rate;
       safeSetCurrentTime(companionAudioEl, safeSec);
+    }
+    if (autoPlay) {
+      mediaEl.play().catch(() => {});
+      if (companionAudioEl) {
+        if (mediaEl.readyState >= 3) {
+          companionAudioEl.muted = false;
+          companionAudioEl.play().then(() => { audioUnlocked = true; }).catch(() => {});
+        } else if (!audioUnlocked) {
+          // 首次点击在用户手势栈内静音解锁 iOS 音频权限，待视频真正开始播帧（playing）时立即同步拉起声音
+          companionAudioEl.muted = true;
+          const p = companionAudioEl.play();
+          if (p && typeof p.then === 'function') {
+            p.then(() => {
+              audioUnlocked = true;
+              if (!isPlaying || isAudioClockMode()) return;
+              if (mediaEl.paused || mediaEl.readyState < 3) {
+                companionAudioEl.pause();
+              } else {
+                companionAudioEl.muted = false;
+                if (Math.abs(companionAudioEl.currentTime - mediaEl.currentTime) > 0.22) {
+                  safeSetCurrentTime(companionAudioEl, mediaEl.currentTime);
+                }
+              }
+            }).catch(() => {});
+          } else {
+            audioUnlocked = true;
+          }
+        } else {
+          // 已解锁但视频正在缓冲首帧：先暂歇伴音，等 mediaEl playing 事件触发瞬间零误差跟播
+          companionAudioEl.pause();
+        }
+      }
     }
   }
 
@@ -174,6 +200,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   if (hasRealMedia) {
     mediaEl = document.createElement(episode.mediaKind === 'audio' ? 'audio' : 'video');
     mediaEl.src = episode.mediaUrl;
+    if (episode.mediaKind !== 'audio' && episode.coverImage) {
+      mediaEl.poster = episode.coverImage;
+    }
     mediaEl.playsInline = true;
     mediaEl.setAttribute('playsinline', '');
     mediaEl.setAttribute('webkit-playsinline', '');
@@ -190,30 +219,32 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       mediaEl.muted = true; // 声音由独立音轨负责，防止浏览器静音策略拦截
       mediaEl.setAttribute('muted', '');
 
-      // 音轨为主时钟（Audio-Master）：绝不在视频缓冲/waiting 时暂停或频繁 seek 音轨，彻底消除手机端音频卡顿
+      // 视频为主时钟（Video-Master）：视频一旦开始出帧（playing），立即将小体积伴音对齐到视频时间并播放；绝不反向 seek 视频！
       mediaEl.addEventListener('playing', () => {
-        if (isAudioClockMode()) return;
+        if (isDisposed || isAudioClockMode()) return;
         clearStallTimer();
         if (isPlaying && companionAudioEl) {
+          companionAudioEl.muted = false;
           companionAudioEl.playbackRate = store.state.playbackRate;
+          if (Math.abs(companionAudioEl.currentTime - mediaEl.currentTime) > 0.22) {
+            safeSetCurrentTime(companionAudioEl, mediaEl.currentTime);
+          }
           if (companionAudioEl.paused) {
             companionAudioEl.play().catch(() => {});
-          }
-          if (Math.abs(mediaEl.currentTime - companionAudioEl.currentTime) > 0.45) {
-            mediaEl.currentTime = companionAudioEl.currentTime;
           }
         }
       });
 
-      // iOS / 微信双轨修复：若伴音已在播但静音视频仍在缓冲或被系统暂停，canplay 时立即同步并拉起视频画面
-      mediaEl.addEventListener('canplay', () => {
-        if (isDisposed || !isPlaying || isAudioClockMode()) return;
-        if (companionAudioEl && !companionAudioEl.paused && mediaEl.paused) {
-          if (Math.abs(mediaEl.currentTime - companionAudioEl.currentTime) > 0.35) {
-            safeSetCurrentTime(mediaEl, companionAudioEl.currentTime);
+      // 若视频缓冲超过 320ms，暂歇伴音等待视频恢复，避免音画越拉越远
+      mediaEl.addEventListener('waiting', () => {
+        if (isDisposed || !isPlaying || isAudioClockMode() || !companionAudioEl) return;
+        clearStallTimer();
+        stallPauseTimer = setTimeout(() => {
+          if (isDisposed || !isPlaying || isAudioClockMode()) return;
+          if (mediaEl.readyState < 3 && !companionAudioEl.paused) {
+            companionAudioEl.pause();
           }
-          mediaEl.play().catch(() => {});
-        }
+        }, 320);
       });
 
       // seek 保护期内或纯音频主钟模式下，视频的 pause 事件绝不掐断伴音！
@@ -227,7 +258,6 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     }
 
     let lastDriftFixAt = 0;
-    let lastVideoKickAt = 0;
     const resolveSentenceIndexAtTime = (sents, t, current) => {
       if (!sents.length) return 0;
       if (t < sents[0].start) return 0;
@@ -248,41 +278,30 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       if (isDisposed || !isPlaying || !clockEl) return;
       if (clockEl.paused || clockEl.seeking || clockEl.readyState < 2) return;
       const now = Date.now();
-      // 音轨为主时钟：优先以伴音 currentTime 为准，只对静音视频做低频漂移修正（>0.45s 且每 2.5s 最多一次），彻底杜绝音频卡顿
-      const t = (companionAudioEl && !companionAudioEl.paused) ? companionAudioEl.currentTime : clockEl.currentTime;
+      // 单一主时钟：视频模式下以 mediaEl 为主钟，纯音频模式下以 companionAudioEl 为主钟
+      const t = clockEl.currentTime;
 
-      // 若伴音正常播放但静音视频被 iOS 暂停/卡在首帧，每 1.5s 尝试自动拉起视频画面
+      // 视频模式下，仅轻量化同步伴音（.m4a 内存寻址 <5ms），绝不打断视频硬件解码器
       if (
         !isAudioClockMode() &&
         companionAudioEl &&
-        !companionAudioEl.paused &&
         mediaEl &&
-        mediaEl.paused &&
-        mediaEl.readyState >= 2 &&
-        now > seekGuardUntil &&
-        now - lastVideoKickAt > 1500
-      ) {
-        if (Math.abs(mediaEl.currentTime - t) > 0.4) {
-          safeSetCurrentTime(mediaEl, t);
-        }
-        mediaEl.play().catch(() => {});
-        lastVideoKickAt = now;
-      }
-
-      if (
-        !isAudioClockMode() &&
-        companionAudioEl &&
-        !companionAudioEl.paused &&
-        mediaEl &&
-        mediaEl.readyState >= 3 &&
         !mediaEl.paused &&
+        mediaEl.readyState >= 3 &&
         !mediaEl.seeking &&
-        now > seekGuardUntil &&
-        now - lastDriftFixAt > 8000 &&
-        Math.abs(mediaEl.currentTime - t) > 1.8
+        now > seekGuardUntil
       ) {
-        mediaEl.currentTime = t;
-        lastDriftFixAt = now;
+        if (companionAudioEl.paused) {
+          companionAudioEl.muted = false;
+          companionAudioEl.playbackRate = store.state.playbackRate;
+          if (Math.abs(companionAudioEl.currentTime - t) > 0.22) {
+            safeSetCurrentTime(companionAudioEl, t);
+          }
+          companionAudioEl.play().catch(() => {});
+        } else if (now - lastDriftFixAt > 1500 && Math.abs(companionAudioEl.currentTime - t) > 0.32) {
+          safeSetCurrentTime(companionAudioEl, t);
+          lastDriftFixAt = now;
+        }
       }
 
       const sents = episode.sentences;
