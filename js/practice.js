@@ -1873,10 +1873,12 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   window.visualViewport?.addEventListener('resize', syncVisualViewport);
 
   mountShell();
+  document.title = episode.title || 'Justmet · TalkTalk';
   prefetchEpisodeKeywords(episode, () => isDisposed);
 
   return () => {
     isDisposed = true;
+    document.title = 'Justmet · TalkTalk';
     stopSweepLoop();
     stopPlayback();
     if (precisionTimer) clearInterval(precisionTimer);

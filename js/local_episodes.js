@@ -23988,7 +23988,7 @@ export const LOCAL_EPISODES = [
       "人生感悟"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.webp?v=hd2",
+    "coverImage": "./content/episodes/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -35119,7 +35119,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.webp?v=hd2",
+    "coverImage": "./content/episodes/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -48747,7 +48747,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.webp?v=hd2",
+    "coverImage": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.webp?v=hd3",
     "mediaUrl": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.f616.mp4",
     "audioUrl": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.f140.m4a",
     "mediaKind": "video",
@@ -63528,7 +63528,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.webp?v=hd2",
+    "coverImage": "./content/episodes/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -70775,7 +70775,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.webp?v=hd2",
+    "coverImage": "./content/episodes/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -82162,7 +82162,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.webp?v=hd2",
+    "coverImage": "./content/episodes/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.f399-sr.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.f399-sr.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -98079,7 +98079,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.webp?v=hd2",
+    "coverImage": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.webp?v=hd3",
     "mediaUrl": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.f401.mp4",
     "audioUrl": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.f140-12.m4a",
     "mediaKind": "video",
@@ -100708,7 +100708,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.webp?v=hd2",
+    "coverImage": "./content/episodes/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.webp?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.m4a",
     "mediaKind": "video",
