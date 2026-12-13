@@ -91842,7 +91842,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/ski1-s1-boots.jpg?v=hd2",
+    "coverImage": "./content/episodes/trimmed/ski1-s1-boots.jpg?v=hd3",
     "mediaUrl": "./content/episodes/trimmed/ski1-s1-boots.mp4",
     "audioUrl": "./content/episodes/trimmed/ski1-s1-boots.m4a",
     "mediaKind": "video",
