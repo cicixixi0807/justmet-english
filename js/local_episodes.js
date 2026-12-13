@@ -845,7 +845,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-90-jennie-wired-autocomplete-p1/master.m3u8"
   },
   {
     "id": "local-65-s3-friday",
@@ -8391,7 +8392,8 @@ export const LOCAL_EPISODES = [
         "zh": "就是去做害怕的事。显然如此。",
         "highlights": []
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-95-s2-centralpark/master.m3u8"
   },
   {
     "id": "local-28-s2-sidewalk",
@@ -8998,7 +9000,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-28-s2-sidewalk/master.m3u8"
   },
   {
     "id": "local-55-s3-breakfast",
@@ -9688,7 +9691,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-55-s3-breakfast/master.m3u8"
   },
   {
     "id": "local-40-s2-cafe",
@@ -10174,7 +10178,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-40-s2-cafe/master.m3u8"
   },
   {
     "id": "local-26-s2-toppings",
@@ -10563,7 +10568,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-26-s2-toppings/master.m3u8"
   },
   {
     "id": "local-38-s3-dinner",
@@ -11158,7 +11164,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-38-s3-dinner/master.m3u8"
   },
   {
     "id": "local-55-s2-gym",
@@ -11581,7 +11588,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-55-s2-gym/master.m3u8"
   },
   {
     "id": "local-54-s2-elevator",
@@ -11926,7 +11934,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-54-s2-elevator/master.m3u8"
   },
   {
     "id": "local-22-s2-produce",
@@ -12454,7 +12463,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-22-s2-produce/master.m3u8"
   },
   {
     "id": "local-35-s3-laundry",
@@ -12756,7 +12766,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-35-s3-laundry/master.m3u8"
   },
   {
     "id": "local-95-sydney-cozy-fall-park-advice",
@@ -13466,7 +13477,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-95-sydney-cozy-fall-park-advice/master.m3u8"
   },
   {
     "id": "local-35-s4-iron",
@@ -13975,7 +13987,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-35-s4-iron/master.m3u8"
   },
   {
     "id": "local-38-s4-bakery",
@@ -14799,7 +14812,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-38-s4-bakery/master.m3u8"
   },
   {
     "id": "local-54-s3-room",
@@ -15512,7 +15526,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-54-s3-room/master.m3u8"
   },
   {
     "id": "local-37-s2-kidsroom",
@@ -16026,7 +16041,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-37-s2-kidsroom/master.m3u8"
   },
   {
     "id": "local-38-s5-market",
@@ -16641,7 +16657,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-38-s5-market/master.m3u8"
   },
   {
     "id": "local-44-s2-host",
@@ -17135,7 +17152,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-s2-host/master.m3u8"
   },
   {
     "id": "local-88-eileen-gu-third-culture-kid",
@@ -17962,7 +17980,8 @@ export const LOCAL_EPISODES = [
         "zh": "能在围栏底下跟这些朋友一起分享，真的特别珍贵。",
         "highlights": []
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-88-eileen-gu-third-culture-kid/master.m3u8"
   },
   {
     "id": "local-44-s3-drinks",
@@ -18470,7 +18489,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-s3-drinks/master.m3u8"
   },
   {
     "id": "local-94-sydney-cozy-fall-morning",
@@ -19596,7 +19616,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-94-sydney-cozy-fall-morning/master.m3u8"
   },
   {
     "id": "local-84-sydney-store-ask-outfit",
@@ -19794,7 +19815,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-84-sydney-store-ask-outfit/master.m3u8"
   },
   {
     "id": "local-47-trimmed-47-part2",
@@ -20193,7 +20215,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-47-trimmed-47-part2/master.m3u8"
   },
   {
     "id": "local-51-trimmed-51-part2",
@@ -21179,7 +21202,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-51-trimmed-51-part2/master.m3u8"
   },
   {
     "id": "local-45-trimmed-45-part2",
@@ -21639,7 +21663,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-45-trimmed-45-part2/master.m3u8"
   },
   {
     "id": "local-61-trimmed-61-part2",
@@ -22162,7 +22187,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-61-trimmed-61-part2/master.m3u8"
   },
   {
     "id": "local-39-s2-datenight",
@@ -22543,7 +22569,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-s2-datenight/master.m3u8"
   },
   {
     "id": "local-44-s4-menu",
@@ -22970,7 +22997,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-s4-menu/master.m3u8"
   },
   {
     "id": "local-50-s2-todo",
@@ -23593,7 +23621,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-50-s2-todo/master.m3u8"
   },
   {
     "id": "local-23-s3-checkout",
@@ -23941,7 +23970,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-23-s3-checkout/master.m3u8"
   },
   {
     "id": "local-4-What-is-imposter-syndrome-and-ho",
@@ -25058,7 +25088,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-4-what-is-imposter-syndrome-and-ho/master.m3u8"
   },
   {
     "id": "local-35-s2-mop",
@@ -25405,7 +25436,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-35-s2-mop/master.m3u8"
   },
   {
     "id": "local-50-s3-unbox",
@@ -25748,7 +25780,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-50-s3-unbox/master.m3u8"
   },
   {
     "id": "local-19-trimmed-19-part3",
@@ -26350,7 +26383,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-19-trimmed-19-part3/master.m3u8"
   },
   {
     "id": "local-92-blackpink-coachella-stage",
@@ -27822,7 +27856,8 @@ export const LOCAL_EPISODES = [
         "zh": "新——就是这样。而我——",
         "highlights": []
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-92-blackpink-coachella-stage/master.m3u8"
   },
   {
     "id": "local-44-s5-ordering",
@@ -28154,7 +28189,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-s5-ordering/master.m3u8"
   },
   {
     "id": "local-85-sydney-second-outfit-ask",
@@ -28464,7 +28500,8 @@ export const LOCAL_EPISODES = [
         "zh": "哦，谢谢。",
         "highlights": []
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-85-sydney-second-outfit-ask/master.m3u8"
   },
   {
     "id": "local-44-s6-utensils",
@@ -29032,7 +29069,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-s6-utensils/master.m3u8"
   },
   {
     "id": "local-80-Art-Deco-downtown_micro1",
@@ -29281,7 +29319,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-80-art-deco-downtown_micro1/master.m3u8"
   },
   {
     "id": "local-86-sydney-bagel-taste-ask",
@@ -29407,7 +29446,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-86-sydney-bagel-taste-ask/master.m3u8"
   },
   {
     "id": "local-27-s3-utensils",
@@ -29796,7 +29836,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-27-s3-utensils/master.m3u8"
   },
   {
     "id": "local-89-eileen-gu-olympics-failure-try",
@@ -31219,7 +31260,8 @@ export const LOCAL_EPISODES = [
         "zh": "现在就下载吧。",
         "highlights": []
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-89-eileen-gu-olympics-failure-try/master.m3u8"
   },
   {
     "id": "local-39-s3-brunch",
@@ -31781,7 +31823,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-s3-brunch/master.m3u8"
   },
   {
     "id": "local-43-trimmed-43-part2",
@@ -33812,7 +33855,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-43-trimmed-43-part2/master.m3u8"
   },
   {
     "id": "local-39-s4-grocery",
@@ -34479,7 +34523,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-s4-grocery/master.m3u8"
   },
   {
     "id": "local-7-s3-green",
@@ -35055,7 +35100,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-7-s3-green/master.m3u8"
   },
   {
     "id": "local-9-Learn-How-To-Talk-About-Your-Dai",
@@ -36890,7 +36936,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-9-learn-how-to-talk-about-your-dai/master.m3u8"
   },
   {
     "id": "local-39-s5-movie",
@@ -37197,7 +37244,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-s5-movie/master.m3u8"
   },
   {
     "id": "local-39-s6-recap",
@@ -37718,7 +37766,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-s6-recap/master.m3u8"
   },
   {
     "id": "local-48-s3-counter",
@@ -38125,7 +38174,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-48-s3-counter/master.m3u8"
   },
   {
     "id": "local-50-s4-laundry",
@@ -38819,7 +38869,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-50-s4-laundry/master.m3u8"
   },
   {
     "id": "local-91-jennie-wired-autocomplete-p2",
@@ -39649,7 +39700,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-91-jennie-wired-autocomplete-p2/master.m3u8"
   },
   {
     "id": "local-60-s2-snack",
@@ -40258,7 +40310,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-60-s2-snack/master.m3u8"
   },
   {
     "id": "local-60-s3-bookstore",
@@ -40634,7 +40687,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-60-s3-bookstore/master.m3u8"
   },
   {
     "id": "local-23-s2-dairy",
@@ -41047,7 +41101,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-23-s2-dairy/master.m3u8"
   },
   {
     "id": "local-20-trimmed-20-part1",
@@ -42845,7 +42900,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-20-trimmed-20-part1/master.m3u8"
   },
   {
     "id": "local-93-blackpink-trainee-formed",
@@ -44224,7 +44280,8 @@ export const LOCAL_EPISODES = [
           }
         ]
       }
-    ]
+    ],
+    "hlsUrl": "./content/hls/local-93-blackpink-trainee-formed/master.m3u8"
   },
   {
     "id": "local-60-trimmed-60-part1",
@@ -44984,7 +45041,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-60-trimmed-60-part1/master.m3u8"
   },
   {
     "id": "local-52-trimmed-52-part1",
@@ -47238,7 +47296,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-52-trimmed-52-part1/master.m3u8"
   },
   {
     "id": "local-36-trimmed-36-part1",
@@ -48005,7 +48064,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-36-trimmed-36-part1/master.m3u8"
   },
   {
     "id": "local-65-trimmed-65-part2",
@@ -50884,7 +50944,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-3-inside-emma-watson-s-prada-backp/master.m3u8"
   },
   {
     "id": "local-29-trimmed-29-part2",
@@ -51582,7 +51643,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-29-trimmed-29-part2/master.m3u8"
   },
   {
     "id": "local-21-trimmed-21-part2",
@@ -53275,7 +53337,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-21-trimmed-21-part2/master.m3u8"
   },
   {
     "id": "local-37-trimmed-37-part2",
@@ -53925,7 +53988,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-37-trimmed-37-part2/master.m3u8"
   },
   {
     "id": "local-40-trimmed-40-part1",
@@ -54876,7 +54940,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-40-trimmed-40-part1/master.m3u8"
   },
   {
     "id": "local-28-trimmed-28-part1",
@@ -55421,7 +55486,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-28-trimmed-28-part1/master.m3u8"
   },
   {
     "id": "local-42-trimmed-42-part1",
@@ -58467,7 +58533,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-42-trimmed-42-part1/master.m3u8"
   },
   {
     "id": "local-62-s2-lashes",
@@ -59024,7 +59091,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-62-s2-lashes/master.m3u8"
   },
   {
     "id": "local-62-s1-prep",
@@ -59592,7 +59660,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-62-s1-prep/master.m3u8"
   },
   {
     "id": "local-53-trimmed-53-part2",
@@ -62460,7 +62529,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-53-trimmed-53-part2/master.m3u8"
   },
   {
     "id": "local-55-trimmed-55-part2",
@@ -62890,7 +62960,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-55-trimmed-55-part2/master.m3u8"
   },
   {
     "id": "local-26-Chipotle-part1",
@@ -63438,7 +63509,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-26-chipotle-part1/master.m3u8"
   },
   {
     "id": "local-5-How-to-Start-Any-Conversation-th",
@@ -66401,7 +66473,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-5-how-to-start-any-conversation-th/master.m3u8"
   },
   {
     "id": "local-17-s2-foodcourt",
@@ -67149,7 +67222,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-17-s2-foodcourt/master.m3u8"
   },
   {
     "id": "local-69-trimmed-69-micro4",
@@ -67636,7 +67710,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-69-trimmed-69-micro4/master.m3u8"
   },
   {
     "id": "local-39-trimmed-39-part2",
@@ -67991,7 +68066,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-39-trimmed-39-part2/master.m3u8"
   },
   {
     "id": "local-25-Living-Alone-Diaries-trimmed",
@@ -68435,7 +68511,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-25-living-alone-diaries-trimmed/master.m3u8"
   },
   {
     "id": "local-75-Chick-fil-A-fastfood_micro1",
@@ -69168,7 +69245,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-75-chick-fil-a-fastfood_micro1/master.m3u8"
   },
   {
     "id": "local-17-trimmed-17-part1",
@@ -69830,7 +69908,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-17-trimmed-17-part1/master.m3u8"
   },
   {
     "id": "local-38-trimmed-38-part1",
@@ -70274,7 +70353,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-38-trimmed-38-part1/master.m3u8"
   },
   {
     "id": "local-15-trimmed-15-part2",
@@ -70677,7 +70757,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-15-trimmed-15-part2/master.m3u8"
   },
   {
     "id": "local-2-73-Questions-With-Kendall-Jenner",
@@ -73858,7 +73939,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-2-73-questions-with-kendall-jenner/master.m3u8"
   },
   {
     "id": "local-22-trimmed-22-part1",
@@ -74453,7 +74535,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-22-trimmed-22-part1/master.m3u8"
   },
   {
     "id": "local-34-s3-mirror",
@@ -74990,7 +75073,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-34-s3-mirror/master.m3u8"
   },
   {
     "id": "local-34-s2-table",
@@ -75418,7 +75502,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-34-s2-table/master.m3u8"
   },
   {
     "id": "local-34-s1-vacuum",
@@ -75976,7 +76061,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-34-s1-vacuum/master.m3u8"
   },
   {
     "id": "local-59-trimmed-59-part2",
@@ -76968,7 +77054,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-59-trimmed-59-part2/master.m3u8"
   },
   {
     "id": "local-18-trimmed-18-part2",
@@ -77672,7 +77759,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-18-trimmed-18-part2/master.m3u8"
   },
   {
     "id": "local-35-trimmed-35-part3",
@@ -78200,7 +78288,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-35-trimmed-35-part3/master.m3u8"
   },
   {
     "id": "local-54-trimmed-54-part1",
@@ -79421,7 +79510,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-54-trimmed-54-part1/master.m3u8"
   },
   {
     "id": "local-23-trimmed-23-part2",
@@ -79955,7 +80045,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-23-trimmed-23-part2/master.m3u8"
   },
   {
     "id": "local-50-trimmed-50-part1",
@@ -80676,7 +80767,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-50-trimmed-50-part1/master.m3u8"
   },
   {
     "id": "local-70-Asheville-Greenway-micro5",
@@ -81390,7 +81482,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-70-asheville-greenway-micro5/master.m3u8"
   },
   {
     "id": "local-37-s3-basement",
@@ -82050,7 +82143,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-37-s3-basement/master.m3u8"
   },
   {
     "id": "local-1-Celeste-Headlee-10-ways-to-have-",
@@ -85309,7 +85403,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-1-celeste-headlee-10-ways-to-have/master.m3u8"
   },
   {
     "id": "local-37-s4-mortgage",
@@ -86333,7 +86428,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-37-s4-mortgage/master.m3u8"
   },
   {
     "id": "local-63-ABG-part2",
@@ -87604,7 +87700,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-63-abg-part2/master.m3u8"
   },
   {
     "id": "local-27-Chipotle-part2",
@@ -88090,7 +88187,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-27-chipotle-part2/master.m3u8"
   },
   {
     "id": "local-41-s4-shoot",
@@ -88944,7 +89042,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-41-s4-shoot/master.m3u8"
   },
   {
     "id": "local-41-s3-guac",
@@ -89787,7 +89886,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-41-s3-guac/master.m3u8"
   },
   {
     "id": "local-41-s2-bowl",
@@ -90663,7 +90763,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-41-s2-bowl/master.m3u8"
   },
   {
     "id": "local-41-s1-prep",
@@ -91426,7 +91527,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-41-s1-prep/master.m3u8"
   },
   {
     "id": "local-56-s2-skis",
@@ -91825,7 +91927,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-56-s2-skis/master.m3u8"
   },
   {
     "id": "local-56-s1-boots",
@@ -92252,7 +92355,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-56-s1-boots/master.m3u8"
   },
   {
     "id": "local-48-Drive-thru-part1",
@@ -92654,7 +92758,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-48-drive-thru-part1/master.m3u8"
   },
   {
     "id": "local-24-s2-afternoon",
@@ -93179,7 +93284,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-24-s2-afternoon/master.m3u8"
   },
   {
     "id": "local-24-s1-morning",
@@ -93810,7 +93916,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-24-s1-morning/master.m3u8"
   },
   {
     "id": "local-46-trimmed-46-part1",
@@ -96297,7 +96404,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-46-trimmed-46-part1/master.m3u8"
   },
   {
     "id": "local-64-trimmed-64-part1",
@@ -97619,7 +97727,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/local-64-trimmed-64-part1/master.m3u8"
   },
   {
     "id": "local-44-trimmed-44-part1",
@@ -97952,7 +98061,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-44-trimmed-44-part1/master.m3u8"
   },
   {
     "id": "local-6-How-To-Order-Coffee-In-English",
@@ -100580,7 +100690,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-6-how-to-order-coffee-in-english/master.m3u8"
   },
   {
     "id": "local-8-73-Questions-with-Victoria-Beckh",
@@ -103543,7 +103654,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "高级"
+    "level": "高级",
+    "hlsUrl": "./content/hls/local-8-73-questions-with-victoria-beckh/master.m3u8"
   },
   {
     "id": "local-33-trimmed-33-part1",
@@ -104476,7 +104588,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-33-trimmed-33-part1/master.m3u8"
   },
   {
     "id": "local-36-s4-backyard",
@@ -105006,7 +105119,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-36-s4-backyard/master.m3u8"
   },
   {
     "id": "local-49-s2-drivethru",
@@ -105567,7 +105681,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-49-s2-drivethru/master.m3u8"
   },
   {
     "id": "local-19-s2-sephora",
@@ -105867,7 +105982,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-19-s2-sephora/master.m3u8"
   },
   {
     "id": "local-19-s3-luxury",
@@ -106289,7 +106405,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-19-s3-luxury/master.m3u8"
   },
   {
     "id": "local-47-s2-cabin",
@@ -106839,7 +106956,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-47-s2-cabin/master.m3u8"
   },
   {
     "id": "local-47-s3-baggage",
@@ -107792,7 +107910,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-45-s2-check/master.m3u8"
   },
   {
     "id": "local-45-s3-staff",
@@ -108443,6 +108562,7 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-45-s3-staff/master.m3u8"
   }
 ];
