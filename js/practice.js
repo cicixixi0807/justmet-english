@@ -1,8 +1,8 @@
 // 沉浸式英语精听与跟读工作台（完整复刻 SayBreeze 全部核心交互）
-import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213c';
-import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213c';
-import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213c';
-import { store, applyThemeVars, showToast } from './store.js?v=20261213c';
+import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213d';
+import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213d';
+import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213d';
+import { store, applyThemeVars, showToast } from './store.js?v=20261213d';
 
 function resolveHighlightLookupKey(h) {
   const rawKey = String(h?.key || '').trim();
@@ -25,8 +25,8 @@ function lookupHighlightWord(h) {
   }
   return null;
 }
-import { speechEngine } from './speech.js?v=20261213c';
-import { openUpsellModal } from './views.js?v=20261213c';
+import { speechEngine } from './speech.js?v=20261213d';
+import { openUpsellModal } from './views.js?v=20261213d';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -78,6 +78,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   const skipRanges = Array.isArray(episode.skipRanges) ? episode.skipRanges : [];
   let mediaEl = null;
   let companionAudioEl = null;
+  let hlsInstance = null;
   let audioUnlocked = false;
 
   // 纯音频模式下以伴音 companionAudioEl 作为主时钟，彻底与隐藏视频解耦（即使视频卡顿也不影响纯音频播放）
@@ -181,7 +182,6 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
 
   if (hasRealMedia) {
     mediaEl = document.createElement(episode.mediaKind === 'audio' ? 'audio' : 'video');
-    mediaEl.src = episode.mediaUrl;
     if (episode.mediaKind !== 'audio' && episode.coverImage) {
       mediaEl.poster = episode.coverImage;
     }
@@ -192,7 +192,41 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     mediaEl.preload = 'auto';
     mediaEl.playbackRate = store.state.playbackRate;
 
-    if (episode.audioUrl) {
+    const useNativeHls = Boolean(
+      episode.hlsUrl &&
+      episode.mediaKind !== 'audio' &&
+      mediaEl.canPlayType &&
+      mediaEl.canPlayType('application/vnd.apple.mpegurl')
+    );
+    const useHlsJs = Boolean(
+      episode.hlsUrl &&
+      episode.mediaKind !== 'audio' &&
+      !useNativeHls &&
+      typeof window !== 'undefined' &&
+      window.Hls &&
+      window.Hls.isSupported()
+    );
+
+    if (useNativeHls) {
+      // iOS / macOS Safari 原生 HLS（音画合一 1080p/720p 自适应码率，无需双轨同步）
+      mediaEl.src = episode.hlsUrl;
+      mediaEl.muted = false;
+    } else if (useHlsJs) {
+      // Chrome / Edge / Firefox 使用本地 hls.js 播放音画合一自适应 HLS
+      mediaEl.muted = false;
+      hlsInstance = new window.Hls({
+        startLevel: -1,
+        capLevelToPlayerSize: false,
+        maxBufferLength: 20,
+        maxMaxBufferLength: 40,
+      });
+      hlsInstance.loadSource(episode.hlsUrl);
+      hlsInstance.attachMedia(mediaEl);
+    } else {
+      mediaEl.src = episode.mediaUrl;
+    }
+
+    if (episode.audioUrl && !useNativeHls && !useHlsJs) {
       companionAudioEl = document.createElement('audio');
       companionAudioEl.src = episode.audioUrl;
       companionAudioEl.preload = 'auto';
@@ -1837,6 +1871,10 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     stopSweepLoop();
     stopPlayback();
     if (precisionTimer) clearInterval(precisionTimer);
+    if (hlsInstance) {
+      try { hlsInstance.destroy(); } catch {}
+      hlsInstance = null;
+    }
     if (mediaEl) {
       mediaEl.pause();
       mediaEl.removeAttribute('src');

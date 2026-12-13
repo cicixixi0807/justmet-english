@@ -1472,7 +1472,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/alone2-s3-friday/master.m3u8"
   },
   {
     "id": "local-30-s2-ordering",
@@ -2794,7 +2795,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/pizza1-s2-ordering/master.m3u8"
   },
   {
     "id": "local-65-s2-soho",
@@ -3662,7 +3664,8 @@ export const LOCAL_EPISODES = [
         "highlights": []
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/alone2-s2-soho/master.m3u8"
   },
   {
     "id": "local-36-s2-study",
@@ -4043,7 +4046,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/house1-s2-study/master.m3u8"
   },
   {
     "id": "local-40-s3-avocado",
@@ -4539,7 +4543,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/eat1-s3-avocado/master.m3u8"
   },
   {
     "id": "local-36-s3-kitchen",
@@ -5480,7 +5485,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/house1-s3-kitchen/master.m3u8"
   },
   {
     "id": "local-61-s2-prbox",
@@ -6382,7 +6388,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/alone1p2-s2-prbox/master.m3u8"
   },
   {
     "id": "local-30-s3-tipping",
@@ -7360,7 +7367,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/pizza1-s3-tipping/master.m3u8"
   },
   {
     "id": "local-95-s2-centralpark",
@@ -48916,7 +48924,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "中级"
+    "level": "中级",
+    "hlsUrl": "./content/hls/alone2-s1-park/master.m3u8"
   },
   {
     "id": "local-3-Inside-Emma-Watson-s-Prada-Backp",
@@ -108730,7 +108739,8 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "初级",
+    "hlsUrl": "./content/hls/air2-s3-baggage/master.m3u8"
   },
   {
     "id": "local-45-s2-check",
