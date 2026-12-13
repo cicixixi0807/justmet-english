@@ -1,8 +1,8 @@
 // 沉浸式英语精听与跟读工作台（完整复刻 SayBreeze 全部核心交互）
-import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213d';
-import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213d';
-import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213d';
-import { store, applyThemeVars, showToast } from './store.js?v=20261213d';
+import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213e';
+import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213e';
+import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213e';
+import { store, applyThemeVars, showToast } from './store.js?v=20261213e';
 
 function resolveHighlightLookupKey(h) {
   const rawKey = String(h?.key || '').trim();
@@ -25,8 +25,8 @@ function lookupHighlightWord(h) {
   }
   return null;
 }
-import { speechEngine } from './speech.js?v=20261213d';
-import { openUpsellModal } from './views.js?v=20261213d';
+import { speechEngine } from './speech.js?v=20261213e';
+import { openUpsellModal } from './views.js?v=20261213e';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -665,14 +665,24 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   function scrollActiveCardIntoView(force = false) {
     if (!force && Date.now() < userManualScrollUntil) return;
     requestAnimationFrame(() => {
+      const listEl = document.getElementById('subtitle-list');
       const activeEl = root.querySelector(`.sentence-card[data-idx="${currentIdx}"]`);
       if (!activeEl) return;
       isProgrammaticScroll = true;
-      activeEl.scrollIntoView({
-        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
-        block: 'start'
-      });
-      setTimeout(() => { isProgrammaticScroll = false; }, prefersReducedMotion() ? 60 : 480);
+      if (listEl) {
+        const targetTop = Math.max(0, activeEl.offsetTop - listEl.offsetTop - 4);
+        listEl.scrollTo({
+          top: targetTop,
+          behavior: prefersReducedMotion() ? 'auto' : 'smooth'
+        });
+      } else {
+        activeEl.scrollIntoView({
+          behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+          block: 'start'
+        });
+      }
+      clearTimeout(scrollActiveCardIntoView._t);
+      scrollActiveCardIntoView._t = setTimeout(() => { isProgrammaticScroll = false; }, prefersReducedMotion() ? 80 : 950);
     });
   }
 
@@ -1183,14 +1193,13 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
     if (listEl) {
       listEl.scrollTop = prevScrollTop;
       const pauseAutoFollow = () => {
-        userManualScrollUntil = Date.now() + 6000;
+        userManualScrollUntil = Date.now() + 2500;
       };
       listEl.addEventListener('wheel', pauseAutoFollow, { passive: true });
-      listEl.addEventListener('touchstart', pauseAutoFollow, { passive: true });
-      listEl.addEventListener('pointerdown', pauseAutoFollow, { passive: true });
+      listEl.addEventListener('touchmove', pauseAutoFollow, { passive: true });
       listEl.addEventListener('scroll', () => {
         if (!isProgrammaticScroll) {
-          userManualScrollUntil = Date.now() + 6000;
+          userManualScrollUntil = Date.now() + 2500;
         }
       }, { passive: true });
 

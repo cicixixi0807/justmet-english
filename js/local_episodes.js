@@ -2,7 +2,7 @@
 export const LOCAL_EPISODES = [
   {
     "id": "local-90-jennie-wired-autocomplete-p1",
-    "number": "EP 125",
+    "number": "EP 130",
     "title": "Jennie 自答热搜：出道、纽西兰口音与 Marmite",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -15,7 +15,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_04_jennie_wired_p1.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_04_jennie_wired_p1.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/jennie-p1-clean.mp4",
     "audioUrl": "./content/episodes/trimmed/jennie-p1-clean.m4a",
     "mediaKind": "video",
@@ -849,7 +849,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s3-friday",
-    "number": "EP 124",
+    "number": "EP 129",
     "title": "周五晚约闺蜜小聚：独处后的社交平衡与收尾",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -864,7 +864,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/alone2-s3-friday.jpg",
+    "coverImage": "./content/episodes/trimmed/alone2-s3-friday.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone2-s3-friday.mp4",
     "audioUrl": "./content/episodes/trimmed/alone2-s3-friday.m4a",
     "mediaKind": "video",
@@ -1477,7 +1477,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s2-ordering",
-    "number": "EP 123",
+    "number": "EP 128",
     "title": "让服务员推荐披萨与精酿生啤：完整点单对话",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -1490,7 +1490,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/pizza1-s2-ordering.jpg",
+    "coverImage": "./content/episodes/trimmed/pizza1-s2-ordering.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/pizza1-s2-ordering.mp4",
     "audioUrl": "./content/episodes/trimmed/pizza1-s2-ordering.m4a",
     "mediaKind": "video",
@@ -2800,7 +2800,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s2-soho",
-    "number": "EP 122",
+    "number": "EP 127",
     "title": "逛 SoHo 中古店、丢戒指插曲与给新手博主建议",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -2815,7 +2815,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/alone2-s2-soho.jpg",
+    "coverImage": "./content/episodes/trimmed/alone2-s2-soho.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone2-s2-soho.mp4",
     "audioUrl": "./content/episodes/trimmed/alone2-s2-soho.m4a",
     "mediaKind": "video",
@@ -3669,7 +3669,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s2-study",
-    "number": "EP 121",
+    "number": "EP 126",
     "title": "进门书房、样板间道具与美式半卫浴 Half Bath",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -3684,7 +3684,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/house1-s2-study.jpg",
+    "coverImage": "./content/episodes/trimmed/house1-s2-study.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house1-s2-study.mp4",
     "audioUrl": "./content/episodes/trimmed/house1-s2-study.m4a",
     "mediaKind": "video",
@@ -4051,7 +4051,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s3-avocado",
-    "number": "EP 120",
+    "number": "EP 125",
     "title": "回家做酸面包牛油果吐司：配辣蜂蜜神仙吃法",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -4064,7 +4064,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/eat1-s3-avocado.jpg",
+    "coverImage": "./content/episodes/trimmed/eat1-s3-avocado.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/eat1-s3-avocado.mp4",
     "audioUrl": "./content/episodes/trimmed/eat1-s3-avocado.m4a",
     "mediaKind": "video",
@@ -4548,7 +4548,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s3-kitchen",
-    "number": "EP 119",
+    "number": "EP 124",
     "title": "参观高挑客厅与美式开放式厨房全套家电词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -4563,7 +4563,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/house1-s3-kitchen.jpg",
+    "coverImage": "./content/episodes/trimmed/house1-s3-kitchen.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house1-s3-kitchen.mp4",
     "audioUrl": "./content/episodes/trimmed/house1-s3-kitchen.m4a",
     "mediaKind": "video",
@@ -5490,7 +5490,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-s2-prbox",
-    "number": "EP 118",
+    "number": "EP 123",
     "title": "整理品牌 PR 礼盒与粉丝抽奖开箱分享",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -5505,7 +5505,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/alone1p2-s2-prbox.jpg",
+    "coverImage": "./content/episodes/trimmed/alone1p2-s2-prbox.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone1p2-s2-prbox.mp4",
     "audioUrl": "./content/episodes/trimmed/alone1p2-s2-prbox.m4a",
     "mediaKind": "video",
@@ -6393,7 +6393,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s3-tipping",
-    "number": "EP 117",
+    "number": "EP 122",
     "title": "等餐闲聊：在餐厅打工的趣事与美国小费文化",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -6406,7 +6406,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/pizza1-s3-tipping.jpg",
+    "coverImage": "./content/episodes/trimmed/pizza1-s3-tipping.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/pizza1-s3-tipping.mp4",
     "audioUrl": "./content/episodes/trimmed/pizza1-s3-tipping.m4a",
     "mediaKind": "video",
@@ -7372,7 +7372,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-s2-centralpark",
-    "number": "EP 116",
+    "number": "EP 121",
     "title": "漫步中央公园、写五分钟日记与回应社恐粉丝",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -7385,7 +7385,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/fall2-s2-centralpark.jpg",
+    "coverImage": "./content/episodes/trimmed/fall2-s2-centralpark.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/fall2-s2-centralpark.mp4",
     "audioUrl": "./content/episodes/trimmed/fall2-s2-centralpark.m4a",
     "mediaKind": "video",
@@ -8395,7 +8395,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-28-s2-sidewalk",
-    "number": "EP 115",
+    "number": "EP 120",
     "title": "纽约人行道、路缘石、9/11 纪念广场与单车道",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -8410,7 +8410,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc1-s2-sidewalk.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc1-s2-sidewalk.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc1-s2-sidewalk.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc1-s2-sidewalk.m4a",
     "mediaKind": "video",
@@ -9002,7 +9002,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s3-breakfast",
-    "number": "EP 114",
+    "number": "EP 119",
     "title": "酒店自助早餐、自动售货机与退房告别词汇",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -9016,7 +9016,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel2-s3-breakfast.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel2-s3-breakfast.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel2-s3-breakfast.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel2-s3-breakfast.m4a",
     "mediaKind": "video",
@@ -9692,7 +9692,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s2-cafe",
-    "number": "EP 113",
+    "number": "EP 118",
     "title": "去最爱咖啡馆办公 & 聊聊自创饰品品牌日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -9705,7 +9705,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/eat1-s2-cafe.jpg",
+    "coverImage": "./content/episodes/trimmed/eat1-s2-cafe.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/eat1-s2-cafe.mp4",
     "audioUrl": "./content/episodes/trimmed/eat1-s2-cafe.m4a",
     "mediaKind": "video",
@@ -10178,7 +10178,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-26-s2-toppings",
-    "number": "EP 112",
+    "number": "EP 117",
     "title": "Chipotle 柜台选底料、肉类、配菜与加料计价",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10191,7 +10191,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/chip1-s2-toppings.jpg",
+    "coverImage": "./content/episodes/trimmed/chip1-s2-toppings.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chip1-s2-toppings.mp4",
     "audioUrl": "./content/episodes/trimmed/chip1-s2-toppings.m4a",
     "mediaKind": "video",
@@ -10567,7 +10567,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s3-dinner",
-    "number": "EP 111",
+    "number": "EP 116",
     "title": "居家健康晚餐碗 & 逛二手网站网购高尔夫裙",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10581,7 +10581,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/spend-s3-dinner.jpg",
+    "coverImage": "./content/episodes/trimmed/spend-s3-dinner.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/spend-s3-dinner.mp4",
     "audioUrl": "./content/episodes/trimmed/spend-s3-dinner.m4a",
     "mediaKind": "video",
@@ -11162,7 +11162,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s2-gym",
-    "number": "EP 110",
+    "number": "EP 115",
     "title": "酒店健身房与室内泳池：跑步机与泳池安全标识",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11176,7 +11176,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel2-s2-gym.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel2-s2-gym.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel2-s2-gym.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel2-s2-gym.m4a",
     "mediaKind": "video",
@@ -11585,7 +11585,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s2-elevator",
-    "number": "EP 109",
+    "number": "EP 114",
     "title": "坐电梯找房间与刷房卡开门：酒店楼层英文表达",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11598,7 +11598,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel-s2-elevator.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel-s2-elevator.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel-s2-elevator.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel-s2-elevator.m4a",
     "mediaKind": "video",
@@ -11930,7 +11930,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-22-s2-produce",
-    "number": "EP 108",
+    "number": "EP 113",
     "title": "挑成熟香蕉牛油果、青红苹果与超市礼貌问路",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11943,7 +11943,7 @@ export const LOCAL_EPISODES = [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/groc1-s2-produce.jpg",
+    "coverImage": "./content/episodes/trimmed/groc1-s2-produce.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/groc1-s2-produce.mp4",
     "audioUrl": "./content/episodes/trimmed/groc1-s2-produce.m4a",
     "mediaKind": "video",
@@ -12458,7 +12458,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s3-laundry",
-    "number": "EP 107",
+    "number": "EP 112",
     "title": "洗衣服与叠衣服实战：洗衣机、烘干机与衣服穿反",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12473,7 +12473,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/chore-s3-laundry.jpg",
+    "coverImage": "./content/episodes/trimmed/chore-s3-laundry.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chore-s3-laundry.mp4",
     "audioUrl": "./content/episodes/trimmed/chore-s3-laundry.m4a",
     "mediaKind": "video",
@@ -12760,7 +12760,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-sydney-cozy-fall-park-advice",
-    "number": "EP 106",
+    "number": "EP 111",
     "title": "上西城网红咖啡馆测评：南瓜拿铁与杏仁可颂",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12773,7 +12773,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/fall2-s1-cafe.jpg",
+    "coverImage": "./content/episodes/trimmed/fall2-s1-cafe.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/fall2-s1-cafe.mp4",
     "audioUrl": "./content/episodes/trimmed/fall2-s1-cafe.m4a",
     "mediaKind": "video",
@@ -13470,7 +13470,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s4-iron",
-    "number": "EP 105",
+    "number": "EP 110",
     "title": "熨衣服必备词汇：去褶皱、熨衣板与整理完成",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13485,7 +13485,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/chore-s4-iron.jpg",
+    "coverImage": "./content/episodes/trimmed/chore-s4-iron.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chore-s4-iron.mp4",
     "audioUrl": "./content/episodes/trimmed/chore-s4-iron.m4a",
     "mediaKind": "video",
@@ -13979,7 +13979,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s4-bakery",
-    "number": "EP 104",
+    "number": "EP 109",
     "title": "早起自制果昔 & 约闺蜜打卡 Radio Bakery 测评",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13993,7 +13993,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/spend-s4-bakery.jpg",
+    "coverImage": "./content/episodes/trimmed/spend-s4-bakery.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/spend-s4-bakery.mp4",
     "audioUrl": "./content/episodes/trimmed/spend-s4-bakery.m4a",
     "mediaKind": "video",
@@ -14803,7 +14803,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s3-room",
-    "number": "EP 103",
+    "number": "EP 108",
     "title": "酒店客房设施全介绍：双床、耳塞、客房服务与房价",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -14816,7 +14816,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel-s3-room.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel-s3-room.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel-s3-room.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel-s3-room.m4a",
     "mediaKind": "video",
@@ -15516,7 +15516,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-s2-kidsroom",
-    "number": "EP 102",
+    "number": "EP 107",
     "title": "主卧全卫浴、独立洗衣房与三楼上下铺儿童房",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -15531,7 +15531,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/house2-s2-kidsroom.jpg",
+    "coverImage": "./content/episodes/trimmed/house2-s2-kidsroom.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house2-s2-kidsroom.mp4",
     "audioUrl": "./content/episodes/trimmed/house2-s2-kidsroom.m4a",
     "mediaKind": "video",
@@ -16030,7 +16030,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s5-market",
-    "number": "EP 101",
+    "number": "EP 106",
     "title": "偶遇纽约街头市集：巴西芝士球与 Cava 晚餐",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16044,7 +16044,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/spend-s5-market.jpg",
+    "coverImage": "./content/episodes/trimmed/spend-s5-market.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/spend-s5-market.mp4",
     "audioUrl": "./content/episodes/trimmed/spend-s5-market.m4a",
     "mediaKind": "video",
@@ -16645,7 +16645,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s2-host",
-    "number": "EP 100",
+    "number": "EP 105",
     "title": "餐厅进门领位实战：有预约和没预约怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16658,7 +16658,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s2-host.jpg",
+    "coverImage": "./content/episodes/trimmed/rest-s2-host.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s2-host.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s2-host.m4a",
     "mediaKind": "video",
@@ -17139,7 +17139,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-88-eileen-gu-third-culture-kid",
-    "number": "EP 99",
+    "number": "EP 104",
     "title": "谷爱凌谈第三文化：在两种文化之间长大",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -17152,7 +17152,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_02_eileen_gu_tck.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_02_eileen_gu_tck.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_02_eileen_gu_tck.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_02_eileen_gu_tck.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -17966,7 +17966,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s3-drinks",
-    "number": "EP 98",
+    "number": "EP 103",
     "title": "入座点饮品实战：还没想好吃什么怎么优雅说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -17979,7 +17979,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s3-drinks.jpg",
+    "coverImage": "./content/episodes/trimmed/rest-s3-drinks.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s3-drinks.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s3-drinks.m4a",
     "mediaKind": "video",
@@ -18474,7 +18474,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-94-sydney-cozy-fall-morning",
-    "number": "EP 97",
+    "number": "EP 102",
     "title": "纽约秋日早晨：牛油果吐司、乔迁礼物与出门穿搭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -18487,7 +18487,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_08_cozy_fall_nyc_p1.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_08_cozy_fall_nyc_p1.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_08_cozy_fall_nyc_p1.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_08_cozy_fall_nyc_p1.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -19600,7 +19600,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-84-sydney-store-ask-outfit",
-    "number": "EP 96",
+    "number": "EP 101",
     "title": "店里怎么开口请人帮我挑衣服",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -19613,7 +19613,7 @@ export const LOCAL_EPISODES = [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/sydney_cut_s1_store_ask_outfit.jpg",
+    "coverImage": "./content/episodes/trimmed/sydney_cut_s1_store_ask_outfit.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/sydney_cut_s1_store_ask_outfit.mp4",
     "audioUrl": "./content/episodes/trimmed/sydney_cut_s1_store_ask_outfit.m4a",
     "mediaKind": "video",
@@ -19798,7 +19798,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-47-trimmed-47-part2",
-    "number": "EP 95",
+    "number": "EP 100",
     "title": "候机吃冰淇淋 & 按登机分组排队刷登机牌登机",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -19813,7 +19813,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/air2-s1-boarding.jpg",
+    "coverImage": "./content/episodes/trimmed/air2-s1-boarding.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/air2-s1-boarding.mp4",
     "audioUrl": "./content/episodes/trimmed/air2-s1-boarding.m4a",
     "mediaKind": "video",
@@ -20197,7 +20197,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-51-trimmed-51-part2",
-    "number": "EP 94",
+    "number": "EP 99",
     "title": "独居公寓采购日：超市买菜、万圣节街景与睡前复盘",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -20211,7 +20211,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/VLOG%20%E2%98%85%20a%20productive%20%26%20busy%20day%20in%20my%20life%20%28Part%202%29.jpg",
+    "coverImage": "./content/episodes/trimmed/VLOG%20%E2%98%85%20a%20productive%20%26%20busy%20day%20in%20my%20life%20%28Part%202%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/VLOG%20%E2%98%85%20a%20productive%20%26%20busy%20day%20in%20my%20life%20%28Part%202%29.trimmed.midcut.mp4",
     "audioUrl": "./content/episodes/trimmed/VLOG%20%E2%98%85%20a%20productive%20%26%20busy%20day%20in%20my%20life%20%28Part%202%29.trimmed.midcut.m4a",
     "mediaKind": "video",
@@ -21183,7 +21183,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-45-trimmed-45-part2",
-    "number": "EP 93",
+    "number": "EP 98",
     "title": "礼貌叫服务员、素食区别与剩菜打包怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21198,7 +21198,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/rest2-s1-leftover.jpg",
+    "coverImage": "./content/episodes/trimmed/rest2-s1-leftover.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest2-s1-leftover.mp4",
     "audioUrl": "./content/episodes/trimmed/rest2-s1-leftover.m4a",
     "mediaKind": "video",
@@ -21643,7 +21643,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-trimmed-61-part2",
-    "number": "EP 92",
+    "number": "EP 97",
     "title": "居家吃沙拉、突击大扫除与晚间点涂祛痘日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21658,7 +21658,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/alone1p2-s1-clean.jpg",
+    "coverImage": "./content/episodes/trimmed/alone1p2-s1-clean.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone1p2-s1-clean.mp4",
     "audioUrl": "./content/episodes/trimmed/alone1p2-s1-clean.m4a",
     "mediaKind": "video",
@@ -22165,264 +22165,8 @@ export const LOCAL_EPISODES = [
     "level": "中级"
   },
   {
-    "id": "local-49-trimmed-49-part2",
-    "number": "EP 91",
-    "title": "吃撑怎么地道表达？科普美式 Drive-thru 文化",
-    "speaker": "Ariannita la Gringa",
-    "speakerAvatar": "./assets/hosts/cici_round.webp",
-    "region": "美国",
-    "difficulty": "初级",
-    "durationSec": 76,
-    "durationLabel": "01:16",
-    "date": "2026/11/19",
-    "tags": [
-      "美食探店"
-    ],
-    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/ff2-s1-intro.jpg",
-    "mediaUrl": "./content/episodes/trimmed/ff2-s1-intro.mp4",
-    "audioUrl": "./content/episodes/trimmed/ff2-s1-intro.m4a",
-    "mediaKind": "video",
-    "sceneBadge": "美食探店",
-    "skipRanges": [],
-    "sentences": [
-      {
-        "id": 1,
-        "start": 0.25,
-        "end": 13.4,
-        "speaker": "Speaker",
-        "en": "Okay guys, I just finished my meal and wow, I am so stuffed!",
-        "ipa": "/oʊˈkeɪ ɡaɪz, aɪ dʒʌst ˈfɪnɪʃt maɪ miːl ænd waʊ, aɪ æm soʊ stʌft! aɪ æm soʊ fʊl əv ɔl ðə fuːd/",
-        "zh": "好的伙计们，我刚吃完饭，哇，我撑死啦！",
-        "highlights": [
-          {
-            "text": "stuffed",
-            "key": "stuffed",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "start": 13.4,
-        "end": 24.73,
-        "speaker": "Speaker",
-        "en": "I am so full of all the food that I ate inside the store.",
-        "ipa": "/aɪ æm soʊ fʊl əv ɔːl ðə fuːd ðæt aɪ eɪt ɪnˈsaɪd ðə stɔːr/",
-        "zh": "我在店里吃了好多东西，现在撑得不行。",
-        "highlights": [
-          {
-            "text": "inside the store",
-            "key": "inside the store",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "start": 24.98,
-        "end": 30.53,
-        "speaker": "Speaker",
-        "en": "But now I'm going to show you the third way to order food, and that is through the drive-thru.",
-        "ipa": "/bʌt naʊ aɪm ˈɡoʊɪŋ tə ʃoʊ ju ðə θɜːrd weɪ tu ˈɔːrdər fuːd ænd ðæt ɪz θruː ðə ˈdraɪv θruː/",
-        "zh": "但现在我要带你们看第三种点餐方式，就是免下车得来速点餐。",
-        "highlights": [
-          {
-            "text": "drive-thru",
-            "key": "drive-thru",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "start": 31.04,
-        "end": 34.34,
-        "speaker": "Speaker",
-        "en": "I actually don't know what I'm going to order because I'm full,",
-        "ipa": "/aɪ ˈæktʃuəli doʊnt noʊ wʌt aɪm ˈɡoʊɪŋ tu ˈɔːrdər bɪˈkɔːz aɪm fʊl/",
-        "zh": "其实我也不知道要再点什么，因为我已经很饱了，",
-        "highlights": []
-      },
-      {
-        "id": 5,
-        "start": 34.66,
-        "end": 36.34,
-        "speaker": "Speaker",
-        "en": "so maybe I'll order something for my dad.",
-        "ipa": "/soʊ ˈmeɪbi aɪl ˈɔːrdər ˈsʌmθɪŋ fɔːr maɪ dæd/",
-        "zh": "也许给爸爸点点什么吧。",
-        "highlights": []
-      },
-      {
-        "id": 6,
-        "start": 37.13,
-        "end": 42.38,
-        "speaker": "Speaker",
-        "en": "As you can see, you order food through the drive-thru like this truck is doing right now.",
-        "ipa": "/æz ju kæn siː ju ˈɔːrdər fuːd θruː ðə ˈdraɪv θruː laɪk ðɪs trʌk ɪz ˈduːɪŋ raɪt naʊ/",
-        "zh": "你看，就像前面那辆皮卡现在这样，直接开车走得来速车道点餐。",
-        "highlights": [
-          {
-            "text": "As you can see",
-            "key": "as you can see",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "start": 42.58,
-        "end": 48.25,
-        "speaker": "Speaker",
-        "en": "And it's called drive-thru because you need a car and you drive through it in a lane.",
-        "ipa": "/ænd ɪts kɔːld ˈdraɪv θruː bɪˈkɔːz ju niːd ə kɑːr ænd ju draɪv θruː ɪt ɪn ə leɪn/",
-        "zh": "之所以叫 drive-thru，是因为你得开着车，沿着车道一路开过去点单取餐。",
-        "highlights": [
-          {
-            "text": "drive through",
-            "key": "drive through",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "start": 48.29,
-        "end": 52.75,
-        "speaker": "Speaker",
-        "en": "And in some Latin American countries, drive-thru is called Automac.",
-        "ipa": "/ˈɔtəˌmæk. soʊ ɪf jʊər frəm ˈlætən əˈmɛrɪkə ɔr ˈdɪfrənt ˈkʌntriz laɪk ɪn ˈjʊrəp, lɛt mi noʊ/",
-        "zh": "在一些拉丁美洲国家，得来速被称为Automac。",
-        "highlights": [
-          {
-            "text": "Latin American",
-            "key": "Latin American",
-            "chip": "orange"
-          },
-          {
-            "text": "Automac",
-            "key": "Automac",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "start": 53.05,
-        "end": 56.63,
-        "speaker": "Speaker",
-        "en": "So if you're from Latin America or different countries like in Europe,",
-        "ipa": "/wʌt ˈdraɪvˌθruː ɪz kɔld ɪn jʊər ˈkʌntri. ænd ˈʌðər/",
-        "zh": "所以如果你来自拉美或者欧洲等不同的国家，",
-        "highlights": []
-      },
-      {
-        "id": 10,
-        "start": 57.07,
-        "end": 59.79,
-        "speaker": "Speaker",
-        "en": "let me know what drive-thru is called in your country.",
-        "ipa": "/fæst fuːd ˈrɛstərənts, laɪk ðə wʌn nɛkst/",
-        "zh": "请告诉我在你的国家得来速叫什么。",
-        "highlights": [
-          {
-            "text": "let me know",
-            "key": "let me know",
-            "chip": "pink"
-          },
-          {
-            "text": "country",
-            "key": "country",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "start": 60.22,
-        "end": 65.33,
-        "speaker": "Speaker",
-        "en": "And other fast food restaurants, like the one next to me, Arby's, it's the same thing;",
-        "ipa": "/tu mi, ˈɑrbiz, ɪts ðə seɪm θɪŋ; ɪts kɔld ˈdraɪvˌθruː. soʊ ɪf jʊər ˈjuːzɪŋ jʊər kɑr/",
-        "zh": "还有其他的快餐店，就像旁边我这边的 Arby's，也是一样的，",
-        "highlights": [
-          {
-            "text": "fast food restaurants",
-            "key": "fast food restaurants",
-            "chip": "indigo"
-          },
-          {
-            "text": "the same thing",
-            "key": "the same thing",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "start": 65.33,
-        "end": 66.72,
-        "speaker": "Speaker",
-        "en": "it's called drive-thru.",
-        "ipa": "/tu pɪk ʌp/",
-        "zh": "它也叫得来速。",
-        "highlights": []
-      },
-      {
-        "id": 13,
-        "start": 66.78,
-        "end": 71.63,
-        "speaker": "Speaker",
-        "en": "So if you're using your car to pick up some food, that's called the drive-thru.",
-        "ipa": "/sʌm fuːd, ðæts kɔld ðə ˈdraɪvˌθruː. aɪm ˈɡʊɪntu ɡoʊ ɪnˈsaɪd maɪ kɑr ænd ˈɔrdər sʌm fæst/",
-        "zh": "所以如果你开车去买食物，这就叫做得来速。",
-        "highlights": [
-          {
-            "text": "pick up",
-            "key": "pick up",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "start": 71.67,
-        "end": 75.02,
-        "speaker": "Speaker",
-        "en": "I'm going to go inside my car and order some fast food.",
-        "ipa": "/fuːd. lɛts ɡoʊ! aɪm ˈɡʊɪntu ˈɔrdər sʌm fuːd ɪn ðə ˈdraɪvˌθruː, soʊ aɪm ˈpʊlɪŋ ðə kɑr ˈfɔrwərd/",
-        "zh": "我要上车去点一些快餐。",
-        "highlights": [
-          {
-            "text": "inside my car",
-            "key": "inside my car",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "start": 75.06,
-        "end": 75.69,
-        "speaker": "Speaker",
-        "en": "Let's go!",
-        "ipa": "",
-        "zh": "我们走吧！",
-        "highlights": [
-          {
-            "text": "Let's go",
-            "key": "Let's go",
-            "chip": "pink"
-          }
-        ]
-      }
-    ],
-    "level": "初级"
-  },
-  {
     "id": "local-39-s2-datenight",
-    "number": "EP 90",
+    "number": "EP 96",
     "title": "周六约会之夜与母亲节见家人：Tribeca 餐厅与鲜花",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22435,7 +22179,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s2-datenight.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s2-datenight.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s2-datenight.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s2-datenight.m4a",
     "mediaKind": "video",
@@ -22803,7 +22547,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s4-menu",
-    "number": "EP 89",
+    "number": "EP 95",
     "title": "看懂英文菜单：食物过敏怎么说与牛排五种熟度",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22816,7 +22560,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s4-menu.jpg?v=2",
+    "coverImage": "./content/episodes/trimmed/rest-s4-menu.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s4-menu.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s4-menu.m4a",
     "mediaKind": "video",
@@ -23230,7 +22974,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s2-todo",
-    "number": "EP 88",
+    "number": "EP 94",
     "title": "晒太阳情绪变化、写今日 To-do 清单与咖啡馆办公",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -23244,7 +22988,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/prod-s2-todo.jpg",
+    "coverImage": "./content/episodes/trimmed/prod-s2-todo.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/prod-s2-todo.mp4",
     "audioUrl": "./content/episodes/trimmed/prod-s2-todo.m4a",
     "mediaKind": "video",
@@ -23853,7 +23597,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s3-checkout",
-    "number": "EP 87",
+    "number": "EP 93",
     "title": "超市结账实战：人工收银 vs 自助结账与装车",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -23867,7 +23611,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/groc-s3-checkout.jpg",
+    "coverImage": "./content/episodes/trimmed/groc-s3-checkout.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/groc-s3-checkout.mp4",
     "audioUrl": "./content/episodes/trimmed/groc-s3-checkout.m4a",
     "mediaKind": "video",
@@ -24201,7 +23945,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-4-What-is-imposter-syndrome-and-ho",
-    "number": "EP 86",
+    "number": "EP 92",
     "title": "什么是冒充者综合征？TED-Ed 教你摆脱自我怀疑",
     "speaker": "Elizabeth Cox",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -24214,7 +23958,7 @@ export const LOCAL_EPISODES = [
       "人生感悟"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.webp",
+    "coverImage": "./content/episodes/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/What%20is%20imposter%20syndrome%20and%20how%20can%20you%20combat%20it%EF%BC%9F%20-%20Elizabeth%20Cox.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -25318,7 +25062,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s2-mop",
-    "number": "EP 85",
+    "number": "EP 91",
     "title": "扫地拖地地道表达：先 Sweep 再 Mop 与湿拖布",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -25333,7 +25077,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/chore-s2-mop.jpg",
+    "coverImage": "./content/episodes/trimmed/chore-s2-mop.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chore-s2-mop.mp4",
     "audioUrl": "./content/episodes/trimmed/chore-s2-mop.m4a",
     "mediaKind": "video",
@@ -25665,7 +25409,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s3-unbox",
-    "number": "EP 84",
+    "number": "EP 90",
     "title": "回家开箱 Rare Beauty 礼盒：腮红、唇线笔与唇蜜",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -25679,7 +25423,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/prod-s3-unbox.jpg",
+    "coverImage": "./content/episodes/trimmed/prod-s3-unbox.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/prod-s3-unbox.mp4",
     "audioUrl": "./content/episodes/trimmed/prod-s3-unbox.m4a",
     "mediaKind": "video",
@@ -26008,7 +25752,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-19-trimmed-19-part3",
-    "number": "EP 83",
+    "number": "EP 89",
     "title": "逛乐高旗舰店 & Bath & Body Works 买香薰结账",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -26022,7 +25766,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/mall3-s1-lego.jpg",
+    "coverImage": "./content/episodes/trimmed/mall3-s1-lego.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall3-s1-lego.mp4",
     "audioUrl": "./content/episodes/trimmed/mall3-s1-lego.m4a",
     "mediaKind": "video",
@@ -26610,7 +26354,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-92-blackpink-coachella-stage",
-    "number": "EP 82",
+    "number": "EP 88",
     "title": "BLACKPINK 谈科切拉：台上那一小时有多疯",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -26623,7 +26367,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_06_blackpink_p1.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_06_blackpink_p1.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_06_blackpink_p1.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_06_blackpink_p1.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -28082,7 +27826,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s5-ordering",
-    "number": "EP 81",
+    "number": "EP 87",
     "title": "西餐厅正式点餐实战：前菜主菜配菜与一起上菜",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28095,7 +27839,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s5-ordering.jpg",
+    "coverImage": "./content/episodes/trimmed/rest-s5-ordering.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s5-ordering.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s5-ordering.m4a",
     "mediaKind": "video",
@@ -28414,7 +28158,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-85-sydney-second-outfit-ask",
-    "number": "EP 80",
+    "number": "EP 86",
     "title": "逛街请路人帮挑穿搭：偶遇粉丝的真实社交对话",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28427,7 +28171,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/sydney_cut_s2_second_outfit_ask.jpg",
+    "coverImage": "./content/episodes/trimmed/sydney_cut_s2_second_outfit_ask.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/sydney_cut_s2_second_outfit_ask.mp4",
     "audioUrl": "./content/episodes/trimmed/sydney_cut_s2_second_outfit_ask.m4a",
     "mediaKind": "video",
@@ -28724,7 +28468,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s6-utensils",
-    "number": "EP 79",
+    "number": "EP 85",
     "title": "餐桌餐具词汇与上菜互动：Silverware vs Utensils",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28737,7 +28481,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s6-utensils.jpg",
+    "coverImage": "./content/episodes/trimmed/rest-s6-utensils.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s6-utensils.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s6-utensils.m4a",
     "mediaKind": "video",
@@ -29292,7 +29036,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-80-Art-Deco-downtown_micro1",
-    "number": "EP 78",
+    "number": "EP 84",
     "title": "漫步美国小镇市中心：建筑风格与街景实用词汇",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29307,7 +29051,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/%E9%98%BF%E4%BB%80%E7%BB%B4%E5%B0%94%E5%B8%82%E4%B8%AD%E5%BF%83%EF%BC%9AArt%20Deco%20%E5%BB%BA%E7%AD%91%E4%B8%8E%E7%A0%96%E7%A0%8C%E4%BA%BA%E8%A1%8C%E9%81%93.jpg",
+    "coverImage": "./content/episodes/trimmed/%E9%98%BF%E4%BB%80%E7%BB%B4%E5%B0%94%E5%B8%82%E4%B8%AD%E5%BF%83%EF%BC%9AArt%20Deco%20%E5%BB%BA%E7%AD%91%E4%B8%8E%E7%A0%96%E7%A0%8C%E4%BA%BA%E8%A1%8C%E9%81%93.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/%E9%98%BF%E4%BB%80%E7%BB%B4%E5%B0%94%E5%B8%82%E4%B8%AD%E5%BF%83%EF%BC%9AArt%20Deco%20%E5%BB%BA%E7%AD%91%E4%B8%8E%E7%A0%96%E7%A0%8C%E4%BA%BA%E8%A1%8C%E9%81%93.micro.mp4",
     "audioUrl": "./content/episodes/trimmed/%E9%98%BF%E4%BB%80%E7%BB%B4%E5%B0%94%E5%B8%82%E4%B8%AD%E5%BF%83%EF%BC%9AArt%20Deco%20%E5%BB%BA%E7%AD%91%E4%B8%8E%E7%A0%96%E7%A0%8C%E4%BA%BA%E8%A1%8C%E9%81%93.micro.m4a",
     "mediaKind": "video",
@@ -29541,7 +29285,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-86-sydney-bagel-taste-ask",
-    "number": "EP 77",
+    "number": "EP 83",
     "title": "纽约买南瓜贝果：怎么用英语问店员口味与点配料",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29554,7 +29298,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/sydney_cut_w1_bagel_taste_ask.jpg",
+    "coverImage": "./content/episodes/trimmed/sydney_cut_w1_bagel_taste_ask.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/sydney_cut_w1_bagel_taste_ask.mp4",
     "audioUrl": "./content/episodes/trimmed/sydney_cut_w1_bagel_taste_ask.m4a",
     "mediaKind": "video",
@@ -29667,7 +29411,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-27-s3-utensils",
-    "number": "EP 76",
+    "number": "EP 82",
     "title": "快餐店免费水杯、餐具、吸管杯盖与辣酱词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29680,7 +29424,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/chip-s3-utensils.jpg",
+    "coverImage": "./content/episodes/trimmed/chip-s3-utensils.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chip-s3-utensils.mp4",
     "audioUrl": "./content/episodes/trimmed/chip-s3-utensils.m4a",
     "mediaKind": "video",
@@ -30056,7 +29800,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-89-eileen-gu-olympics-failure-try",
-    "number": "EP 75",
+    "number": "EP 81",
     "title": "谷爱凌复盘冬奥：最大的失败是不敢尝试",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -30069,7 +29813,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_03_eileen_gu_olympics.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_03_eileen_gu_olympics.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_03_eileen_gu_olympics.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_03_eileen_gu_olympics.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -31479,7 +31223,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s3-brunch",
-    "number": "EP 74",
+    "number": "EP 80",
     "title": "免费咖啡、朋友惊喜生日早午餐与健身房解压",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -31492,7 +31236,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s3-brunch.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s3-brunch.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s3-brunch.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s3-brunch.m4a",
     "mediaKind": "video",
@@ -32041,7 +31785,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-43-trimmed-43-part2",
-    "number": "EP 73",
+    "number": "EP 79",
     "title": "美式街头俚语精讲：正式说法与地道口语对比",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -32055,7 +31799,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%202%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%202%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%202%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%202%29.trimmed.m4a",
     "mediaKind": "video",
@@ -34068,11 +33812,11 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "高级"
   },
   {
     "id": "local-39-s4-grocery",
-    "number": "EP 72",
+    "number": "EP 78",
     "title": "Dunkin' 蛋白拿铁与 Whole Foods 150 刀超市大采购",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34085,7 +33829,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s4-grocery.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s4-grocery.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s4-grocery.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s4-grocery.m4a",
     "mediaKind": "video",
@@ -34739,7 +34483,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-7-s3-green",
-    "number": "EP 71",
+    "number": "EP 77",
     "title": "为什么这天不穿绿色会被捏？街头绿色穿搭采访",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34752,7 +34496,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/stpat-s3-green.jpg",
+    "coverImage": "./content/episodes/trimmed/stpat-s3-green.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/stpat-s3-green.mp4",
     "audioUrl": "./content/episodes/trimmed/stpat-s3-green.m4a",
     "mediaKind": "video",
@@ -35315,7 +35059,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-9-Learn-How-To-Talk-About-Your-Dai",
-    "number": "EP 70",
+    "number": "EP 76",
     "title": "沉浸式学日常作息英语：跟 Bob 从早到晚演一遍",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -35329,7 +35073,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.webp",
+    "coverImage": "./content/episodes/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Learn%20How%20To%20Talk%20About%20Your%20Daily%20Routine%20in%20English%20by%20Watching%20Me%20Act%20Out%20Mine.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -37150,7 +36894,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s5-movie",
-    "number": "EP 69",
+    "number": "EP 75",
     "title": "曼哈顿露天电影院之夜：27 美元升级爆米花体验",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37163,7 +36907,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s5-movie.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s5-movie.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s5-movie.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s5-movie.m4a",
     "mediaKind": "video",
@@ -37457,7 +37201,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s6-recap",
-    "number": "EP 68",
+    "number": "EP 74",
     "title": "纽约一周开销大复盘：不含房租竟花掉 533 美元",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37470,7 +37214,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s6-recap.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s6-recap.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s6-recap.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s6-recap.m4a",
     "mediaKind": "video",
@@ -37978,7 +37722,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-48-s3-counter",
-    "number": "EP 67",
+    "number": "EP 73",
     "title": "麦当劳柜台点套餐实战：For here or to go?",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37991,7 +37735,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/mcd-s3-counter.jpg",
+    "coverImage": "./content/episodes/trimmed/mcd-s3-counter.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mcd-s3-counter.mp4",
     "audioUrl": "./content/episodes/trimmed/mcd-s3-counter.m4a",
     "mediaKind": "video",
@@ -38385,7 +38129,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s4-laundry",
-    "number": "EP 66",
+    "number": "EP 72",
     "title": "第一次去纽约自助洗衣店：把琐事过出浪漫感",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -38399,7 +38143,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/prod-s4-laundry.jpg",
+    "coverImage": "./content/episodes/trimmed/prod-s4-laundry.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/prod-s4-laundry.mp4",
     "audioUrl": "./content/episodes/trimmed/prod-s4-laundry.m4a",
     "mediaKind": "video",
@@ -39079,7 +38823,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-91-jennie-wired-autocomplete-p2",
-    "number": "EP 65",
+    "number": "EP 71",
     "title": "Jennie 自答热搜：昵称、爱犬 Kuma 与走秀初体验",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -39092,7 +38836,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_05_jennie_wired_p2.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_05_jennie_wired_p2.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_05_jennie_wired_p2.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_05_jennie_wired_p2.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -39909,7 +39653,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s2-snack",
-    "number": "EP 64",
+    "number": "EP 70",
     "title": "远离手机心情变好：分享最爱零食与聊聊社媒攀比",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -39923,7 +39667,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/alone1-s2-snack.jpg",
+    "coverImage": "./content/episodes/trimmed/alone1-s2-snack.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone1-s2-snack.mp4",
     "audioUrl": "./content/episodes/trimmed/alone1-s2-snack.m4a",
     "mediaKind": "video",
@@ -40518,7 +40262,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s3-bookstore",
-    "number": "EP 63",
+    "number": "EP 69",
     "title": "纽约最酷的剧本小书店 & 超市买沙拉碗回家做饭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40532,7 +40276,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/alone1-s3-bookstore.jpg",
+    "coverImage": "./content/episodes/trimmed/alone1-s3-bookstore.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone1-s3-bookstore.mp4",
     "audioUrl": "./content/episodes/trimmed/alone1-s3-bookstore.m4a",
     "mediaKind": "video",
@@ -40894,7 +40638,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s2-dairy",
-    "number": "EP 62",
+    "number": "EP 68",
     "title": "超市乳制品与冷冻区：全脂/2%/无乳糖牛奶怎么挑",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40908,7 +40652,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/groc-s2-dairy.jpg",
+    "coverImage": "./content/episodes/trimmed/groc-s2-dairy.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/groc-s2-dairy.mp4",
     "audioUrl": "./content/episodes/trimmed/groc-s2-dairy.m4a",
     "mediaKind": "video",
@@ -41307,7 +41051,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-20-trimmed-20-part1",
-    "number": "EP 61",
+    "number": "EP 67",
     "title": "逛美国超市前半程：散装区、果蔬与生鲜海产",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -41321,7 +41065,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%201%EF%BC%9A%E6%95%A3%E8%A3%85%E5%8C%BA%E3%80%81%E6%9E%9C%E8%94%AC%E4%B8%8E%E6%B5%B7%E9%B2%9C%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%201%EF%BC%9A%E6%95%A3%E8%A3%85%E5%8C%BA%E3%80%81%E6%9E%9C%E8%94%AC%E4%B8%8E%E6%B5%B7%E9%B2%9C%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%201%EF%BC%9A%E6%95%A3%E8%A3%85%E5%8C%BA%E3%80%81%E6%9E%9C%E8%94%AC%E4%B8%8E%E6%B5%B7%E9%B2%9C%29.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%201%EF%BC%9A%E6%95%A3%E8%A3%85%E5%8C%BA%E3%80%81%E6%9E%9C%E8%94%AC%E4%B8%8E%E6%B5%B7%E9%B2%9C%29.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -43105,7 +42849,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-93-blackpink-trainee-formed",
-    "number": "EP 60",
+    "number": "EP 66",
     "title": "BLACKPINK 谈成团：练习生岁月与回到韩国",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -43118,7 +42862,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/vtt6_07_blackpink_p2.vttcut.trimmed.jpg",
+    "coverImage": "./content/episodes/trimmed/vtt6_07_blackpink_p2.vttcut.trimmed.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/vtt6_07_blackpink_p2.vttcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/vtt6_07_blackpink_p2.vttcut.trimmed.m4a",
     "mediaKind": "video",
@@ -44484,7 +44228,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-trimmed-60-part1",
-    "number": "EP 59",
+    "number": "EP 65",
     "title": "独处不等于孤独：去咖啡店偶遇粉丝与戒断社媒",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -44498,7 +44242,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/alone1-s1-coffee.jpg",
+    "coverImage": "./content/episodes/trimmed/alone1-s1-coffee.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone1-s1-coffee.mp4",
     "audioUrl": "./content/episodes/trimmed/alone1-s1-coffee.m4a",
     "mediaKind": "video",
@@ -45244,7 +44988,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-52-trimmed-52-part1",
-    "number": "EP 58",
+    "number": "EP 64",
     "title": "美国街头采访：你是做什么工作的？（职场日常篇）",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -45258,7 +45002,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%201%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%201%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%201%29.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%201%29.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -47494,11 +47238,11 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "中级"
   },
   {
     "id": "local-36-trimmed-36-part1",
-    "number": "EP 57",
+    "number": "EP 63",
     "title": "美国样板房外观英语：车道、信箱与前廊",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -47513,7 +47257,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/house1-s1-exterior.jpg",
+    "coverImage": "./content/episodes/trimmed/house1-s1-exterior.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house1-s1-exterior.mp4",
     "audioUrl": "./content/episodes/trimmed/house1-s1-exterior.m4a",
     "mediaKind": "video",
@@ -48265,7 +48009,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-trimmed-65-part2",
-    "number": "EP 56",
+    "number": "EP 62",
     "title": "高尔夫趣事、网红贝果测评与华盛顿广场晒太阳",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -48280,7 +48024,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/alone2-s1-park.jpg",
+    "coverImage": "./content/episodes/trimmed/alone2-s1-park.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone2-s1-park.mp4",
     "audioUrl": "./content/episodes/trimmed/alone2-s1-park.m4a",
     "mediaKind": "video",
@@ -48929,7 +48673,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-3-Inside-Emma-Watson-s-Prada-Backp",
-    "number": "EP 55",
+    "number": "EP 61",
     "title": "Emma Watson 翻包记：Vogue 拆解她的随身好物",
     "speaker": "Emma Watson",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -48943,7 +48687,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.webp",
+    "coverImage": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.webp?v=hd2",
     "mediaUrl": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.f616.mp4",
     "audioUrl": "./content/episodes/Inside%20Emma%20Watson%27s%20Prada%20Backpack%20%EF%BD%9C%20In%20The%20Bag%20%EF%BD%9C%20Vogue.f140.m4a",
     "mediaKind": "video",
@@ -51144,7 +50888,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-29-trimmed-29-part2",
-    "number": "EP 54",
+    "number": "EP 60",
     "title": "纽约街头出行：人行横道、地铁与街头热狗摊",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -51157,7 +50901,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/Downtown%20NYC%20Vocabulary%20%28Part%202%EF%BC%9A%E4%BA%BA%E8%A1%8C%E6%A8%AA%E9%81%93%E3%80%81%E5%9C%B0%E9%93%81%E4%B8%8E%E8%A1%97%E5%A4%B4%E7%83%AD%E7%8B%97%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Downtown%20NYC%20Vocabulary%20%28Part%202%EF%BC%9A%E4%BA%BA%E8%A1%8C%E6%A8%AA%E9%81%93%E3%80%81%E5%9C%B0%E9%93%81%E4%B8%8E%E8%A1%97%E5%A4%B4%E7%83%AD%E7%8B%97%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Downtown%20NYC%20Vocabulary%20%28Part%202%EF%BC%9A%E4%BA%BA%E8%A1%8C%E6%A8%AA%E9%81%93%E3%80%81%E5%9C%B0%E9%93%81%E4%B8%8E%E8%A1%97%E5%A4%B4%E7%83%AD%E7%8B%97%29.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Downtown%20NYC%20Vocabulary%20%28Part%202%EF%BC%9A%E4%BA%BA%E8%A1%8C%E6%A8%AA%E9%81%93%E3%80%81%E5%9C%B0%E9%93%81%E4%B8%8E%E8%A1%97%E5%A4%B4%E7%83%AD%E7%8B%97%29.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -51842,7 +51586,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-21-trimmed-21-part2",
-    "number": "EP 53",
+    "number": "EP 59",
     "title": "美国超市结账全流程：纸袋塑料袋、会员卡与刷卡",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -51855,7 +51599,7 @@ export const LOCAL_EPISODES = [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%202%EF%BC%9A%E6%97%A5%E7%94%A8%E8%B4%A7%E6%9E%B6%E4%B8%8E%E8%B6%85%E5%B8%82%E7%BB%93%E8%B4%A6%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%202%EF%BC%9A%E6%97%A5%E7%94%A8%E8%B4%A7%E6%9E%B6%E4%B8%8E%E8%B6%85%E5%B8%82%E7%BB%93%E8%B4%A6%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%202%EF%BC%9A%E6%97%A5%E7%94%A8%E8%B4%A7%E6%9E%B6%E4%B8%8E%E8%B6%85%E5%B8%82%E7%BB%93%E8%B4%A6%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Grocery%20Store%20Vocabulary%20%28Part%202%EF%BC%9A%E6%97%A5%E7%94%A8%E8%B4%A7%E6%9E%B6%E4%B8%8E%E8%B6%85%E5%B8%82%E7%BB%93%E8%B4%A6%29.trimmed.m4a",
     "mediaKind": "video",
@@ -53535,7 +53279,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-trimmed-37-part2",
-    "number": "EP 52",
+    "number": "EP 58",
     "title": "认识房产经纪与参观主卧、步入式衣帽间",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -53550,7 +53294,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/house2-s1-master.jpg",
+    "coverImage": "./content/episodes/trimmed/house2-s1-master.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house2-s1-master.mp4",
     "audioUrl": "./content/episodes/trimmed/house2-s1-master.m4a",
     "mediaKind": "video",
@@ -54185,7 +53929,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-trimmed-40-part1",
-    "number": "EP 51",
+    "number": "EP 57",
     "title": "纽约忙碌女孩饮食日常：懒人健康果昔与晨间计划",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -54198,7 +53942,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/eat1-s1-smoothie.jpg",
+    "coverImage": "./content/episodes/trimmed/eat1-s1-smoothie.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/eat1-s1-smoothie.mp4",
     "audioUrl": "./content/episodes/trimmed/eat1-s1-smoothie.m4a",
     "mediaKind": "video",
@@ -55136,7 +54880,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-28-trimmed-28-part1",
-    "number": "EP 50",
+    "number": "EP 56",
     "title": "漫步曼哈顿 Downtown：世贸中心与摩天大楼英语",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -55151,7 +54895,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc1-s1-skyline.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc1-s1-skyline.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc1-s1-skyline.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc1-s1-skyline.m4a",
     "mediaKind": "video",
@@ -55680,900 +55424,8 @@ export const LOCAL_EPISODES = [
     "level": "初级"
   },
   {
-    "id": "local-30-trimmed-30-part1",
-    "number": "EP 49",
-    "title": "美式披萨店进门选座、看菜单与点饮品实战",
-    "speaker": "Vanessa",
-    "speakerAvatar": "./assets/hosts/cici_round.webp",
-    "region": "美国",
-    "difficulty": "初级",
-    "durationSec": 132,
-    "durationLabel": "02:12",
-    "date": "2026/10/03",
-    "tags": [
-      "美食探店"
-    ],
-    "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/pizza1-s1-seating.jpg",
-    "mediaUrl": "./content/episodes/trimmed/pizza1-s1-seating.mp4",
-    "audioUrl": "./content/episodes/trimmed/pizza1-s1-seating.m4a",
-    "mediaKind": "video",
-    "sceneBadge": "餐厅点餐",
-    "skipRanges": [],
-    "sentences": [
-      {
-        "id": 1,
-        "start": 0.08,
-        "end": 3.75,
-        "speaker": "Speaker",
-        "en": "Are you ready to join me in an American pizza restaurant?",
-        "ipa": "/ɑr ju ˈrɛdi tu ʤɔɪn mi ɪn ən əˈmɛrəkən ˈpitsə ˈrɛstəˌrɑnt?/",
-        "zh": "你准备好和我一起去一家美国披萨店了吗？",
-        "highlights": [
-          {
-            "text": "restaurant",
-            "key": "restaurant",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "start": 3.79,
-        "end": 9.2,
-        "speaker": "Speaker",
-        "en": "Today you are invited to join me and my husband Dan as we go into the restaurant.",
-        "ipa": "/təˈdeɪ ju ɑr ɪnˈvaɪtɪd tu ʤɔɪn mi ænd maɪ ˈhʌzbənd dæn æz wi ഗോ ˈɪntʊ ðə ˈrɛstəˌrɑnt./",
-        "zh": "今天，邀请你们和我及我丈夫丹一起走进这家餐厅。",
-        "highlights": [
-          {
-            "text": "invited to",
-            "key": "invited to",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "start": 9.24,
-        "end": 14.22,
-        "speaker": "Speaker",
-        "en": "I'm going to teach you what kind of customs and etiquette you need to know how to order",
-        "ipa": "/aɪm ˈgoʊɪŋ tu tiʧ ju wʌt kaɪnd ʌv ˈkʌstəmz ænd ˈɛtɪkɪt ju niːd tu noʊ haʊ tu ˈɔrdər/",
-        "zh": "我将教你了解哪些风俗和礼仪、如何点餐，",
-        "highlights": [
-          {
-            "text": "etiquette",
-            "key": "etiquette",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "start": 14.22,
-        "end": 19.08,
-        "speaker": "Speaker",
-        "en": "so that you can be more confident when you visit the US and you go into a restaurant.",
-        "ipa": "/soʊ ðæt ju kæn bi mɔr ˈkɑnfədənt wɛn ju ˈvɪzɪt ði juˌɛs ænd ju goʊ ˈɪntu ə ˈrɛstəˌrɑnt./",
-        "zh": "以便你在访问时能更有信心美国并走进餐厅时。",
-        "highlights": [
-          {
-            "text": "confident",
-            "key": "confident",
-            "chip": "pink"
-          },
-          {
-            "text": "go into",
-            "key": "go into",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "start": 19.12,
-        "end": 23.87,
-        "speaker": "Speaker",
-        "en": "Plus, we are going to order a very unusual pizza that you have probably never heard of.",
-        "ipa": "/plʌs, wi ɑr ˈgoʊɪŋ tu ˈɔrdər ə ˈvɛri ənˈjuʒəwəl ˈpitsə ðæt ju hæv ˈprɑbəbli ˈnɛvər hɜrd ʌv./",
-        "zh": "另外，我们要点一个你可能从未听过的非常奇特的披萨。",
-        "highlights": [
-          {
-            "text": "unusual",
-            "key": "unusual",
-            "chip": "orange"
-          },
-          {
-            "text": "never heard of",
-            "key": "never heard of",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "start": 23.91,
-        "end": 25.32,
-        "speaker": "Speaker",
-        "en": "If you're new here, hi.",
-        "ipa": "/ɪf jʊr nu hir, haɪ./",
-        "zh": "如果你是新来的，嗨。",
-        "highlights": [
-          {
-            "text": "new here",
-            "key": "new here",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "start": 25.36,
-        "end": 28.29,
-        "speaker": "Speaker",
-        "en": "I'm Vanessa from speakenglishwithvanessa.com",
-        "ipa": "/aɪm vəˈnɛsə frʌm spik ˈɪŋglɪʃ/",
-        "zh": "我是来自 speakenglishwithvanessa.com 的凡妮莎，",
-        "highlights": []
-      },
-      {
-        "id": 8,
-        "start": 28.29,
-        "end": 32.35,
-        "speaker": "Speaker",
-        "en": "and I have been teaching real life English here on my YouTube",
-        "ipa": "/wɪð vəˈnɛsə ˌdɑt kɑm ænd aɪ hæv bɪn ˈtiʧɪŋ riəl laɪf ˈɪŋglɪʃ hir ɑn/",
-        "zh": "我一直在我的 YouTube 频",
-        "highlights": [
-          {
-            "text": "real life",
-            "key": "real life",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "start": 32.35,
-        "end": 36.95,
-        "speaker": "Speaker",
-        "en": "channel for over the past 10 years to now more than 7 million of you.",
-        "ipa": "/maɪ ˈjubub ˈʧænəl fɔr ˈoʊvər ðə pæst tɛn jɪrz tu naʊ mɔr ðɛn ˈsɛvən ˈmɪljən ʌv ju./",
-        "zh": "道上教授真实生活英语在过去的 10 年里，面向现在的 700 多万观众。",
-        "highlights": [
-          {
-            "text": "over the past",
-            "key": "over the past",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "start": 36.99,
-        "end": 40.19,
-        "speaker": "Speaker",
-        "en": "Thank you so much for learning English with me.",
-        "ipa": "/θæŋk ju soʊ mʌʧ fɔr ˈlɜrnɪŋ ˈɪŋglɪʃ wɪð mi./",
-        "zh": "非常感谢和我一起学英语。",
-        "highlights": [
-          {
-            "text": "learning English",
-            "key": "learning English",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "start": 40.23,
-        "end": 41.5,
-        "speaker": "Speaker",
-        "en": "And today, like always,",
-        "ipa": "/ænd təˈdeɪ, laɪk ˈɔlwɛz,/",
-        "zh": "今天和往常一样，",
-        "highlights": []
-      },
-      {
-        "id": 12,
-        "start": 41.5,
-        "end": 45.91,
-        "speaker": "Speaker",
-        "en": "I have created a free PDF worksheet with everything that you are about to learn,",
-        "ipa": "/aɪ hæv kriˈeɪtɪd ə fri ˌpiˈdiˈɛf ˈwɜrkˌʃit wɪð ˈɛvriˌθɪŋ ðæt ju ɑr əˈbaʊt tu lɜrn,/",
-        "zh": "我制作了一份免费的 PDF 练习表，包含了你即将学习的一切内容，",
-        "highlights": [
-          {
-            "text": "worksheet",
-            "key": "worksheet",
-            "chip": "orange"
-          },
-          {
-            "text": "about to",
-            "key": "about to",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "start": 45.91,
-        "end": 49.32,
-        "speaker": "Speaker",
-        "en": "everything that will come up here in the bottom of the screen.",
-        "ipa": "/ˈɛvriˌθɪŋ ðæt wɪl kʌm ʌp hir ɪn ðə ˈbɑtəm ʌv ðə skrin./",
-        "zh": "以及所有将会出现在屏幕下方的内容。",
-        "highlights": [
-          {
-            "text": "come up",
-            "key": "come up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "start": 49.36,
-        "end": 52.86,
-        "speaker": "Speaker",
-        "en": "Plus, I have added 50 questions and answers",
-        "ipa": "/plʌs, aɪ hæv ˈædɪd ˈfɪfti ˈkwɛsʧənz ænd ˈænsərz/",
-        "zh": "此外，我还添加了 50 个问题和回答，",
-        "highlights": []
-      },
-      {
-        "id": 15,
-        "start": 52.86,
-        "end": 58.79,
-        "speaker": "Speaker",
-        "en": "that a server in a restaurant will ask you during your dining experience.",
-        "ipa": "/ðæt ə ˈsɜrvər ɪn ə ˈrɛstəˌrɑnt wɪl æsk ju ˈdʊrɪŋ jʊr ˈdaɪnɪŋ ɪkˈspɪriəns./",
-        "zh": "这是餐厅服务员在你的用餐体验中会问你的。",
-        "highlights": [
-          {
-            "text": "dining experience",
-            "key": "dining experience",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 16,
-        "start": 58.83,
-        "end": 62.05,
-        "speaker": "Speaker",
-        "en": "You might not get asked all 50 of these questions,",
-        "ipa": "/ju maɪt nɑt gɛt æskt ɔl ˈfɪfti ʌv ðiːz ˈkwɛsʧənz,/",
-        "zh": "你可能不会被问到这全部 50 个问题，",
-        "highlights": []
-      },
-      {
-        "id": 17,
-        "start": 62.05,
-        "end": 65.59,
-        "speaker": "Speaker",
-        "en": "but you can review this before you go into a restaurant",
-        "ipa": "/bʌt ju kæn rɪˈvjuk ðɪs bɪˈfɔr ju goʊ ˈɪntu ə ˈrɛstəˌrɑnt/",
-        "zh": "但在你进餐厅之前可以复习一下，",
-        "highlights": []
-      },
-      {
-        "id": 18,
-        "start": 65.59,
-        "end": 70.48,
-        "speaker": "Speaker",
-        "en": "so that you can be absolutely prepared and ready when you come visit the US.",
-        "ipa": "/soʊ ðæt ju kæn bi ˈæbsəˌlutli prɪˈpɛrd ænd ˈrɛdi wɛn ju kʌm ˈvɪzɪt ði juˌɛs./",
-        "zh": "这样你就能绝对做好充分准备，迎接你来美国访问。",
-        "highlights": [
-          {
-            "text": "absolutely",
-            "key": "absolutely",
-            "chip": "orange"
-          },
-          {
-            "text": "prepared",
-            "key": "prepared",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "start": 70.52,
-        "end": 74.63,
-        "speaker": "Speaker",
-        "en": "So, all you need to do to get that worksheet plus the bonus 50 questions",
-        "ipa": "/soʊ, ɔl ju niːd tu du tu gɛt ðæt ˈwɜrkˌʃit plʌs ðə ˈboʊnəs ˈfɪfti ˈkwɛsʧənz/",
-        "zh": "所以，获取该练习表以及 50 个问答彩蛋你只需要做的是：",
-        "highlights": []
-      },
-      {
-        "id": 20,
-        "start": 74.63,
-        "end": 77.6,
-        "speaker": "Speaker",
-        "en": "and answers is click on the link in the description,",
-        "ipa": "/ænd ˈænsərz ɪz klɪk ɑn ðə lɪŋk ɪn ðə dɪˈskrɪpʃən,/",
-        "zh": "点击简介中的链接，",
-        "highlights": [
-          {
-            "text": "description",
-            "key": "description",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 21,
-        "start": 77.6,
-        "end": 82.04,
-        "speaker": "Speaker",
-        "en": "enter your name and email address and voila, it will land in your email inbox.",
-        "ipa": "/ˈɛntər jʊr neɪm ænd ˈimeɪl ˈædrəs ænd vwɑˈlɑ, ɪt wɪl lænd ɪn jʊr ˈimeɪl ˈɪnˌbɑks./",
-        "zh": "输入你的名字和电子邮箱地址，瞧，它就会发到你的收件箱里。",
-        "highlights": [
-          {
-            "text": "email address",
-            "key": "email address",
-            "chip": "indigo"
-          },
-          {
-            "text": "inbox",
-            "key": "inbox",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 22,
-        "start": 82.08,
-        "end": 83.46,
-        "speaker": "Speaker",
-        "en": "It is my gift to you.",
-        "ipa": "/ɪt ɪz maɪ gɪft tu ju./",
-        "zh": "这是我送给你的礼物。",
-        "highlights": [
-          {
-            "text": "gift",
-            "key": "gift",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "start": 83.5,
-        "end": 87.91,
-        "speaker": "Speaker",
-        "en": "All right, are you ready to join me as we go into the restaurant?",
-        "ipa": "/ɔl raɪt, ɑr ju ˈrɛdi tu ʤɔɪn mi æz wi goʊ ˈɪntʊ ðə ˈrɛstəˌrɑnt?/",
-        "zh": "好了，准备好和我一起进餐厅了吗？",
-        "highlights": [
-          {
-            "text": "All right",
-            "key": "All right",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 24,
-        "start": 87.95,
-        "end": 93.24,
-        "speaker": "Speaker",
-        "en": "Let's go.",
-        "ipa": "/lɛts goʊ./",
-        "zh": "我们走吧。",
-        "highlights": [
-          {
-            "text": "Let's go",
-            "key": "Let's go",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 25,
-        "start": 93.28,
-        "end": 96.52,
-        "speaker": "Speaker",
-        "en": "Oh, there it is.",
-        "ipa": "/oʊ, ðɛr ɪt ɪz./",
-        "zh": "哦，到了。",
-        "highlights": [
-          {
-            "text": "there it is",
-            "key": "there it is",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "start": 96.56,
-        "end": 100.32,
-        "speaker": "Speaker",
-        "en": "Hello, my friend. two.",
-        "ipa": "/həˈloʊ, maɪ frɛnd. tu./",
-        "zh": "你好，我的朋友。两位。",
-        "highlights": [
-          {
-            "text": "Hello",
-            "key": "Hello",
-            "chip": "orange"
-          },
-          {
-            "text": "two",
-            "key": "two",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "start": 100.36,
-        "end": 100.76,
-        "speaker": "Speaker",
-        "en": "Yes.",
-        "ipa": "/jɛs./",
-        "zh": "好的。",
-        "highlights": [
-          {
-            "text": "Yes",
-            "key": "Yes",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "start": 100.8,
-        "end": 101.48,
-        "speaker": "Speaker",
-        "en": "Shining in.",
-        "ipa": "/ˈʃaɪnɪŋ ɪn./",
-        "zh": "请进。",
-        "highlights": [
-          {
-            "text": "Shining in",
-            "key": "Shining in",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 29,
-        "start": 101.52,
-        "end": 102.04,
-        "speaker": "Speaker",
-        "en": "Yes.",
-        "ipa": "/jɛs./",
-        "zh": "好的。",
-        "highlights": [
-          {
-            "text": "Yes",
-            "key": "Yes",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 30,
-        "start": 102.08,
-        "end": 104.89,
-        "speaker": "Speaker",
-        "en": "You guys can pretty much pick anywhere that's got any on top,",
-        "ipa": "/ju gaɪz kən ˈprɪti mʌʧ pɪk ˈɛniˌwɛr ðæts gɑt ˈɛni ɑn tɑp,/",
-        "zh": "你们基本上可以挑选上面有任何标志的任何地方，",
-        "highlights": [
-          {
-            "text": "pretty much",
-            "key": "pretty much",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "start": 104.89,
-        "end": 106.6,
-        "speaker": "Speaker",
-        "en": "including that one and our other one.",
-        "ipa": "/ɪnˈkludɪŋ ðæt wʌn ænd ˈaʊər ˈʌðər wʌn./",
-        "zh": "包括那个和我们的另一个。",
-        "highlights": [
-          {
-            "text": "including",
-            "key": "including",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 32,
-        "start": 106.64,
-        "end": 107.24,
-        "speaker": "Speaker",
-        "en": "Okay, cool.",
-        "ipa": "/oʊˈkeɪ, kul./",
-        "zh": "好的，太棒了。",
-        "highlights": [
-          {
-            "text": "cool",
-            "key": "cool",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 33,
-        "start": 107.28,
-        "end": 107.81,
-        "speaker": "Speaker",
-        "en": "That one as well.",
-        "ipa": "/ðæt wʌn æz wɛl./",
-        "zh": "那个也可以。",
-        "highlights": [
-          {
-            "text": "as well",
-            "key": "as well",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 34,
-        "start": 107.85,
-        "end": 109.16,
-        "speaker": "Speaker",
-        "en": "Just not that big one in the back.",
-        "ipa": "/ʤʌst nɑt ðæt bɪg wʌn ɪn ðə bæk./",
-        "zh": "只是后面那个大的不行。",
-        "highlights": [
-          {
-            "text": "in the back",
-            "key": "in the back",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 35,
-        "start": 109.2,
-        "end": 109.64,
-        "speaker": "Speaker",
-        "en": "Okay, cool.",
-        "ipa": "/oʊˈkeɪ, kul./",
-        "zh": "好的，行。",
-        "highlights": [
-          {
-            "text": "Okay",
-            "key": "Okay",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 36,
-        "start": 109.68,
-        "end": 111.85,
-        "speaker": "Speaker",
-        "en": "We'll probably just sit in the corner.",
-        "ipa": "/wil ˈprɑbəbli ʤʌst sɪt ɪn ðə ˈkɔrnər./",
-        "zh": "我们可能就坐在角落里吧。",
-        "highlights": [
-          {
-            "text": "probably",
-            "key": "probably",
-            "chip": "orange"
-          },
-          {
-            "text": "in the corner",
-            "key": "in the corner",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 37,
-        "start": 111.89,
-        "end": 112.84,
-        "speaker": "Speaker",
-        "en": "Thank you.",
-        "ipa": "/θæŋk ju./",
-        "zh": "谢谢。",
-        "highlights": [
-          {
-            "text": "Thank you",
-            "key": "Thank you",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 112.88,
-        "end": 113.48,
-        "speaker": "Speaker",
-        "en": "Hello.",
-        "ipa": "/həˈloʊ./",
-        "zh": "你好。",
-        "highlights": [
-          {
-            "text": "Hello",
-            "key": "Hello",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 113.52,
-        "end": 114.2,
-        "speaker": "Speaker",
-        "en": "Hi.",
-        "ipa": "/haɪ./",
-        "zh": "嗨。",
-        "highlights": [
-          {
-            "text": "Hi",
-            "key": "Hi",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 114.24,
-        "end": 115.16,
-        "speaker": "Speaker",
-        "en": "How are you guys?",
-        "ipa": "/haʊ ɑr ju gaɪz?/",
-        "zh": "你们好吗？",
-        "highlights": [
-          {
-            "text": "How are you",
-            "key": "How are you",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "start": 115.2,
-        "end": 115.8,
-        "speaker": "Speaker",
-        "en": "Great.",
-        "ipa": "/ɡreɪt/",
-        "zh": "太好了。",
-        "highlights": [
-          {
-            "text": "Great",
-            "key": "great",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 42,
-        "start": 115.84,
-        "end": 116.36,
-        "speaker": "Speaker",
-        "en": "Awesome.",
-        "ipa": "/ˈɔsəm/",
-        "zh": "棒极了。",
-        "highlights": [
-          {
-            "text": "Awesome",
-            "key": "awesome",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 116.4,
-        "end": 117.32,
-        "speaker": "Speaker",
-        "en": "How's it going?",
-        "ipa": "/ˈhaʊz ɪt ˈɡoʊɪŋ/",
-        "zh": "最近怎么样？",
-        "highlights": [
-          {
-            "text": "How's it going",
-            "key": "how is it going",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 117.36,
-        "end": 118.1,
-        "speaker": "Speaker",
-        "en": "Pretty darn good.",
-        "ipa": "/ˈprɪti dɑrn ɡʊd/",
-        "zh": "相当不错。",
-        "highlights": [
-          {
-            "text": "Pretty darn good",
-            "key": "pretty darn good",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 118.14,
-        "end": 118.6,
-        "speaker": "Speaker",
-        "en": "I'm Rachel.",
-        "ipa": "/aɪm ˈreɪtʃəl/",
-        "zh": "我是蕾切尔。",
-        "highlights": [
-          {
-            "text": "Rachel",
-            "key": "rachel",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 46,
-        "start": 118.64,
-        "end": 119.74,
-        "speaker": "Speaker",
-        "en": "I'll be taking care of you.",
-        "ipa": "/aɪl bi ˈteɪkɪŋ kɛr ʌv ju/",
-        "zh": "今天由我来服务两位。",
-        "highlights": [
-          {
-            "text": "taking care of",
-            "key": "take care of",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 119.78,
-        "end": 121.4,
-        "speaker": "Speaker",
-        "en": "Can I get you both something to drink?",
-        "ipa": "/kæn aɪ ɡɛt ju boʊθ ˈsʌmθɪŋ tu drɪŋk/",
-        "zh": "给两位来点喝的行吗？",
-        "highlights": [
-          {
-            "text": "something to drink",
-            "key": "something to drink",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 48,
-        "start": 121.44,
-        "end": 124.52,
-        "speaker": "Speaker",
-        "en": "Um, I'll just have water, but what do you want, dear?",
-        "ipa": "/ʌm aɪl dʒʌst hæv ˈwɔtər, bʌt wʌt du ju wɑnt, dɪr/",
-        "zh": "嗯，我只要水就好，亲爱的，你想喝点什么？",
-        "highlights": [
-          {
-            "text": "have water",
-            "key": "have water",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 49,
-        "start": 124.56,
-        "end": 125.16,
-        "speaker": "Speaker",
-        "en": "Water, please.",
-        "ipa": "/ˈwɔtər, pliz/",
-        "zh": "请给我水。",
-        "highlights": [
-          {
-            "text": "Water",
-            "key": "water",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 125.2,
-        "end": 126.06,
-        "speaker": "Speaker",
-        "en": "All right.",
-        "ipa": "/ɔl raɪt/",
-        "zh": "好的。",
-        "highlights": [
-          {
-            "text": "All right",
-            "key": "all right",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 126.1,
-        "end": 127.05,
-        "speaker": "Speaker",
-        "en": "You got it.",
-        "ipa": "/ju ɡɑt ɪt/",
-        "zh": "没问题，马上来。",
-        "highlights": [
-          {
-            "text": "You got it",
-            "key": "you got it",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 127.09,
-        "end": 127.96,
-        "speaker": "Speaker",
-        "en": "Thank you.",
-        "ipa": "/ˈθæŋk ju/",
-        "zh": "谢谢你。",
-        "highlights": []
-      },
-      {
-        "id": 53,
-        "start": 128.0,
-        "end": 128.84,
-        "speaker": "Speaker",
-        "en": "Thanks.",
-        "ipa": "/θæŋks/",
-        "zh": "谢谢。",
-        "highlights": []
-      },
-      {
-        "id": 54,
-        "start": 128.88,
-        "end": 129.3,
-        "speaker": "Speaker",
-        "en": "Absolutely.",
-        "ipa": "/ˈæbsəˌlutli/",
-        "zh": "不客气／当然。",
-        "highlights": [
-          {
-            "text": "Absolutely",
-            "key": "absolutely",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 129.34,
-        "end": 131.88,
-        "speaker": "Speaker",
-        "en": "Do you guys need a couple minutes to look things over?",
-        "ipa": "/du ju ɡaɪz nid ə ˈkʌpəl ˈmɪnɪts tu lʊk θɪŋz ˈoʊvər/",
-        "zh": "两位需要几分钟看看菜单吗？",
-        "highlights": [
-          {
-            "text": "look things over",
-            "key": "look over",
-            "chip": "indigo"
-          }
-        ]
-      }
-    ],
-    "level": "初级"
-  },
-  {
     "id": "local-42-trimmed-42-part1",
-    "number": "EP 48",
+    "number": "EP 55",
     "title": "你能听懂美国年轻人的俚语吗？辛辛那提好友访谈",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -56586,7 +55438,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%201%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%201%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%201%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Can%20you%20understand%20my%20friend%EF%BC%9F%20%EF%BD%9C%20English%20Conversation%20%28Part%201%29.trimmed.m4a",
     "mediaKind": "video",
@@ -59615,82 +58467,586 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "高级"
   },
   {
-    "id": "local-62-trimmed-62-part1",
-    "number": "EP 47",
-    "title": "韩系淡妆挑战欧美辣妹风：种睫毛、修眉与逛街挑衣服",
+    "id": "local-62-s2-lashes",
+    "number": "EP 54",
+    "title": "预约美睫师嫁接浓密睫毛：素眼对比与惊艳变身",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 2,
     "durationSec": 288,
-    "durationLabel": "04:48",
+    "durationLabel": "02:25",
     "date": "2026/10/27",
     "tags": [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%201%29.jpg",
-    "mediaUrl": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%201%29.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%201%29.trimmed.m4a",
+    "coverImage": "./content/episodes/trimmed/abg1-s2-lashes.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/abg1-s2-lashes.mp4",
+    "audioUrl": "./content/episodes/trimmed/abg1-s2-lashes.m4a",
     "mediaKind": "video",
     "sceneBadge": "商场购物",
-    "skipRanges": [
-      [
-        6.27,
-        7.27
-      ],
-      [
-        118.19,
-        119.45
-      ],
-      [
-        120.89,
-        135.21
-      ],
-      [
-        141.71,
-        144.12
-      ],
-      [
-        167.59,
-        168.57
-      ],
-      [
-        173.41,
-        174.65
-      ],
-      [
-        184.55,
-        185.7
-      ],
-      [
-        199.49,
-        207.79
-      ],
-      [
-        214.14,
-        220.95
-      ],
-      [
-        243.93,
-        248.11
-      ],
-      [
-        251.13,
-        267.17
-      ],
-      [
-        270.59,
-        273.87
-      ],
-      [
-        274.51,
-        277.05
-      ]
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.62,
+        "end": 4.78,
+        "speaker": "Speaker",
+        "en": "So, this is Minji, she's gonna be lashing me today.",
+        "ipa": "/soʊ, ðɪs ɪz ˈmɪnʤi, ʃiz ˈɡɑnə bi ˈlæʃɪŋ mi təˈdeɪ. soʊ ðɪs ɪz bɪˈfɔr, maɪ ˈnæʧərəl ˈlæʃɪz./",
+        "zh": "这位是Minji，她今天负责帮我接睫毛。",
+        "highlights": [
+          {
+            "text": "Minji",
+            "key": "minji",
+            "chip": "pink"
+          },
+          {
+            "text": "lashing",
+            "key": "lashing",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 4.82,
+        "end": 7.87,
+        "speaker": "Speaker",
+        "en": "So this is before, my natural lashes.",
+        "ipa": "",
+        "zh": "这是之前我原本的睫毛。",
+        "highlights": [
+          {
+            "text": "natural lashes",
+            "key": "natural lashes",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 8.09,
+        "end": 13.81,
+        "speaker": "Speaker",
+        "en": "Very sparse, we're doing a hybrid set, and it's gonna look a little glam.",
+        "ipa": "/ˈvɛri spɑrs, wɪr ˈduɪŋ ə ˈhaɪbrɪd sɛt, ænd ɪts ˈɡɑnə lʊk ə ˈlɪtəl ɡlæm./",
+        "zh": "非常稀疏，我们要做一个混合嫁接款，会显得稍微有点惊艳和浓密。",
+        "highlights": [
+          {
+            "text": "hybrid set",
+            "key": "hybrid set",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 13.85,
+        "end": 15.85,
+        "speaker": "Speaker",
+        "en": "So I'm excited.",
+        "ipa": "/soʊ aɪm ɪkˈsaɪtəd. woʊ, oʊ maɪ ɡɑd! ðə rɪˈzʌlts, oʊ maɪ ɡɑd!/",
+        "zh": "所以我很兴奋。",
+        "highlights": [
+          {
+            "text": "excited",
+            "key": "excited",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 15.89,
+        "end": 18.02,
+        "speaker": "Speaker",
+        "en": "Whoa, oh my god!",
+        "ipa": "",
+        "zh": "哇，天哪！",
+        "highlights": []
+      },
+      {
+        "id": 6,
+        "start": 18.06,
+        "end": 21.19,
+        "speaker": "Speaker",
+        "en": "The results, oh my god!",
+        "ipa": "",
+        "zh": "这个效果，天哪！",
+        "highlights": [
+          {
+            "text": "The results",
+            "key": "The results",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 21.23,
+        "end": 23.02,
+        "speaker": "Speaker",
+        "en": "They're so good.",
+        "ipa": "/ðɛr soʊ ɡʊd./",
+        "zh": "太棒了。",
+        "highlights": [
+          {
+            "text": "so good",
+            "key": "so good",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 23.06,
+        "end": 24.09,
+        "speaker": "Speaker",
+        "en": "So long!",
+        "ipa": "/soʊ lɔŋ!/",
+        "zh": "好长啊！",
+        "highlights": [
+          {
+            "text": "So long",
+            "key": "So long",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 25.07,
+        "end": 27.81,
+        "speaker": "Speaker",
+        "en": "Yeah, I like the shape a lot.",
+        "ipa": "/jæ, aɪ laɪk ðə ʃeɪp ə lɑt./",
+        "zh": "对呀，我很喜欢这个形状。",
+        "highlights": [
+          {
+            "text": "like the shape",
+            "key": "like the shape",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 27.89,
+        "end": 29.91,
+        "speaker": "Speaker",
+        "en": "My eyes are super puffy right now.",
+        "ipa": "/maɪ aɪz ɑr ˈsupər ˈpʌfi raɪt naʊ./",
+        "zh": "我现在的眼睛超级浮肿。",
+        "highlights": [
+          {
+            "text": "super puffy",
+            "key": "super puffy",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 31.15,
+        "end": 32.24,
+        "speaker": "Speaker",
+        "en": "She's so good!",
+        "ipa": "/ʃiz soʊ ɡʊd! ʃiz ɪn ˈʧaɪnəˌwaʊn ɪn mænˈhætən./",
+        "zh": "她技术太棒了！",
+        "highlights": []
+      },
+      {
+        "id": 12,
+        "start": 32.28,
+        "end": 34.85,
+        "speaker": "Speaker",
+        "en": "She's in Chinatown in Manhattan.",
+        "ipa": "",
+        "zh": "她在曼哈顿的唐人街。",
+        "highlights": [
+          {
+            "text": "Chinatown",
+            "key": "Chinatown",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 34.89,
+        "end": 38.6,
+        "speaker": "Speaker",
+        "en": "So if you guys are interested, hit her up on her Instagram.",
+        "ipa": "/soʊ ɪf ju ɡaɪz ɑr ˈɪntrəstəd, hɪt hɜr ʌp ɑn hɜr ˈɪnstəˌɡræm. aɪm ˈɡɑnə bi ˈlʊkɪŋ æt ðiz ɔl deɪ./",
+        "zh": "所以如果你们感兴趣的话，去她的Ins上联系她吧。",
+        "highlights": [
+          {
+            "text": "hit her up",
+            "key": "hit her up",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 38.64,
+        "end": 41.05,
+        "speaker": "Speaker",
+        "en": "I'm gonna be looking at these all day.",
+        "ipa": "",
+        "zh": "我这一整天都要盯着它们看了。",
+        "highlights": []
+      },
+      {
+        "id": 15,
+        "start": 42.2,
+        "end": 45.29,
+        "speaker": "Speaker",
+        "en": "We're on our way to Sephora to pick up some makeup.",
+        "ipa": "/wɪr ɑn aʊr weɪ tu səˈfɔrə tu pɪk ʌp sʌm ˈmeɪˌkʌp. aɪ du hæv laɪk ə ˈlɪtəl bɪt ʌv ˈmeɪˌkʌp,/",
+        "zh": "我们正在去丝芙兰买彩妆的路上。",
+        "highlights": [
+          {
+            "text": "pick up",
+            "key": "pick up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 45.33,
+        "end": 47.97,
+        "speaker": "Speaker",
+        "en": "I do have like a little bit of makeup,",
+        "ipa": "/bət aɪ wɑnt tu ɡɛt sʌm/",
+        "zh": "我其实有一点点化妆品，",
+        "highlights": []
+      },
+      {
+        "id": 17,
+        "start": 47.97,
+        "end": 52.77,
+        "speaker": "Speaker",
+        "en": "But I want to get some tools like brushes so that I can bake my face.",
+        "ipa": "/tulz laɪk ˈbrʌʃɪz soʊ ðæt aɪ kæn beɪk maɪ feɪs./",
+        "zh": "但我想买一些工具，比如刷子，这样我就可以给脸部定妆（烘焙定妆）。",
+        "highlights": [
+          {
+            "text": "bake my face",
+            "key": "bake my face",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 52.81,
+        "end": 54.71,
+        "speaker": "Speaker",
+        "en": "Do you know what baking means for your face?",
+        "ipa": "/du ju noʊ wʌt ˈbeɪkɪŋ minz fɔr jʊər feɪs?/",
+        "zh": "你知道化妆里的“烘焙”是什么意思吗？",
+        "highlights": [
+          {
+            "text": "baking",
+            "key": "baking",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 54.91,
+        "end": 55.99,
+        "speaker": "Speaker",
+        "en": "Baking?",
+        "ipa": "/ˈbeɪkɪŋ/",
+        "zh": "烘焙定妆？",
+        "highlights": [
+          {
+            "text": "Baking",
+            "key": "baking",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 64.29,
+        "end": 64.89,
+        "speaker": "Speaker",
+        "en": "Which colour?",
+        "ipa": "/wɪtʃ ˈkʌlər/",
+        "zh": "哪个颜色？",
+        "highlights": [
+          {
+            "text": "colour",
+            "key": "colour",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 64.99,
+        "end": 67.08,
+        "speaker": "Speaker",
+        "en": "I want to do like makeup like her.",
+        "ipa": "/aɪ wɒnt tuː duː laɪk ˈmeɪkʌp laɪk hɜːr/",
+        "zh": "我想化和她一样的妆。",
+        "highlights": [
+          {
+            "text": "makeup",
+            "key": "makeup",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 67.12,
+        "end": 69.45,
+        "speaker": "Speaker",
+        "en": "This is the look I'm trying to go for.",
+        "ipa": "/ðɪs ɪz ðə lʊk aɪm ˈtraɪɪŋ tuː ɡəʊ fɔːr. ɪz ðæt kɪm? nəʊ/",
+        "zh": "这就是我想要打造的妆容。",
+        "highlights": [
+          {
+            "text": "go for",
+            "key": "go for",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 69.49,
+        "end": 70.2,
+        "speaker": "Speaker",
+        "en": "Is that Kim?",
+        "ipa": "",
+        "zh": "那是金卡戴珊吗？",
+        "highlights": []
+      },
+      {
+        "id": 24,
+        "start": 70.24,
+        "end": 70.64,
+        "speaker": "Speaker",
+        "en": "No.",
+        "ipa": "",
+        "zh": "不是。",
+        "highlights": []
+      },
+      {
+        "id": 25,
+        "start": 77.45,
+        "end": 80.02,
+        "speaker": "Speaker",
+        "en": "Today we're gonna go get my nails done.",
+        "ipa": "/təˈdeɪ wɪər ˈɡɒnə ɡəʊ ɡet maɪ neɪlz dʌn. ðeɪ lʊk ə ˈlɪtəl ˈdʒæŋki raɪt naʊ, ənd aɪm ˈɡɒnə ɡet ðem kaɪnd ɒv lɒŋ/",
+        "zh": "今天我们要去做美甲。",
+        "highlights": [
+          {
+            "text": "nails done",
+            "key": "nails done",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 80.06,
+        "end": 84.87,
+        "speaker": "Speaker",
+        "en": "They look a little janky right now, and I'm gonna get them kind of long.",
+        "ipa": "",
+        "zh": "它们现在看起来有点劣质，而且我打算做得稍微长一点。",
+        "highlights": [
+          {
+            "text": "janky",
+            "key": "janky",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 84.91,
+        "end": 89.17,
+        "speaker": "Speaker",
+        "en": "I was trying to look at all these photos of some Instagram baddie girls,",
+        "ipa": "/aɪ wɒz ˈtraɪɪŋ tuː lʊk ət ɔːl ðiːz ˈfəʊtəʊz ɒv sʌm ˈɪnstəɡræm ˈbædi ɡɜːrlz,/",
+        "zh": "我一直在看这些Ins辣妹的照片，",
+        "highlights": [
+          {
+            "text": "baddie",
+            "key": "baddie",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 89.17,
+        "end": 93.25,
+        "speaker": "Speaker",
+        "en": "and they always have like nice, long, nude, pretty long nails though.",
+        "ipa": "/ənd ðeɪ ˈɔːlweɪz hæv laɪk naɪs, lɒŋ, njuːd, ˈprɪti lɒŋ neɪlz ðəʊ/",
+        "zh": "不过她们总是留着好看、修长、裸色、相当长的指甲。",
+        "highlights": [
+          {
+            "text": "nude",
+            "key": "nude",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 93.41,
+        "end": 97.32,
+        "speaker": "Speaker",
+        "en": "You know, look up some photos as I walk over to the nail salon,",
+        "ipa": "/juː nəʊ, lʊk ʌp sʌm ˈfəʊtəʊz æz aɪ wɔːk ˈəʊvər tuː ðə neɪl səˈlɒn,/",
+        "zh": "你知道的，我边走去美甲店边找些照片，",
+        "highlights": [
+          {
+            "text": "look up",
+            "key": "look up",
+            "chip": "indigo"
+          },
+          {
+            "text": "nail salon",
+            "key": "nail salon",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 97.32,
+        "end": 100.43,
+        "speaker": "Speaker",
+        "en": "and I will show you guys when I get my nails done.",
+        "ipa": "/ənd aɪ wɪl ʃəʊ juː ɡaɪz wen aɪ ɡet maɪ neɪlz dʌn/",
+        "zh": "等我做完指甲会给你们看的。",
+        "highlights": []
+      },
+      {
+        "id": 31,
+        "start": 104.61,
+        "end": 107.63,
+        "speaker": "Speaker",
+        "en": "Deciding whether or not to get one of these colours.",
+        "ipa": "/dɪˈsaɪdɪŋ ˈweðər ɔːr nɒt tuː ɡet wʌn ɒv ðiːz ˈkʌlərz/",
+        "zh": "正在纠结要不要选这些颜色中的一种。",
+        "highlights": [
+          {
+            "text": "whether or not",
+            "key": "whether or not",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 123.67,
+        "end": 127.09,
+        "speaker": "Speaker",
+        "en": "Got like a natural colour, like a natural clear coat.",
+        "ipa": "/ɡɒt laɪk ə ˈnætʃərəl ˈkʌlər, laɪk ə ˈnætʃərəl klɪər kəʊt/",
+        "zh": "选了那种自然的颜色，比如自然的透明顶油。",
+        "highlights": [
+          {
+            "text": "natural colour",
+            "key": "natural colour",
+            "chip": "indigo"
+          },
+          {
+            "text": "clear coat",
+            "key": "clear coat",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 130.37,
+        "end": 131.01,
+        "speaker": "Speaker",
+        "en": "It's cold.",
+        "ipa": "/ɪts kəʊld/",
+        "zh": "好冷啊。",
+        "highlights": [
+          {
+            "text": "cold",
+            "key": "cold",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 133.55,
+        "end": 137.09,
+        "speaker": "Speaker",
+        "en": "So I'm at Forever 21 right now,",
+        "ipa": "/səʊ aɪm æt fəˈrevər ˈtwenti wʌn raɪt/",
+        "zh": "所以我现在在Forever 21，",
+        "highlights": []
+      },
+      {
+        "id": 35,
+        "start": 137.09,
+        "end": 144.73,
+        "speaker": "Speaker",
+        "en": "and I'm about to get some clothes and some accessories for my look.",
+        "ipa": "/naʊ, ənd aɪm əˈbaʊt tuː ɡet sʌm kləʊðz ənd sʌm əkˈsesəriz fɔːr maɪ lʊk/",
+        "zh": "我正准备为我的造型买些衣服和配饰。",
+        "highlights": [
+          {
+            "text": "about to",
+            "key": "about to",
+            "chip": "indigo"
+          },
+          {
+            "text": "accessories",
+            "key": "accessories",
+            "chip": "orange"
+          }
+        ]
+      }
     ],
+    "level": "中级"
+  },
+  {
+    "id": "local-62-s1-prep",
+    "number": "EP 53",
+    "title": "韩系淡妆变身欧美辣妹：修眉、穿搭与变美前准备",
+    "speaker": "Michelle Choi",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 2,
+    "durationSec": 288,
+    "durationLabel": "02:24",
+    "date": "2026/10/27",
+    "tags": [
+      "商场购物"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
+    "coverImage": "./content/episodes/trimmed/abg1-s1-prep.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/abg1-s1-prep.mp4",
+    "audioUrl": "./content/episodes/trimmed/abg1-s1-prep.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "商场购物",
+    "skipRanges": [],
     "sentences": [
       {
         "id": 1,
@@ -60234,545 +59590,13 @@ export const LOCAL_EPISODES = [
         "ipa": "/soʊ aɪ wɪl si ju ɡaɪz æt maɪ əˈpɔɪntmənt./",
         "zh": "我们预约的地方见啦。",
         "highlights": []
-      },
-      {
-        "id": 37,
-        "start": 144.12,
-        "end": 148.28,
-        "speaker": "Speaker",
-        "en": "So, this is Minji, she's gonna be lashing me today.",
-        "ipa": "/soʊ, ðɪs ɪz ˈmɪnʤi, ʃiz ˈɡɑnə bi ˈlæʃɪŋ mi təˈdeɪ. soʊ ðɪs ɪz bɪˈfɔr, maɪ ˈnæʧərəl ˈlæʃɪz./",
-        "zh": "这位是Minji，她今天负责帮我接睫毛。",
-        "highlights": [
-          {
-            "text": "Minji",
-            "key": "minji",
-            "chip": "pink"
-          },
-          {
-            "text": "lashing",
-            "key": "lashing",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 148.32,
-        "end": 151.37,
-        "speaker": "Speaker",
-        "en": "So this is before, my natural lashes.",
-        "ipa": "",
-        "zh": "这是之前我原本的睫毛。",
-        "highlights": [
-          {
-            "text": "natural lashes",
-            "key": "natural lashes",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 151.59,
-        "end": 157.31,
-        "speaker": "Speaker",
-        "en": "Very sparse, we're doing a hybrid set, and it's gonna look a little glam.",
-        "ipa": "/ˈvɛri spɑrs, wɪr ˈduɪŋ ə ˈhaɪbrɪd sɛt, ænd ɪts ˈɡɑnə lʊk ə ˈlɪtəl ɡlæm./",
-        "zh": "非常稀疏，我们要做一个混合嫁接款，会显得稍微有点惊艳和浓密。",
-        "highlights": [
-          {
-            "text": "hybrid set",
-            "key": "hybrid set",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 157.35,
-        "end": 159.35,
-        "speaker": "Speaker",
-        "en": "So I'm excited.",
-        "ipa": "/soʊ aɪm ɪkˈsaɪtəd. woʊ, oʊ maɪ ɡɑd! ðə rɪˈzʌlts, oʊ maɪ ɡɑd!/",
-        "zh": "所以我很兴奋。",
-        "highlights": [
-          {
-            "text": "excited",
-            "key": "excited",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "start": 159.39,
-        "end": 161.52,
-        "speaker": "Speaker",
-        "en": "Whoa, oh my god!",
-        "ipa": "",
-        "zh": "哇，天哪！",
-        "highlights": []
-      },
-      {
-        "id": 42,
-        "start": 161.56,
-        "end": 164.69,
-        "speaker": "Speaker",
-        "en": "The results, oh my god!",
-        "ipa": "",
-        "zh": "这个效果，天哪！",
-        "highlights": [
-          {
-            "text": "The results",
-            "key": "The results",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 164.73,
-        "end": 166.52,
-        "speaker": "Speaker",
-        "en": "They're so good.",
-        "ipa": "/ðɛr soʊ ɡʊd./",
-        "zh": "太棒了。",
-        "highlights": [
-          {
-            "text": "so good",
-            "key": "so good",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 166.56,
-        "end": 167.59,
-        "speaker": "Speaker",
-        "en": "So long!",
-        "ipa": "/soʊ lɔŋ!/",
-        "zh": "好长啊！",
-        "highlights": [
-          {
-            "text": "So long",
-            "key": "So long",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 168.57,
-        "end": 171.31,
-        "speaker": "Speaker",
-        "en": "Yeah, I like the shape a lot.",
-        "ipa": "/jæ, aɪ laɪk ðə ʃeɪp ə lɑt./",
-        "zh": "对呀，我很喜欢这个形状。",
-        "highlights": [
-          {
-            "text": "like the shape",
-            "key": "like the shape",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 46,
-        "start": 171.39,
-        "end": 173.41,
-        "speaker": "Speaker",
-        "en": "My eyes are super puffy right now.",
-        "ipa": "/maɪ aɪz ɑr ˈsupər ˈpʌfi raɪt naʊ./",
-        "zh": "我现在的眼睛超级浮肿。",
-        "highlights": [
-          {
-            "text": "super puffy",
-            "key": "super puffy",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 174.65,
-        "end": 175.74,
-        "speaker": "Speaker",
-        "en": "She's so good!",
-        "ipa": "/ʃiz soʊ ɡʊd! ʃiz ɪn ˈʧaɪnəˌwaʊn ɪn mænˈhætən./",
-        "zh": "她技术太棒了！",
-        "highlights": []
-      },
-      {
-        "id": 48,
-        "start": 175.78,
-        "end": 178.35,
-        "speaker": "Speaker",
-        "en": "She's in Chinatown in Manhattan.",
-        "ipa": "",
-        "zh": "她在曼哈顿的唐人街。",
-        "highlights": [
-          {
-            "text": "Chinatown",
-            "key": "Chinatown",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 49,
-        "start": 178.39,
-        "end": 182.1,
-        "speaker": "Speaker",
-        "en": "So if you guys are interested, hit her up on her Instagram.",
-        "ipa": "/soʊ ɪf ju ɡaɪz ɑr ˈɪntrəstəd, hɪt hɜr ʌp ɑn hɜr ˈɪnstəˌɡræm. aɪm ˈɡɑnə bi ˈlʊkɪŋ æt ðiz ɔl deɪ./",
-        "zh": "所以如果你们感兴趣的话，去她的Ins上联系她吧。",
-        "highlights": [
-          {
-            "text": "hit her up",
-            "key": "hit her up",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 182.14,
-        "end": 184.55,
-        "speaker": "Speaker",
-        "en": "I'm gonna be looking at these all day.",
-        "ipa": "",
-        "zh": "我这一整天都要盯着它们看了。",
-        "highlights": []
-      },
-      {
-        "id": 51,
-        "start": 185.7,
-        "end": 188.79,
-        "speaker": "Speaker",
-        "en": "We're on our way to Sephora to pick up some makeup.",
-        "ipa": "/wɪr ɑn aʊr weɪ tu səˈfɔrə tu pɪk ʌp sʌm ˈmeɪˌkʌp. aɪ du hæv laɪk ə ˈlɪtəl bɪt ʌv ˈmeɪˌkʌp,/",
-        "zh": "我们正在去丝芙兰买彩妆的路上。",
-        "highlights": [
-          {
-            "text": "pick up",
-            "key": "pick up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 188.83,
-        "end": 191.47,
-        "speaker": "Speaker",
-        "en": "I do have like a little bit of makeup,",
-        "ipa": "/bət aɪ wɑnt tu ɡɛt sʌm/",
-        "zh": "我其实有一点点化妆品，",
-        "highlights": []
-      },
-      {
-        "id": 53,
-        "start": 191.47,
-        "end": 196.27,
-        "speaker": "Speaker",
-        "en": "But I want to get some tools like brushes so that I can bake my face.",
-        "ipa": "/tulz laɪk ˈbrʌʃɪz soʊ ðæt aɪ kæn beɪk maɪ feɪs./",
-        "zh": "但我想买一些工具，比如刷子，这样我就可以给脸部定妆（烘焙定妆）。",
-        "highlights": [
-          {
-            "text": "bake my face",
-            "key": "bake my face",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 196.31,
-        "end": 198.21,
-        "speaker": "Speaker",
-        "en": "Do you know what baking means for your face?",
-        "ipa": "/du ju noʊ wʌt ˈbeɪkɪŋ minz fɔr jʊər feɪs?/",
-        "zh": "你知道化妆里的“烘焙”是什么意思吗？",
-        "highlights": [
-          {
-            "text": "baking",
-            "key": "baking",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 198.41,
-        "end": 199.49,
-        "speaker": "Speaker",
-        "en": "Baking?",
-        "ipa": "/ˈbeɪkɪŋ/",
-        "zh": "烘焙定妆？",
-        "highlights": [
-          {
-            "text": "Baking",
-            "key": "baking",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 56,
-        "start": 207.79,
-        "end": 208.39,
-        "speaker": "Speaker",
-        "en": "Which colour?",
-        "ipa": "/wɪtʃ ˈkʌlər/",
-        "zh": "哪个颜色？",
-        "highlights": [
-          {
-            "text": "colour",
-            "key": "colour",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 57,
-        "start": 208.49,
-        "end": 210.58,
-        "speaker": "Speaker",
-        "en": "I want to do like makeup like her.",
-        "ipa": "/aɪ wɒnt tuː duː laɪk ˈmeɪkʌp laɪk hɜːr/",
-        "zh": "我想化和她一样的妆。",
-        "highlights": [
-          {
-            "text": "makeup",
-            "key": "makeup",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 58,
-        "start": 210.62,
-        "end": 212.95,
-        "speaker": "Speaker",
-        "en": "This is the look I'm trying to go for.",
-        "ipa": "/ðɪs ɪz ðə lʊk aɪm ˈtraɪɪŋ tuː ɡəʊ fɔːr. ɪz ðæt kɪm? nəʊ/",
-        "zh": "这就是我想要打造的妆容。",
-        "highlights": [
-          {
-            "text": "go for",
-            "key": "go for",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 59,
-        "start": 212.99,
-        "end": 213.7,
-        "speaker": "Speaker",
-        "en": "Is that Kim?",
-        "ipa": "",
-        "zh": "那是金卡戴珊吗？",
-        "highlights": []
-      },
-      {
-        "id": 60,
-        "start": 213.74,
-        "end": 214.14,
-        "speaker": "Speaker",
-        "en": "No.",
-        "ipa": "",
-        "zh": "不是。",
-        "highlights": []
-      },
-      {
-        "id": 61,
-        "start": 220.95,
-        "end": 223.52,
-        "speaker": "Speaker",
-        "en": "Today we're gonna go get my nails done.",
-        "ipa": "/təˈdeɪ wɪər ˈɡɒnə ɡəʊ ɡet maɪ neɪlz dʌn. ðeɪ lʊk ə ˈlɪtəl ˈdʒæŋki raɪt naʊ, ənd aɪm ˈɡɒnə ɡet ðem kaɪnd ɒv lɒŋ/",
-        "zh": "今天我们要去做美甲。",
-        "highlights": [
-          {
-            "text": "nails done",
-            "key": "nails done",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 62,
-        "start": 223.56,
-        "end": 228.37,
-        "speaker": "Speaker",
-        "en": "They look a little janky right now, and I'm gonna get them kind of long.",
-        "ipa": "",
-        "zh": "它们现在看起来有点劣质，而且我打算做得稍微长一点。",
-        "highlights": [
-          {
-            "text": "janky",
-            "key": "janky",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 63,
-        "start": 228.41,
-        "end": 232.67,
-        "speaker": "Speaker",
-        "en": "I was trying to look at all these photos of some Instagram baddie girls,",
-        "ipa": "/aɪ wɒz ˈtraɪɪŋ tuː lʊk ət ɔːl ðiːz ˈfəʊtəʊz ɒv sʌm ˈɪnstəɡræm ˈbædi ɡɜːrlz,/",
-        "zh": "我一直在看这些Ins辣妹的照片，",
-        "highlights": [
-          {
-            "text": "baddie",
-            "key": "baddie",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 64,
-        "start": 232.67,
-        "end": 236.75,
-        "speaker": "Speaker",
-        "en": "and they always have like nice, long, nude, pretty long nails though.",
-        "ipa": "/ənd ðeɪ ˈɔːlweɪz hæv laɪk naɪs, lɒŋ, njuːd, ˈprɪti lɒŋ neɪlz ðəʊ/",
-        "zh": "不过她们总是留着好看、修长、裸色、相当长的指甲。",
-        "highlights": [
-          {
-            "text": "nude",
-            "key": "nude",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 65,
-        "start": 236.91,
-        "end": 240.82,
-        "speaker": "Speaker",
-        "en": "You know, look up some photos as I walk over to the nail salon,",
-        "ipa": "/juː nəʊ, lʊk ʌp sʌm ˈfəʊtəʊz æz aɪ wɔːk ˈəʊvər tuː ðə neɪl səˈlɒn,/",
-        "zh": "你知道的，我边走去美甲店边找些照片，",
-        "highlights": [
-          {
-            "text": "look up",
-            "key": "look up",
-            "chip": "indigo"
-          },
-          {
-            "text": "nail salon",
-            "key": "nail salon",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 66,
-        "start": 240.82,
-        "end": 243.93,
-        "speaker": "Speaker",
-        "en": "and I will show you guys when I get my nails done.",
-        "ipa": "/ənd aɪ wɪl ʃəʊ juː ɡaɪz wen aɪ ɡet maɪ neɪlz dʌn/",
-        "zh": "等我做完指甲会给你们看的。",
-        "highlights": []
-      },
-      {
-        "id": 67,
-        "start": 248.11,
-        "end": 251.13,
-        "speaker": "Speaker",
-        "en": "Deciding whether or not to get one of these colours.",
-        "ipa": "/dɪˈsaɪdɪŋ ˈweðər ɔːr nɒt tuː ɡet wʌn ɒv ðiːz ˈkʌlərz/",
-        "zh": "正在纠结要不要选这些颜色中的一种。",
-        "highlights": [
-          {
-            "text": "whether or not",
-            "key": "whether or not",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 68,
-        "start": 267.17,
-        "end": 270.59,
-        "speaker": "Speaker",
-        "en": "Got like a natural colour, like a natural clear coat.",
-        "ipa": "/ɡɒt laɪk ə ˈnætʃərəl ˈkʌlər, laɪk ə ˈnætʃərəl klɪər kəʊt/",
-        "zh": "选了那种自然的颜色，比如自然的透明顶油。",
-        "highlights": [
-          {
-            "text": "natural colour",
-            "key": "natural colour",
-            "chip": "indigo"
-          },
-          {
-            "text": "clear coat",
-            "key": "clear coat",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 69,
-        "start": 273.87,
-        "end": 274.51,
-        "speaker": "Speaker",
-        "en": "It's cold.",
-        "ipa": "/ɪts kəʊld/",
-        "zh": "好冷啊。",
-        "highlights": [
-          {
-            "text": "cold",
-            "key": "cold",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 70,
-        "start": 277.05,
-        "end": 280.59,
-        "speaker": "Speaker",
-        "en": "So I'm at Forever 21 right now,",
-        "ipa": "/səʊ aɪm æt fəˈrevər ˈtwenti wʌn raɪt/",
-        "zh": "所以我现在在Forever 21，",
-        "highlights": []
-      },
-      {
-        "id": 71,
-        "start": 280.59,
-        "end": 288.23,
-        "speaker": "Speaker",
-        "en": "and I'm about to get some clothes and some accessories for my look.",
-        "ipa": "/naʊ, ənd aɪm əˈbaʊt tuː ɡet sʌm kləʊðz ənd sʌm əkˈsesəriz fɔːr maɪ lʊk/",
-        "zh": "我正准备为我的造型买些衣服和配饰。",
-        "highlights": [
-          {
-            "text": "about to",
-            "key": "about to",
-            "chip": "indigo"
-          },
-          {
-            "text": "accessories",
-            "key": "accessories",
-            "chip": "orange"
-          }
-        ]
       }
     ],
     "level": "中级"
   },
   {
     "id": "local-53-trimmed-53-part2",
-    "number": "EP 46",
+    "number": "EP 52",
     "title": "美国街头采访：不同职业的真实工作时长与故事",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -60785,7 +59609,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%202%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%202%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%202%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Asking%20people%20%27What%20do%20you%20do%20for%20a%20living%EF%BC%9F%27%20in%20USA%20%28Part%202%29.trimmed.m4a",
     "mediaKind": "video",
@@ -63636,11 +62460,11 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "中级"
   },
   {
     "id": "local-55-trimmed-55-part2",
-    "number": "EP 45",
+    "number": "EP 51",
     "title": "酒店卫浴设施全词汇：洗漱台、吹风机与淋浴间",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -63654,7 +62478,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel2-s1-bath.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel2-s1-bath.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel2-s1-bath.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel2-s1-bath.m4a",
     "mediaKind": "video",
@@ -64070,7 +62894,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-26-Chipotle-part1",
-    "number": "EP 44",
+    "number": "EP 50",
     "title": "什么是 Tex-Mex？看懂 Chipotle 四大招牌主食",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -64083,7 +62907,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/chip1-s1-menu.jpg",
+    "coverImage": "./content/episodes/trimmed/chip1-s1-menu.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chip1-s1-menu.mp4",
     "audioUrl": "./content/episodes/trimmed/chip1-s1-menu.m4a",
     "mediaKind": "video",
@@ -64618,7 +63442,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-5-How-to-Start-Any-Conversation-th",
-    "number": "EP 43",
+    "number": "EP 49",
     "title": "高情商开场白：TED 教你如何轻松开启任何对话",
     "speaker": "Chris Fenning",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -64632,7 +63456,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.webp",
+    "coverImage": "./content/episodes/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.f399.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/How%20to%20Start%20Any%20Conversation%20the%20Right%20Way%20%EF%BD%9C%20Chris%20Fenning%20%EF%BD%9C%20TED.f399.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -67581,7 +66405,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-17-s2-foodcourt",
-    "number": "EP 42",
+    "number": "EP 48",
     "title": "坐扶梯逛美食广场：披萨、Popeyes 与 Chick-fil-A",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -67595,7 +66419,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/mall1-s2-foodcourt.jpg",
+    "coverImage": "./content/episodes/trimmed/mall1-s2-foodcourt.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall1-s2-foodcourt.mp4",
     "audioUrl": "./content/episodes/trimmed/mall1-s2-foodcourt.m4a",
     "mediaKind": "video",
@@ -68329,7 +67153,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-69-trimmed-69-micro4",
-    "number": "EP 41",
+    "number": "EP 47",
     "title": "美国竟然不分类垃圾？顺便学地道词 Jaywalking",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -68343,7 +67167,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/%E7%BE%8E%E5%9B%BD%E7%A4%BE%E5%8C%BA%E5%9B%9E%E6%94%B6%E6%97%A5%EF%BC%9A%E9%97%A8%E5%89%8D%E5%9E%83%E5%9C%BE%E6%A1%B6%E4%B8%8E%E6%A8%AA%E7%A9%BF%E9%A9%AC%E8%B7%AF.jpg",
+    "coverImage": "./content/episodes/trimmed/%E7%BE%8E%E5%9B%BD%E7%A4%BE%E5%8C%BA%E5%9B%9E%E6%94%B6%E6%97%A5%EF%BC%9A%E9%97%A8%E5%89%8D%E5%9E%83%E5%9C%BE%E6%A1%B6%E4%B8%8E%E6%A8%AA%E7%A9%BF%E9%A9%AC%E8%B7%AF.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/%E7%BE%8E%E5%9B%BD%E7%A4%BE%E5%8C%BA%E5%9B%9E%E6%94%B6%E6%97%A5%EF%BC%9A%E9%97%A8%E5%89%8D%E5%9E%83%E5%9C%BE%E6%A1%B6%E4%B8%8E%E6%A8%AA%E7%A9%BF%E9%A9%AC%E8%B7%AF.micro.mp4",
     "audioUrl": "./content/episodes/trimmed/%E7%BE%8E%E5%9B%BD%E7%A4%BE%E5%8C%BA%E5%9B%9E%E6%94%B6%E6%97%A5%EF%BC%9A%E9%97%A8%E5%89%8D%E5%9E%83%E5%9C%BE%E6%A1%B6%E4%B8%8E%E6%A8%AA%E7%A9%BF%E9%A9%AC%E8%B7%AF.micro.m4a",
     "mediaKind": "video",
@@ -68816,7 +67640,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-trimmed-39-part2",
-    "number": "EP 40",
+    "number": "EP 46",
     "title": "周五夜独享冻酸奶：纽约女孩的治愈甜品约会",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -68829,7 +67653,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/nyc-week-s1-froyo.jpg",
+    "coverImage": "./content/episodes/trimmed/nyc-week-s1-froyo.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/nyc-week-s1-froyo.mp4",
     "audioUrl": "./content/episodes/trimmed/nyc-week-s1-froyo.m4a",
     "mediaKind": "video",
@@ -69171,7 +67995,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-25-Living-Alone-Diaries-trimmed",
-    "number": "EP 39",
+    "number": "EP 45",
     "title": "Living Alone Diaries（独居一日三餐与蒜香意面）",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -69185,7 +68009,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E4%B8%80%E6%97%A5%E4%B8%89%E9%A4%90%E4%B8%8E%E8%92%9C%E9%A6%99%E6%84%8F%E9%9D%A2%EF%BC%89.jpg",
+    "coverImage": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E4%B8%80%E6%97%A5%E4%B8%89%E9%A4%90%E4%B8%8E%E8%92%9C%E9%A6%99%E6%84%8F%E9%9D%A2%EF%BC%89.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E4%B8%80%E6%97%A5%E4%B8%89%E9%A4%90%E4%B8%8E%E8%92%9C%E9%A6%99%E6%84%8F%E9%9D%A2%EF%BC%89.introcut.bgmcut.trimmed.midcut.mp4",
     "audioUrl": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E4%B8%80%E6%97%A5%E4%B8%89%E9%A4%90%E4%B8%8E%E8%92%9C%E9%A6%99%E6%84%8F%E9%9D%A2%EF%BC%89.introcut.bgmcut.trimmed.midcut.m4a",
     "mediaKind": "video",
@@ -69615,7 +68439,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-75-Chick-fil-A-fastfood_micro1",
-    "number": "EP 38",
+    "number": "EP 44",
     "title": "Chick-fil-A 柜台点单：鸡肉三明治、鸡块与堂食付款",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -69628,7 +68452,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/Chick-fil-A%20%E6%9F%9C%E5%8F%B0%E7%82%B9%E5%8D%95%EF%BC%9A%E9%B8%A1%E8%82%89%E4%B8%89%E6%98%8E%E6%B2%BB%E3%80%81%E9%B8%A1%E5%9D%97%E4%B8%8E%E5%A0%82%E9%A3%9F%E4%BB%98%E6%AC%BE.jpg",
+    "coverImage": "./content/episodes/trimmed/Chick-fil-A%20%E6%9F%9C%E5%8F%B0%E7%82%B9%E5%8D%95%EF%BC%9A%E9%B8%A1%E8%82%89%E4%B8%89%E6%98%8E%E6%B2%BB%E3%80%81%E9%B8%A1%E5%9D%97%E4%B8%8E%E5%A0%82%E9%A3%9F%E4%BB%98%E6%AC%BE.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Chick-fil-A%20%E6%9F%9C%E5%8F%B0%E7%82%B9%E5%8D%95%EF%BC%9A%E9%B8%A1%E8%82%89%E4%B8%89%E6%98%8E%E6%B2%BB%E3%80%81%E9%B8%A1%E5%9D%97%E4%B8%8E%E5%A0%82%E9%A3%9F%E4%BB%98%E6%AC%BE.micro.mp4",
     "audioUrl": "./content/episodes/trimmed/Chick-fil-A%20%E6%9F%9C%E5%8F%B0%E7%82%B9%E5%8D%95%EF%BC%9A%E9%B8%A1%E8%82%89%E4%B8%89%E6%98%8E%E6%B2%BB%E3%80%81%E9%B8%A1%E5%9D%97%E4%B8%8E%E5%A0%82%E9%A3%9F%E4%BB%98%E6%AC%BE.micro.m4a",
     "mediaKind": "video",
@@ -70348,7 +69172,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-17-trimmed-17-part1",
-    "number": "EP 37",
+    "number": "EP 43",
     "title": "逛美式商场主入口：无障碍坡道、导览图与楼层",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -70362,7 +69186,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/mall1-s1-entrance.jpg",
+    "coverImage": "./content/episodes/trimmed/mall1-s1-entrance.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall1-s1-entrance.mp4",
     "audioUrl": "./content/episodes/trimmed/mall1-s1-entrance.m4a",
     "mediaKind": "video",
@@ -71010,7 +69834,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-trimmed-38-part1",
-    "number": "EP 36",
+    "number": "EP 42",
     "title": "纽约独居消费实录：一杯 9 美元拿铁与日常开销",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -71024,7 +69848,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/spend-s1-latte.jpg",
+    "coverImage": "./content/episodes/trimmed/spend-s1-latte.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/spend-s1-latte.mp4",
     "audioUrl": "./content/episodes/trimmed/spend-s1-latte.m4a",
     "mediaKind": "video",
@@ -71454,7 +70278,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-15-trimmed-15-part2",
-    "number": "EP 35",
+    "number": "EP 41",
     "title": "轮胎、刹车、油箱与混动车：车身外观英语",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -71468,7 +70292,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/car2-s1-exterior.jpg",
+    "coverImage": "./content/episodes/trimmed/car2-s1-exterior.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/car2-s1-exterior.mp4",
     "audioUrl": "./content/episodes/trimmed/car2-s1-exterior.m4a",
     "mediaKind": "video",
@@ -71857,7 +70681,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-2-73-Questions-With-Kendall-Jenner",
-    "number": "EP 34",
+    "number": "EP 40",
     "title": "Kendall Jenner 73 问：Vogue 豪宅快问快答",
     "speaker": "Kendall Jenner",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -71870,7 +70694,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.webp",
+    "coverImage": "./content/episodes/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/73%20Questions%20With%20Kendall%20Jenner%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -75038,7 +73862,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-22-trimmed-22-part1",
-    "number": "EP 33",
+    "number": "EP 39",
     "title": "推车进超市：有机 vs 常规蔬果与电子秤称重",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -75051,7 +73875,7 @@ export const LOCAL_EPISODES = [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/groc1-s1-organic.jpg",
+    "coverImage": "./content/episodes/trimmed/groc1-s1-organic.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/groc1-s1-organic.mp4",
     "audioUrl": "./content/episodes/trimmed/groc1-s1-organic.m4a",
     "mediaKind": "video",
@@ -75632,15 +74456,15 @@ export const LOCAL_EPISODES = [
     "level": "初级"
   },
   {
-    "id": "local-34-trimmed-34-part2",
-    "number": "EP 32",
-    "title": "厨房与客厅清洁：擦拭、抛光与吸尘实用动词",
+    "id": "local-34-s3-mirror",
+    "number": "EP 38",
+    "title": "擦镜子与全屋收尾清洁：玻璃水、纸巾与常用动词",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
     "durationSec": 443,
-    "durationLabel": "07:23",
+    "durationLabel": "02:37",
     "date": "2026/10/28",
     "tags": [
       "居家生活",
@@ -75648,41 +74472,977 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%202%29.jpg",
-    "mediaUrl": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%202%29.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%202%29.trimmed.m4a",
+    "coverImage": "./content/episodes/trimmed/chores2-s3-mirror.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/chores2-s3-mirror.mp4",
+    "audioUrl": "./content/episodes/trimmed/chores2-s3-mirror.m4a",
     "mediaKind": "video",
     "sceneBadge": "居家生活",
-    "skipRanges": [
-      [
-        32.81,
-        34.59
-      ],
-      [
-        57.3,
-        60.62
-      ],
-      [
-        81.74,
-        84.49
-      ],
-      [
-        104.15,
-        108.45
-      ],
-      [
-        190.83,
-        197.13
-      ],
-      [
-        214.42,
-        216.91
-      ],
-      [
-        442.46,
-        443.0
-      ]
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.06,
+        "end": 3.58,
+        "speaker": "Speaker",
+        "en": "and now I have to wipe down and clean the mirror.",
+        "ipa": "/ænd naʊ aɪ hæv tuː waɪp daʊn ænd kliːn ðə ˈmɪrər/",
+        "zh": "现在我得擦拭并清洁镜子。",
+        "highlights": []
+      },
+      {
+        "id": 2,
+        "start": 3.62,
+        "end": 10.56,
+        "speaker": "Speaker",
+        "en": "This is a mirror and I clean the mirror with glass cleaner and a paper towel.",
+        "ipa": "/ðɪs ɪz ə ˈmɪrər ænd aɪ kliːn ðə ˈmɪrər wɪð ɡlæs ˈkliːnɜːr ænd ə ˈpeɪpər ˈtaʊəl/",
+        "zh": "这是一面镜子，我用玻璃清洁剂和纸巾来清洁镜子。",
+        "highlights": [
+          {
+            "text": "mirror",
+            "key": "mirror",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 10.6,
+        "end": 16.86,
+        "speaker": "Speaker",
+        "en": "I am spraying the glass cleaner on the mirror,",
+        "ipa": "/aɪ æm ˈspreɪɪŋ ðə ɡlæs ˈkliːnɜːr ɑːn ðə ˈmɪrər/",
+        "zh": "我正在把玻璃清洁剂喷在镜子上，",
+        "highlights": [
+          {
+            "text": "spraying",
+            "key": "spray",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 16.86,
+        "end": 23.67,
+        "speaker": "Speaker",
+        "en": "And now it's time to wipe the spray on the mirror.",
+        "ipa": "/ænd naʊ ɪts taɪm tuː waɪp ðə spreɪ ɑːn ðə ˈmɪrər/",
+        "zh": "现在是时候把镜子上的喷雾擦拭匀了。",
+        "highlights": [
+          {
+            "text": "wipe",
+            "key": "wipe",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 23.71,
+        "end": 26.97,
+        "speaker": "Speaker",
+        "en": "I am cleaning the mirror.",
+        "ipa": "/aɪ æm ˈkliːnɪŋ ðə ˈmɪrər/",
+        "zh": "我正在清理镜子。",
+        "highlights": [
+          {
+            "text": "cleaning",
+            "key": "clean",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 27.01,
+        "end": 31.34,
+        "speaker": "Speaker",
+        "en": "I just finished cleaning the mirror.",
+        "ipa": "/aɪ dʒʌst ˈfɪnɪʃt ˈkliːnɪŋ ðə ˈmɪrər/",
+        "zh": "我刚把镜子清理完。",
+        "highlights": [
+          {
+            "text": "just finished",
+            "key": "just finished",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 31.38,
+        "end": 35.3,
+        "speaker": "Speaker",
+        "en": "I wiped it from the top to the bottom and now it looks",
+        "ipa": "/aɪ waɪpt ɪt frʌm ðə tɑːp tuː ðə ˈbɑːtəm ænd naʊ ɪts lʊks/",
+        "zh": "我从上到下把它擦了一遍，现在它看起来好干净，",
+        "highlights": [
+          {
+            "text": "from the top to the bottom",
+            "key": "from top to bottom",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 35.3,
+        "end": 39.88,
+        "speaker": "Speaker",
+        "en": "so clean there aren't any smudges and now I can take a picture.",
+        "ipa": "/soʊ kliːn ðer ɑːrnt ˈeni ˈsmʌdʒɪz ænd naʊ aɪ kæn teɪk ə ˈpɪktʃər/",
+        "zh": "没有任何污渍，现在我可以拍张照片了。",
+        "highlights": [
+          {
+            "text": "smudges",
+            "key": "smudge",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 39.92,
+        "end": 42.66,
+        "speaker": "Speaker",
+        "en": "I am taking this video seriously.",
+        "ipa": "/aɪ æm ˈteɪkɪŋ ðɪs ˈvɪdioʊ ˈsɪriəsli/",
+        "zh": "我很严肃认真地在拍这个视频。",
+        "highlights": [
+          {
+            "text": "seriously",
+            "key": "seriously",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 42.7,
+        "end": 50.7,
+        "speaker": "Speaker",
+        "en": "So I'm going to deep clean my apartment and another way to clean something is to polish.",
+        "ipa": "/soʊ aɪm ˈɡuːɪŋ tuː diːp kliːn maɪ əˈpɑːrtmənt ænd əˈnʌðər weɪ tuː kliːn ˈsʌmθɪŋ ɪz tuː ˈpɑːlɪʃ/",
+        "zh": "所以我要深度清洁我的公寓，而清洁某物的另一种方法是抛光。",
+        "highlights": [
+          {
+            "text": "deep clean",
+            "key": "deep clean",
+            "chip": "indigo"
+          },
+          {
+            "text": "polish",
+            "key": "polish",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 50.74,
+        "end": 55.8,
+        "speaker": "Speaker",
+        "en": "So I'm going to show you guys how to polish something like a TV stand.",
+        "ipa": "/soʊ aɪm ˈɡuːɪŋ tuː ʃoʊ juː ɡaɪz haʊ tuː ˈpɑːlɪʃ ˈsʌmθɪŋ laɪk ə tiː viː stænd/",
+        "zh": "所以我要向大家展示如何抛光像电视柜这样的东西。",
+        "highlights": [
+          {
+            "text": "TV stand",
+            "key": "TV stand",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 55.84,
+        "end": 58.88,
+        "speaker": "Speaker",
+        "en": "To polish something makes it shiny.",
+        "ipa": "/tuː ˈpɑːlɪʃ ˈsʌmθɪŋ meɪks ɪt ˈʃaɪni/",
+        "zh": "抛光某物会使它变得光亮。",
+        "highlights": [
+          {
+            "text": "shiny",
+            "key": "shiny",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 58.92,
+        "end": 65.56,
+        "speaker": "Speaker",
+        "en": "Well, I going to use this rag I will spray this pledge (this is pledge)",
+        "ipa": "/wel, aɪ ˈɡuːɪŋ tuː juːz ðɪs ræɡ aɪ wɪl spreɪ ðɪs pledʒ (ðɪs ɪz pledʒ) ænd/",
+        "zh": "嗯，我打算用这块抹布，我会喷上这个Pledge家具光亮剂（这是pledge），",
+        "highlights": [
+          {
+            "text": "rag",
+            "key": "rag",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 65.56,
+        "end": 69.21,
+        "speaker": "Speaker",
+        "en": "and this will make my TV stand shinier.",
+        "ipa": "/ðɪs wɪl meɪk maɪ tiː viː stænd ˈʃaɪniər/",
+        "zh": "这会让我的电视柜更亮。",
+        "highlights": [
+          {
+            "text": "shinier",
+            "key": "shiny",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 69.25,
+        "end": 72.47,
+        "speaker": "Speaker",
+        "en": "I'm spraying this onto the rag.",
+        "ipa": "/aɪm ˈspreɪɪŋ ðɪs ˈɑːntuː ðə ræɡ/",
+        "zh": "我正把这个喷在抹布上。",
+        "highlights": [
+          {
+            "text": "onto",
+            "key": "onto",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 72.51,
+        "end": 75.88,
+        "speaker": "Speaker",
+        "en": "When you polish something, you make it shinier.",
+        "ipa": "/wɛn ju ˈpɑlɪʃ ˈsʌmθɪŋ, ju meɪk ɪt ˈʃaɪnɪər./",
+        "zh": "当你给某物抛光时，你会让它变得更亮。",
+        "highlights": [
+          {
+            "text": "polish",
+            "key": "polish",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 75.92,
+        "end": 82.25,
+        "speaker": "Speaker",
+        "en": "So I'm going to lift this sound bar and wipe down all the dust from my TV stand.",
+        "ipa": "/soʊ aɪm ˈɡoʊɪŋ tu lɪft ðɪs saʊnd bɑr ænd waɪp daʊn ɔl ðə dʌst frʌm maɪ ti ˈvi stænd./",
+        "zh": "所以我要把这个回音壁抬起来，把电视柜上的灰尘全都擦掉。",
+        "highlights": [
+          {
+            "text": "wipe down",
+            "key": "wipe down",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 82.29,
+        "end": 89.46,
+        "speaker": "Speaker",
+        "en": "I am polishing my TV stand, and I am wiping away all the dirt, all the dust,",
+        "ipa": "/aɪ æm ˈpɑlɪʃɪŋ maɪ ti ˈvi stænd ænd aɪ æm ˈwaɪpɪŋ əˈweɪ ɔl ðə dɜrt, ɔl ðə dʌst,/",
+        "zh": "我在擦亮我的电视柜。我在擦掉电视柜上的所有污垢、",
+        "highlights": [
+          {
+            "text": "polishing",
+            "key": "polish",
+            "chip": "orange"
+          },
+          {
+            "text": "wiping away",
+            "key": "wipe away",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 89.46,
+        "end": 92.76,
+        "speaker": "Speaker",
+        "en": "and fingerprints from the TV stand.",
+        "ipa": "/ænd ˈfɪɡərˌprɪnts frʌm ðə ti ˈvi stænd./",
+        "zh": "灰尘和指纹。",
+        "highlights": []
+      },
+      {
+        "id": 20,
+        "start": 92.8,
+        "end": 96.73,
+        "speaker": "Speaker",
+        "en": "Now it's time to dust the blinds.",
+        "ipa": "/naʊ ɪts taɪm tu dʌst ðə blaɪndz./",
+        "zh": "现在是时候给百叶窗除尘了。",
+        "highlights": [
+          {
+            "text": "dust",
+            "key": "dust",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 96.77,
+        "end": 100.2,
+        "speaker": "Speaker",
+        "en": "I dust with a duster.",
+        "ipa": "/aɪ dʌst wɪð ə ˈdʌstər./",
+        "zh": "我用鸡毛掸子（或除尘掸）除尘。",
+        "highlights": [
+          {
+            "text": "duster",
+            "key": "duster",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 100.24,
+        "end": 102.49,
+        "speaker": "Speaker",
+        "en": "This is a duster.",
+        "ipa": "/ðɪs ɪz ə ˈdʌstər./",
+        "zh": "这是一个除尘掸。",
+        "highlights": [
+          {
+            "text": "duster",
+            "key": "duster",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 102.53,
+        "end": 106.3,
+        "speaker": "Speaker",
+        "en": "Dust can be a noun or a verb.",
+        "ipa": "/dʌst kæn bi ə naʊn ɔr ə vɜrb./",
+        "zh": "Dust 既可以作名词，也可以作动词。",
+        "highlights": [
+          {
+            "text": "noun or a verb",
+            "key": "noun or verb",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 106.34,
+        "end": 115.97,
+        "speaker": "Speaker",
+        "en": "Dust is a particle on a surface like a blind and the action is dusting.",
+        "ipa": "/dʌst ɪz ə ˈpɑrtɪkəl ɑn ə ˈsɜrfɪs laɪk ə blaɪnd ænd ði ˈækʃən ɪz ˈdʌstɪŋ./",
+        "zh": "尘土是表面上的颗粒，就像百叶窗上的一样，而清除它的动作就是 dusting。",
+        "highlights": [
+          {
+            "text": "dusting",
+            "key": "dusting",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 116.01,
+        "end": 118.95,
+        "speaker": "Speaker",
+        "en": "I am dusting the blinds.",
+        "ipa": "/aɪ æm ˈdʌstɪŋ ðə blaɪndz./",
+        "zh": "我正在擦拭百叶窗上的灰尘。",
+        "highlights": [
+          {
+            "text": "dusting",
+            "key": "dusting",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 118.99,
+        "end": 124.41,
+        "speaker": "Speaker",
+        "en": "Now I'm going to dust other blinds because I have three windows.",
+        "ipa": "/naʊ aɪm ˈɡoʊɪŋ tu dʌst ˈʌðər blaɪndz bɪˈkʌz aɪ hæv θri ˈwɪndoʊz./",
+        "zh": "现在我要去擦其他百叶窗了，因为我有三个窗户。",
+        "highlights": [
+          {
+            "text": "dust",
+            "key": "dust",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 124.45,
+        "end": 129.74,
+        "speaker": "Speaker",
+        "en": "The nice thing about a duster is that it can extend out",
+        "ipa": "/ðə naɪs θɪŋ əˈbaʊt ə ˈdʌstər ɪz ðæt ɪt kæn ɪkˈstɛnd aʊt/",
+        "zh": "除尘掸的好处在于它可以伸长你可以",
+        "highlights": [
+          {
+            "text": "extend out",
+            "key": "extend out",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 129.74,
+        "end": 135.42,
+        "speaker": "Speaker",
+        "en": "and you can dust hard to reach surfaces like a ceiling fan.",
+        "ipa": "/ænd ju kæn dʌst hɑrd tu ritʃ ˈsɜrfɪsɪz laɪk ə ˈsilɪŋ fæn./",
+        "zh": "清理那些很难够到的表面，比如吊扇。",
+        "highlights": [
+          {
+            "text": "hard to reach",
+            "key": "hard to reach",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 135.46,
+        "end": 139.35,
+        "speaker": "Speaker",
+        "en": "I am dusting the ceiling fan.",
+        "ipa": "/aɪ æm ˈdʌstɪŋ ðə ˈsilɪŋ fæn./",
+        "zh": "我正在清理吊扇上的灰尘。",
+        "highlights": [
+          {
+            "text": "ceiling fan",
+            "key": "ceiling fan",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 139.39,
+        "end": 145.65,
+        "speaker": "Speaker",
+        "en": "Time flies by so quickly that I forgot to feed my pets (my animals).",
+        "ipa": "/taɪm flaɪz baɪ soʊ ˈkwɪkli ðæt aɪ fərˈɡɑt tu fid maɪ pɛts (maɪ ˈænəməlz)./",
+        "zh": "时间过得太快了，我差点忘记喂我的宠物（我的动物们）了。",
+        "highlights": [
+          {
+            "text": "Time flies by",
+            "key": "time fly by",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 145.69,
+        "end": 151.32,
+        "speaker": "Speaker",
+        "en": "So for me, this is another household chore because I have to feed my pets three times a day.",
+        "ipa": "/soʊ fɔr mi, ðɪs ɪz əˈnʌðər ˈhaʊsˌhoʊld tʃɔr bɪˈkʌz aɪ hæv tu fid maɪ pɛts θri taɪmz ə deɪ./",
+        "zh": "所以对我来说，这也是一项家务活，因为我一天得喂宠物三次。",
+        "highlights": [
+          {
+            "text": "household chore",
+            "key": "household chore",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 151.36,
+        "end": 156.91,
+        "speaker": "Speaker",
+        "en": "Now it's time to feed my kitten, Rauw, and as you can see he looks pretty hungry.",
+        "ipa": "/naʊ ɪts taɪm tu fid maɪ ˈkɪtən, raʊ, ænd æz ju kæn si hi lʊks ˈprɪti ˈhʌŋɡri./",
+        "zh": "现在是时候喂我的小猫 Rauw 了，正如你所看到的，它看起来挺饿的。",
+        "highlights": [
+          {
+            "text": "pretty hungry",
+            "key": "pretty hungry",
+            "chip": "pink"
+          }
+        ]
+      }
     ],
+    "level": "初级"
+  },
+  {
+    "id": "local-34-s2-table",
+    "number": "EP 37",
+    "title": "养宠家庭地毯除味与玻璃茶几擦拭英语表达",
+    "speaker": "Ariannita la Gringa",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "初级",
+    "durationSec": 443,
+    "durationLabel": "02:08",
+    "date": "2026/10/28",
+    "tags": [
+      "居家生活",
+      "生活英语",
+      "日常对话"
+    ],
+    "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
+    "coverImage": "./content/episodes/trimmed/chores2-s2-table.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/chores2-s2-table.mp4",
+    "audioUrl": "./content/episodes/trimmed/chores2-s2-table.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.02,
+        "end": 6.65,
+        "speaker": "Speaker",
+        "en": "Before vacuuming the rug in my living room I like to use this pet fresh odor eliminator,",
+        "ipa": "/bɪˈfɔːr ˈvækjuːmɪŋ ðə rʌɡ ɪn maɪ ˈlɪvɪŋ ruːm aɪ laɪk tuː juːz ðɪs pet freʃ ˈoʊdər ɪˈlɪmɪneɪtər/",
+        "zh": "在吸客厅地毯之前，我喜欢用这个宠物清新除味剂，",
+        "highlights": [
+          {
+            "text": "odor eliminator",
+            "key": "odor eliminator",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 6.65,
+        "end": 8.61,
+        "speaker": "Speaker",
+        "en": "because I do have two pets",
+        "ipa": "/bɪˈkəz aɪ duː hæv tuː pets/",
+        "zh": "因为我确实养了两只宠物，",
+        "highlights": []
+      },
+      {
+        "id": 3,
+        "start": 8.61,
+        "end": 13.35,
+        "speaker": "Speaker",
+        "en": "so I use this pet odor eliminator so the rug doesn't smell bad.",
+        "ipa": "/soʊ aɪ juːz ðɪs pet ˈoʊdər ɪˈlɪmɪneɪtər soʊ ðə rʌɡ ˈdʌzənt smel bæd/",
+        "zh": "所以我用这个宠物除味剂，这样地毯就不会有异味了。",
+        "highlights": [
+          {
+            "text": "odor eliminator",
+            "key": "odor eliminator",
+            "chip": "orange"
+          },
+          {
+            "text": "smell bad",
+            "key": "smell bad",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 13.39,
+        "end": 17.31,
+        "speaker": "Speaker",
+        "en": "And I have to make sure to pour it all over my rug.",
+        "ipa": "/ænd aɪ hæv tuː meɪk ʃʊr tuː pɔːr ɪt ɔːl ˈoʊvər maɪ rʌɡ/",
+        "zh": "而且我得确保把它均匀地倒在地毯各处。",
+        "highlights": [
+          {
+            "text": "make sure",
+            "key": "make sure",
+            "chip": "pink"
+          },
+          {
+            "text": "all over",
+            "key": "all over",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 17.35,
+        "end": 23.17,
+        "speaker": "Speaker",
+        "en": "Now that I put the pet odor eliminator on my rug I can finally start vacuuming.",
+        "ipa": "/naʊ ðæt aɪ pʊt ðə pet ˈoʊdər ɪˈlɪmɪneɪtər ɑːn maɪ rʌɡ aɪ kæn ˈfaɪnəli stɑːrt ˈvækjuːmɪŋ/",
+        "zh": "现在既然把宠物除味剂洒在地毯上了，我终于可以开始吸尘了。",
+        "highlights": [
+          {
+            "text": "Now that",
+            "key": "Now that",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 23.21,
+        "end": 27.58,
+        "speaker": "Speaker",
+        "en": "I will turn on the vacuum with this power button",
+        "ipa": "/aɪ wɪl tɜːrn ɑːn ðə ˈvækjuəm wɪð ðɪs ˈpaʊər ˈbʌtn/",
+        "zh": "我要按下这个电源按钮打开吸尘器，",
+        "highlights": [
+          {
+            "text": "turn on",
+            "key": "turn on",
+            "chip": "indigo"
+          },
+          {
+            "text": "power button",
+            "key": "power button",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 27.58,
+        "end": 32.85,
+        "speaker": "Speaker",
+        "en": "and it's really loud and now it's time to start vacuuming.",
+        "ipa": "/ænd ɪts ˈriːəli laʊd ænd naʊ ɪts taɪm tuː stɑːrt ˈvækjuːmɪŋ/",
+        "zh": "声音非常大，现在是时候开始吸尘了。",
+        "highlights": []
+      },
+      {
+        "id": 8,
+        "start": 39.15,
+        "end": 43.74,
+        "speaker": "Speaker",
+        "en": "So I just vacuumed up all the dust and the hair from my rug",
+        "ipa": "/soʊ aɪ dʒʌst ˈvækjuːmd ʌp ɔːl ðə dʌst ænd ðə her frʌm maɪ rʌɡ/",
+        "zh": "我刚刚把地毯上的灰尘和毛发都吸了上来，",
+        "highlights": [
+          {
+            "text": "vacuumed up",
+            "key": "vacuum up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 43.74,
+        "end": 48.95,
+        "speaker": "Speaker",
+        "en": "and all the dust and hair particles are inside this vacuum cleaner,",
+        "ipa": "/ænd ɔːl ðə dʌst ænd her ˈpɑːrtɪklz ɑːr ɪnˈsaɪd ðɪs ˈvækjuəm ˈkliːnɜːr/",
+        "zh": "所有的灰尘和毛发颗粒现在都在这个吸尘器里面，",
+        "highlights": [
+          {
+            "text": "particles",
+            "key": "particle",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 48.95,
+        "end": 52.53,
+        "speaker": "Speaker",
+        "en": "and now I have to empty this in the trash can.",
+        "ipa": "/ænd naʊ aɪ hæv tuː ˈempti ðɪs ɪn ðə træʃ kæn/",
+        "zh": "现在我得把这个倒进垃圾桶里。",
+        "highlights": [
+          {
+            "text": "empty",
+            "key": "empty",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 52.57,
+        "end": 56.44,
+        "speaker": "Speaker",
+        "en": "Now I'm going to empty this container in the trash can.",
+        "ipa": "/naʊ aɪm ˈɡuːɪŋ tuː ˈempti ðɪs kənˈteɪnər ɪn ðə træʃ kæn/",
+        "zh": "现在我要把这个容器里的东西倒进垃圾桶。",
+        "highlights": [
+          {
+            "text": "container",
+            "key": "container",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 58.93,
+        "end": 63.12,
+        "speaker": "Speaker",
+        "en": "Now that this container is empty I'm going to attach",
+        "ipa": "/naʊ ðæt ðɪs kənˈteɪnər ɪz ˈempti aɪm ˈɡuːɪŋ tuː əˈtætʃ/",
+        "zh": "既然这个容器空了，",
+        "highlights": [
+          {
+            "text": "attach",
+            "key": "attach",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 63.12,
+        "end": 66.91,
+        "speaker": "Speaker",
+        "en": "it back to the vacuum cleaner (hook it back up)",
+        "ipa": "/ɪt bæk tuː ðə ˈvækjuəm ˈkliːnɜːr (hʊk ɪt bæk ʌp)/",
+        "zh": "我打算把它重新装回吸尘器上（把它重新挂好/安好），",
+        "highlights": [
+          {
+            "text": "hook it back up",
+            "key": "hook back up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 66.91,
+        "end": 70.78,
+        "speaker": "Speaker",
+        "en": "and now it's time to put this back in the closet",
+        "ipa": "/ænd naʊ ɪts taɪm tuː pʊt ðɪs bæk ɪn ðə ˈklɑːzɪt/",
+        "zh": "现在该把它放回衣橱了，",
+        "highlights": [
+          {
+            "text": "closet",
+            "key": "closet",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 70.78,
+        "end": 73.83,
+        "speaker": "Speaker",
+        "en": "because I'm finished vacuuming my rug.",
+        "ipa": "/bɪˈkəz aɪm ˈfɪnɪʃt ˈvækjuːmɪŋ maɪ rʌɡ/",
+        "zh": "因为我的地毯已经吸完尘了。",
+        "highlights": []
+      },
+      {
+        "id": 16,
+        "start": 73.87,
+        "end": 80.43,
+        "speaker": "Speaker",
+        "en": "After vacuuming the rug the next thing to do is to clean this glass table.",
+        "ipa": "/ˈæftər ˈvækjuːmɪŋ ðə rʌɡ ðə nekst θɪŋ tuː duː ɪz tuː kliːn ðɪs ɡlæs ˈteɪbl/",
+        "zh": "吸完地毯后，接下来要做的事就是清洁这张玻璃桌。",
+        "highlights": [
+          {
+            "text": "the next thing to do",
+            "key": "the next thing to do",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 80.47,
+        "end": 87.6,
+        "speaker": "Speaker",
+        "en": "Well to clean a glass table you need two items, You need glass cleaner (glass cleaner)",
+        "ipa": "/wel tuː kliːn ə ɡlæs ˈteɪbl juː niːd tuː ˈaɪtəmz juː niːd ɡlæs ˈkliːnɜːr (ɡlæs ˈkliːnɜːr)/",
+        "zh": "嗯，要清洁玻璃桌，你需要两样东西，",
+        "highlights": [
+          {
+            "text": "items",
+            "key": "item",
+            "chip": "orange"
+          },
+          {
+            "text": "glass cleaner",
+            "key": "glass cleaner",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 87.6,
+        "end": 91.83,
+        "speaker": "Speaker",
+        "en": "and you need a roll of paper towels (paper towels).",
+        "ipa": "/ænd juː niːd ə roʊl əv ˈpeɪpər ˈtaʊəlz (ˈpeɪpər ˈtaʊəlz)/",
+        "zh": "你需要玻璃清洁剂（玻璃清洁剂）和一卷纸巾（纸巾）。",
+        "highlights": [
+          {
+            "text": "paper towels",
+            "key": "paper towels",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 91.87,
+        "end": 96.77,
+        "speaker": "Speaker",
+        "en": "So before cleaning this glass table I have already moved the things",
+        "ipa": "/soʊ bɪˈfɔːr ˈkliːnɪŋ ðɪs ɡlæs ˈteɪbl aɪ hæv ɔːlˈredi muːvd ðə θɪŋz/",
+        "zh": "所以在清洁这张玻璃桌之前，我已经把桌上的东",
+        "highlights": [
+          {
+            "text": "already",
+            "key": "already",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 96.77,
+        "end": 99.69,
+        "speaker": "Speaker",
+        "en": "that were on the table like decorations.",
+        "ipa": "/ðæt wɜːr ɑːn ðə ˈteɪbl laɪk ˌdekəˈreɪʃnz/",
+        "zh": "西（比如装饰品）都移开了。",
+        "highlights": [
+          {
+            "text": "decorations",
+            "key": "decoration",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 99.73,
+        "end": 103.18,
+        "speaker": "Speaker",
+        "en": "Now it's time to clean the glass table.",
+        "ipa": "/naʊ ɪts taɪm tuː kliːn ðə ɡlæs ˈteɪbl/",
+        "zh": "现在是时候清洁玻璃桌了。",
+        "highlights": [
+          {
+            "text": "Now it's time to",
+            "key": "It's time to",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 103.22,
+        "end": 108.68,
+        "speaker": "Speaker",
+        "en": "I have to take off the cap from the glass cleaner",
+        "ipa": "/aɪ hæv tuː teɪk ɔːf ðə kæp frʌm ðə ɡlæs ˈkliːnɜːr/",
+        "zh": "我得把玻璃清洁剂的盖子取下来然后我得按下这个喷嘴，",
+        "highlights": [
+          {
+            "text": "take off",
+            "key": "take off",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 108.68,
+        "end": 115.59,
+        "speaker": "Speaker",
+        "en": "and I have to press down this nozzle and spray it on the table",
+        "ipa": "/ænd aɪ hæv tuː pres daʊn ðɪs ˈnɑːzl ænd spreɪ ɪt ɑːn ðə ˈteɪbl/",
+        "zh": "把它喷在桌子上接着我会扯下一张纸巾，",
+        "highlights": [
+          {
+            "text": "press down",
+            "key": "press down",
+            "chip": "indigo"
+          },
+          {
+            "text": "nozzle",
+            "key": "nozzle",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 115.59,
+        "end": 123.49,
+        "speaker": "Speaker",
+        "en": "and then I will tear off one paper towel and then wipe down this table.",
+        "ipa": "/ænd ðen aɪ wɪl ter ɔːf wʌn ˈpeɪpər ˈtaʊəl ænd ðen waɪp daʊn ðɪs ˈteɪbl/",
+        "zh": "然后把这张桌子擦干净。",
+        "highlights": []
+      },
+      {
+        "id": 25,
+        "start": 123.53,
+        "end": 127.57,
+        "speaker": "Speaker",
+        "en": "I just finished cleaning and wiping down this glass table",
+        "ipa": "/aɪ dʒʌst ˈfɪnɪʃt ˈkliːnɪŋ ænd ˈwaɪpɪŋ daʊn ðɪs ɡlæs ˈteɪbl/",
+        "zh": "我刚刚完成了玻璃桌的清洁和擦拭，",
+        "highlights": [
+          {
+            "text": "finished cleaning",
+            "key": "finish doing",
+            "chip": "indigo"
+          }
+        ]
+      }
+    ],
+    "level": "初级"
+  },
+  {
+    "id": "local-34-s1-vacuum",
+    "number": "EP 36",
+    "title": "客厅吸尘实用英语：地毯、硬木地板与搬开家具",
+    "speaker": "Ariannita la Gringa",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "初级",
+    "durationSec": 443,
+    "durationLabel": "02:38",
+    "date": "2026/10/28",
+    "tags": [
+      "居家生活",
+      "生活英语",
+      "日常对话"
+    ],
+    "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
+    "coverImage": "./content/episodes/trimmed/chores2-s1-vacuum.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/chores2-s1-vacuum.mp4",
+    "audioUrl": "./content/episodes/trimmed/chores2-s1-vacuum.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
     "sentences": [
       {
         "id": 1,
@@ -76214,924 +75974,13 @@ export const LOCAL_EPISODES = [
             "chip": "pink"
           }
         ]
-      },
-      {
-        "id": 34,
-        "start": 158.0,
-        "end": 164.63,
-        "speaker": "Speaker",
-        "en": "Before vacuuming the rug in my living room I like to use this pet fresh odor eliminator,",
-        "ipa": "/bɪˈfɔːr ˈvækjuːmɪŋ ðə rʌɡ ɪn maɪ ˈlɪvɪŋ ruːm aɪ laɪk tuː juːz ðɪs pet freʃ ˈoʊdər ɪˈlɪmɪneɪtər/",
-        "zh": "在吸客厅地毯之前，我喜欢用这个宠物清新除味剂，",
-        "highlights": [
-          {
-            "text": "odor eliminator",
-            "key": "odor eliminator",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 35,
-        "start": 164.63,
-        "end": 166.59,
-        "speaker": "Speaker",
-        "en": "because I do have two pets",
-        "ipa": "/bɪˈkəz aɪ duː hæv tuː pets/",
-        "zh": "因为我确实养了两只宠物，",
-        "highlights": []
-      },
-      {
-        "id": 36,
-        "start": 166.59,
-        "end": 171.33,
-        "speaker": "Speaker",
-        "en": "so I use this pet odor eliminator so the rug doesn't smell bad.",
-        "ipa": "/soʊ aɪ juːz ðɪs pet ˈoʊdər ɪˈlɪmɪneɪtər soʊ ðə rʌɡ ˈdʌzənt smel bæd/",
-        "zh": "所以我用这个宠物除味剂，这样地毯就不会有异味了。",
-        "highlights": [
-          {
-            "text": "odor eliminator",
-            "key": "odor eliminator",
-            "chip": "orange"
-          },
-          {
-            "text": "smell bad",
-            "key": "smell bad",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 37,
-        "start": 171.37,
-        "end": 175.29,
-        "speaker": "Speaker",
-        "en": "And I have to make sure to pour it all over my rug.",
-        "ipa": "/ænd aɪ hæv tuː meɪk ʃʊr tuː pɔːr ɪt ɔːl ˈoʊvər maɪ rʌɡ/",
-        "zh": "而且我得确保把它均匀地倒在地毯各处。",
-        "highlights": [
-          {
-            "text": "make sure",
-            "key": "make sure",
-            "chip": "pink"
-          },
-          {
-            "text": "all over",
-            "key": "all over",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 175.33,
-        "end": 181.15,
-        "speaker": "Speaker",
-        "en": "Now that I put the pet odor eliminator on my rug I can finally start vacuuming.",
-        "ipa": "/naʊ ðæt aɪ pʊt ðə pet ˈoʊdər ɪˈlɪmɪneɪtər ɑːn maɪ rʌɡ aɪ kæn ˈfaɪnəli stɑːrt ˈvækjuːmɪŋ/",
-        "zh": "现在既然把宠物除味剂洒在地毯上了，我终于可以开始吸尘了。",
-        "highlights": [
-          {
-            "text": "Now that",
-            "key": "Now that",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 181.19,
-        "end": 185.56,
-        "speaker": "Speaker",
-        "en": "I will turn on the vacuum with this power button",
-        "ipa": "/aɪ wɪl tɜːrn ɑːn ðə ˈvækjuəm wɪð ðɪs ˈpaʊər ˈbʌtn/",
-        "zh": "我要按下这个电源按钮打开吸尘器，",
-        "highlights": [
-          {
-            "text": "turn on",
-            "key": "turn on",
-            "chip": "indigo"
-          },
-          {
-            "text": "power button",
-            "key": "power button",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 185.56,
-        "end": 190.83,
-        "speaker": "Speaker",
-        "en": "and it's really loud and now it's time to start vacuuming.",
-        "ipa": "/ænd ɪts ˈriːəli laʊd ænd naʊ ɪts taɪm tuː stɑːrt ˈvækjuːmɪŋ/",
-        "zh": "声音非常大，现在是时候开始吸尘了。",
-        "highlights": []
-      },
-      {
-        "id": 41,
-        "start": 197.13,
-        "end": 201.72,
-        "speaker": "Speaker",
-        "en": "So I just vacuumed up all the dust and the hair from my rug",
-        "ipa": "/soʊ aɪ dʒʌst ˈvækjuːmd ʌp ɔːl ðə dʌst ænd ðə her frʌm maɪ rʌɡ/",
-        "zh": "我刚刚把地毯上的灰尘和毛发都吸了上来，",
-        "highlights": [
-          {
-            "text": "vacuumed up",
-            "key": "vacuum up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 42,
-        "start": 201.72,
-        "end": 206.93,
-        "speaker": "Speaker",
-        "en": "and all the dust and hair particles are inside this vacuum cleaner,",
-        "ipa": "/ænd ɔːl ðə dʌst ænd her ˈpɑːrtɪklz ɑːr ɪnˈsaɪd ðɪs ˈvækjuəm ˈkliːnɜːr/",
-        "zh": "所有的灰尘和毛发颗粒现在都在这个吸尘器里面，",
-        "highlights": [
-          {
-            "text": "particles",
-            "key": "particle",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 206.93,
-        "end": 210.51,
-        "speaker": "Speaker",
-        "en": "and now I have to empty this in the trash can.",
-        "ipa": "/ænd naʊ aɪ hæv tuː ˈempti ðɪs ɪn ðə træʃ kæn/",
-        "zh": "现在我得把这个倒进垃圾桶里。",
-        "highlights": [
-          {
-            "text": "empty",
-            "key": "empty",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 210.55,
-        "end": 214.42,
-        "speaker": "Speaker",
-        "en": "Now I'm going to empty this container in the trash can.",
-        "ipa": "/naʊ aɪm ˈɡuːɪŋ tuː ˈempti ðɪs kənˈteɪnər ɪn ðə træʃ kæn/",
-        "zh": "现在我要把这个容器里的东西倒进垃圾桶。",
-        "highlights": [
-          {
-            "text": "container",
-            "key": "container",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 216.91,
-        "end": 221.1,
-        "speaker": "Speaker",
-        "en": "Now that this container is empty I'm going to attach",
-        "ipa": "/naʊ ðæt ðɪs kənˈteɪnər ɪz ˈempti aɪm ˈɡuːɪŋ tuː əˈtætʃ/",
-        "zh": "既然这个容器空了，",
-        "highlights": [
-          {
-            "text": "attach",
-            "key": "attach",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 46,
-        "start": 221.1,
-        "end": 224.89,
-        "speaker": "Speaker",
-        "en": "it back to the vacuum cleaner (hook it back up)",
-        "ipa": "/ɪt bæk tuː ðə ˈvækjuəm ˈkliːnɜːr (hʊk ɪt bæk ʌp)/",
-        "zh": "我打算把它重新装回吸尘器上（把它重新挂好/安好），",
-        "highlights": [
-          {
-            "text": "hook it back up",
-            "key": "hook back up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 224.89,
-        "end": 228.76,
-        "speaker": "Speaker",
-        "en": "and now it's time to put this back in the closet",
-        "ipa": "/ænd naʊ ɪts taɪm tuː pʊt ðɪs bæk ɪn ðə ˈklɑːzɪt/",
-        "zh": "现在该把它放回衣橱了，",
-        "highlights": [
-          {
-            "text": "closet",
-            "key": "closet",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 48,
-        "start": 228.76,
-        "end": 231.81,
-        "speaker": "Speaker",
-        "en": "because I'm finished vacuuming my rug.",
-        "ipa": "/bɪˈkəz aɪm ˈfɪnɪʃt ˈvækjuːmɪŋ maɪ rʌɡ/",
-        "zh": "因为我的地毯已经吸完尘了。",
-        "highlights": []
-      },
-      {
-        "id": 49,
-        "start": 231.85,
-        "end": 238.41,
-        "speaker": "Speaker",
-        "en": "After vacuuming the rug the next thing to do is to clean this glass table.",
-        "ipa": "/ˈæftər ˈvækjuːmɪŋ ðə rʌɡ ðə nekst θɪŋ tuː duː ɪz tuː kliːn ðɪs ɡlæs ˈteɪbl/",
-        "zh": "吸完地毯后，接下来要做的事就是清洁这张玻璃桌。",
-        "highlights": [
-          {
-            "text": "the next thing to do",
-            "key": "the next thing to do",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 238.45,
-        "end": 245.58,
-        "speaker": "Speaker",
-        "en": "Well to clean a glass table you need two items, You need glass cleaner (glass cleaner)",
-        "ipa": "/wel tuː kliːn ə ɡlæs ˈteɪbl juː niːd tuː ˈaɪtəmz juː niːd ɡlæs ˈkliːnɜːr (ɡlæs ˈkliːnɜːr)/",
-        "zh": "嗯，要清洁玻璃桌，你需要两样东西，",
-        "highlights": [
-          {
-            "text": "items",
-            "key": "item",
-            "chip": "orange"
-          },
-          {
-            "text": "glass cleaner",
-            "key": "glass cleaner",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 245.58,
-        "end": 249.81,
-        "speaker": "Speaker",
-        "en": "and you need a roll of paper towels (paper towels).",
-        "ipa": "/ænd juː niːd ə roʊl əv ˈpeɪpər ˈtaʊəlz (ˈpeɪpər ˈtaʊəlz)/",
-        "zh": "你需要玻璃清洁剂（玻璃清洁剂）和一卷纸巾（纸巾）。",
-        "highlights": [
-          {
-            "text": "paper towels",
-            "key": "paper towels",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 249.85,
-        "end": 254.75,
-        "speaker": "Speaker",
-        "en": "So before cleaning this glass table I have already moved the things",
-        "ipa": "/soʊ bɪˈfɔːr ˈkliːnɪŋ ðɪs ɡlæs ˈteɪbl aɪ hæv ɔːlˈredi muːvd ðə θɪŋz/",
-        "zh": "所以在清洁这张玻璃桌之前，我已经把桌上的东",
-        "highlights": [
-          {
-            "text": "already",
-            "key": "already",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 53,
-        "start": 254.75,
-        "end": 257.67,
-        "speaker": "Speaker",
-        "en": "that were on the table like decorations.",
-        "ipa": "/ðæt wɜːr ɑːn ðə ˈteɪbl laɪk ˌdekəˈreɪʃnz/",
-        "zh": "西（比如装饰品）都移开了。",
-        "highlights": [
-          {
-            "text": "decorations",
-            "key": "decoration",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 257.71,
-        "end": 261.16,
-        "speaker": "Speaker",
-        "en": "Now it's time to clean the glass table.",
-        "ipa": "/naʊ ɪts taɪm tuː kliːn ðə ɡlæs ˈteɪbl/",
-        "zh": "现在是时候清洁玻璃桌了。",
-        "highlights": [
-          {
-            "text": "Now it's time to",
-            "key": "It's time to",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 261.2,
-        "end": 266.66,
-        "speaker": "Speaker",
-        "en": "I have to take off the cap from the glass cleaner",
-        "ipa": "/aɪ hæv tuː teɪk ɔːf ðə kæp frʌm ðə ɡlæs ˈkliːnɜːr/",
-        "zh": "我得把玻璃清洁剂的盖子取下来然后我得按下这个喷嘴，",
-        "highlights": [
-          {
-            "text": "take off",
-            "key": "take off",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 56,
-        "start": 266.66,
-        "end": 273.57,
-        "speaker": "Speaker",
-        "en": "and I have to press down this nozzle and spray it on the table",
-        "ipa": "/ænd aɪ hæv tuː pres daʊn ðɪs ˈnɑːzl ænd spreɪ ɪt ɑːn ðə ˈteɪbl/",
-        "zh": "把它喷在桌子上接着我会扯下一张纸巾，",
-        "highlights": [
-          {
-            "text": "press down",
-            "key": "press down",
-            "chip": "indigo"
-          },
-          {
-            "text": "nozzle",
-            "key": "nozzle",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 57,
-        "start": 273.57,
-        "end": 281.47,
-        "speaker": "Speaker",
-        "en": "and then I will tear off one paper towel and then wipe down this table.",
-        "ipa": "/ænd ðen aɪ wɪl ter ɔːf wʌn ˈpeɪpər ˈtaʊəl ænd ðen waɪp daʊn ðɪs ˈteɪbl/",
-        "zh": "然后把这张桌子擦干净。",
-        "highlights": []
-      },
-      {
-        "id": 58,
-        "start": 281.51,
-        "end": 285.61,
-        "speaker": "Speaker",
-        "en": "I just finished cleaning and wiping down this glass table",
-        "ipa": "/aɪ dʒʌst ˈfɪnɪʃt ˈkliːnɪŋ ænd ˈwaɪpɪŋ daʊn ðɪs ɡlæs ˈteɪbl/",
-        "zh": "我刚刚完成了玻璃桌的清洁和擦拭，",
-        "highlights": [
-          {
-            "text": "finished cleaning",
-            "key": "finish doing",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 59,
-        "start": 285.61,
-        "end": 289.13,
-        "speaker": "Speaker",
-        "en": "and now I have to wipe down and clean the mirror.",
-        "ipa": "/ænd naʊ aɪ hæv tuː waɪp daʊn ænd kliːn ðə ˈmɪrər/",
-        "zh": "现在我得擦拭并清洁镜子。",
-        "highlights": []
-      },
-      {
-        "id": 60,
-        "start": 289.17,
-        "end": 296.11,
-        "speaker": "Speaker",
-        "en": "This is a mirror and I clean the mirror with glass cleaner and a paper towel.",
-        "ipa": "/ðɪs ɪz ə ˈmɪrər ænd aɪ kliːn ðə ˈmɪrər wɪð ɡlæs ˈkliːnɜːr ænd ə ˈpeɪpər ˈtaʊəl/",
-        "zh": "这是一面镜子，我用玻璃清洁剂和纸巾来清洁镜子。",
-        "highlights": [
-          {
-            "text": "mirror",
-            "key": "mirror",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 61,
-        "start": 296.15,
-        "end": 302.41,
-        "speaker": "Speaker",
-        "en": "I am spraying the glass cleaner on the mirror,",
-        "ipa": "/aɪ æm ˈspreɪɪŋ ðə ɡlæs ˈkliːnɜːr ɑːn ðə ˈmɪrər/",
-        "zh": "我正在把玻璃清洁剂喷在镜子上，",
-        "highlights": [
-          {
-            "text": "spraying",
-            "key": "spray",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 62,
-        "start": 302.41,
-        "end": 309.22,
-        "speaker": "Speaker",
-        "en": "And now it's time to wipe the spray on the mirror.",
-        "ipa": "/ænd naʊ ɪts taɪm tuː waɪp ðə spreɪ ɑːn ðə ˈmɪrər/",
-        "zh": "现在是时候把镜子上的喷雾擦拭匀了。",
-        "highlights": [
-          {
-            "text": "wipe",
-            "key": "wipe",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 63,
-        "start": 309.26,
-        "end": 312.52,
-        "speaker": "Speaker",
-        "en": "I am cleaning the mirror.",
-        "ipa": "/aɪ æm ˈkliːnɪŋ ðə ˈmɪrər/",
-        "zh": "我正在清理镜子。",
-        "highlights": [
-          {
-            "text": "cleaning",
-            "key": "clean",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 64,
-        "start": 312.56,
-        "end": 316.89,
-        "speaker": "Speaker",
-        "en": "I just finished cleaning the mirror.",
-        "ipa": "/aɪ dʒʌst ˈfɪnɪʃt ˈkliːnɪŋ ðə ˈmɪrər/",
-        "zh": "我刚把镜子清理完。",
-        "highlights": [
-          {
-            "text": "just finished",
-            "key": "just finished",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 65,
-        "start": 316.93,
-        "end": 320.85,
-        "speaker": "Speaker",
-        "en": "I wiped it from the top to the bottom and now it looks",
-        "ipa": "/aɪ waɪpt ɪt frʌm ðə tɑːp tuː ðə ˈbɑːtəm ænd naʊ ɪts lʊks/",
-        "zh": "我从上到下把它擦了一遍，现在它看起来好干净，",
-        "highlights": [
-          {
-            "text": "from the top to the bottom",
-            "key": "from top to bottom",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 66,
-        "start": 320.85,
-        "end": 325.43,
-        "speaker": "Speaker",
-        "en": "so clean there aren't any smudges and now I can take a picture.",
-        "ipa": "/soʊ kliːn ðer ɑːrnt ˈeni ˈsmʌdʒɪz ænd naʊ aɪ kæn teɪk ə ˈpɪktʃər/",
-        "zh": "没有任何污渍，现在我可以拍张照片了。",
-        "highlights": [
-          {
-            "text": "smudges",
-            "key": "smudge",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 67,
-        "start": 325.47,
-        "end": 328.21,
-        "speaker": "Speaker",
-        "en": "I am taking this video seriously.",
-        "ipa": "/aɪ æm ˈteɪkɪŋ ðɪs ˈvɪdioʊ ˈsɪriəsli/",
-        "zh": "我很严肃认真地在拍这个视频。",
-        "highlights": [
-          {
-            "text": "seriously",
-            "key": "seriously",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 68,
-        "start": 328.25,
-        "end": 336.25,
-        "speaker": "Speaker",
-        "en": "So I'm going to deep clean my apartment and another way to clean something is to polish.",
-        "ipa": "/soʊ aɪm ˈɡuːɪŋ tuː diːp kliːn maɪ əˈpɑːrtmənt ænd əˈnʌðər weɪ tuː kliːn ˈsʌmθɪŋ ɪz tuː ˈpɑːlɪʃ/",
-        "zh": "所以我要深度清洁我的公寓，而清洁某物的另一种方法是抛光。",
-        "highlights": [
-          {
-            "text": "deep clean",
-            "key": "deep clean",
-            "chip": "indigo"
-          },
-          {
-            "text": "polish",
-            "key": "polish",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 69,
-        "start": 336.29,
-        "end": 341.35,
-        "speaker": "Speaker",
-        "en": "So I'm going to show you guys how to polish something like a TV stand.",
-        "ipa": "/soʊ aɪm ˈɡuːɪŋ tuː ʃoʊ juː ɡaɪz haʊ tuː ˈpɑːlɪʃ ˈsʌmθɪŋ laɪk ə tiː viː stænd/",
-        "zh": "所以我要向大家展示如何抛光像电视柜这样的东西。",
-        "highlights": [
-          {
-            "text": "TV stand",
-            "key": "TV stand",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 70,
-        "start": 341.39,
-        "end": 344.43,
-        "speaker": "Speaker",
-        "en": "To polish something makes it shiny.",
-        "ipa": "/tuː ˈpɑːlɪʃ ˈsʌmθɪŋ meɪks ɪt ˈʃaɪni/",
-        "zh": "抛光某物会使它变得光亮。",
-        "highlights": [
-          {
-            "text": "shiny",
-            "key": "shiny",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 71,
-        "start": 344.47,
-        "end": 351.11,
-        "speaker": "Speaker",
-        "en": "Well, I going to use this rag I will spray this pledge (this is pledge)",
-        "ipa": "/wel, aɪ ˈɡuːɪŋ tuː juːz ðɪs ræɡ aɪ wɪl spreɪ ðɪs pledʒ (ðɪs ɪz pledʒ) ænd/",
-        "zh": "嗯，我打算用这块抹布，我会喷上这个Pledge家具光亮剂（这是pledge），",
-        "highlights": [
-          {
-            "text": "rag",
-            "key": "rag",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 72,
-        "start": 351.11,
-        "end": 354.76,
-        "speaker": "Speaker",
-        "en": "and this will make my TV stand shinier.",
-        "ipa": "/ðɪs wɪl meɪk maɪ tiː viː stænd ˈʃaɪniər/",
-        "zh": "这会让我的电视柜更亮。",
-        "highlights": [
-          {
-            "text": "shinier",
-            "key": "shiny",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 73,
-        "start": 354.8,
-        "end": 358.02,
-        "speaker": "Speaker",
-        "en": "I'm spraying this onto the rag.",
-        "ipa": "/aɪm ˈspreɪɪŋ ðɪs ˈɑːntuː ðə ræɡ/",
-        "zh": "我正把这个喷在抹布上。",
-        "highlights": [
-          {
-            "text": "onto",
-            "key": "onto",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 74,
-        "start": 358.06,
-        "end": 361.43,
-        "speaker": "Speaker",
-        "en": "When you polish something, you make it shinier.",
-        "ipa": "/wɛn ju ˈpɑlɪʃ ˈsʌmθɪŋ, ju meɪk ɪt ˈʃaɪnɪər./",
-        "zh": "当你给某物抛光时，你会让它变得更亮。",
-        "highlights": [
-          {
-            "text": "polish",
-            "key": "polish",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 75,
-        "start": 361.47,
-        "end": 367.8,
-        "speaker": "Speaker",
-        "en": "So I'm going to lift this sound bar and wipe down all the dust from my TV stand.",
-        "ipa": "/soʊ aɪm ˈɡoʊɪŋ tu lɪft ðɪs saʊnd bɑr ænd waɪp daʊn ɔl ðə dʌst frʌm maɪ ti ˈvi stænd./",
-        "zh": "所以我要把这个回音壁抬起来，把电视柜上的灰尘全都擦掉。",
-        "highlights": [
-          {
-            "text": "wipe down",
-            "key": "wipe down",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 76,
-        "start": 367.84,
-        "end": 375.01,
-        "speaker": "Speaker",
-        "en": "I am polishing my TV stand, and I am wiping away all the dirt, all the dust,",
-        "ipa": "/aɪ æm ˈpɑlɪʃɪŋ maɪ ti ˈvi stænd ænd aɪ æm ˈwaɪpɪŋ əˈweɪ ɔl ðə dɜrt, ɔl ðə dʌst,/",
-        "zh": "我在擦亮我的电视柜。我在擦掉电视柜上的所有污垢、",
-        "highlights": [
-          {
-            "text": "polishing",
-            "key": "polish",
-            "chip": "orange"
-          },
-          {
-            "text": "wiping away",
-            "key": "wipe away",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 77,
-        "start": 375.01,
-        "end": 378.31,
-        "speaker": "Speaker",
-        "en": "and fingerprints from the TV stand.",
-        "ipa": "/ænd ˈfɪɡərˌprɪnts frʌm ðə ti ˈvi stænd./",
-        "zh": "灰尘和指纹。",
-        "highlights": []
-      },
-      {
-        "id": 78,
-        "start": 378.35,
-        "end": 382.28,
-        "speaker": "Speaker",
-        "en": "Now it's time to dust the blinds.",
-        "ipa": "/naʊ ɪts taɪm tu dʌst ðə blaɪndz./",
-        "zh": "现在是时候给百叶窗除尘了。",
-        "highlights": [
-          {
-            "text": "dust",
-            "key": "dust",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 79,
-        "start": 382.32,
-        "end": 385.75,
-        "speaker": "Speaker",
-        "en": "I dust with a duster.",
-        "ipa": "/aɪ dʌst wɪð ə ˈdʌstər./",
-        "zh": "我用鸡毛掸子（或除尘掸）除尘。",
-        "highlights": [
-          {
-            "text": "duster",
-            "key": "duster",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 80,
-        "start": 385.79,
-        "end": 388.04,
-        "speaker": "Speaker",
-        "en": "This is a duster.",
-        "ipa": "/ðɪs ɪz ə ˈdʌstər./",
-        "zh": "这是一个除尘掸。",
-        "highlights": [
-          {
-            "text": "duster",
-            "key": "duster",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 81,
-        "start": 388.08,
-        "end": 391.85,
-        "speaker": "Speaker",
-        "en": "Dust can be a noun or a verb.",
-        "ipa": "/dʌst kæn bi ə naʊn ɔr ə vɜrb./",
-        "zh": "Dust 既可以作名词，也可以作动词。",
-        "highlights": [
-          {
-            "text": "noun or a verb",
-            "key": "noun or verb",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 82,
-        "start": 391.89,
-        "end": 401.52,
-        "speaker": "Speaker",
-        "en": "Dust is a particle on a surface like a blind and the action is dusting.",
-        "ipa": "/dʌst ɪz ə ˈpɑrtɪkəl ɑn ə ˈsɜrfɪs laɪk ə blaɪnd ænd ði ˈækʃən ɪz ˈdʌstɪŋ./",
-        "zh": "尘土是表面上的颗粒，就像百叶窗上的一样，而清除它的动作就是 dusting。",
-        "highlights": [
-          {
-            "text": "dusting",
-            "key": "dusting",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 83,
-        "start": 401.56,
-        "end": 404.5,
-        "speaker": "Speaker",
-        "en": "I am dusting the blinds.",
-        "ipa": "/aɪ æm ˈdʌstɪŋ ðə blaɪndz./",
-        "zh": "我正在擦拭百叶窗上的灰尘。",
-        "highlights": [
-          {
-            "text": "dusting",
-            "key": "dusting",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 84,
-        "start": 404.54,
-        "end": 409.96,
-        "speaker": "Speaker",
-        "en": "Now I'm going to dust other blinds because I have three windows.",
-        "ipa": "/naʊ aɪm ˈɡoʊɪŋ tu dʌst ˈʌðər blaɪndz bɪˈkʌz aɪ hæv θri ˈwɪndoʊz./",
-        "zh": "现在我要去擦其他百叶窗了，因为我有三个窗户。",
-        "highlights": [
-          {
-            "text": "dust",
-            "key": "dust",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 85,
-        "start": 410.0,
-        "end": 415.29,
-        "speaker": "Speaker",
-        "en": "The nice thing about a duster is that it can extend out",
-        "ipa": "/ðə naɪs θɪŋ əˈbaʊt ə ˈdʌstər ɪz ðæt ɪt kæn ɪkˈstɛnd aʊt/",
-        "zh": "除尘掸的好处在于它可以伸长你可以",
-        "highlights": [
-          {
-            "text": "extend out",
-            "key": "extend out",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 86,
-        "start": 415.29,
-        "end": 420.97,
-        "speaker": "Speaker",
-        "en": "and you can dust hard to reach surfaces like a ceiling fan.",
-        "ipa": "/ænd ju kæn dʌst hɑrd tu ritʃ ˈsɜrfɪsɪz laɪk ə ˈsilɪŋ fæn./",
-        "zh": "清理那些很难够到的表面，比如吊扇。",
-        "highlights": [
-          {
-            "text": "hard to reach",
-            "key": "hard to reach",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 87,
-        "start": 421.01,
-        "end": 424.9,
-        "speaker": "Speaker",
-        "en": "I am dusting the ceiling fan.",
-        "ipa": "/aɪ æm ˈdʌstɪŋ ðə ˈsilɪŋ fæn./",
-        "zh": "我正在清理吊扇上的灰尘。",
-        "highlights": [
-          {
-            "text": "ceiling fan",
-            "key": "ceiling fan",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 88,
-        "start": 424.94,
-        "end": 431.2,
-        "speaker": "Speaker",
-        "en": "Time flies by so quickly that I forgot to feed my pets (my animals).",
-        "ipa": "/taɪm flaɪz baɪ soʊ ˈkwɪkli ðæt aɪ fərˈɡɑt tu fid maɪ pɛts (maɪ ˈænəməlz)./",
-        "zh": "时间过得太快了，我差点忘记喂我的宠物（我的动物们）了。",
-        "highlights": [
-          {
-            "text": "Time flies by",
-            "key": "time fly by",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 89,
-        "start": 431.24,
-        "end": 436.87,
-        "speaker": "Speaker",
-        "en": "So for me, this is another household chore because I have to feed my pets three times a day.",
-        "ipa": "/soʊ fɔr mi, ðɪs ɪz əˈnʌðər ˈhaʊsˌhoʊld tʃɔr bɪˈkʌz aɪ hæv tu fid maɪ pɛts θri taɪmz ə deɪ./",
-        "zh": "所以对我来说，这也是一项家务活，因为我一天得喂宠物三次。",
-        "highlights": [
-          {
-            "text": "household chore",
-            "key": "household chore",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 90,
-        "start": 436.91,
-        "end": 442.46,
-        "speaker": "Speaker",
-        "en": "Now it's time to feed my kitten, Rauw, and as you can see he looks pretty hungry.",
-        "ipa": "/naʊ ɪts taɪm tu fid maɪ ˈkɪtən, raʊ, ænd æz ju kæn si hi lʊks ˈprɪti ˈhʌŋɡri./",
-        "zh": "现在是时候喂我的小猫 Rauw 了，正如你所看到的，它看起来挺饿的。",
-        "highlights": [
-          {
-            "text": "pretty hungry",
-            "key": "pretty hungry",
-            "chip": "pink"
-          }
-        ]
       }
     ],
     "level": "初级"
   },
   {
     "id": "local-59-trimmed-59-part2",
-    "number": "EP 31",
+    "number": "EP 35",
     "title": "西西里陶尔米纳与卡塔尼亚：慢节奏海边度假日记",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -77145,7 +75994,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.jpg?v=20261211a",
+    "coverImage": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -78123,7 +76972,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-18-trimmed-18-part2",
-    "number": "EP 30",
+    "number": "EP 34",
     "title": "逛美式商场潮流女装与鞋店：橱窗假人与街头采访",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -78136,7 +76985,7 @@ export const LOCAL_EPISODES = [
       "商场购物"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/mall-s1-fashion.jpg",
+    "coverImage": "./content/episodes/trimmed/mall-s1-fashion.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall-s1-fashion.mp4",
     "audioUrl": "./content/episodes/trimmed/mall-s1-fashion.m4a",
     "mediaKind": "video",
@@ -78827,7 +77676,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-trimmed-35-part3",
-    "number": "EP 29",
+    "number": "EP 33",
     "title": "居家日常英语：喂宠物、浇花与家庭琐事表达",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -78842,7 +77691,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/chore-s1-pet.jpg",
+    "coverImage": "./content/episodes/trimmed/chore-s1-pet.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chore-s1-pet.mp4",
     "audioUrl": "./content/episodes/trimmed/chore-s1-pet.m4a",
     "mediaKind": "video",
@@ -79355,7 +78204,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-trimmed-54-part1",
-    "number": "EP 28",
+    "number": "EP 32",
     "title": "加拿大酒店前台入住实战：报预约、签协议与领房卡",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -79368,7 +78217,7 @@ export const LOCAL_EPISODES = [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/hotel-s1-checkin.jpg",
+    "coverImage": "./content/episodes/trimmed/hotel-s1-checkin.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/hotel-s1-checkin.mp4",
     "audioUrl": "./content/episodes/trimmed/hotel-s1-checkin.m4a",
     "mediaKind": "video",
@@ -80576,7 +79425,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-trimmed-23-part2",
-    "number": "EP 27",
+    "number": "EP 31",
     "title": "美式超市货架通道：麦片、罐头与保质期怎么看",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -80590,7 +79439,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/groc-s1-cereal.jpg",
+    "coverImage": "./content/episodes/trimmed/groc-s1-cereal.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/groc-s1-cereal.mp4",
     "audioUrl": "./content/episodes/trimmed/groc-s1-cereal.m4a",
     "mediaKind": "video",
@@ -81110,7 +79959,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-trimmed-50-part1",
-    "number": "EP 26",
+    "number": "EP 30",
     "title": "纽约晨间 Alo 健身课：早起运动如何改变一整天",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -81124,7 +79973,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/prod-s1-alo.jpg",
+    "coverImage": "./content/episodes/trimmed/prod-s1-alo.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/prod-s1-alo.mp4",
     "audioUrl": "./content/episodes/trimmed/prod-s1-alo.m4a",
     "mediaKind": "video",
@@ -81830,325 +80679,8 @@ export const LOCAL_EPISODES = [
     "level": "中级"
   },
   {
-    "id": "local-7-Interviewing-Native-English-Spea",
-    "number": "EP 25",
-    "title": "芝加哥绿河奇观：彻底分清 Dye（染色）与 Die",
-    "speaker": "Ariannita la Gringa",
-    "speakerAvatar": "./assets/hosts/cici_round.webp",
-    "region": "美国",
-    "difficulty": "初级",
-    "durationSec": 78,
-    "durationLabel": "01:18",
-    "date": "2026/09/21",
-    "tags": [
-      "日常对话"
-    ],
-    "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/stpat-s1-dye.jpg",
-    "mediaUrl": "./content/episodes/trimmed/stpat-s1-dye.mp4",
-    "audioUrl": "./content/episodes/trimmed/stpat-s1-dye.m4a",
-    "mediaKind": "video",
-    "sceneBadge": "文化体验",
-    "skipRanges": [],
-    "sentences": [
-      {
-        "id": 1,
-        "start": 0.0,
-        "end": 2.04,
-        "speaker": "Speaker",
-        "en": "Hello everybody.",
-        "ipa": "/həˈloʊ ˈɛvriˌbɑdi/",
-        "zh": "大家好。",
-        "highlights": [
-          {
-            "text": "everybody",
-            "key": "everybody",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "start": 2.08,
-        "end": 6.02,
-        "speaker": "Speaker",
-        "en": "It's Ariannita la Gringa and welcome back to my YouTube channel.",
-        "ipa": "/ɪts ˌɛriəˈnitə lɪˈɡɪŋɡə ənd ˈwɛlkəm bæk tu maɪ ˈjubu ˈʧænəl/",
-        "zh": "我是 Ariannita la Gringa，欢迎回到我的 YouTube 频道。",
-        "highlights": [
-          {
-            "text": "welcome back",
-            "key": "welcome back",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "start": 6.06,
-        "end": 12.57,
-        "speaker": "Speaker",
-        "en": "Today, we're in the Windy City in Chicago and today we're celebrating St. Patrick's Day.",
-        "ipa": "/təˈdeɪ wir ɪn ðə ˈwɪndi ˈsɪti ɪn ʃɪˈkɑɡoʊ ənd təˈdeɪ wir ˈsɛlɪˌbreɪtɪŋ seɪnt ˈpætrɪks deɪ/",
-        "zh": "今天我们在芝加哥这座“风城”，今天我们正在庆祝圣帕特里克节。",
-        "highlights": [
-          {
-            "text": "celebrating",
-            "key": "celebrate",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "start": 12.61,
-        "end": 15.88,
-        "speaker": "Speaker",
-        "en": "Look at the beautiful green river behind me.",
-        "ipa": "/lʊk æt ðə ˈbjutəfəl ɡrin ˈrɪvər bɪˈhaɪnd mi/",
-        "zh": "看我身后这条美丽的绿色河流。",
-        "highlights": [
-          {
-            "text": "beautiful",
-            "key": "beautiful",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "start": 15.92,
-        "end": 18.64,
-        "speaker": "Speaker",
-        "en": "They dyed this river green this morning.",
-        "ipa": "/ðeɪ daɪd ðɪs ˈrɪvər ɡrin ðɪs ˈmɔrnɪŋ/",
-        "zh": "他们今天早上把这条河染成了绿色。",
-        "highlights": [
-          {
-            "text": "dyed",
-            "key": "dye",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "start": 18.68,
-        "end": 21.6,
-        "speaker": "Speaker",
-        "en": "It used to be blue but now it's green.",
-        "ipa": "/ɪt juzd tu bi blu bət naʊ ɪts ɡrin/",
-        "zh": "它过去是蓝色的，但现在是绿色的。",
-        "highlights": [
-          {
-            "text": "used to",
-            "key": "used to",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "start": 21.64,
-        "end": 25.13,
-        "speaker": "Speaker",
-        "en": "The first vocabulary word is dye.",
-        "ipa": "/ðə fɜrst voʊˈkæbjəˌlɛri wɜrd ɪz daɪ/",
-        "zh": "第一个词汇是 dye（染色）。",
-        "highlights": [
-          {
-            "text": "vocabulary",
-            "key": "vocabulary",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "start": 25.17,
-        "end": 29.79,
-        "speaker": "Speaker",
-        "en": "This means to change the color of something using a liquid or a substance.",
-        "ipa": "/ðɪs minz tu ʧeɪnʤ ðə ˈkʌlər ʌv ˈsʌmθɪŋ ˈjuzɪŋ ə ˈlkwɪd ɔr ə ˈsʌbstəns/",
-        "zh": "这意味着使用液体或物质来改变某物的颜色。",
-        "highlights": [
-          {
-            "text": "substance",
-            "key": "substance",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "start": 29.83,
-        "end": 32.93,
-        "speaker": "Speaker",
-        "en": "And we can use this word in four different ways.",
-        "ipa": "/ənd wi kən juz ðɪs wɜrd ɪn fɔr ˈdɪfərənt weɪz/",
-        "zh": "我们可以通过四种不同的方式使用这个词。",
-        "highlights": [
-          {
-            "text": "different ways",
-            "key": "different ways",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "start": 32.97,
-        "end": 38.94,
-        "speaker": "Speaker",
-        "en": "With your hair, clothes, food, or in this instance, the Chicago River.",
-        "ipa": "/wɪð jʊr hɛr klouðz fud ɔr ɪn ðɪs ˈɪnstəns ðə ʃɪˈkɑɡoʊ ˈrɪvər/",
-        "zh": "用在你的头发、衣服、食物上，或者在这个例子中，用在芝加哥河上。",
-        "highlights": [
-          {
-            "text": "in this instance",
-            "key": "in this instance",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "start": 38.98,
-        "end": 43.73,
-        "speaker": "Speaker",
-        "en": "For example, they dyed the river green this morning.",
-        "ipa": "/fɔr ɪɡˈzæmpəl ðeɪ daɪd ðə ˈrɪvər ɡrin ðɪs ˈmɔrnɪŋ/",
-        "zh": "例如，他们今天早上把河水染成了绿色。",
-        "highlights": [
-          {
-            "text": "For example",
-            "key": "for example",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "start": 43.77,
-        "end": 46.13,
-        "speaker": "Speaker",
-        "en": "I dyed my hair last week.",
-        "ipa": "/aɪ daɪd maɪ hɛr læst wik/",
-        "zh": "我上周染了头发。",
-        "highlights": [
-          {
-            "text": "dyed my hair",
-            "key": "dye my hair",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "start": 46.17,
-        "end": 51.14,
-        "speaker": "Speaker",
-        "en": "In the 1960s, it was super common to tie-dye your shirts.",
-        "ipa": "/ɪn ðə naɪˈtin ˈsɪkstiz ɪt wəz ˈsupər ˈkɑmən tu taɪ-daɪ jʊr ʃɜrts/",
-        "zh": "在 20 世纪 60 年代，把衬衫扎染是非常普遍的。",
-        "highlights": [
-          {
-            "text": "super common",
-            "key": "super common",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "start": 51.18,
-        "end": 54.41,
-        "speaker": "Speaker",
-        "en": "We dyed the frosting on the cake red.",
-        "ipa": "/wi daɪd ðə ˈfrɔstɪŋ ɑn ðə keɪk rɛd/",
-        "zh": "我们把蛋糕上的糖霜染成了红色。",
-        "highlights": [
-          {
-            "text": "frosting",
-            "key": "frosting",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "start": 54.45,
-        "end": 60.63,
-        "speaker": "Speaker",
-        "en": "Now, if you're writing this word or spelling it, try not to confuse it with the word die,",
-        "ipa": "/naʊ ɪf jʊr ˈraɪtɪŋ ðɪs wɜrd ɔr ˈspɛlɪŋ ɪt traɪ nɑt tu kənˈfyuz ɪt wɪð ðə wɜrd daɪ/",
-        "zh": "现在，如果你在写这个词或拼写它，尽量不要把它和 die（意思是停",
-        "highlights": [
-          {
-            "text": "confuse it with",
-            "key": "confuse with",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 16,
-        "start": 60.63,
-        "end": 62.5,
-        "speaker": "Speaker",
-        "en": "which means to stop living.",
-        "ipa": "/wɪʧ minz tu stɑp ˈlɪvɪŋ/",
-        "zh": "止生存）这个词混淆。",
-        "highlights": []
-      },
-      {
-        "id": 17,
-        "start": 62.54,
-        "end": 66.31,
-        "speaker": "Speaker",
-        "en": "Use the correct word dye, which means to change colors.",
-        "ipa": "/juz ðə kəˈrɛkt wɜrd daɪ wɪʧ minz tu ʧeɪnʤ ˈkʌlərz/",
-        "zh": "使用正确的词 dye，意思是改变颜色。",
-        "highlights": [
-          {
-            "text": "correct",
-            "key": "correct",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "start": 66.35,
-        "end": 72.68,
-        "speaker": "Speaker",
-        "en": "For example, you wouldn't say, \"I dyed my hair.\" You would say, \"I dyed my hair.\"",
-        "ipa": "/fɔr ɪɡˈzæmpəl ju ˈwʊdənt seɪ aɪ daɪd maɪ hɛr ju wʊd seɪ aɪ daɪd maɪ hɛr/",
-        "zh": "例如，你不会说“I dyed my hair”（你用了错误的词）。你会说“I dyed my hair”。",
-        "highlights": [
-          {
-            "text": "wouldn't say",
-            "key": "wouldn't say",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "start": 72.72,
-        "end": 78.17,
-        "speaker": "Speaker",
-        "en": "With the Y.",
-        "ipa": "/wɪð ðə waɪ/",
-        "zh": "带 Y 的那个。",
-        "highlights": []
-      }
-    ],
-    "level": "初级"
-  },
-  {
     "id": "local-70-Asheville-Greenway-micro5",
-    "number": "EP 24",
+    "number": "EP 29",
     "title": "Asheville 五角街区：过马路，走向 Greenway",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -82162,7 +80694,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/Asheville%20%E4%BA%94%E8%A7%92%E8%A1%97%E5%8C%BA%EF%BC%9A%E8%BF%87%E9%A9%AC%E8%B7%AF%EF%BC%8C%E8%B5%B0%E5%90%91%20Greenway.jpg",
+    "coverImage": "./content/episodes/trimmed/Asheville%20%E4%BA%94%E8%A7%92%E8%A1%97%E5%8C%BA%EF%BC%9A%E8%BF%87%E9%A9%AC%E8%B7%AF%EF%BC%8C%E8%B5%B0%E5%90%91%20Greenway.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Asheville%20%E4%BA%94%E8%A7%92%E8%A1%97%E5%8C%BA%EF%BC%9A%E8%BF%87%E9%A9%AC%E8%B7%AF%EF%BC%8C%E8%B5%B0%E5%90%91%20Greenway.micro.mp4",
     "audioUrl": "./content/episodes/trimmed/Asheville%20%E4%BA%94%E8%A7%92%E8%A1%97%E5%8C%BA%EF%BC%9A%E8%BF%87%E9%A9%AC%E8%B7%AF%EF%BC%8C%E8%B5%B0%E5%90%91%20Greenway.micro.m4a",
     "mediaKind": "video",
@@ -82862,7 +81394,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-s3-basement",
-    "number": "EP 23",
+    "number": "EP 28",
     "title": "参观美式地下室：影音休闲区与未装修储藏间",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -82877,7 +81409,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/house2-s3-basement.jpg",
+    "coverImage": "./content/episodes/trimmed/house2-s3-basement.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house2-s3-basement.mp4",
     "audioUrl": "./content/episodes/trimmed/house2-s3-basement.m4a",
     "mediaKind": "video",
@@ -83522,7 +82054,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-1-Celeste-Headlee-10-ways-to-have-",
-    "number": "EP 22",
+    "number": "EP 27",
     "title": "告别尬聊：TED 分享让对话更愉快的 10 个技巧",
     "speaker": "Celeste Headlee",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -83536,7 +82068,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.webp",
+    "coverImage": "./content/episodes/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.f399-sr.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Celeste%20Headlee%EF%BC%9A%2010%20ways%20to%20have%20a%20better%20conversation%20%EF%BD%9C%20TED.f399-sr.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -86781,7 +85313,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-s4-mortgage",
-    "number": "EP 21",
+    "number": "EP 26",
     "title": "美国买房全流程：60 万房价、首付与房贷科普",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -86796,7 +85328,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/house2-s4-mortgage.jpg?v=2",
+    "coverImage": "./content/episodes/trimmed/house2-s4-mortgage.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house2-s4-mortgage.mp4",
     "audioUrl": "./content/episodes/trimmed/house2-s4-mortgage.m4a",
     "mediaKind": "video",
@@ -87801,11 +86333,11 @@ export const LOCAL_EPISODES = [
         ]
       }
     ],
-    "level": "初级"
+    "level": "中级"
   },
   {
     "id": "local-63-ABG-part2",
-    "number": "EP 20",
+    "number": "EP 25",
     "title": "ABG 欧美妆全流程教学：修容、烘焙定妆与惊艳变装",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -87820,7 +86352,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%202%29.jpg?v=20261211a",
+    "coverImage": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%202%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%202%29.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Natural%20Korean%20Makeup%20to%20IG%20Baddie%E2%A7%B8Asian%20Baby%20Girl%20%28ABG%29%20Transformation%20%28still%20in%20shock%29%20%28Part%202%29.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -89076,7 +87608,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-27-Chipotle-part2",
-    "number": "EP 19",
+    "number": "EP 24",
     "title": "Chipotle 点餐万能句型：多加、少放与全部拌匀",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -89089,7 +87621,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/chip-s1-phrases.jpg",
+    "coverImage": "./content/episodes/trimmed/chip-s1-phrases.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/chip-s1-phrases.mp4",
     "audioUrl": "./content/episodes/trimmed/chip-s1-phrases.m4a",
     "mediaKind": "video",
@@ -89561,55 +88093,2599 @@ export const LOCAL_EPISODES = [
     "level": "初级"
   },
   {
-    "id": "local-41-trimmed-41-part2",
-    "number": "EP 18",
-    "title": "健身后的高蛋白晚餐与纽约居家备餐日常",
+    "id": "local-41-s4-shoot",
+    "number": "EP 23",
+    "title": "早起去布鲁克林拍大片：珠宝品牌摄影棚幕后日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
     "durationSec": 540,
-    "durationLabel": "09:00",
+    "durationLabel": "02:16",
     "date": "2026/10/05",
     "tags": [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/what%20i%20eat%20as%20a%20busy%20girl%20living%20in%20nyc%20%EF%BD%9C%20healthy%20%26%20easy%20meals%20%28Part%202%29.jpg",
-    "mediaUrl": "./content/episodes/trimmed/what%20i%20eat%20as%20a%20busy%20girl%20living%20in%20nyc%20%EF%BD%9C%20healthy%20%26%20easy%20meals%20%28Part%202%29.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/what%20i%20eat%20as%20a%20busy%20girl%20living%20in%20nyc%20%EF%BD%9C%20healthy%20%26%20easy%20meals%20%28Part%202%29.trimmed.m4a",
+    "coverImage": "./content/episodes/trimmed/eat2-s4-shoot.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/eat2-s4-shoot.mp4",
+    "audioUrl": "./content/episodes/trimmed/eat2-s4-shoot.m4a",
     "mediaKind": "video",
     "sceneBadge": "居家生活",
-    "skipRanges": [
-      [
-        180.1,
-        188.53
-      ],
-      [
-        197.24,
-        204.45
-      ],
-      [
-        251.66,
-        253.45
-      ],
-      [
-        275.9,
-        278.09
-      ],
-      [
-        401.0,
-        404.97
-      ],
-      [
-        452.75,
-        461.69
-      ],
-      [
-        503.98,
-        507.89
-      ]
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.47,
+        "end": 1.82,
+        "speaker": "Speaker",
+        "en": "Good morning, guys.",
+        "ipa": "/ɡʊd ˈmɔrnɪŋ ɡaɪz/",
+        "zh": "大家早上好。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "Good morning",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 1.86,
+        "end": 3.59,
+        "speaker": "Speaker",
+        "en": "I know it looks messy in here.",
+        "ipa": "/aɪ noʊ ɪt lʊks ˈmɛsi ɪn hɪr/",
+        "zh": "我知道这里看起来有点乱。",
+        "highlights": [
+          {
+            "text": "messy",
+            "key": "messy",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 3.63,
+        "end": 4.93,
+        "speaker": "Speaker",
+        "en": "I also am wearing a shirt.",
+        "ipa": "/aɪ ˈɔlsoʊ æm ˈwɛrɪŋ ə ʃɜrt/",
+        "zh": "我其实也穿了件衬衫的。",
+        "highlights": [
+          {
+            "text": "wearing",
+            "key": "wearing",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 4.97,
+        "end": 6.93,
+        "speaker": "Speaker",
+        "en": "This morning, I woke up like 7:00",
+        "ipa": "/ðɪs ˈmɔrnɪŋ aɪ woʊk ʌp laɪk ˈsɛvən/",
+        "zh": "今天早上我大概七点就醒了，",
+        "highlights": [
+          {
+            "text": "woke up",
+            "key": "woke up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 6.93,
+        "end": 10.79,
+        "speaker": "Speaker",
+        "en": "because we're doing a little shoot for Ophelia, my jewelry brand.",
+        "ipa": "/bɪˈkʌz wɪr ˈduɪŋ ə ˈlɪtəl ʃut fɔr oʊˈfiliə maɪ ˈdʒuəlri brænd/",
+        "zh": "因为我们要为我的珠宝品牌 Ophelia 进行一个小拍摄。",
+        "highlights": [
+          {
+            "text": "shoot",
+            "key": "shoot",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 10.83,
+        "end": 13.59,
+        "speaker": "Speaker",
+        "en": "It's in Brooklyn and we like rented a studio.",
+        "ipa": "/ɪts ɪn ˈbrʊklɪn ænd wi laɪk ˈrɛntɪd ə ˈstudiˌoʊ/",
+        "zh": "地点在布鲁克林，我们租了个摄影棚。",
+        "highlights": [
+          {
+            "text": "rented",
+            "key": "rented",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 13.63,
+        "end": 16.52,
+        "speaker": "Speaker",
+        "en": "It's going to be me, the photographer, the model,",
+        "ipa": "/ɪts ˈɡoʊɪŋ tu bi mi ðə fəˈtɑɡrəfər, ðə ˈmɑdəl,/",
+        "zh": "会有我、摄影师、",
+        "highlights": [
+          {
+            "text": "photographer",
+            "key": "photographer",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 16.52,
+        "end": 19.23,
+        "speaker": "Speaker",
+        "en": "who actually is my roommate, and my assistant.",
+        "ipa": "/hu ˈæktʃuəli ɪz maɪ ˈrumˌmeɪt, ænd maɪ əˈsɪstənt/",
+        "zh": "模特（其实就是我室友）还有我的助理。",
+        "highlights": []
+      },
+      {
+        "id": 9,
+        "start": 19.27,
+        "end": 22.53,
+        "speaker": "Speaker",
+        "en": "So, just getting ready for that, which I'm so excited for.",
+        "ipa": "/soʊ dʒʌst ˈɡɛtɪŋ ˈrɛdi fɔr ðæt, wɪtʃ aɪm soʊ ɪkˈsaɪtɪd fɔr/",
+        "zh": "所以现在就在为此做准备，我真的超级期待。",
+        "highlights": [
+          {
+            "text": "getting ready",
+            "key": "getting ready",
+            "chip": "indigo"
+          },
+          {
+            "text": "excited for",
+            "key": "excited for",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 22.57,
+        "end": 24.58,
+        "speaker": "Speaker",
+        "en": "I'm a little bit nervous, but mostly excited.",
+        "ipa": "/aɪm ə ˈlɪtəl bɪt ˈnɜrvəs, bʌt ˈmoʊstli ɪkˈsaɪtɪd/",
+        "zh": "我有点紧张，但主要是兴奋。",
+        "highlights": [
+          {
+            "text": "nervous",
+            "key": "nervous",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 24.62,
+        "end": 26.93,
+        "speaker": "Speaker",
+        "en": "For breakfast, I just wanted to do something really quick",
+        "ipa": "/fɔr ˈbrɛkfəst, aɪ dʒʌst ˈwɑntɪd tu du ˈsʌmθɪŋ ˈrɪli kwɪk/",
+        "zh": "早餐我就想随便弄点快手的东西，",
+        "highlights": [
+          {
+            "text": "breakfast",
+            "key": "breakfast",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 26.93,
+        "end": 28.51,
+        "speaker": "Speaker",
+        "en": "because I'm running like a little late.",
+        "ipa": "/bɪˈkʌz aɪm ˈrʌnɪŋ laɪk ə ˈlɪtəl leɪt/",
+        "zh": "因为我稍微有点赶时间。",
+        "highlights": [
+          {
+            "text": "running",
+            "key": "running",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 28.55,
+        "end": 30.45,
+        "speaker": "Speaker",
+        "en": "These are the blueberry maple oats.",
+        "ipa": "/ðiz ɑr ðə ˈbluˌbɛri ˈmeɪpəl oʊts/",
+        "zh": "这是蓝莓枫糖燕麦片。",
+        "highlights": [
+          {
+            "text": "blueberry",
+            "key": "blueberry",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 30.49,
+        "end": 31.37,
+        "speaker": "Speaker",
+        "en": "I got these at Whole Foods.",
+        "ipa": "/aɪ ɡɑt ðiz æt hoʊl fudz/",
+        "zh": "我在 Whole Foods 超市买的这个。",
+        "highlights": [
+          {
+            "text": "got",
+            "key": "got",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 31.41,
+        "end": 33.71,
+        "speaker": "Speaker",
+        "en": "You can get them, I think, quite a few places.",
+        "ipa": "/ju kən ɡɛt ðəm, aɪ θɪŋk, kwaɪt ə fju ˈpleɪsɪz/",
+        "zh": "我觉得挺多地方都能买到的。",
+        "highlights": [
+          {
+            "text": "quite a few",
+            "key": "quite a few",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 33.75,
+        "end": 35.83,
+        "speaker": "Speaker",
+        "en": "My dad and I discovered these together on a trip.",
+        "ipa": "/maɪ dæd ænd aɪ dɪˈskʌvərd ðiz təˈɡɛðər ɑn ə trɪp/",
+        "zh": "这是我和我爸以前旅行时一起发现的。",
+        "highlights": [
+          {
+            "text": "discovered",
+            "key": "discovered",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 35.87,
+        "end": 37.89,
+        "speaker": "Speaker",
+        "en": "Specifically, this flavor is the best.",
+        "ipa": "/spəˈsɪfɪkli, ðɪs ˈfleɪvər ɪz ðə bɛst/",
+        "zh": "特别是这个口味，简直绝了。",
+        "highlights": [
+          {
+            "text": "Specifically",
+            "key": "Specifically",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 37.93,
+        "end": 39.89,
+        "speaker": "Speaker",
+        "en": "And there's not too much sugar in this.",
+        "ipa": "/ænd ðɛrz nɑt tu mʌtʃ ˈʊɡər ɪn ðɪs/",
+        "zh": "而且这里面糖分不是很多。",
+        "highlights": [
+          {
+            "text": "sugar",
+            "key": "sugar",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 39.93,
+        "end": 40.9,
+        "speaker": "Speaker",
+        "en": "It's coconut sugar.",
+        "ipa": "/ɪts ˈkoʊkəˌnʌt ˈʃʊɡər/",
+        "zh": "用的是椰子糖。",
+        "highlights": [
+          {
+            "text": "coconut sugar",
+            "key": "coconut sugar",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 40.94,
+        "end": 43.43,
+        "speaker": "Speaker",
+        "en": "I really like them.",
+        "ipa": "/aɪ ˈrɪli laɪk ðəm/",
+        "zh": "我真的很喜欢吃这个。",
+        "highlights": [
+          {
+            "text": "really like",
+            "key": "really like",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 43.47,
+        "end": 48.25,
+        "speaker": "Speaker",
+        "en": "Wish me luck.",
+        "ipa": "/wɪʃ mi lʌk/",
+        "zh": "祝我好运吧。",
+        "highlights": [
+          {
+            "text": "Wish me luck",
+            "key": "Wish me luck",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 57.19,
+        "end": 58.41,
+        "speaker": "Speaker",
+        "en": "Hey guys, update.",
+        "ipa": "/heɪ ɡaɪz, ˈʌpˌdeɪt/",
+        "zh": "哈喽呀各位，更新一下近况。",
+        "highlights": [
+          {
+            "text": "update",
+            "key": "update",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 58.45,
+        "end": 60.29,
+        "speaker": "Speaker",
+        "en": "I am done with the shoot.",
+        "ipa": "/aɪ æm dʌn wɪð ðə ʃut/",
+        "zh": "拍摄已经顺利结束啦。",
+        "highlights": [
+          {
+            "text": "done with",
+            "key": "done with",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 60.33,
+        "end": 61.74,
+        "speaker": "Speaker",
+        "en": "It went so well.",
+        "ipa": "/ɪt wɛnt soʊ wɛl/",
+        "zh": "进展得超级顺利。",
+        "highlights": [
+          {
+            "text": "went so well",
+            "key": "went so well",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 61.78,
+        "end": 64.1,
+        "speaker": "Speaker",
+        "en": "I am so excited to see the photos.",
+        "ipa": "/aɪ æm soʊ ɪkˈsaɪtɪd tu si ðə ˈfoʊtoʊz/",
+        "zh": "我好期待看到成片啊。",
+        "highlights": [
+          {
+            "text": "excited to",
+            "key": "excited to",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 64.14,
+        "end": 67.01,
+        "speaker": "Speaker",
+        "en": "What I ate today so far was not the best.",
+        "ipa": "/wʌt aɪ eɪt təˈdeɪ soʊ fɑr wʌz nɑt ðə bɛst/",
+        "zh": "我今天到目前为止吃得不怎么健康。",
+        "highlights": [
+          {
+            "text": "so far",
+            "key": "so far",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 67.05,
+        "end": 69.17,
+        "speaker": "Speaker",
+        "en": "I had pastries at the shoot.",
+        "ipa": "/aɪ hæd ˈpeɪstriz æt ðə ʃut/",
+        "zh": "我在拍摄现场吃了些甜点。",
+        "highlights": [
+          {
+            "text": "pastries",
+            "key": "pastries",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 69.21,
+        "end": 71.07,
+        "speaker": "Speaker",
+        "en": "I had my coffee and my oatmeal.",
+        "ipa": "/aɪ hæd maɪ ˈkɑfi ænd maɪ ˈoʊtˌmil/",
+        "zh": "还喝了咖啡，吃了燕麦粥。",
+        "highlights": [
+          {
+            "text": "oatmeal",
+            "key": "oatmeal",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 71.11,
+        "end": 72.44,
+        "speaker": "Speaker",
+        "en": "I think that's all I had.",
+        "ipa": "/aɪ θɪŋk ðæts ɔl aɪ hæd/",
+        "zh": "我想我今天就吃了这些吧。",
+        "highlights": [
+          {
+            "text": "that's all",
+            "key": "that's all",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 72.48,
+        "end": 77.23,
+        "speaker": "Speaker",
+        "en": "So, I am very hungry, but I decided to go on a little walk because it's so beautiful.",
+        "ipa": "/soʊ, aɪ æm ˈvɛri ˈhʌŋɡri, bʌt aɪ dɪˈsaɪdɪd tu ɡoʊ ɑn ə ˈlɪtəl wɔk bɪˈkʌz ɪts soʊ ˈbjutəfəl/",
+        "zh": "所以现在我特别饿，但因为外面天气太好了，我决定去散个小步。",
+        "highlights": [
+          {
+            "text": "decided",
+            "key": "decided",
+            "chip": "pink"
+          },
+          {
+            "text": "beautiful",
+            "key": "beautiful",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 77.27,
+        "end": 78.3,
+        "speaker": "Speaker",
+        "en": "It's 70° outside.",
+        "ipa": "/ɪts ˈsɛvənti ˈaʊtsaɪd/",
+        "zh": "外面足足有70华氏度（约21摄氏度）呢。",
+        "highlights": [
+          {
+            "text": "outside",
+            "key": "outside",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 78.34,
+        "end": 79.77,
+        "speaker": "Speaker",
+        "en": "I feel like as I get older,",
+        "ipa": "/aɪ fil laɪk æz aɪ ɡɛt ˈoʊldər,/",
+        "zh": "我感觉随着年纪越来越大，",
+        "highlights": [
+          {
+            "text": "get older",
+            "key": "get older",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 79.77,
+        "end": 83.74,
+        "speaker": "Speaker",
+        "en": "I appreciate the days that the weather is good so much more than I used to.",
+        "ipa": "/aɪ əˈpriʃiˌeɪt ðə deɪz ðæt ðə ˈwɛðər ɪz ɡʊd soʊ mʌtʃ mɔr ðæn aɪ juzd tu/",
+        "zh": "比起从前，我现在要更加珍惜天气好的日子。",
+        "highlights": [
+          {
+            "text": "appreciate",
+            "key": "appreciate",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 83.78,
+        "end": 86.52,
+        "speaker": "Speaker",
+        "en": "Look how beautiful it is, guys.",
+        "ipa": "/lʊk haʊ ˈbjutəfəl ɪt ɪz, ɡaɪz/",
+        "zh": "你们看，多美啊大伙儿。",
+        "highlights": [
+          {
+            "text": "beautiful",
+            "key": "beautiful",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "start": 86.56,
+        "end": 88.78,
+        "speaker": "Speaker",
+        "en": "And then I think I'm going to go out to dinner tonight.",
+        "ipa": "/ænd ðɛn aɪ θɪŋk aɪm ˈɡoʊɪŋ tu ɡoʊ aʊt tu ˈdɪnər təˈnaɪt/",
+        "zh": "然后我想我今晚要出去吃大餐。",
+        "highlights": [
+          {
+            "text": "go out to dinner",
+            "key": "go out to dinner",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "start": 88.82,
+        "end": 91.89,
+        "speaker": "Speaker",
+        "en": "My boyfriend and I are going to go on a little dinner date.",
+        "ipa": "/maɪ ˈbɔɪˌfrɛnd ænd aɪ ɑr ˈgoʊɪŋ tu goʊ ɑn ə ˈlɪtəl ˈdɪnər deɪt/",
+        "zh": "我和我男朋友打算去约个小会吃晚饭。",
+        "highlights": [
+          {
+            "text": "dinner date",
+            "key": "dinner date",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 91.93,
+        "end": 99.48,
+        "speaker": "Speaker",
+        "en": "So, I will keep you updated.",
+        "ipa": "/soʊ, aɪ wɪl kip ju ˈʌpˌdeɪtɪd/",
+        "zh": "所以，我会随时向你们更新的。",
+        "highlights": [
+          {
+            "text": "keep you updated",
+            "key": "keep updated",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "start": 103.39,
+        "end": 104.74,
+        "speaker": "Speaker",
+        "en": "I did forget to vlog dinner.",
+        "ipa": "/aɪ dɪd fərˈgɛt tu vlɑg ˈdɪnər/",
+        "zh": "我确实忘记拍晚餐的vlog了。",
+        "highlights": [
+          {
+            "text": "vlog",
+            "key": "vlog",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "start": 104.78,
+        "end": 105.55,
+        "speaker": "Speaker",
+        "en": "I'm sorry, guys.",
+        "ipa": "/aɪm ˈsɑri, gaɪz/",
+        "zh": "真对不起，家人们。",
+        "highlights": [
+          {
+            "text": "sorry",
+            "key": "sorry",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "start": 105.59,
+        "end": 108.51,
+        "speaker": "Speaker",
+        "en": "I feel like the worst YouTuber at these points.",
+        "ipa": "/aɪ fil laɪk ðə wɜrst ˈjuˌtubər æt ðiːz pɔɪnts/",
+        "zh": "这种时候我觉得自己简直是个最糟糕的YouTuber。",
+        "highlights": [
+          {
+            "text": "feel like",
+            "key": "feel like",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "start": 108.55,
+        "end": 109.69,
+        "speaker": "Speaker",
+        "en": "We had such a nice dinner.",
+        "ipa": "/wi hæd sʌtʃ ə naɪs ˈdɪnər/",
+        "zh": "我们吃了顿非常棒的晚餐。",
+        "highlights": [
+          {
+            "text": "such a nice dinner",
+            "key": "nice dinner",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "start": 109.73,
+        "end": 112.71,
+        "speaker": "Speaker",
+        "en": "It's always nice like go out every once in a while.",
+        "ipa": "/ɪts ˈɔlweɪz naɪs laɪk goʊ aʊt ˈɛvri wʌns ɪn ə waɪl/",
+        "zh": "偶尔出去转转总是挺不错的。",
+        "highlights": [
+          {
+            "text": "every once in a while",
+            "key": "every once in a while",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "start": 112.75,
+        "end": 113.66,
+        "speaker": "Speaker",
+        "en": "I love some good pasta.",
+        "ipa": "/aɪ lʌv sʌm gʊd ˈpɑstə/",
+        "zh": "我超爱美味的意大利面。",
+        "highlights": [
+          {
+            "text": "pasta",
+            "key": "pasta",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "start": 113.7,
+        "end": 117.34,
+        "speaker": "Speaker",
+        "en": "I did want to say I didn't show everything that I ate in the span of these 3 days.",
+        "ipa": "/aɪ dɪd wɑnt tu seɪ aɪ ˈdɪdənt ʃoʊ ˈɛvriˌθɪŋ ðæt aɪ eɪt ɪn ðə spæn ɑv ðiːz θri deɪz/",
+        "zh": "我想说，这三天里我吃的所有东西并没有完全拍出来。",
+        "highlights": [
+          {
+            "text": "in the span of",
+            "key": "in the span of",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "start": 117.38,
+        "end": 120.12,
+        "speaker": "Speaker",
+        "en": "I just wanted to show the highlights of some of my favorite recipes",
+        "ipa": "/aɪ ʤʌst ˈwɑntɪd tu ʃoʊ ðə ˈhaɪˌlaɪts ɑv sʌm ɑv maɪ ˈfeɪvərɪt ˈrɛsəpiz/",
+        "zh": "我只是想展示一些我最喜欢的食谱的亮点，",
+        "highlights": []
+      },
+      {
+        "id": 46,
+        "start": 120.12,
+        "end": 121.31,
+        "speaker": "Speaker",
+        "en": "and try to keep it real, too.",
+        "ipa": "/ænd traɪ tu kip ɪt riəl, tu/",
+        "zh": "同时也尽量保持真实。",
+        "highlights": [
+          {
+            "text": "keep it real",
+            "key": "keep it real",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "start": 121.35,
+        "end": 123.43,
+        "speaker": "Speaker",
+        "en": "You know, sometimes I go out and grab stuff",
+        "ipa": "/ju noʊ, ˈsʌmˌtaɪmz aɪ goʊ aʊt ænd græb stʌf/",
+        "zh": "你知道的，有时候因为赶时间，",
+        "highlights": []
+      },
+      {
+        "id": 48,
+        "start": 123.43,
+        "end": 125.65,
+        "speaker": "Speaker",
+        "en": "because I'm just in a rush, but I try my best.",
+        "ipa": "/bɪkəz aɪm ʤʌst ɪn ə rʌʃ, bʌt aɪ traɪ maɪ bɛst/",
+        "zh": "我出门随便买点吃的，但我已经尽力了。",
+        "highlights": [
+          {
+            "text": "in a rush",
+            "key": "in a rush",
+            "chip": "indigo"
+          },
+          {
+            "text": "try my best",
+            "key": "try one's best",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "start": 125.69,
+        "end": 128.91,
+        "speaker": "Speaker",
+        "en": "Love you guys and I'll see you in my next video.",
+        "ipa": "/lʌv ju gaɪz ænd aɪl si ju ɪn maɪ nɛkst ˈvɪdioʊ/",
+        "zh": "爱你们，我们下个视频见。",
+        "highlights": [
+          {
+            "text": "see you",
+            "key": "see you",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "start": 128.95,
+        "end": 130.5,
+        "speaker": "Speaker",
+        "en": "And I'll do outro next time.",
+        "ipa": "/ænd aɪl du ˈaʊtroʊ nɛkst taɪm/",
+        "zh": "下次我一定拍片尾。",
+        "highlights": [
+          {
+            "text": "outro",
+            "key": "outro",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "start": 130.54,
+        "end": 131.07,
+        "speaker": "Speaker",
+        "en": "I promise.",
+        "ipa": "/aɪ ˈprɑməs/",
+        "zh": "我保证。",
+        "highlights": [
+          {
+            "text": "promise",
+            "key": "promise",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "start": 131.11,
+        "end": 135.43,
+        "speaker": "Speaker",
+        "en": "Bye, guys.",
+        "ipa": "/baɪ, gaɪz/",
+        "zh": "拜拜啦，大家。",
+        "highlights": [
+          {
+            "text": "Bye",
+            "key": "bye",
+            "chip": "orange"
+          }
+        ]
+      }
     ],
+    "level": "中级"
+  },
+  {
+    "id": "local-41-s3-guac",
+    "number": "EP 22",
+    "title": "自制神仙牛油果酱：健身后的高蛋白健康晚餐",
+    "speaker": "Sydney Serena",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "中级",
+    "durationSec": 540,
+    "durationLabel": "02:08",
+    "date": "2026/10/05",
+    "tags": [
+      "居家生活"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
+    "coverImage": "./content/episodes/trimmed/eat2-s3-guac.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/eat2-s3-guac.mp4",
+    "audioUrl": "./content/episodes/trimmed/eat2-s3-guac.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 1.09,
+        "end": 2.89,
+        "speaker": "Speaker",
+        "en": "I don't think he's doing anything.",
+        "ipa": "/aɪ doʊnt θɪŋk hiz ˈduɪŋ ˈɛniˌθɪŋ/",
+        "zh": "我觉得他什么也没在做。",
+        "highlights": [
+          {
+            "text": "anything",
+            "key": "任何事情",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 2.93,
+        "end": 4.41,
+        "speaker": "Speaker",
+        "en": "Watching this back is a bit painful.",
+        "ipa": "/ˈwɑtʃɪŋ ðɪs bæk ɪz ə bɪt ˈpeɪnfʊl/",
+        "zh": "回看这段视频还蛮让人脚趾抠地的。",
+        "highlights": [
+          {
+            "text": "painful",
+            "key": "painful",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 4.45,
+        "end": 5.9,
+        "speaker": "Speaker",
+        "en": "Like, why am I this dramatic?",
+        "ipa": "/laɪk waɪ æm aɪ ðɪs drəˈmætɪk/",
+        "zh": "话说，我怎么这么戏精/夸张？",
+        "highlights": [
+          {
+            "text": "dramatic",
+            "key": "夸张的，戏剧化的",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 5.94,
+        "end": 7.53,
+        "speaker": "Speaker",
+        "en": "I start by making my guac.",
+        "ipa": "/aɪ stɑrt baɪ ˈmeɪkɪŋ maɪ gwɑk/",
+        "zh": "我先从做牛油果酱开始。",
+        "highlights": [
+          {
+            "text": "guac",
+            "key": "牛油果酱（guacamole 的简称）",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 7.57,
+        "end": 10.85,
+        "speaker": "Speaker",
+        "en": "This is what makes this meal so good, in my opinion.",
+        "ipa": "/ðɪs ɪz wʌt meɪks ðɪs mil soʊ gʊd ɪn maɪ əˈpɪnjən/",
+        "zh": "在我看来，这就是让这顿饭这么美味的原因。",
+        "highlights": [
+          {
+            "text": "in my opinion",
+            "key": "依我来看，在我看来",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 10.89,
+        "end": 15.55,
+        "speaker": "Speaker",
+        "en": "After I chop up my onion and tomato, I throw them in a bowl with one ripe avocado.",
+        "ipa": "/ˈæftər aɪ tʃɑp ʌp maɪ ˈʌnjən ænd təˈmeɪtoʊ aɪ θroʊ ðɛm ɪn ə boʊl wɪθ wʌn raɪp ˈævəˌkɑdoʊ/",
+        "zh": "切好洋葱和西红柿后，我把它们和一个成熟的牛油果一起扔进碗里。",
+        "highlights": [
+          {
+            "text": "chop up",
+            "key": "切碎",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 15.59,
+        "end": 18.1,
+        "speaker": "Speaker",
+        "en": "I add fresh lime juice and cilantro.",
+        "ipa": "/aɪ æd frɛʃ laɪm dʒus ænd sɪˈlæntroʊ/",
+        "zh": "我加入新鲜青柠汁和香菜。",
+        "highlights": [
+          {
+            "text": "cilantro",
+            "key": "香菜",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 18.14,
+        "end": 20.45,
+        "speaker": "Speaker",
+        "en": "I know some people think cilantro tastes like soap,",
+        "ipa": "/aɪ noʊ sʌm ˈpipəl θɪŋk sɪˈlæntroʊ teɪsts laɪk soʊp/",
+        "zh": "我知道有些人觉得香菜吃起来像肥皂，",
+        "highlights": [
+          {
+            "text": "tastes like",
+            "key": "尝起来像",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 20.45,
+        "end": 22.53,
+        "speaker": "Speaker",
+        "en": "which every time I eat it, I think about that.",
+        "ipa": "/wɪtʃ ˈɛvri taɪm aɪ it ɪt aɪ θɪŋk əˈbaʊt ðæt/",
+        "zh": "每次我吃的时候，我都会想到这一点。",
+        "highlights": []
+      },
+      {
+        "id": 10,
+        "start": 22.57,
+        "end": 24.35,
+        "speaker": "Speaker",
+        "en": "I just like feel bad for those people.",
+        "ipa": "/aɪ dʒʌst laɪk fil bæd fɔr ðoʊz ˈpipəl/",
+        "zh": "我就是替那些人感到遗憾。",
+        "highlights": [
+          {
+            "text": "feel bad for",
+            "key": "为……感到难过/遗憾",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 24.39,
+        "end": 25.69,
+        "speaker": "Speaker",
+        "en": "Obviously, I add some salt.",
+        "ipa": "/ˈɑːvliəsli, aɪ æd sʌm sɔːlt/",
+        "zh": "显然，我加了一些盐。",
+        "highlights": [
+          {
+            "text": "Obviously",
+            "key": "obviously",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 25.73,
+        "end": 27.34,
+        "speaker": "Speaker",
+        "en": "You can kind of do this to taste.",
+        "ipa": "/juː kən kaɪnd əv duː ðɪs tuː teɪst/",
+        "zh": "你可以根据个人口味来放。",
+        "highlights": [
+          {
+            "text": "to taste",
+            "key": "to taste",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 27.38,
+        "end": 29.59,
+        "speaker": "Speaker",
+        "en": "You know, add as many tomatoes as you want, onion.",
+        "ipa": "/juː noʊ, æd æz ˈmɛni təˈmɑːtoʊz æz juː wɑːnt, ˈʌnjən/",
+        "zh": "你知道的，西红柿和洋葱想加多少就加多少。",
+        "highlights": [
+          {
+            "text": "tomatoes",
+            "key": "tomatoes",
+            "chip": "orange"
+          },
+          {
+            "text": "onion",
+            "key": "onion",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 29.63,
+        "end": 33.46,
+        "speaker": "Speaker",
+        "en": "After I like to cook my ground beef, I usually get the lean ground beef",
+        "ipa": "/ˈæftər aɪ laɪk tuː kʊk maɪ graʊnd biːf, aɪ ˈʒuːʒuəli gɛt ðə liːn graʊnd biːf/",
+        "zh": "在我把牛肉末炒好之后——我通常买瘦牛肉末——我",
+        "highlights": [
+          {
+            "text": "ground beef",
+            "key": "ground beef",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 33.46,
+        "end": 35.89,
+        "speaker": "Speaker",
+        "en": "and I also add in a packet of taco seasoning.",
+        "ipa": "/ənd aɪ ˈɔlsow æd ɪn ə ˈpækɪt əv ˈtɑːkoʊ ˈsiːzənɪŋ/",
+        "zh": "还会加入一包墨西哥塔可调味料。",
+        "highlights": [
+          {
+            "text": "seasoning",
+            "key": "seasoning",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 35.93,
+        "end": 36.73,
+        "speaker": "Speaker",
+        "en": "A little hack.",
+        "ipa": "/ə ˈlɪtəl hæk/",
+        "zh": "一个小妙招。",
+        "highlights": [
+          {
+            "text": "hack",
+            "key": "hack",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 36.77,
+        "end": 37.89,
+        "speaker": "Speaker",
+        "en": "It's so good and so easy.",
+        "ipa": "/ɪts soʊ gʊd ənd soʊ ˈiːzi/",
+        "zh": "这太棒了，而且超级简单。",
+        "highlights": [
+          {
+            "text": "so good",
+            "key": "so good",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 37.93,
+        "end": 42.18,
+        "speaker": "Speaker",
+        "en": "And then I start to assemble the taco bowl, starting with shredded iceberg lettuce.",
+        "ipa": "/ænd ðɛn aɪ stɑːrt tuː əˈsɛmbəl ðə ˈtɑːkoʊ boʊl, ˈstɑːrtɪŋ wɪð ˈʃrɛdɪd ˈaɪsbɜːrg ˈlɛtɪs/",
+        "zh": "然后我开始组装塔可饭碗，先从切碎的球生菜开始。",
+        "highlights": [
+          {
+            "text": "assemble",
+            "key": "assemble",
+            "chip": "orange"
+          },
+          {
+            "text": "shredded",
+            "key": "shredded",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 42.22,
+        "end": 44.28,
+        "speaker": "Speaker",
+        "en": "Pre-shredded, of course, if you're lazy like me.",
+        "ipa": "/priː ˈʃrɛdɪd, əv kɔːrs, ɪf jʊr ˈleɪzi laɪk miː/",
+        "zh": "当然是买现成切好的，如果你跟我一样懒的话。",
+        "highlights": [
+          {
+            "text": "lazy",
+            "key": "lazy",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 44.32,
+        "end": 47.37,
+        "speaker": "Speaker",
+        "en": "I add the rice, the ground beef, the guac that I made, and some cheese.",
+        "ipa": "/aɪ æd ðə raɪs, ðə graʊnd biːf, ðə gwɑːk ðæt aɪ meɪd, ənd sʌm tʃiːz/",
+        "zh": "我加入米饭、牛肉末、我做的牛油果酱，还有一些奶酪。",
+        "highlights": [
+          {
+            "text": "guac",
+            "key": "guac",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 47.41,
+        "end": 54.41,
+        "speaker": "Speaker",
+        "en": "You can kind of add just like whatever you would like in your taco bowl.",
+        "ipa": "/juː kən kaɪnd əv æd dʒʌst laɪk wʌtˈɛvər juː wʊd laɪk ɪn jʊər ˈtɑːkoʊ boʊl/",
+        "zh": "你基本上可以在你的塔可饭碗里随心所欲地加你想加的东西。",
+        "highlights": [
+          {
+            "text": "whatever",
+            "key": "whatever",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 54.45,
+        "end": 58.19,
+        "speaker": "Speaker",
+        "en": "The more that you make something, the easier it is because then you know like the shortcuts.",
+        "ipa": "/ðə mɔːr ðæt juː meɪk ˈsʌmθɪŋ, ði ˈiːziər ɪt ɪz bɪˈkʌz ðɛn juː noʊ laɪk ðə ˈʃɔːrtkʌts/",
+        "zh": "你做某件事越多，它就越简单，因为这样你就知道有哪些捷径。",
+        "highlights": [
+          {
+            "text": "shortcuts",
+            "key": "shortcut",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 58.23,
+        "end": 59.68,
+        "speaker": "Speaker",
+        "en": "You know like what to start first.",
+        "ipa": "/juː noʊ laɪk wʌt tuː stɑːrt fɜːrst/",
+        "zh": "你知道该先做什么。",
+        "highlights": [
+          {
+            "text": "start first",
+            "key": "start first",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 59.72,
+        "end": 61.33,
+        "speaker": "Speaker",
+        "en": "So, this luckily doesn't take me too long.",
+        "ipa": "/soʊ, ðɪs ˈlʌkɪli ˈdʌzənt teɪk miː tuː lɔːŋ/",
+        "zh": "所以，这个做起来幸好花不了我太多时间。",
+        "highlights": [
+          {
+            "text": "luckily",
+            "key": "luckily",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 61.37,
+        "end": 64.78,
+        "speaker": "Speaker",
+        "en": "Usually, I like to have like tortilla chips on the side or something with the guac,",
+        "ipa": "/ˈʒuːʒuəli, aɪ laɪk tuː hæv laɪk tɔːrˈtiːjə tʃɪps ɑːn ðə saɪd ɔːr ˈsʌmθɪŋ wɪð ðə gwɑːk,/",
+        "zh": "通常我喜欢旁边配点玉米片或者别的什么来蘸牛油果酱，",
+        "highlights": [
+          {
+            "text": "on the side",
+            "key": "on the side",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 64.78,
+        "end": 66.09,
+        "speaker": "Speaker",
+        "en": "but this is just like foolproof.",
+        "ipa": "/bʌt ðɪs ɪz dʒʌst laɪk ˈfuːlpruːf/",
+        "zh": "但这个做法简直就是万无一失。",
+        "highlights": [
+          {
+            "text": "foolproof",
+            "key": "foolproof",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 66.13,
+        "end": 69.02,
+        "speaker": "Speaker",
+        "en": "I feel like you can't really mess up making this.",
+        "ipa": "/aɪ fiːl laɪk juː kænt ˈrɪəli mɛs ʌp ˈmeɪkɪŋ ðɪs/",
+        "zh": "我觉得做这个真的很难搞砸。",
+        "highlights": [
+          {
+            "text": "mess up",
+            "key": "mess up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 69.06,
+        "end": 71.06,
+        "speaker": "Speaker",
+        "en": "It's pretty straightforward.",
+        "ipa": "/ɪts ˈprɪti ˈstreɪtˌfɔːrwərd/",
+        "zh": "这挺简单的，一目了然。",
+        "highlights": [
+          {
+            "text": "straightforward",
+            "key": "straightforward",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 71.1,
+        "end": 73.38,
+        "speaker": "Speaker",
+        "en": "Well, I did burn the rice one time.",
+        "ipa": "/wɛl, aɪ dɪd bɜːrn ðə raɪs wʌn taɪm/",
+        "zh": "好吧，我有一次确实把米饭烧焦过。",
+        "highlights": [
+          {
+            "text": "burn",
+            "key": "burn",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 73.42,
+        "end": 75.04,
+        "speaker": "Speaker",
+        "en": "We also need to talk about something.",
+        "ipa": "/wiː ˈɔlsow niːd tuː tɔːk əˈbaʊt ˈsʌmθɪŋ/",
+        "zh": "我们还得聊点别的。",
+        "highlights": [
+          {
+            "text": "talk about",
+            "key": "talk about",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 75.08,
+        "end": 76.21,
+        "speaker": "Speaker",
+        "en": "I've been getting hate, okay?",
+        "ipa": "/aɪv biːn ˈgɛtɪŋ heɪt, oʊˈkeɪ/",
+        "zh": "我一直收到恶评，好吗？",
+        "highlights": [
+          {
+            "text": "getting hate",
+            "key": "get hate",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 76.25,
+        "end": 78.84,
+        "speaker": "Speaker",
+        "en": "I've been getting a lot of hate and it's been heavy on my heart.",
+        "ipa": "/aɪv biːn ˈgɛtɪŋ ə lɑːt əv heɪt ənd ɪts biːn ˈhɛvi ɑːn maɪ hɑːrt/",
+        "zh": "我收到了很多恶评，这让我心里挺沉重的。",
+        "highlights": [
+          {
+            "text": "heavy on my heart",
+            "key": "heavy on my heart",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 78.88,
+        "end": 81.8,
+        "speaker": "Speaker",
+        "en": "People are hating on our apartment.",
+        "ipa": "/ˈpiːpəl ɑːr ˈheɪtɪŋ ɑːn ˈaʊər əˈpɑːrtmənt/",
+        "zh": "人们在吐槽我们的公寓。",
+        "highlights": [
+          {
+            "text": "hating on",
+            "key": "hate on",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 81.84,
+        "end": 83.19,
+        "speaker": "Speaker",
+        "en": "Um I know.",
+        "ipa": "/ʌm aɪ noʊ/",
+        "zh": "嗯，我知道。",
+        "highlights": [
+          {
+            "text": "I know",
+            "key": "I know",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "start": 83.23,
+        "end": 86.06,
+        "speaker": "Speaker",
+        "en": "I know [gasps] there's not a lot of color going on, okay?",
+        "ipa": "/aɪ noʊ ðɛrz nɑːt ə lɑːt əv ˈkʌlər ˈgoʊɪŋ ɑːn, oʊˈkeɪ/",
+        "zh": "我知道（倒吸气）里面确实没什么色彩，好吗？",
+        "highlights": [
+          {
+            "text": "going on",
+            "key": "go on",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "start": 86.1,
+        "end": 87.29,
+        "speaker": "Speaker",
+        "en": "That's why I have the candle.",
+        "ipa": "/ðæts waɪ aɪ hæv ðə ˈkændəl/",
+        "zh": "这就是为什么我点着蜡烛。",
+        "highlights": [
+          {
+            "text": "That's why",
+            "key": "that's why",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 87.33,
+        "end": 91.05,
+        "speaker": "Speaker",
+        "en": "I think I've just sort of learned that I like more like a minimalist decor like this.",
+        "ipa": "/aɪ θɪŋk aɪv dʒʌst sɔːrt əv lɜːrnd ðæt aɪ laɪk mɔːr laɪk ə ˈmɪnəməlɪst dɪˈkɔːr laɪk ðɪs/",
+        "zh": "我想我只是渐渐发现，我更喜欢这种极简主义的装饰。",
+        "highlights": [
+          {
+            "text": "minimalist",
+            "key": "minimalist",
+            "chip": "orange"
+          },
+          {
+            "text": "decor",
+            "key": "decor",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "start": 91.09,
+        "end": 94.12,
+        "speaker": "Speaker",
+        "en": "I like the dark walnuts, the creams, the beiges.",
+        "ipa": "/aɪ laɪk ðə dɑːrk ˈwʌlnʌts, ðə kriːmz, ðə ˈbeɪʒɪz/",
+        "zh": "我喜欢深胡桃木色、乳白色、米色。",
+        "highlights": [
+          {
+            "text": "walnuts",
+            "key": "walnut",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "start": 94.16,
+        "end": 95.33,
+        "speaker": "Speaker",
+        "en": "And you know what?",
+        "ipa": "/ænd juː noʊ wʌt/",
+        "zh": "你知道吗？",
+        "highlights": []
+      },
+      {
+        "id": 40,
+        "start": 95.37,
+        "end": 97.72,
+        "speaker": "Speaker",
+        "en": "If that makes me boring, then so be it.",
+        "ipa": "/ɪf ðæt meɪks miː ˈbɔːrɪŋ, ðɛn soʊ biː ɪt/",
+        "zh": "如果这显得我很无趣，那就随它去吧。",
+        "highlights": [
+          {
+            "text": "so be it",
+            "key": "so be it",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "start": 97.76,
+        "end": 100.34,
+        "speaker": "Speaker",
+        "en": "I just wanted to let you guys know I have seen the comments.",
+        "ipa": "/aɪ dʒʌst ˈwɑːntɪd tuː lɛt juː gaɪz noʊ aɪ hæv siːn ðə ˈkɑːmɛnts/",
+        "zh": "我只是想让你们知道，我已经看到那些评论了。",
+        "highlights": [
+          {
+            "text": "let you guys know",
+            "key": "let you know",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "start": 100.38,
+        "end": 100.96,
+        "speaker": "Speaker",
+        "en": "And you know what?",
+        "ipa": "/ænd juː noʊ wʌt/",
+        "zh": "而且你知道吗？",
+        "highlights": []
+      },
+      {
+        "id": 43,
+        "start": 101.0,
+        "end": 101.3,
+        "speaker": "Speaker",
+        "en": "I'm sorry.",
+        "ipa": "/aɪm ˈsɑːri/",
+        "zh": "我很抱歉。",
+        "highlights": [
+          {
+            "text": "sorry",
+            "key": "sorry",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "start": 101.34,
+        "end": 103.41,
+        "speaker": "Speaker",
+        "en": "Maybe for you guys, I'll try to incorporate color somehow.",
+        "ipa": "/ˈmeɪbi fɔːr juː gaɪz, aɪl traɪ tuː ɪnˈkɔːrpəreɪt ˈkʌlər ˈsʌmhaʊ/",
+        "zh": "也许为了你们，我会想方设法加入一点色彩。",
+        "highlights": [
+          {
+            "text": "incorporate",
+            "key": "incorporate",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "start": 103.45,
+        "end": 106.89,
+        "speaker": "Speaker",
+        "en": "I have something that I have to edit that was due 40 minutes ago.",
+        "ipa": "/aɪ hæv ˈsʌmθɪŋ ðæt aɪ hæv tuː ˈɛdɪt ðæt wʌz duː ˈfɔːrti ˈmɪnɪts əˈgoʊ/",
+        "zh": "我还有个必须剪辑的东西，40分钟前就该交了。",
+        "highlights": [
+          {
+            "text": "due",
+            "key": "due",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "start": 106.93,
+        "end": 108.38,
+        "speaker": "Speaker",
+        "en": "So, I'm trying to edit this right now.",
+        "ipa": "/soʊ, aɪm ˈtraɪɪŋ tuː ˈɛdɪt ðɪs raɪt naʊ/",
+        "zh": "所以，我现在正努力剪这个呢。",
+        "highlights": [
+          {
+            "text": "right now",
+            "key": "right now",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "start": 108.42,
+        "end": 110.9,
+        "speaker": "Speaker",
+        "en": "And then tomorrow morning, I have a shoot for Ophelia.",
+        "ipa": "/ænd ðɛn təˈmɑːroʊ ˈmɔːrnɪŋ, aɪ hæv ə ʃuːt fɔːr oʊˈfiːliə/",
+        "zh": "然后明天早上，我要为奥菲莉亚（Ophelia）有一个拍摄。",
+        "highlights": [
+          {
+            "text": "shoot",
+            "key": "shoot",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "start": 110.94,
+        "end": 113.04,
+        "speaker": "Speaker",
+        "en": "So, I'm also trying to like prep that.",
+        "ipa": "/soʊ aɪm ˈɔlsoʊ ˈtraɪɪŋ tu laɪk prɛp ðæt/",
+        "zh": "所以，我同时也在试着做一下那方面的准备。",
+        "highlights": [
+          {
+            "text": "prep",
+            "key": "prep",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "start": 113.08,
+        "end": 114.77,
+        "speaker": "Speaker",
+        "en": "It's already almost 9:00 p.m.",
+        "ipa": "/ɪts ɔlˈrɛdi ˈɔlmoʊst naɪn pi ɛm/",
+        "zh": "已经快晚上九点啦。",
+        "highlights": [
+          {
+            "text": "almost",
+            "key": "almost",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "start": 114.81,
+        "end": 116.77,
+        "speaker": "Speaker",
+        "en": "I feel like I have a long night ahead of me, to be honest.",
+        "ipa": "/aɪ fil laɪk aɪ hæv ə lɔŋ naɪt əˈhɛd ʌv mi tu bi ˈɑnəst/",
+        "zh": "说实话，我觉得今晚还有得忙呢。",
+        "highlights": [
+          {
+            "text": "ahead of me",
+            "key": "ahead of me",
+            "chip": "indigo"
+          },
+          {
+            "text": "to be honest",
+            "key": "to be honest",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "start": 116.81,
+        "end": 124.0,
+        "speaker": "Speaker",
+        "en": "Still got to eat a good healthy meal.",
+        "ipa": "/stɪl ɡɑt tu it ə ɡʊd ˈhɛlθi mil/",
+        "zh": "还得吃上一顿健康营养的好饭。",
+        "highlights": [
+          {
+            "text": "healthy meal",
+            "key": "healthy meal",
+            "chip": "indigo"
+          }
+        ]
+      }
+    ],
+    "level": "中级"
+  },
+  {
+    "id": "local-41-s2-bowl",
+    "number": "EP 21",
+    "title": "和室友一起做健康碗：烤红薯、藜麦与切洋葱吐槽",
+    "speaker": "Sydney Serena",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "中级",
+    "durationSec": 540,
+    "durationLabel": "02:31",
+    "date": "2026/10/05",
+    "tags": [
+      "居家生活"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
+    "coverImage": "./content/episodes/trimmed/eat2-s2-bowl.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/eat2-s2-bowl.mp4",
+    "audioUrl": "./content/episodes/trimmed/eat2-s2-bowl.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.06,
+        "end": 3.29,
+        "speaker": "Speaker",
+        "en": "The best part about this meal is making it with my roommate.",
+        "ipa": "/ðə bɛst pɑrt əˈbaʊt ðɪs mil ɪz ˈmeɪkɪŋ ɪt wɪð maɪ ˈrumˌmeɪt/",
+        "zh": "这顿饭最棒的部分就是和我的室友一起做。",
+        "highlights": [
+          {
+            "text": "The best part about",
+            "key": "……中最棒的部分",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 3.33,
+        "end": 3.96,
+        "speaker": "Speaker",
+        "en": "It's so fun.",
+        "ipa": "/ɪts soʊ fʌn/",
+        "zh": "太有趣了。",
+        "highlights": [
+          {
+            "text": "so fun",
+            "key": "太有趣了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 4.0,
+        "end": 6.3,
+        "speaker": "Speaker",
+        "en": "It's kind of like our time to catch up during the week.",
+        "ipa": "/ɪts kaɪnd ʌv laɪk aʊər taɪm tu kætʃ ʌp ˈdʊrɪŋ ðə wik/",
+        "zh": "这有点像是我们在工作日期间叙旧的时间。",
+        "highlights": [
+          {
+            "text": "catch up",
+            "key": "叙旧，聊近况",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 6.34,
+        "end": 8.97,
+        "speaker": "Speaker",
+        "en": "We start by chopping up the one white sweet potato.",
+        "ipa": "/wi stɑrt baɪ ˈtʃɑpɪŋ ʌp ðə wʌn waɪt swit pəˈteɪtoʊ/",
+        "zh": "我们首先把那个白薯切碎。",
+        "highlights": [
+          {
+            "text": "chopping up",
+            "key": "切碎",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 9.01,
+        "end": 11.19,
+        "speaker": "Speaker",
+        "en": "Coat it in a good amount of olive oil and cinnamon.",
+        "ipa": "/koʊt ɪt ɪn ə gʊd əˈmaʊnt ʌv ˈɑlɪv ɔɪl ænd ˈsɪnəmən/",
+        "zh": "均匀裹上适量的橄榄油和肉桂粉。",
+        "highlights": [
+          {
+            "text": "a good amount of",
+            "key": "大量的，适量的",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 11.23,
+        "end": 14.18,
+        "speaker": "Speaker",
+        "en": "I'm going to put our little recipe in the description, by the way.",
+        "ipa": "/aɪm ˈgoʊɪŋ tu pʊt aʊər ˈlɪtəl ˈrɛsəpi ɪn ðə dɪˈskrɪpʃən, baɪ ðə weɪ/",
+        "zh": "顺便说一下，我会把我们的小食谱放在简介里。",
+        "highlights": [
+          {
+            "text": "by the way",
+            "key": "顺便说一下",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 14.22,
+        "end": 17.59,
+        "speaker": "Speaker",
+        "en": "While the sweet potatoes are roasting, I start chopping up the zucchini.",
+        "ipa": "/waɪl ðə swit pəˈteɪtoʊz ɑr ˈroʊstɪŋ, aɪ stɑrt ˈtʃɑpɪŋ ʌp ðə zuˈkini/",
+        "zh": "趁着红薯在烤的时候，我开始切西葫芦。",
+        "highlights": [
+          {
+            "text": "roasting",
+            "key": "烤",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 17.63,
+        "end": 19.15,
+        "speaker": "Speaker",
+        "en": "Coat it in olive oil, salt.",
+        "ipa": "/koʊt ɪt ɪn ˈɑlɪv ɔɪl, sɔlt/",
+        "zh": "给它裹上橄榄油和盐。",
+        "highlights": [
+          {
+            "text": "olive oil",
+            "key": "橄榄油",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 19.19,
+        "end": 21.2,
+        "speaker": "Speaker",
+        "en": "I add those in to roast them as well.",
+        "ipa": "/aɪ æd ðoʊz ɪn tu roʊst ðɛm əˈwɛl/",
+        "zh": "我也把它们放进去一起烤。",
+        "highlights": [
+          {
+            "text": "as well",
+            "key": "也",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 21.24,
+        "end": 25.54,
+        "speaker": "Speaker",
+        "en": "Chop up some cherry tomatoes, and then pretty much start assembling everything.",
+        "ipa": "/tʃɑp ʌp sʌm ˈtʃɛri təˈmeɪtoʊz, ænd ðɛn ˈprɪti mʌtʃ stɑrt əˈsɛmbəlɪŋ ˈɛvriˌθɪŋ/",
+        "zh": "切碎一些圣女果，然后基本上就可以开始组装所有食材了。",
+        "highlights": [
+          {
+            "text": "pretty much",
+            "key": "几乎，差不多",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 25.58,
+        "end": 29.05,
+        "speaker": "Speaker",
+        "en": "We put the quinoa in, spinach, cherry tomatoes chopped up,",
+        "ipa": "/wi pʊt ðə ˈkinwɑ ɪn, ˈspɪnɪtʃ, ˈtʃɛri təˈmeɪtoʊz tʃɑpt ʌp,/",
+        "zh": "我们放入藜麦、菠菜、切碎的圣女果、牛油果、",
+        "highlights": []
+      },
+      {
+        "id": 12,
+        "start": 29.05,
+        "end": 32.22,
+        "speaker": "Speaker",
+        "en": "avocado, some chicken that we baked in the air fryer,",
+        "ipa": "/ˌɑvəˈkɑdoʊ, sʌm ˈtʃɪkən ðæt wi beɪkt ɪn ðə ɛr ˈfraɪər,/",
+        "zh": "我们在空气炸锅里烤的鸡肉，",
+        "highlights": [
+          {
+            "text": "air fryer",
+            "key": "空气炸锅",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 32.22,
+        "end": 35.63,
+        "speaker": "Speaker",
+        "en": "and then our potatoes, zucchini, and of course, tzatziki,",
+        "ipa": "/ænd ðɛn aʊər pəˈteɪtoʊz, zuˈkini, ænd əv kɔrs, tsɑˈtsiki,/",
+        "zh": "然后还有我们的土豆、西葫芦，当然还有希腊酸奶黄瓜酱，",
+        "highlights": []
+      },
+      {
+        "id": 14,
+        "start": 35.63,
+        "end": 39.74,
+        "speaker": "Speaker",
+        "en": "which is what makes this so good and kind of just like come together.",
+        "ipa": "/wɪtʃ ɪz wʌt meɪks ðɪs soʊ gʊd ænd kaɪnd əv ʤʌst laɪk kʌm təˈgɛðər/",
+        "zh": "这正是让这道菜如此美味并且完美融合的关键。",
+        "highlights": [
+          {
+            "text": "come together",
+            "key": "融合到一起",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 39.78,
+        "end": 41.48,
+        "speaker": "Speaker",
+        "en": "All right, guys, dinner's ready.",
+        "ipa": "/ɔl raɪt, gaɪz, ˈdɪnərz ˈrɛdi/",
+        "zh": "好了，伙计们，晚饭做好了。",
+        "highlights": [
+          {
+            "text": "dinner's ready",
+            "key": "晚饭好了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 41.52,
+        "end": 42.43,
+        "speaker": "Speaker",
+        "en": "We made our bowls.",
+        "ipa": "/wi meɪd aʊər boʊlz/",
+        "zh": "我们的碗装沙拉做好了。",
+        "highlights": [
+          {
+            "text": "bowls",
+            "key": "碗（指碗装饭/沙拉）",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 42.47,
+        "end": 43.85,
+        "speaker": "Speaker",
+        "en": "It's going to be amazing.",
+        "ipa": "/ɪts ˈgoʊɪŋ tu bi əˈmeɪzɪŋ/",
+        "zh": "这肯定绝了。",
+        "highlights": [
+          {
+            "text": "amazing",
+            "key": "太棒了，绝了",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 43.89,
+        "end": 44.34,
+        "speaker": "Speaker",
+        "en": "Per usual.",
+        "ipa": "/pɜr ˈjuʒəwəl/",
+        "zh": "老样子嘛。",
+        "highlights": [
+          {
+            "text": "Per usual",
+            "key": "照常，老样子",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 44.38,
+        "end": 46.47,
+        "speaker": "Speaker",
+        "en": "It took us a little longer this time.",
+        "ipa": "/ɪt tʊk ʌs ə ˈlɪtəl ˈlɔŋgər ðɪs taɪm/",
+        "zh": "这次我们稍微多花了点时间。",
+        "highlights": [
+          {
+            "text": "a little longer",
+            "key": "稍微久一点",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 46.51,
+        "end": 48.14,
+        "speaker": "Speaker",
+        "en": "We made it. in the road.",
+        "ipa": "/wi meɪd ɪt ɪn ðə roʊd/",
+        "zh": "我们做到了/我们搞定了。在路上。",
+        "highlights": [
+          {
+            "text": "We made it",
+            "key": "我们成功了",
+            "chip": "pink"
+          },
+          {
+            "text": "road",
+            "key": "路",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 48.18,
+        "end": 48.38,
+        "speaker": "Speaker",
+        "en": "Mhm.",
+        "ipa": "/mhm/",
+        "zh": "嗯哼。",
+        "highlights": [
+          {
+            "text": "Mhm",
+            "key": "嗯",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 48.41,
+        "end": 49.5,
+        "speaker": "Speaker",
+        "en": "These are our bowls.",
+        "ipa": "/ðiz ɑr aʊər boʊlz/",
+        "zh": "这就是我们的沙拉碗。",
+        "highlights": [
+          {
+            "text": "These are",
+            "key": "这些是",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 49.65,
+        "end": 54.55,
+        "speaker": "Speaker",
+        "en": "We're going to watch something on Netflix, probably like a crime documentary.",
+        "ipa": "/wɪər ˈgoʊɪŋ tu wɑtʃ ˈsʌmθɪŋ ɑn ˈnɛtflɪks, ˈprɑbəbli laɪk ə kraɪm ˌdɑkjəˈmɛntəri/",
+        "zh": "我们打算在网飞上找点东西看，大概像是犯罪类的纪录片。",
+        "highlights": [
+          {
+            "text": "watch something",
+            "key": "看点东西",
+            "chip": "indigo"
+          },
+          {
+            "text": "documentary",
+            "key": "纪录片",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 62.98,
+        "end": 64.1,
+        "speaker": "Speaker",
+        "en": "Good morning.",
+        "ipa": "/gʊd ˈmɔrnɪŋ/",
+        "zh": "早安。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 64.14,
+        "end": 71.69,
+        "speaker": "Speaker",
+        "en": "I'm making my same smoothie again.",
+        "ipa": "/aɪm ˈmeɪkɪŋ maɪ seɪm ˈsmuði əˈgɛn/",
+        "zh": "我又在做我那款老样子的冰沙了。",
+        "highlights": [
+          {
+            "text": "smoothie",
+            "key": "冰沙，果昔",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 78.9,
+        "end": 81.79,
+        "speaker": "Speaker",
+        "en": "This is the only way that I know how to start my morning now.",
+        "ipa": "/ðɪs ɪz ðə ˈoʊnli weɪ ðæt aɪ noʊ haʊ tu stɑrt maɪ ˈmɔrnɪŋ naʊ/",
+        "zh": "现在这是我唯一知道的开启早晨的方式。",
+        "highlights": [
+          {
+            "text": "the only way",
+            "key": "唯一的办法",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 81.83,
+        "end": 85.2,
+        "speaker": "Speaker",
+        "en": "I go to bed thinking about waking up to drink this.",
+        "ipa": "/aɪ goʊ tu bɛd ˈθɪŋkɪŋ əˈbaʊt ˈweɪkɪŋ ʌp tu drɪŋk ðɪs/",
+        "zh": "我连睡觉前都在想着醒来要喝这个。",
+        "highlights": [
+          {
+            "text": "go to bed",
+            "key": "睡觉",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 85.24,
+        "end": 89.38,
+        "speaker": "Speaker",
+        "en": "That's when you know you're in too deep.",
+        "ipa": "/ðæts wɛn ju noʊ jʊr ɪn tu dip/",
+        "zh": "这时候你就知道自己陷得太深了。",
+        "highlights": [
+          {
+            "text": "in too deep",
+            "key": "陷得太深，难以自拔",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 89.42,
+        "end": 91.9,
+        "speaker": "Speaker",
+        "en": "This is not the meal I'm the most proud of.",
+        "ipa": "/ðɪs ɪz nɑt ðə mil aɪm ðə moʊst praʊd ʌv/",
+        "zh": "这可不是我最引以为傲的一餐。",
+        "highlights": [
+          {
+            "text": "proud of",
+            "key": "为……感到骄傲",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 91.94,
+        "end": 92.98,
+        "speaker": "Speaker",
+        "en": "I was out and about.",
+        "ipa": "/aɪ wʌz aʊt ænd əˈbaʊt/",
+        "zh": "我当时在外面到处跑。",
+        "highlights": [
+          {
+            "text": "out and about",
+            "key": "外出，活跃在外",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "start": 93.02,
+        "end": 93.74,
+        "speaker": "Speaker",
+        "en": "I was working.",
+        "ipa": "/aɪ wʌz ˈwɜrkɪŋ/",
+        "zh": "我在工作。",
+        "highlights": [
+          {
+            "text": "working",
+            "key": "工作",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "start": 93.78,
+        "end": 96.5,
+        "speaker": "Speaker",
+        "en": "So, I just picked up this chicken wrap with rice, tomato.",
+        "ipa": "/soʊ aɪ dʒʌst pɪkt ʌp ðɪs ˈtʃɪkən ræp wɪθ raɪs təˈmeɪtoʊ/",
+        "zh": "所以我就顺便买了这个鸡肉卷，里面有米饭和西红柿。",
+        "highlights": [
+          {
+            "text": "picked up",
+            "key": "顺便买，顺便拿",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "start": 96.54,
+        "end": 97.73,
+        "speaker": "Speaker",
+        "en": "Some days are just like this.",
+        "ipa": "/sʌm deɪz ɑr dʒʌst laɪk ðɪs/",
+        "zh": "有些日子就是这样的。",
+        "highlights": [
+          {
+            "text": "just like this",
+            "key": "就是这样",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "start": 97.77,
+        "end": 99.1,
+        "speaker": "Speaker",
+        "en": "It's all about balance.",
+        "ipa": "/ɪts ɔl əˈbaʊt ˈbæləns/",
+        "zh": "关键在于平衡嘛。",
+        "highlights": [
+          {
+            "text": "all about",
+            "key": "全在於，核心在于",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "start": 99.14,
+        "end": 101.82,
+        "speaker": "Speaker",
+        "en": "Hey guys, long time no see.",
+        "ipa": "/heɪ gaɪz lɔŋ taɪm noʊ si/",
+        "zh": "嗨，大家，好久不见。",
+        "highlights": [
+          {
+            "text": "long time no see",
+            "key": "好久不见",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "start": 101.86,
+        "end": 103.57,
+        "speaker": "Speaker",
+        "en": "I've been drinking this Core Power shake.",
+        "ipa": "/aɪv bɪn ˈdrɪŋkɪŋ ðɪs kɔr ˈpaʊər ʃeɪk/",
+        "zh": "我一直在喝这款 Core Power 蛋白奶昔。",
+        "highlights": [
+          {
+            "text": "shake",
+            "key": "奶昔，摇匀饮品",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 103.61,
+        "end": 105.22,
+        "speaker": "Speaker",
+        "en": "I do love these, by the way.",
+        "ipa": "/aɪ du lʌv ðiz baɪ ðə weɪ/",
+        "zh": "顺便说一句，我确实很喜欢这些。",
+        "highlights": [
+          {
+            "text": "by the way",
+            "key": "顺便说一下",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "start": 105.26,
+        "end": 105.55,
+        "speaker": "Speaker",
+        "en": "So good.",
+        "ipa": "/soʊ gʊd/",
+        "zh": "太棒了。",
+        "highlights": [
+          {
+            "text": "So good",
+            "key": "非常好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "start": 105.59,
+        "end": 106.78,
+        "speaker": "Speaker",
+        "en": "I'm going to make dinner now.",
+        "ipa": "/aɪm ˈgoʊɪŋ tu meɪk ˈdɪnər naʊ/",
+        "zh": "我现在要做晚饭了。",
+        "highlights": [
+          {
+            "text": "make dinner",
+            "key": "做晚饭",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "start": 106.82,
+        "end": 108.54,
+        "speaker": "Speaker",
+        "en": "I have, you know, about three in rotation.",
+        "ipa": "/aɪ hæv ju noʊ əˈbaʊt θri ɪn roʊˈteɪʃən/",
+        "zh": "你知道的，我有大约三道菜在轮换着做。",
+        "highlights": [
+          {
+            "text": "in rotation",
+            "key": "轮流，循环使用",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "start": 108.58,
+        "end": 112.92,
+        "speaker": "Speaker",
+        "en": "This is probably my number one like consistent go-to over the past couple years.",
+        "ipa": "/ðɪs ɪz ˈprɑbəbli maɪ ˈnʌmbər wʌn laɪk kənˈsɪstənt ˈgoʊ tu ˈoʊvər ðə pæst ˈkʌpəl jɪrz/",
+        "zh": "在过去几年里，这可能是我最经常点、最稳定的首选。",
+        "highlights": [
+          {
+            "text": "go-to",
+            "key": "首选的，常备的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "start": 112.96,
+        "end": 114.83,
+        "speaker": "Speaker",
+        "en": "And they're my favorite taco bowls.",
+        "ipa": "/ænd ðɛr maɪ ˈfeɪvərɪt ˈtɑkoʊ boʊlz/",
+        "zh": "而且它们是我最喜欢的墨西哥塔可碗。",
+        "highlights": [
+          {
+            "text": "favorite",
+            "key": "最喜欢的",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "start": 114.87,
+        "end": 116.22,
+        "speaker": "Speaker",
+        "en": "They're so good, so easy.",
+        "ipa": "/ðɛr soʊ gʊd soʊ ˈizi/",
+        "zh": "它们太好吃了，而且做起来超简单。",
+        "highlights": [
+          {
+            "text": "so easy",
+            "key": "非常简单",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "start": 116.26,
+        "end": 119.62,
+        "speaker": "Speaker",
+        "en": "I can probably finish cooking this in around 25 minutes.",
+        "ipa": "/aɪ kæn ˈprɑbəbli ˈfɪnɪʃ ˈkʊkɪŋ ðɪs ɪn əˈraʊnd ˈtwɛnti faɪv ˈmɪnəts/",
+        "zh": "我大概能在 25 分钟左右搞定这道菜。",
+        "highlights": [
+          {
+            "text": "finish cooking",
+            "key": "做完饭，完成烹饪",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "start": 119.66,
+        "end": 120.92,
+        "speaker": "Speaker",
+        "en": "I love my jasmine rice.",
+        "ipa": "/aɪ lʌv maɪ ˈdʒæzmɪn raɪs/",
+        "zh": "我超爱我的茉莉香米。",
+        "highlights": [
+          {
+            "text": "jasmine rice",
+            "key": "茉莉香米",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "start": 120.96,
+        "end": 126.11,
+        "speaker": "Speaker",
+        "en": "So, I'm going to start by boiling this.",
+        "ipa": "/soʊ aɪm ˈgoʊɪŋ tu stɑrt baɪ ˈbɔɪlɪŋ ðɪs/",
+        "zh": "所以，我打算先把它煮上。",
+        "highlights": [
+          {
+            "text": "start by",
+            "key": "以……开始",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "start": 127.9,
+        "end": 132.73,
+        "speaker": "Speaker",
+        "en": "It was really devastating at the grocery store because they didn't have pre-chopped onions,",
+        "ipa": "/ɪt wʌz ˈrɪli ˈdɛvəˌsteɪtɪŋ æt ðə ˈgroʊsəri stɔr bɪˈkɔz ðeɪ ˈdɪdnt hæv pri tʃɑpt/",
+        "zh": "在杂货店里这简直是个打击，因为他们没有卖切好的洋葱，",
+        "highlights": [
+          {
+            "text": "devastating",
+            "key": "令人沮丧的，毁灭性的",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "start": 132.73,
+        "end": 136.56,
+        "speaker": "Speaker",
+        "en": "which is like the one thing that I really I'll spend the extra money on.",
+        "ipa": "/ˈʌnjənz wɪtʃ ɪz laɪk ðə wʌn θɪŋ ðæt aɪ ˈrɪli aɪl spɛnd ði ˈɛkstrə ˈmʌni ɑn/",
+        "zh": "而这就像是我真的很愿意为之多花点钱的东西。",
+        "highlights": [
+          {
+            "text": "spend the extra money",
+            "key": "多花冤枉钱/额外的钱",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "start": 136.6,
+        "end": 140.2,
+        "speaker": "Speaker",
+        "en": "I hate chopping onions and I hate chopping, honestly, a lot of vegetables.",
+        "ipa": "/aɪ heɪt ˈtʃɑpɪŋ ˈʌnjənz ænd aɪ heɪt ˈtʃɑpɪŋ ˈɑnstli ə lɑt ʌv ˈvɛdʒtəbəlz/",
+        "zh": "我讨厌切洋葱，老实说，我也讨厌切很多蔬菜。",
+        "highlights": [
+          {
+            "text": "honestly",
+            "key": "老实说，说实话",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "start": 140.24,
+        "end": 142.99,
+        "speaker": "Speaker",
+        "en": "Pre-chopped just like makes my life 10 times easier.",
+        "ipa": "/pri tʃɑpt dʒʌst laɪk meɪks maɪ laɪf tɛn taɪmz ˈiziər/",
+        "zh": "切好的菜简直能让我的生活轻松十倍。",
+        "highlights": [
+          {
+            "text": "chopped",
+            "key": "chopped",
+            "chip": "orange"
+          },
+          {
+            "text": "easier",
+            "key": "easier",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "start": 143.03,
+        "end": 144.05,
+        "speaker": "Speaker",
+        "en": "But, you know what?",
+        "ipa": "/bʌt ju noʊ wʌt/",
+        "zh": "不过，你知道吗？",
+        "highlights": [
+          {
+            "text": "you know what",
+            "key": "你知道吗",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "start": 144.09,
+        "end": 145.09,
+        "speaker": "Speaker",
+        "en": "I can live with it.",
+        "ipa": "/aɪ kæn lɪv wɪθ ɪt/",
+        "zh": "我能接受这个。",
+        "highlights": [
+          {
+            "text": "live with it",
+            "key": "勉强接受，习惯并忍受",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "start": 145.13,
+        "end": 150.35,
+        "speaker": "Speaker",
+        "en": "We're going in.",
+        "ipa": "/wir ˈgoʊɪŋ ɪn/",
+        "zh": "我们要开始动手了。",
+        "highlights": [
+          {
+            "text": "going in",
+            "key": "开始行动，深入进行",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "level": "中级"
+  },
+  {
+    "id": "local-41-s1-prep",
+    "number": "EP 20",
+    "title": "纽约居家备餐日常：高蛋白晚餐与烤白薯准备",
+    "speaker": "Sydney Serena",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "中级",
+    "durationSec": 540,
+    "durationLabel": "02:06",
+    "date": "2026/10/05",
+    "tags": [
+      "居家生活"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
+    "coverImage": "./content/episodes/trimmed/eat2-s1-prep.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/eat2-s1-prep.mp4",
+    "audioUrl": "./content/episodes/trimmed/eat2-s1-prep.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
     "sentences": [
       {
         "id": 1,
@@ -90336,7 +91412,7 @@ export const LOCAL_EPISODES = [
       {
         "id": 48,
         "start": 124.45,
-        "end": 125.57,
+        "end": 125.55,
         "speaker": "Speaker",
         "en": "Okay.",
         "ipa": "/ˈoʊˌkeɪ/",
@@ -90348,2526 +91424,427 @@ export const LOCAL_EPISODES = [
             "chip": "orange"
           }
         ]
-      },
-      {
-        "id": 49,
-        "start": 125.61,
-        "end": 128.84,
-        "speaker": "Speaker",
-        "en": "The best part about this meal is making it with my roommate.",
-        "ipa": "/ðə bɛst pɑrt əˈbaʊt ðɪs mil ɪz ˈmeɪkɪŋ ɪt wɪð maɪ ˈrumˌmeɪt/",
-        "zh": "这顿饭最棒的部分就是和我的室友一起做。",
-        "highlights": [
-          {
-            "text": "The best part about",
-            "key": "……中最棒的部分",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 128.88,
-        "end": 129.51,
-        "speaker": "Speaker",
-        "en": "It's so fun.",
-        "ipa": "/ɪts soʊ fʌn/",
-        "zh": "太有趣了。",
-        "highlights": [
-          {
-            "text": "so fun",
-            "key": "太有趣了",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 129.55,
-        "end": 131.85,
-        "speaker": "Speaker",
-        "en": "It's kind of like our time to catch up during the week.",
-        "ipa": "/ɪts kaɪnd ʌv laɪk aʊər taɪm tu kætʃ ʌp ˈdʊrɪŋ ðə wik/",
-        "zh": "这有点像是我们在工作日期间叙旧的时间。",
-        "highlights": [
-          {
-            "text": "catch up",
-            "key": "叙旧，聊近况",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 131.89,
-        "end": 134.52,
-        "speaker": "Speaker",
-        "en": "We start by chopping up the one white sweet potato.",
-        "ipa": "/wi stɑrt baɪ ˈtʃɑpɪŋ ʌp ðə wʌn waɪt swit pəˈteɪtoʊ/",
-        "zh": "我们首先把那个白薯切碎。",
-        "highlights": [
-          {
-            "text": "chopping up",
-            "key": "切碎",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 53,
-        "start": 134.56,
-        "end": 136.74,
-        "speaker": "Speaker",
-        "en": "Coat it in a good amount of olive oil and cinnamon.",
-        "ipa": "/koʊt ɪt ɪn ə gʊd əˈmaʊnt ʌv ˈɑlɪv ɔɪl ænd ˈsɪnəmən/",
-        "zh": "均匀裹上适量的橄榄油和肉桂粉。",
-        "highlights": [
-          {
-            "text": "a good amount of",
-            "key": "大量的，适量的",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 136.78,
-        "end": 139.73,
-        "speaker": "Speaker",
-        "en": "I'm going to put our little recipe in the description, by the way.",
-        "ipa": "/aɪm ˈgoʊɪŋ tu pʊt aʊər ˈlɪtəl ˈrɛsəpi ɪn ðə dɪˈskrɪpʃən, baɪ ðə weɪ/",
-        "zh": "顺便说一下，我会把我们的小食谱放在简介里。",
-        "highlights": [
-          {
-            "text": "by the way",
-            "key": "顺便说一下",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 139.77,
-        "end": 143.14,
-        "speaker": "Speaker",
-        "en": "While the sweet potatoes are roasting, I start chopping up the zucchini.",
-        "ipa": "/waɪl ðə swit pəˈteɪtoʊz ɑr ˈroʊstɪŋ, aɪ stɑrt ˈtʃɑpɪŋ ʌp ðə zuˈkini/",
-        "zh": "趁着红薯在烤的时候，我开始切西葫芦。",
-        "highlights": [
-          {
-            "text": "roasting",
-            "key": "烤",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 56,
-        "start": 143.18,
-        "end": 144.7,
-        "speaker": "Speaker",
-        "en": "Coat it in olive oil, salt.",
-        "ipa": "/koʊt ɪt ɪn ˈɑlɪv ɔɪl, sɔlt/",
-        "zh": "给它裹上橄榄油和盐。",
-        "highlights": [
-          {
-            "text": "olive oil",
-            "key": "橄榄油",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 57,
-        "start": 144.74,
-        "end": 146.75,
-        "speaker": "Speaker",
-        "en": "I add those in to roast them as well.",
-        "ipa": "/aɪ æd ðoʊz ɪn tu roʊst ðɛm əˈwɛl/",
-        "zh": "我也把它们放进去一起烤。",
-        "highlights": [
-          {
-            "text": "as well",
-            "key": "也",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 58,
-        "start": 146.79,
-        "end": 151.09,
-        "speaker": "Speaker",
-        "en": "Chop up some cherry tomatoes, and then pretty much start assembling everything.",
-        "ipa": "/tʃɑp ʌp sʌm ˈtʃɛri təˈmeɪtoʊz, ænd ðɛn ˈprɪti mʌtʃ stɑrt əˈsɛmbəlɪŋ ˈɛvriˌθɪŋ/",
-        "zh": "切碎一些圣女果，然后基本上就可以开始组装所有食材了。",
-        "highlights": [
-          {
-            "text": "pretty much",
-            "key": "几乎，差不多",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 59,
-        "start": 151.13,
-        "end": 154.6,
-        "speaker": "Speaker",
-        "en": "We put the quinoa in, spinach, cherry tomatoes chopped up,",
-        "ipa": "/wi pʊt ðə ˈkinwɑ ɪn, ˈspɪnɪtʃ, ˈtʃɛri təˈmeɪtoʊz tʃɑpt ʌp,/",
-        "zh": "我们放入藜麦、菠菜、切碎的圣女果、牛油果、",
-        "highlights": []
-      },
-      {
-        "id": 60,
-        "start": 154.6,
-        "end": 157.77,
-        "speaker": "Speaker",
-        "en": "avocado, some chicken that we baked in the air fryer,",
-        "ipa": "/ˌɑvəˈkɑdoʊ, sʌm ˈtʃɪkən ðæt wi beɪkt ɪn ðə ɛr ˈfraɪər,/",
-        "zh": "我们在空气炸锅里烤的鸡肉，",
-        "highlights": [
-          {
-            "text": "air fryer",
-            "key": "空气炸锅",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 61,
-        "start": 157.77,
-        "end": 161.18,
-        "speaker": "Speaker",
-        "en": "and then our potatoes, zucchini, and of course, tzatziki,",
-        "ipa": "/ænd ðɛn aʊər pəˈteɪtoʊz, zuˈkini, ænd əv kɔrs, tsɑˈtsiki,/",
-        "zh": "然后还有我们的土豆、西葫芦，当然还有希腊酸奶黄瓜酱，",
-        "highlights": []
-      },
-      {
-        "id": 62,
-        "start": 161.18,
-        "end": 165.29,
-        "speaker": "Speaker",
-        "en": "which is what makes this so good and kind of just like come together.",
-        "ipa": "/wɪtʃ ɪz wʌt meɪks ðɪs soʊ gʊd ænd kaɪnd əv ʤʌst laɪk kʌm təˈgɛðər/",
-        "zh": "这正是让这道菜如此美味并且完美融合的关键。",
-        "highlights": [
-          {
-            "text": "come together",
-            "key": "融合到一起",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 63,
-        "start": 165.33,
-        "end": 167.03,
-        "speaker": "Speaker",
-        "en": "All right, guys, dinner's ready.",
-        "ipa": "/ɔl raɪt, gaɪz, ˈdɪnərz ˈrɛdi/",
-        "zh": "好了，伙计们，晚饭做好了。",
-        "highlights": [
-          {
-            "text": "dinner's ready",
-            "key": "晚饭好了",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 64,
-        "start": 167.07,
-        "end": 167.98,
-        "speaker": "Speaker",
-        "en": "We made our bowls.",
-        "ipa": "/wi meɪd aʊər boʊlz/",
-        "zh": "我们的碗装沙拉做好了。",
-        "highlights": [
-          {
-            "text": "bowls",
-            "key": "碗（指碗装饭/沙拉）",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 65,
-        "start": 168.02,
-        "end": 169.4,
-        "speaker": "Speaker",
-        "en": "It's going to be amazing.",
-        "ipa": "/ɪts ˈgoʊɪŋ tu bi əˈmeɪzɪŋ/",
-        "zh": "这肯定绝了。",
-        "highlights": [
-          {
-            "text": "amazing",
-            "key": "太棒了，绝了",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 66,
-        "start": 169.44,
-        "end": 169.89,
-        "speaker": "Speaker",
-        "en": "Per usual.",
-        "ipa": "/pɜr ˈjuʒəwəl/",
-        "zh": "老样子嘛。",
-        "highlights": [
-          {
-            "text": "Per usual",
-            "key": "照常，老样子",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 67,
-        "start": 169.93,
-        "end": 172.02,
-        "speaker": "Speaker",
-        "en": "It took us a little longer this time.",
-        "ipa": "/ɪt tʊk ʌs ə ˈlɪtəl ˈlɔŋgər ðɪs taɪm/",
-        "zh": "这次我们稍微多花了点时间。",
-        "highlights": [
-          {
-            "text": "a little longer",
-            "key": "稍微久一点",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 68,
-        "start": 172.06,
-        "end": 173.69,
-        "speaker": "Speaker",
-        "en": "We made it. in the road.",
-        "ipa": "/wi meɪd ɪt ɪn ðə roʊd/",
-        "zh": "我们做到了/我们搞定了。在路上。",
-        "highlights": [
-          {
-            "text": "We made it",
-            "key": "我们成功了",
-            "chip": "pink"
-          },
-          {
-            "text": "road",
-            "key": "路",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 69,
-        "start": 173.73,
-        "end": 173.92,
-        "speaker": "Speaker",
-        "en": "Mhm.",
-        "ipa": "/mhm/",
-        "zh": "嗯哼。",
-        "highlights": [
-          {
-            "text": "Mhm",
-            "key": "嗯",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 70,
-        "start": 173.96,
-        "end": 175.05,
-        "speaker": "Speaker",
-        "en": "These are our bowls.",
-        "ipa": "/ðiz ɑr aʊər boʊlz/",
-        "zh": "这就是我们的沙拉碗。",
-        "highlights": [
-          {
-            "text": "These are",
-            "key": "这些是",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 71,
-        "start": 175.2,
-        "end": 180.1,
-        "speaker": "Speaker",
-        "en": "We're going to watch something on Netflix, probably like a crime documentary.",
-        "ipa": "/wɪər ˈgoʊɪŋ tu wɑtʃ ˈsʌmθɪŋ ɑn ˈnɛtflɪks, ˈprɑbəbli laɪk ə kraɪm ˌdɑkjəˈmɛntəri/",
-        "zh": "我们打算在网飞上找点东西看，大概像是犯罪类的纪录片。",
-        "highlights": [
-          {
-            "text": "watch something",
-            "key": "看点东西",
-            "chip": "indigo"
-          },
-          {
-            "text": "documentary",
-            "key": "纪录片",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 72,
-        "start": 188.53,
-        "end": 189.65,
-        "speaker": "Speaker",
-        "en": "Good morning.",
-        "ipa": "/gʊd ˈmɔrnɪŋ/",
-        "zh": "早安。",
-        "highlights": [
-          {
-            "text": "Good morning",
-            "key": "早上好",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 73,
-        "start": 189.69,
-        "end": 197.24,
-        "speaker": "Speaker",
-        "en": "I'm making my same smoothie again.",
-        "ipa": "/aɪm ˈmeɪkɪŋ maɪ seɪm ˈsmuði əˈgɛn/",
-        "zh": "我又在做我那款老样子的冰沙了。",
-        "highlights": [
-          {
-            "text": "smoothie",
-            "key": "冰沙，果昔",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 74,
-        "start": 204.45,
-        "end": 207.34,
-        "speaker": "Speaker",
-        "en": "This is the only way that I know how to start my morning now.",
-        "ipa": "/ðɪs ɪz ðə ˈoʊnli weɪ ðæt aɪ noʊ haʊ tu stɑrt maɪ ˈmɔrnɪŋ naʊ/",
-        "zh": "现在这是我唯一知道的开启早晨的方式。",
-        "highlights": [
-          {
-            "text": "the only way",
-            "key": "唯一的办法",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 75,
-        "start": 207.38,
-        "end": 210.75,
-        "speaker": "Speaker",
-        "en": "I go to bed thinking about waking up to drink this.",
-        "ipa": "/aɪ goʊ tu bɛd ˈθɪŋkɪŋ əˈbaʊt ˈweɪkɪŋ ʌp tu drɪŋk ðɪs/",
-        "zh": "我连睡觉前都在想着醒来要喝这个。",
-        "highlights": [
-          {
-            "text": "go to bed",
-            "key": "睡觉",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 76,
-        "start": 210.79,
-        "end": 214.93,
-        "speaker": "Speaker",
-        "en": "That's when you know you're in too deep.",
-        "ipa": "/ðæts wɛn ju noʊ jʊr ɪn tu dip/",
-        "zh": "这时候你就知道自己陷得太深了。",
-        "highlights": [
-          {
-            "text": "in too deep",
-            "key": "陷得太深，难以自拔",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 77,
-        "start": 214.97,
-        "end": 217.45,
-        "speaker": "Speaker",
-        "en": "This is not the meal I'm the most proud of.",
-        "ipa": "/ðɪs ɪz nɑt ðə mil aɪm ðə moʊst praʊd ʌv/",
-        "zh": "这可不是我最引以为傲的一餐。",
-        "highlights": [
-          {
-            "text": "proud of",
-            "key": "为……感到骄傲",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 78,
-        "start": 217.49,
-        "end": 218.53,
-        "speaker": "Speaker",
-        "en": "I was out and about.",
-        "ipa": "/aɪ wʌz aʊt ænd əˈbaʊt/",
-        "zh": "我当时在外面到处跑。",
-        "highlights": [
-          {
-            "text": "out and about",
-            "key": "外出，活跃在外",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 79,
-        "start": 218.57,
-        "end": 219.29,
-        "speaker": "Speaker",
-        "en": "I was working.",
-        "ipa": "/aɪ wʌz ˈwɜrkɪŋ/",
-        "zh": "我在工作。",
-        "highlights": [
-          {
-            "text": "working",
-            "key": "工作",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 80,
-        "start": 219.33,
-        "end": 222.05,
-        "speaker": "Speaker",
-        "en": "So, I just picked up this chicken wrap with rice, tomato.",
-        "ipa": "/soʊ aɪ dʒʌst pɪkt ʌp ðɪs ˈtʃɪkən ræp wɪθ raɪs təˈmeɪtoʊ/",
-        "zh": "所以我就顺便买了这个鸡肉卷，里面有米饭和西红柿。",
-        "highlights": [
-          {
-            "text": "picked up",
-            "key": "顺便买，顺便拿",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 81,
-        "start": 222.09,
-        "end": 223.28,
-        "speaker": "Speaker",
-        "en": "Some days are just like this.",
-        "ipa": "/sʌm deɪz ɑr dʒʌst laɪk ðɪs/",
-        "zh": "有些日子就是这样的。",
-        "highlights": [
-          {
-            "text": "just like this",
-            "key": "就是这样",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 82,
-        "start": 223.32,
-        "end": 224.65,
-        "speaker": "Speaker",
-        "en": "It's all about balance.",
-        "ipa": "/ɪts ɔl əˈbaʊt ˈbæləns/",
-        "zh": "关键在于平衡嘛。",
-        "highlights": [
-          {
-            "text": "all about",
-            "key": "全在於，核心在于",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 83,
-        "start": 224.69,
-        "end": 227.37,
-        "speaker": "Speaker",
-        "en": "Hey guys, long time no see.",
-        "ipa": "/heɪ gaɪz lɔŋ taɪm noʊ si/",
-        "zh": "嗨，大家，好久不见。",
-        "highlights": [
-          {
-            "text": "long time no see",
-            "key": "好久不见",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 84,
-        "start": 227.41,
-        "end": 229.12,
-        "speaker": "Speaker",
-        "en": "I've been drinking this Core Power shake.",
-        "ipa": "/aɪv bɪn ˈdrɪŋkɪŋ ðɪs kɔr ˈpaʊər ʃeɪk/",
-        "zh": "我一直在喝这款 Core Power 蛋白奶昔。",
-        "highlights": [
-          {
-            "text": "shake",
-            "key": "奶昔，摇匀饮品",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 85,
-        "start": 229.16,
-        "end": 230.77,
-        "speaker": "Speaker",
-        "en": "I do love these, by the way.",
-        "ipa": "/aɪ du lʌv ðiz baɪ ðə weɪ/",
-        "zh": "顺便说一句，我确实很喜欢这些。",
-        "highlights": [
-          {
-            "text": "by the way",
-            "key": "顺便说一下",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 86,
-        "start": 230.81,
-        "end": 231.1,
-        "speaker": "Speaker",
-        "en": "So good.",
-        "ipa": "/soʊ gʊd/",
-        "zh": "太棒了。",
-        "highlights": [
-          {
-            "text": "So good",
-            "key": "非常好",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 87,
-        "start": 231.14,
-        "end": 232.33,
-        "speaker": "Speaker",
-        "en": "I'm going to make dinner now.",
-        "ipa": "/aɪm ˈgoʊɪŋ tu meɪk ˈdɪnər naʊ/",
-        "zh": "我现在要做晚饭了。",
-        "highlights": [
-          {
-            "text": "make dinner",
-            "key": "做晚饭",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 88,
-        "start": 232.37,
-        "end": 234.09,
-        "speaker": "Speaker",
-        "en": "I have, you know, about three in rotation.",
-        "ipa": "/aɪ hæv ju noʊ əˈbaʊt θri ɪn roʊˈteɪʃən/",
-        "zh": "你知道的，我有大约三道菜在轮换着做。",
-        "highlights": [
-          {
-            "text": "in rotation",
-            "key": "轮流，循环使用",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 89,
-        "start": 234.13,
-        "end": 238.47,
-        "speaker": "Speaker",
-        "en": "This is probably my number one like consistent go-to over the past couple years.",
-        "ipa": "/ðɪs ɪz ˈprɑbəbli maɪ ˈnʌmbər wʌn laɪk kənˈsɪstənt ˈgoʊ tu ˈoʊvər ðə pæst ˈkʌpəl jɪrz/",
-        "zh": "在过去几年里，这可能是我最经常点、最稳定的首选。",
-        "highlights": [
-          {
-            "text": "go-to",
-            "key": "首选的，常备的",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 90,
-        "start": 238.51,
-        "end": 240.38,
-        "speaker": "Speaker",
-        "en": "And they're my favorite taco bowls.",
-        "ipa": "/ænd ðɛr maɪ ˈfeɪvərɪt ˈtɑkoʊ boʊlz/",
-        "zh": "而且它们是我最喜欢的墨西哥塔可碗。",
-        "highlights": [
-          {
-            "text": "favorite",
-            "key": "最喜欢的",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 91,
-        "start": 240.42,
-        "end": 241.77,
-        "speaker": "Speaker",
-        "en": "They're so good, so easy.",
-        "ipa": "/ðɛr soʊ gʊd soʊ ˈizi/",
-        "zh": "它们太好吃了，而且做起来超简单。",
-        "highlights": [
-          {
-            "text": "so easy",
-            "key": "非常简单",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 92,
-        "start": 241.81,
-        "end": 245.17,
-        "speaker": "Speaker",
-        "en": "I can probably finish cooking this in around 25 minutes.",
-        "ipa": "/aɪ kæn ˈprɑbəbli ˈfɪnɪʃ ˈkʊkɪŋ ðɪs ɪn əˈraʊnd ˈtwɛnti faɪv ˈmɪnəts/",
-        "zh": "我大概能在 25 分钟左右搞定这道菜。",
-        "highlights": [
-          {
-            "text": "finish cooking",
-            "key": "做完饭，完成烹饪",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 93,
-        "start": 245.21,
-        "end": 246.47,
-        "speaker": "Speaker",
-        "en": "I love my jasmine rice.",
-        "ipa": "/aɪ lʌv maɪ ˈdʒæzmɪn raɪs/",
-        "zh": "我超爱我的茉莉香米。",
-        "highlights": [
-          {
-            "text": "jasmine rice",
-            "key": "茉莉香米",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 94,
-        "start": 246.51,
-        "end": 251.66,
-        "speaker": "Speaker",
-        "en": "So, I'm going to start by boiling this.",
-        "ipa": "/soʊ aɪm ˈgoʊɪŋ tu stɑrt baɪ ˈbɔɪlɪŋ ðɪs/",
-        "zh": "所以，我打算先把它煮上。",
-        "highlights": [
-          {
-            "text": "start by",
-            "key": "以……开始",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 95,
-        "start": 253.45,
-        "end": 258.28,
-        "speaker": "Speaker",
-        "en": "It was really devastating at the grocery store because they didn't have pre-chopped onions,",
-        "ipa": "/ɪt wʌz ˈrɪli ˈdɛvəˌsteɪtɪŋ æt ðə ˈgroʊsəri stɔr bɪˈkɔz ðeɪ ˈdɪdnt hæv pri tʃɑpt/",
-        "zh": "在杂货店里这简直是个打击，因为他们没有卖切好的洋葱，",
-        "highlights": [
-          {
-            "text": "devastating",
-            "key": "令人沮丧的，毁灭性的",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 96,
-        "start": 258.28,
-        "end": 262.11,
-        "speaker": "Speaker",
-        "en": "which is like the one thing that I really I'll spend the extra money on.",
-        "ipa": "/ˈʌnjənz wɪtʃ ɪz laɪk ðə wʌn θɪŋ ðæt aɪ ˈrɪli aɪl spɛnd ði ˈɛkstrə ˈmʌni ɑn/",
-        "zh": "而这就像是我真的很愿意为之多花点钱的东西。",
-        "highlights": [
-          {
-            "text": "spend the extra money",
-            "key": "多花冤枉钱/额外的钱",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 97,
-        "start": 262.15,
-        "end": 265.75,
-        "speaker": "Speaker",
-        "en": "I hate chopping onions and I hate chopping, honestly, a lot of vegetables.",
-        "ipa": "/aɪ heɪt ˈtʃɑpɪŋ ˈʌnjənz ænd aɪ heɪt ˈtʃɑpɪŋ ˈɑnstli ə lɑt ʌv ˈvɛdʒtəbəlz/",
-        "zh": "我讨厌切洋葱，老实说，我也讨厌切很多蔬菜。",
-        "highlights": [
-          {
-            "text": "honestly",
-            "key": "老实说，说实话",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 98,
-        "start": 265.79,
-        "end": 268.54,
-        "speaker": "Speaker",
-        "en": "Pre-chopped just like makes my life 10 times easier.",
-        "ipa": "/pri tʃɑpt dʒʌst laɪk meɪks maɪ laɪf tɛn taɪmz ˈiziər/",
-        "zh": "切好的菜简直能让我的生活轻松十倍。",
-        "highlights": [
-          {
-            "text": "chopped",
-            "key": "chopped",
-            "chip": "orange"
-          },
-          {
-            "text": "easier",
-            "key": "easier",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 99,
-        "start": 268.58,
-        "end": 269.6,
-        "speaker": "Speaker",
-        "en": "But, you know what?",
-        "ipa": "/bʌt ju noʊ wʌt/",
-        "zh": "不过，你知道吗？",
-        "highlights": [
-          {
-            "text": "you know what",
-            "key": "你知道吗",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 100,
-        "start": 269.64,
-        "end": 270.64,
-        "speaker": "Speaker",
-        "en": "I can live with it.",
-        "ipa": "/aɪ kæn lɪv wɪθ ɪt/",
-        "zh": "我能接受这个。",
-        "highlights": [
-          {
-            "text": "live with it",
-            "key": "勉强接受，习惯并忍受",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 101,
-        "start": 270.68,
-        "end": 275.9,
-        "speaker": "Speaker",
-        "en": "We're going in.",
-        "ipa": "/wir ˈgoʊɪŋ ɪn/",
-        "zh": "我们要开始动手了。",
-        "highlights": [
-          {
-            "text": "going in",
-            "key": "开始行动，深入进行",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 102,
-        "start": 278.09,
-        "end": 279.89,
-        "speaker": "Speaker",
-        "en": "I don't think he's doing anything.",
-        "ipa": "/aɪ doʊnt θɪŋk hiz ˈduɪŋ ˈɛniˌθɪŋ/",
-        "zh": "我觉得他什么也没在做。",
-        "highlights": [
-          {
-            "text": "anything",
-            "key": "任何事情",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 103,
-        "start": 279.93,
-        "end": 281.41,
-        "speaker": "Speaker",
-        "en": "Watching this back is a bit painful.",
-        "ipa": "/ˈwɑtʃɪŋ ðɪs bæk ɪz ə bɪt ˈpeɪnfʊl/",
-        "zh": "回看这段视频还蛮让人脚趾抠地的。",
-        "highlights": [
-          {
-            "text": "painful",
-            "key": "painful",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 104,
-        "start": 281.45,
-        "end": 282.9,
-        "speaker": "Speaker",
-        "en": "Like, why am I this dramatic?",
-        "ipa": "/laɪk waɪ æm aɪ ðɪs drəˈmætɪk/",
-        "zh": "话说，我怎么这么戏精/夸张？",
-        "highlights": [
-          {
-            "text": "dramatic",
-            "key": "夸张的，戏剧化的",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 105,
-        "start": 282.94,
-        "end": 284.53,
-        "speaker": "Speaker",
-        "en": "I start by making my guac.",
-        "ipa": "/aɪ stɑrt baɪ ˈmeɪkɪŋ maɪ gwɑk/",
-        "zh": "我先从做牛油果酱开始。",
-        "highlights": [
-          {
-            "text": "guac",
-            "key": "牛油果酱（guacamole 的简称）",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 106,
-        "start": 284.57,
-        "end": 287.85,
-        "speaker": "Speaker",
-        "en": "This is what makes this meal so good, in my opinion.",
-        "ipa": "/ðɪs ɪz wʌt meɪks ðɪs mil soʊ gʊd ɪn maɪ əˈpɪnjən/",
-        "zh": "在我看来，这就是让这顿饭这么美味的原因。",
-        "highlights": [
-          {
-            "text": "in my opinion",
-            "key": "依我来看，在我看来",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 107,
-        "start": 287.89,
-        "end": 292.55,
-        "speaker": "Speaker",
-        "en": "After I chop up my onion and tomato, I throw them in a bowl with one ripe avocado.",
-        "ipa": "/ˈæftər aɪ tʃɑp ʌp maɪ ˈʌnjən ænd təˈmeɪtoʊ aɪ θroʊ ðɛm ɪn ə boʊl wɪθ wʌn raɪp ˈævəˌkɑdoʊ/",
-        "zh": "切好洋葱和西红柿后，我把它们和一个成熟的牛油果一起扔进碗里。",
-        "highlights": [
-          {
-            "text": "chop up",
-            "key": "切碎",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 108,
-        "start": 292.59,
-        "end": 295.1,
-        "speaker": "Speaker",
-        "en": "I add fresh lime juice and cilantro.",
-        "ipa": "/aɪ æd frɛʃ laɪm dʒus ænd sɪˈlæntroʊ/",
-        "zh": "我加入新鲜青柠汁和香菜。",
-        "highlights": [
-          {
-            "text": "cilantro",
-            "key": "香菜",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 109,
-        "start": 295.14,
-        "end": 297.45,
-        "speaker": "Speaker",
-        "en": "I know some people think cilantro tastes like soap,",
-        "ipa": "/aɪ noʊ sʌm ˈpipəl θɪŋk sɪˈlæntroʊ teɪsts laɪk soʊp/",
-        "zh": "我知道有些人觉得香菜吃起来像肥皂，",
-        "highlights": [
-          {
-            "text": "tastes like",
-            "key": "尝起来像",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 110,
-        "start": 297.45,
-        "end": 299.53,
-        "speaker": "Speaker",
-        "en": "which every time I eat it, I think about that.",
-        "ipa": "/wɪtʃ ˈɛvri taɪm aɪ it ɪt aɪ θɪŋk əˈbaʊt ðæt/",
-        "zh": "每次我吃的时候，我都会想到这一点。",
-        "highlights": []
-      },
-      {
-        "id": 111,
-        "start": 299.57,
-        "end": 301.35,
-        "speaker": "Speaker",
-        "en": "I just like feel bad for those people.",
-        "ipa": "/aɪ dʒʌst laɪk fil bæd fɔr ðoʊz ˈpipəl/",
-        "zh": "我就是替那些人感到遗憾。",
-        "highlights": [
-          {
-            "text": "feel bad for",
-            "key": "为……感到难过/遗憾",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 112,
-        "start": 301.39,
-        "end": 302.69,
-        "speaker": "Speaker",
-        "en": "Obviously, I add some salt.",
-        "ipa": "/ˈɑːvliəsli, aɪ æd sʌm sɔːlt/",
-        "zh": "显然，我加了一些盐。",
-        "highlights": [
-          {
-            "text": "Obviously",
-            "key": "obviously",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 113,
-        "start": 302.73,
-        "end": 304.34,
-        "speaker": "Speaker",
-        "en": "You can kind of do this to taste.",
-        "ipa": "/juː kən kaɪnd əv duː ðɪs tuː teɪst/",
-        "zh": "你可以根据个人口味来放。",
-        "highlights": [
-          {
-            "text": "to taste",
-            "key": "to taste",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 114,
-        "start": 304.38,
-        "end": 306.59,
-        "speaker": "Speaker",
-        "en": "You know, add as many tomatoes as you want, onion.",
-        "ipa": "/juː noʊ, æd æz ˈmɛni təˈmɑːtoʊz æz juː wɑːnt, ˈʌnjən/",
-        "zh": "你知道的，西红柿和洋葱想加多少就加多少。",
-        "highlights": [
-          {
-            "text": "tomatoes",
-            "key": "tomatoes",
-            "chip": "orange"
-          },
-          {
-            "text": "onion",
-            "key": "onion",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 115,
-        "start": 306.63,
-        "end": 310.46,
-        "speaker": "Speaker",
-        "en": "After I like to cook my ground beef, I usually get the lean ground beef",
-        "ipa": "/ˈæftər aɪ laɪk tuː kʊk maɪ graʊnd biːf, aɪ ˈʒuːʒuəli gɛt ðə liːn graʊnd biːf/",
-        "zh": "在我把牛肉末炒好之后——我通常买瘦牛肉末——我",
-        "highlights": [
-          {
-            "text": "ground beef",
-            "key": "ground beef",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 116,
-        "start": 310.46,
-        "end": 312.89,
-        "speaker": "Speaker",
-        "en": "and I also add in a packet of taco seasoning.",
-        "ipa": "/ənd aɪ ˈɔlsow æd ɪn ə ˈpækɪt əv ˈtɑːkoʊ ˈsiːzənɪŋ/",
-        "zh": "还会加入一包墨西哥塔可调味料。",
-        "highlights": [
-          {
-            "text": "seasoning",
-            "key": "seasoning",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 117,
-        "start": 312.93,
-        "end": 313.73,
-        "speaker": "Speaker",
-        "en": "A little hack.",
-        "ipa": "/ə ˈlɪtəl hæk/",
-        "zh": "一个小妙招。",
-        "highlights": [
-          {
-            "text": "hack",
-            "key": "hack",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 118,
-        "start": 313.77,
-        "end": 314.89,
-        "speaker": "Speaker",
-        "en": "It's so good and so easy.",
-        "ipa": "/ɪts soʊ gʊd ənd soʊ ˈiːzi/",
-        "zh": "这太棒了，而且超级简单。",
-        "highlights": [
-          {
-            "text": "so good",
-            "key": "so good",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 119,
-        "start": 314.93,
-        "end": 319.18,
-        "speaker": "Speaker",
-        "en": "And then I start to assemble the taco bowl, starting with shredded iceberg lettuce.",
-        "ipa": "/ænd ðɛn aɪ stɑːrt tuː əˈsɛmbəl ðə ˈtɑːkoʊ boʊl, ˈstɑːrtɪŋ wɪð ˈʃrɛdɪd ˈaɪsbɜːrg ˈlɛtɪs/",
-        "zh": "然后我开始组装塔可饭碗，先从切碎的球生菜开始。",
-        "highlights": [
-          {
-            "text": "assemble",
-            "key": "assemble",
-            "chip": "orange"
-          },
-          {
-            "text": "shredded",
-            "key": "shredded",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 120,
-        "start": 319.22,
-        "end": 321.28,
-        "speaker": "Speaker",
-        "en": "Pre-shredded, of course, if you're lazy like me.",
-        "ipa": "/priː ˈʃrɛdɪd, əv kɔːrs, ɪf jʊr ˈleɪzi laɪk miː/",
-        "zh": "当然是买现成切好的，如果你跟我一样懒的话。",
-        "highlights": [
-          {
-            "text": "lazy",
-            "key": "lazy",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 121,
-        "start": 321.32,
-        "end": 324.37,
-        "speaker": "Speaker",
-        "en": "I add the rice, the ground beef, the guac that I made, and some cheese.",
-        "ipa": "/aɪ æd ðə raɪs, ðə graʊnd biːf, ðə gwɑːk ðæt aɪ meɪd, ənd sʌm tʃiːz/",
-        "zh": "我加入米饭、牛肉末、我做的牛油果酱，还有一些奶酪。",
-        "highlights": [
-          {
-            "text": "guac",
-            "key": "guac",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 122,
-        "start": 324.41,
-        "end": 331.41,
-        "speaker": "Speaker",
-        "en": "You can kind of add just like whatever you would like in your taco bowl.",
-        "ipa": "/juː kən kaɪnd əv æd dʒʌst laɪk wʌtˈɛvər juː wʊd laɪk ɪn jʊər ˈtɑːkoʊ boʊl/",
-        "zh": "你基本上可以在你的塔可饭碗里随心所欲地加你想加的东西。",
-        "highlights": [
-          {
-            "text": "whatever",
-            "key": "whatever",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 123,
-        "start": 331.45,
-        "end": 335.19,
-        "speaker": "Speaker",
-        "en": "The more that you make something, the easier it is because then you know like the shortcuts.",
-        "ipa": "/ðə mɔːr ðæt juː meɪk ˈsʌmθɪŋ, ði ˈiːziər ɪt ɪz bɪˈkʌz ðɛn juː noʊ laɪk ðə ˈʃɔːrtkʌts/",
-        "zh": "你做某件事越多，它就越简单，因为这样你就知道有哪些捷径。",
-        "highlights": [
-          {
-            "text": "shortcuts",
-            "key": "shortcut",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 124,
-        "start": 335.23,
-        "end": 336.68,
-        "speaker": "Speaker",
-        "en": "You know like what to start first.",
-        "ipa": "/juː noʊ laɪk wʌt tuː stɑːrt fɜːrst/",
-        "zh": "你知道该先做什么。",
-        "highlights": [
-          {
-            "text": "start first",
-            "key": "start first",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 125,
-        "start": 336.72,
-        "end": 338.33,
-        "speaker": "Speaker",
-        "en": "So, this luckily doesn't take me too long.",
-        "ipa": "/soʊ, ðɪs ˈlʌkɪli ˈdʌzənt teɪk miː tuː lɔːŋ/",
-        "zh": "所以，这个做起来幸好花不了我太多时间。",
-        "highlights": [
-          {
-            "text": "luckily",
-            "key": "luckily",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 126,
-        "start": 338.37,
-        "end": 341.78,
-        "speaker": "Speaker",
-        "en": "Usually, I like to have like tortilla chips on the side or something with the guac,",
-        "ipa": "/ˈʒuːʒuəli, aɪ laɪk tuː hæv laɪk tɔːrˈtiːjə tʃɪps ɑːn ðə saɪd ɔːr ˈsʌmθɪŋ wɪð ðə gwɑːk,/",
-        "zh": "通常我喜欢旁边配点玉米片或者别的什么来蘸牛油果酱，",
-        "highlights": [
-          {
-            "text": "on the side",
-            "key": "on the side",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 127,
-        "start": 341.78,
-        "end": 343.09,
-        "speaker": "Speaker",
-        "en": "but this is just like foolproof.",
-        "ipa": "/bʌt ðɪs ɪz dʒʌst laɪk ˈfuːlpruːf/",
-        "zh": "但这个做法简直就是万无一失。",
-        "highlights": [
-          {
-            "text": "foolproof",
-            "key": "foolproof",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 128,
-        "start": 343.13,
-        "end": 346.02,
-        "speaker": "Speaker",
-        "en": "I feel like you can't really mess up making this.",
-        "ipa": "/aɪ fiːl laɪk juː kænt ˈrɪəli mɛs ʌp ˈmeɪkɪŋ ðɪs/",
-        "zh": "我觉得做这个真的很难搞砸。",
-        "highlights": [
-          {
-            "text": "mess up",
-            "key": "mess up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 129,
-        "start": 346.06,
-        "end": 348.06,
-        "speaker": "Speaker",
-        "en": "It's pretty straightforward.",
-        "ipa": "/ɪts ˈprɪti ˈstreɪtˌfɔːrwərd/",
-        "zh": "这挺简单的，一目了然。",
-        "highlights": [
-          {
-            "text": "straightforward",
-            "key": "straightforward",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 130,
-        "start": 348.1,
-        "end": 350.38,
-        "speaker": "Speaker",
-        "en": "Well, I did burn the rice one time.",
-        "ipa": "/wɛl, aɪ dɪd bɜːrn ðə raɪs wʌn taɪm/",
-        "zh": "好吧，我有一次确实把米饭烧焦过。",
-        "highlights": [
-          {
-            "text": "burn",
-            "key": "burn",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 131,
-        "start": 350.42,
-        "end": 352.04,
-        "speaker": "Speaker",
-        "en": "We also need to talk about something.",
-        "ipa": "/wiː ˈɔlsow niːd tuː tɔːk əˈbaʊt ˈsʌmθɪŋ/",
-        "zh": "我们还得聊点别的。",
-        "highlights": [
-          {
-            "text": "talk about",
-            "key": "talk about",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 132,
-        "start": 352.08,
-        "end": 353.21,
-        "speaker": "Speaker",
-        "en": "I've been getting hate, okay?",
-        "ipa": "/aɪv biːn ˈgɛtɪŋ heɪt, oʊˈkeɪ/",
-        "zh": "我一直收到恶评，好吗？",
-        "highlights": [
-          {
-            "text": "getting hate",
-            "key": "get hate",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 133,
-        "start": 353.25,
-        "end": 355.84,
-        "speaker": "Speaker",
-        "en": "I've been getting a lot of hate and it's been heavy on my heart.",
-        "ipa": "/aɪv biːn ˈgɛtɪŋ ə lɑːt əv heɪt ənd ɪts biːn ˈhɛvi ɑːn maɪ hɑːrt/",
-        "zh": "我收到了很多恶评，这让我心里挺沉重的。",
-        "highlights": [
-          {
-            "text": "heavy on my heart",
-            "key": "heavy on my heart",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 134,
-        "start": 355.88,
-        "end": 358.8,
-        "speaker": "Speaker",
-        "en": "People are hating on our apartment.",
-        "ipa": "/ˈpiːpəl ɑːr ˈheɪtɪŋ ɑːn ˈaʊər əˈpɑːrtmənt/",
-        "zh": "人们在吐槽我们的公寓。",
-        "highlights": [
-          {
-            "text": "hating on",
-            "key": "hate on",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 135,
-        "start": 358.84,
-        "end": 360.19,
-        "speaker": "Speaker",
-        "en": "Um I know.",
-        "ipa": "/ʌm aɪ noʊ/",
-        "zh": "嗯，我知道。",
-        "highlights": [
-          {
-            "text": "I know",
-            "key": "I know",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 136,
-        "start": 360.23,
-        "end": 363.06,
-        "speaker": "Speaker",
-        "en": "I know [gasps] there's not a lot of color going on, okay?",
-        "ipa": "/aɪ noʊ ðɛrz nɑːt ə lɑːt əv ˈkʌlər ˈgoʊɪŋ ɑːn, oʊˈkeɪ/",
-        "zh": "我知道（倒吸气）里面确实没什么色彩，好吗？",
-        "highlights": [
-          {
-            "text": "going on",
-            "key": "go on",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 137,
-        "start": 363.1,
-        "end": 364.29,
-        "speaker": "Speaker",
-        "en": "That's why I have the candle.",
-        "ipa": "/ðæts waɪ aɪ hæv ðə ˈkændəl/",
-        "zh": "这就是为什么我点着蜡烛。",
-        "highlights": [
-          {
-            "text": "That's why",
-            "key": "that's why",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 138,
-        "start": 364.33,
-        "end": 368.05,
-        "speaker": "Speaker",
-        "en": "I think I've just sort of learned that I like more like a minimalist decor like this.",
-        "ipa": "/aɪ θɪŋk aɪv dʒʌst sɔːrt əv lɜːrnd ðæt aɪ laɪk mɔːr laɪk ə ˈmɪnəməlɪst dɪˈkɔːr laɪk ðɪs/",
-        "zh": "我想我只是渐渐发现，我更喜欢这种极简主义的装饰。",
-        "highlights": [
-          {
-            "text": "minimalist",
-            "key": "minimalist",
-            "chip": "orange"
-          },
-          {
-            "text": "decor",
-            "key": "decor",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 139,
-        "start": 368.09,
-        "end": 371.12,
-        "speaker": "Speaker",
-        "en": "I like the dark walnuts, the creams, the beiges.",
-        "ipa": "/aɪ laɪk ðə dɑːrk ˈwʌlnʌts, ðə kriːmz, ðə ˈbeɪʒɪz/",
-        "zh": "我喜欢深胡桃木色、乳白色、米色。",
-        "highlights": [
-          {
-            "text": "walnuts",
-            "key": "walnut",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 140,
-        "start": 371.16,
-        "end": 372.33,
-        "speaker": "Speaker",
-        "en": "And you know what?",
-        "ipa": "/ænd juː noʊ wʌt/",
-        "zh": "你知道吗？",
-        "highlights": []
-      },
-      {
-        "id": 141,
-        "start": 372.37,
-        "end": 374.72,
-        "speaker": "Speaker",
-        "en": "If that makes me boring, then so be it.",
-        "ipa": "/ɪf ðæt meɪks miː ˈbɔːrɪŋ, ðɛn soʊ biː ɪt/",
-        "zh": "如果这显得我很无趣，那就随它去吧。",
-        "highlights": [
-          {
-            "text": "so be it",
-            "key": "so be it",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 142,
-        "start": 374.76,
-        "end": 377.34,
-        "speaker": "Speaker",
-        "en": "I just wanted to let you guys know I have seen the comments.",
-        "ipa": "/aɪ dʒʌst ˈwɑːntɪd tuː lɛt juː gaɪz noʊ aɪ hæv siːn ðə ˈkɑːmɛnts/",
-        "zh": "我只是想让你们知道，我已经看到那些评论了。",
-        "highlights": [
-          {
-            "text": "let you guys know",
-            "key": "let you know",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 143,
-        "start": 377.38,
-        "end": 377.96,
-        "speaker": "Speaker",
-        "en": "And you know what?",
-        "ipa": "/ænd juː noʊ wʌt/",
-        "zh": "而且你知道吗？",
-        "highlights": []
-      },
-      {
-        "id": 144,
-        "start": 378.0,
-        "end": 378.3,
-        "speaker": "Speaker",
-        "en": "I'm sorry.",
-        "ipa": "/aɪm ˈsɑːri/",
-        "zh": "我很抱歉。",
-        "highlights": [
-          {
-            "text": "sorry",
-            "key": "sorry",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 145,
-        "start": 378.34,
-        "end": 380.41,
-        "speaker": "Speaker",
-        "en": "Maybe for you guys, I'll try to incorporate color somehow.",
-        "ipa": "/ˈmeɪbi fɔːr juː gaɪz, aɪl traɪ tuː ɪnˈkɔːrpəreɪt ˈkʌlər ˈsʌmhaʊ/",
-        "zh": "也许为了你们，我会想方设法加入一点色彩。",
-        "highlights": [
-          {
-            "text": "incorporate",
-            "key": "incorporate",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 146,
-        "start": 380.45,
-        "end": 383.89,
-        "speaker": "Speaker",
-        "en": "I have something that I have to edit that was due 40 minutes ago.",
-        "ipa": "/aɪ hæv ˈsʌmθɪŋ ðæt aɪ hæv tuː ˈɛdɪt ðæt wʌz duː ˈfɔːrti ˈmɪnɪts əˈgoʊ/",
-        "zh": "我还有个必须剪辑的东西，40分钟前就该交了。",
-        "highlights": [
-          {
-            "text": "due",
-            "key": "due",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 147,
-        "start": 383.93,
-        "end": 385.38,
-        "speaker": "Speaker",
-        "en": "So, I'm trying to edit this right now.",
-        "ipa": "/soʊ, aɪm ˈtraɪɪŋ tuː ˈɛdɪt ðɪs raɪt naʊ/",
-        "zh": "所以，我现在正努力剪这个呢。",
-        "highlights": [
-          {
-            "text": "right now",
-            "key": "right now",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 148,
-        "start": 385.42,
-        "end": 387.9,
-        "speaker": "Speaker",
-        "en": "And then tomorrow morning, I have a shoot for Ophelia.",
-        "ipa": "/ænd ðɛn təˈmɑːroʊ ˈmɔːrnɪŋ, aɪ hæv ə ʃuːt fɔːr oʊˈfiːliə/",
-        "zh": "然后明天早上，我要为奥菲莉亚（Ophelia）有一个拍摄。",
-        "highlights": [
-          {
-            "text": "shoot",
-            "key": "shoot",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 149,
-        "start": 387.94,
-        "end": 390.04,
-        "speaker": "Speaker",
-        "en": "So, I'm also trying to like prep that.",
-        "ipa": "/soʊ aɪm ˈɔlsoʊ ˈtraɪɪŋ tu laɪk prɛp ðæt/",
-        "zh": "所以，我同时也在试着做一下那方面的准备。",
-        "highlights": [
-          {
-            "text": "prep",
-            "key": "prep",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 150,
-        "start": 390.08,
-        "end": 391.77,
-        "speaker": "Speaker",
-        "en": "It's already almost 9:00 p.m.",
-        "ipa": "/ɪts ɔlˈrɛdi ˈɔlmoʊst naɪn pi ɛm/",
-        "zh": "已经快晚上九点啦。",
-        "highlights": [
-          {
-            "text": "almost",
-            "key": "almost",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 151,
-        "start": 391.81,
-        "end": 393.77,
-        "speaker": "Speaker",
-        "en": "I feel like I have a long night ahead of me, to be honest.",
-        "ipa": "/aɪ fil laɪk aɪ hæv ə lɔŋ naɪt əˈhɛd ʌv mi tu bi ˈɑnəst/",
-        "zh": "说实话，我觉得今晚还有得忙呢。",
-        "highlights": [
-          {
-            "text": "ahead of me",
-            "key": "ahead of me",
-            "chip": "indigo"
-          },
-          {
-            "text": "to be honest",
-            "key": "to be honest",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 152,
-        "start": 393.81,
-        "end": 401.0,
-        "speaker": "Speaker",
-        "en": "Still got to eat a good healthy meal.",
-        "ipa": "/stɪl ɡɑt tu it ə ɡʊd ˈhɛlθi mil/",
-        "zh": "还得吃上一顿健康营养的好饭。",
-        "highlights": [
-          {
-            "text": "healthy meal",
-            "key": "healthy meal",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 153,
-        "start": 404.97,
-        "end": 406.32,
-        "speaker": "Speaker",
-        "en": "Good morning, guys.",
-        "ipa": "/ɡʊd ˈmɔrnɪŋ ɡaɪz/",
-        "zh": "大家早上好。",
-        "highlights": [
-          {
-            "text": "Good morning",
-            "key": "Good morning",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 154,
-        "start": 406.36,
-        "end": 408.09,
-        "speaker": "Speaker",
-        "en": "I know it looks messy in here.",
-        "ipa": "/aɪ noʊ ɪt lʊks ˈmɛsi ɪn hɪr/",
-        "zh": "我知道这里看起来有点乱。",
-        "highlights": [
-          {
-            "text": "messy",
-            "key": "messy",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 155,
-        "start": 408.13,
-        "end": 409.43,
-        "speaker": "Speaker",
-        "en": "I also am wearing a shirt.",
-        "ipa": "/aɪ ˈɔlsoʊ æm ˈwɛrɪŋ ə ʃɜrt/",
-        "zh": "我其实也穿了件衬衫的。",
-        "highlights": [
-          {
-            "text": "wearing",
-            "key": "wearing",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 156,
-        "start": 409.47,
-        "end": 411.43,
-        "speaker": "Speaker",
-        "en": "This morning, I woke up like 7:00",
-        "ipa": "/ðɪs ˈmɔrnɪŋ aɪ woʊk ʌp laɪk ˈsɛvən/",
-        "zh": "今天早上我大概七点就醒了，",
-        "highlights": [
-          {
-            "text": "woke up",
-            "key": "woke up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 157,
-        "start": 411.43,
-        "end": 415.29,
-        "speaker": "Speaker",
-        "en": "because we're doing a little shoot for Ophelia, my jewelry brand.",
-        "ipa": "/bɪˈkʌz wɪr ˈduɪŋ ə ˈlɪtəl ʃut fɔr oʊˈfiliə maɪ ˈdʒuəlri brænd/",
-        "zh": "因为我们要为我的珠宝品牌 Ophelia 进行一个小拍摄。",
-        "highlights": [
-          {
-            "text": "shoot",
-            "key": "shoot",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 158,
-        "start": 415.33,
-        "end": 418.09,
-        "speaker": "Speaker",
-        "en": "It's in Brooklyn and we like rented a studio.",
-        "ipa": "/ɪts ɪn ˈbrʊklɪn ænd wi laɪk ˈrɛntɪd ə ˈstudiˌoʊ/",
-        "zh": "地点在布鲁克林，我们租了个摄影棚。",
-        "highlights": [
-          {
-            "text": "rented",
-            "key": "rented",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 159,
-        "start": 418.13,
-        "end": 421.02,
-        "speaker": "Speaker",
-        "en": "It's going to be me, the photographer, the model,",
-        "ipa": "/ɪts ˈɡoʊɪŋ tu bi mi ðə fəˈtɑɡrəfər, ðə ˈmɑdəl,/",
-        "zh": "会有我、摄影师、",
-        "highlights": [
-          {
-            "text": "photographer",
-            "key": "photographer",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 160,
-        "start": 421.02,
-        "end": 423.73,
-        "speaker": "Speaker",
-        "en": "who actually is my roommate, and my assistant.",
-        "ipa": "/hu ˈæktʃuəli ɪz maɪ ˈrumˌmeɪt, ænd maɪ əˈsɪstənt/",
-        "zh": "模特（其实就是我室友）还有我的助理。",
-        "highlights": []
-      },
-      {
-        "id": 161,
-        "start": 423.77,
-        "end": 427.03,
-        "speaker": "Speaker",
-        "en": "So, just getting ready for that, which I'm so excited for.",
-        "ipa": "/soʊ dʒʌst ˈɡɛtɪŋ ˈrɛdi fɔr ðæt, wɪtʃ aɪm soʊ ɪkˈsaɪtɪd fɔr/",
-        "zh": "所以现在就在为此做准备，我真的超级期待。",
-        "highlights": [
-          {
-            "text": "getting ready",
-            "key": "getting ready",
-            "chip": "indigo"
-          },
-          {
-            "text": "excited for",
-            "key": "excited for",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 162,
-        "start": 427.07,
-        "end": 429.08,
-        "speaker": "Speaker",
-        "en": "I'm a little bit nervous, but mostly excited.",
-        "ipa": "/aɪm ə ˈlɪtəl bɪt ˈnɜrvəs, bʌt ˈmoʊstli ɪkˈsaɪtɪd/",
-        "zh": "我有点紧张，但主要是兴奋。",
-        "highlights": [
-          {
-            "text": "nervous",
-            "key": "nervous",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 163,
-        "start": 429.12,
-        "end": 431.43,
-        "speaker": "Speaker",
-        "en": "For breakfast, I just wanted to do something really quick",
-        "ipa": "/fɔr ˈbrɛkfəst, aɪ dʒʌst ˈwɑntɪd tu du ˈsʌmθɪŋ ˈrɪli kwɪk/",
-        "zh": "早餐我就想随便弄点快手的东西，",
-        "highlights": [
-          {
-            "text": "breakfast",
-            "key": "breakfast",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 164,
-        "start": 431.43,
-        "end": 433.01,
-        "speaker": "Speaker",
-        "en": "because I'm running like a little late.",
-        "ipa": "/bɪˈkʌz aɪm ˈrʌnɪŋ laɪk ə ˈlɪtəl leɪt/",
-        "zh": "因为我稍微有点赶时间。",
-        "highlights": [
-          {
-            "text": "running",
-            "key": "running",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 165,
-        "start": 433.05,
-        "end": 434.95,
-        "speaker": "Speaker",
-        "en": "These are the blueberry maple oats.",
-        "ipa": "/ðiz ɑr ðə ˈbluˌbɛri ˈmeɪpəl oʊts/",
-        "zh": "这是蓝莓枫糖燕麦片。",
-        "highlights": [
-          {
-            "text": "blueberry",
-            "key": "blueberry",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 166,
-        "start": 434.99,
-        "end": 435.87,
-        "speaker": "Speaker",
-        "en": "I got these at Whole Foods.",
-        "ipa": "/aɪ ɡɑt ðiz æt hoʊl fudz/",
-        "zh": "我在 Whole Foods 超市买的这个。",
-        "highlights": [
-          {
-            "text": "got",
-            "key": "got",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 167,
-        "start": 435.91,
-        "end": 438.21,
-        "speaker": "Speaker",
-        "en": "You can get them, I think, quite a few places.",
-        "ipa": "/ju kən ɡɛt ðəm, aɪ θɪŋk, kwaɪt ə fju ˈpleɪsɪz/",
-        "zh": "我觉得挺多地方都能买到的。",
-        "highlights": [
-          {
-            "text": "quite a few",
-            "key": "quite a few",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 168,
-        "start": 438.25,
-        "end": 440.33,
-        "speaker": "Speaker",
-        "en": "My dad and I discovered these together on a trip.",
-        "ipa": "/maɪ dæd ænd aɪ dɪˈskʌvərd ðiz təˈɡɛðər ɑn ə trɪp/",
-        "zh": "这是我和我爸以前旅行时一起发现的。",
-        "highlights": [
-          {
-            "text": "discovered",
-            "key": "discovered",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 169,
-        "start": 440.37,
-        "end": 442.39,
-        "speaker": "Speaker",
-        "en": "Specifically, this flavor is the best.",
-        "ipa": "/spəˈsɪfɪkli, ðɪs ˈfleɪvər ɪz ðə bɛst/",
-        "zh": "特别是这个口味，简直绝了。",
-        "highlights": [
-          {
-            "text": "Specifically",
-            "key": "Specifically",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 170,
-        "start": 442.43,
-        "end": 444.39,
-        "speaker": "Speaker",
-        "en": "And there's not too much sugar in this.",
-        "ipa": "/ænd ðɛrz nɑt tu mʌtʃ ˈʊɡər ɪn ðɪs/",
-        "zh": "而且这里面糖分不是很多。",
-        "highlights": [
-          {
-            "text": "sugar",
-            "key": "sugar",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 171,
-        "start": 444.43,
-        "end": 445.4,
-        "speaker": "Speaker",
-        "en": "It's coconut sugar.",
-        "ipa": "/ɪts ˈkoʊkəˌnʌt ˈʃʊɡər/",
-        "zh": "用的是椰子糖。",
-        "highlights": [
-          {
-            "text": "coconut sugar",
-            "key": "coconut sugar",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 172,
-        "start": 445.44,
-        "end": 447.93,
-        "speaker": "Speaker",
-        "en": "I really like them.",
-        "ipa": "/aɪ ˈrɪli laɪk ðəm/",
-        "zh": "我真的很喜欢吃这个。",
-        "highlights": [
-          {
-            "text": "really like",
-            "key": "really like",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 173,
-        "start": 447.97,
-        "end": 452.75,
-        "speaker": "Speaker",
-        "en": "Wish me luck.",
-        "ipa": "/wɪʃ mi lʌk/",
-        "zh": "祝我好运吧。",
-        "highlights": [
-          {
-            "text": "Wish me luck",
-            "key": "Wish me luck",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 174,
-        "start": 461.69,
-        "end": 462.91,
-        "speaker": "Speaker",
-        "en": "Hey guys, update.",
-        "ipa": "/heɪ ɡaɪz, ˈʌpˌdeɪt/",
-        "zh": "哈喽呀各位，更新一下近况。",
-        "highlights": [
-          {
-            "text": "update",
-            "key": "update",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 175,
-        "start": 462.95,
-        "end": 464.79,
-        "speaker": "Speaker",
-        "en": "I am done with the shoot.",
-        "ipa": "/aɪ æm dʌn wɪð ðə ʃut/",
-        "zh": "拍摄已经顺利结束啦。",
-        "highlights": [
-          {
-            "text": "done with",
-            "key": "done with",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 176,
-        "start": 464.83,
-        "end": 466.24,
-        "speaker": "Speaker",
-        "en": "It went so well.",
-        "ipa": "/ɪt wɛnt soʊ wɛl/",
-        "zh": "进展得超级顺利。",
-        "highlights": [
-          {
-            "text": "went so well",
-            "key": "went so well",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 177,
-        "start": 466.28,
-        "end": 468.6,
-        "speaker": "Speaker",
-        "en": "I am so excited to see the photos.",
-        "ipa": "/aɪ æm soʊ ɪkˈsaɪtɪd tu si ðə ˈfoʊtoʊz/",
-        "zh": "我好期待看到成片啊。",
-        "highlights": [
-          {
-            "text": "excited to",
-            "key": "excited to",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 178,
-        "start": 468.64,
-        "end": 471.51,
-        "speaker": "Speaker",
-        "en": "What I ate today so far was not the best.",
-        "ipa": "/wʌt aɪ eɪt təˈdeɪ soʊ fɑr wʌz nɑt ðə bɛst/",
-        "zh": "我今天到目前为止吃得不怎么健康。",
-        "highlights": [
-          {
-            "text": "so far",
-            "key": "so far",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 179,
-        "start": 471.55,
-        "end": 473.67,
-        "speaker": "Speaker",
-        "en": "I had pastries at the shoot.",
-        "ipa": "/aɪ hæd ˈpeɪstriz æt ðə ʃut/",
-        "zh": "我在拍摄现场吃了些甜点。",
-        "highlights": [
-          {
-            "text": "pastries",
-            "key": "pastries",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 180,
-        "start": 473.71,
-        "end": 475.57,
-        "speaker": "Speaker",
-        "en": "I had my coffee and my oatmeal.",
-        "ipa": "/aɪ hæd maɪ ˈkɑfi ænd maɪ ˈoʊtˌmil/",
-        "zh": "还喝了咖啡，吃了燕麦粥。",
-        "highlights": [
-          {
-            "text": "oatmeal",
-            "key": "oatmeal",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 181,
-        "start": 475.61,
-        "end": 476.94,
-        "speaker": "Speaker",
-        "en": "I think that's all I had.",
-        "ipa": "/aɪ θɪŋk ðæts ɔl aɪ hæd/",
-        "zh": "我想我今天就吃了这些吧。",
-        "highlights": [
-          {
-            "text": "that's all",
-            "key": "that's all",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 182,
-        "start": 476.98,
-        "end": 481.73,
-        "speaker": "Speaker",
-        "en": "So, I am very hungry, but I decided to go on a little walk because it's so beautiful.",
-        "ipa": "/soʊ, aɪ æm ˈvɛri ˈhʌŋɡri, bʌt aɪ dɪˈsaɪdɪd tu ɡoʊ ɑn ə ˈlɪtəl wɔk bɪˈkʌz ɪts soʊ ˈbjutəfəl/",
-        "zh": "所以现在我特别饿，但因为外面天气太好了，我决定去散个小步。",
-        "highlights": [
-          {
-            "text": "decided",
-            "key": "decided",
-            "chip": "pink"
-          },
-          {
-            "text": "beautiful",
-            "key": "beautiful",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 183,
-        "start": 481.77,
-        "end": 482.8,
-        "speaker": "Speaker",
-        "en": "It's 70° outside.",
-        "ipa": "/ɪts ˈsɛvənti ˈaʊtsaɪd/",
-        "zh": "外面足足有70华氏度（约21摄氏度）呢。",
-        "highlights": [
-          {
-            "text": "outside",
-            "key": "outside",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 184,
-        "start": 482.84,
-        "end": 484.27,
-        "speaker": "Speaker",
-        "en": "I feel like as I get older,",
-        "ipa": "/aɪ fil laɪk æz aɪ ɡɛt ˈoʊldər,/",
-        "zh": "我感觉随着年纪越来越大，",
-        "highlights": [
-          {
-            "text": "get older",
-            "key": "get older",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 185,
-        "start": 484.27,
-        "end": 488.24,
-        "speaker": "Speaker",
-        "en": "I appreciate the days that the weather is good so much more than I used to.",
-        "ipa": "/aɪ əˈpriʃiˌeɪt ðə deɪz ðæt ðə ˈwɛðər ɪz ɡʊd soʊ mʌtʃ mɔr ðæn aɪ juzd tu/",
-        "zh": "比起从前，我现在要更加珍惜天气好的日子。",
-        "highlights": [
-          {
-            "text": "appreciate",
-            "key": "appreciate",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 186,
-        "start": 488.28,
-        "end": 491.02,
-        "speaker": "Speaker",
-        "en": "Look how beautiful it is, guys.",
-        "ipa": "/lʊk haʊ ˈbjutəfəl ɪt ɪz, ɡaɪz/",
-        "zh": "你们看，多美啊大伙儿。",
-        "highlights": [
-          {
-            "text": "beautiful",
-            "key": "beautiful",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 187,
-        "start": 491.06,
-        "end": 493.28,
-        "speaker": "Speaker",
-        "en": "And then I think I'm going to go out to dinner tonight.",
-        "ipa": "/ænd ðɛn aɪ θɪŋk aɪm ˈɡoʊɪŋ tu ɡoʊ aʊt tu ˈdɪnər təˈnaɪt/",
-        "zh": "然后我想我今晚要出去吃大餐。",
-        "highlights": [
-          {
-            "text": "go out to dinner",
-            "key": "go out to dinner",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 188,
-        "start": 493.32,
-        "end": 496.39,
-        "speaker": "Speaker",
-        "en": "My boyfriend and I are going to go on a little dinner date.",
-        "ipa": "/maɪ ˈbɔɪˌfrɛnd ænd aɪ ɑr ˈgoʊɪŋ tu goʊ ɑn ə ˈlɪtəl ˈdɪnər deɪt/",
-        "zh": "我和我男朋友打算去约个小会吃晚饭。",
-        "highlights": [
-          {
-            "text": "dinner date",
-            "key": "dinner date",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 189,
-        "start": 496.43,
-        "end": 503.98,
-        "speaker": "Speaker",
-        "en": "So, I will keep you updated.",
-        "ipa": "/soʊ, aɪ wɪl kip ju ˈʌpˌdeɪtɪd/",
-        "zh": "所以，我会随时向你们更新的。",
-        "highlights": [
-          {
-            "text": "keep you updated",
-            "key": "keep updated",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 190,
-        "start": 507.89,
-        "end": 509.24,
-        "speaker": "Speaker",
-        "en": "I did forget to vlog dinner.",
-        "ipa": "/aɪ dɪd fərˈgɛt tu vlɑg ˈdɪnər/",
-        "zh": "我确实忘记拍晚餐的vlog了。",
-        "highlights": [
-          {
-            "text": "vlog",
-            "key": "vlog",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 191,
-        "start": 509.28,
-        "end": 510.05,
-        "speaker": "Speaker",
-        "en": "I'm sorry, guys.",
-        "ipa": "/aɪm ˈsɑri, gaɪz/",
-        "zh": "真对不起，家人们。",
-        "highlights": [
-          {
-            "text": "sorry",
-            "key": "sorry",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 192,
-        "start": 510.09,
-        "end": 513.01,
-        "speaker": "Speaker",
-        "en": "I feel like the worst YouTuber at these points.",
-        "ipa": "/aɪ fil laɪk ðə wɜrst ˈjuˌtubər æt ðiːz pɔɪnts/",
-        "zh": "这种时候我觉得自己简直是个最糟糕的YouTuber。",
-        "highlights": [
-          {
-            "text": "feel like",
-            "key": "feel like",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 193,
-        "start": 513.05,
-        "end": 514.19,
-        "speaker": "Speaker",
-        "en": "We had such a nice dinner.",
-        "ipa": "/wi hæd sʌtʃ ə naɪs ˈdɪnər/",
-        "zh": "我们吃了顿非常棒的晚餐。",
-        "highlights": [
-          {
-            "text": "such a nice dinner",
-            "key": "nice dinner",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 194,
-        "start": 514.23,
-        "end": 517.21,
-        "speaker": "Speaker",
-        "en": "It's always nice like go out every once in a while.",
-        "ipa": "/ɪts ˈɔlweɪz naɪs laɪk goʊ aʊt ˈɛvri wʌns ɪn ə waɪl/",
-        "zh": "偶尔出去转转总是挺不错的。",
-        "highlights": [
-          {
-            "text": "every once in a while",
-            "key": "every once in a while",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 195,
-        "start": 517.25,
-        "end": 518.16,
-        "speaker": "Speaker",
-        "en": "I love some good pasta.",
-        "ipa": "/aɪ lʌv sʌm gʊd ˈpɑstə/",
-        "zh": "我超爱美味的意大利面。",
-        "highlights": [
-          {
-            "text": "pasta",
-            "key": "pasta",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 196,
-        "start": 518.2,
-        "end": 521.84,
-        "speaker": "Speaker",
-        "en": "I did want to say I didn't show everything that I ate in the span of these 3 days.",
-        "ipa": "/aɪ dɪd wɑnt tu seɪ aɪ ˈdɪdənt ʃoʊ ˈɛvriˌθɪŋ ðæt aɪ eɪt ɪn ðə spæn ɑv ðiːz θri deɪz/",
-        "zh": "我想说，这三天里我吃的所有东西并没有完全拍出来。",
-        "highlights": [
-          {
-            "text": "in the span of",
-            "key": "in the span of",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 197,
-        "start": 521.88,
-        "end": 524.62,
-        "speaker": "Speaker",
-        "en": "I just wanted to show the highlights of some of my favorite recipes",
-        "ipa": "/aɪ ʤʌst ˈwɑntɪd tu ʃoʊ ðə ˈhaɪˌlaɪts ɑv sʌm ɑv maɪ ˈfeɪvərɪt ˈrɛsəpiz/",
-        "zh": "我只是想展示一些我最喜欢的食谱的亮点，",
-        "highlights": []
-      },
-      {
-        "id": 198,
-        "start": 524.62,
-        "end": 525.81,
-        "speaker": "Speaker",
-        "en": "and try to keep it real, too.",
-        "ipa": "/ænd traɪ tu kip ɪt riəl, tu/",
-        "zh": "同时也尽量保持真实。",
-        "highlights": [
-          {
-            "text": "keep it real",
-            "key": "keep it real",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 199,
-        "start": 525.85,
-        "end": 527.93,
-        "speaker": "Speaker",
-        "en": "You know, sometimes I go out and grab stuff",
-        "ipa": "/ju noʊ, ˈsʌmˌtaɪmz aɪ goʊ aʊt ænd græb stʌf/",
-        "zh": "你知道的，有时候因为赶时间，",
-        "highlights": []
-      },
-      {
-        "id": 200,
-        "start": 527.93,
-        "end": 530.15,
-        "speaker": "Speaker",
-        "en": "because I'm just in a rush, but I try my best.",
-        "ipa": "/bɪkəz aɪm ʤʌst ɪn ə rʌʃ, bʌt aɪ traɪ maɪ bɛst/",
-        "zh": "我出门随便买点吃的，但我已经尽力了。",
-        "highlights": [
-          {
-            "text": "in a rush",
-            "key": "in a rush",
-            "chip": "indigo"
-          },
-          {
-            "text": "try my best",
-            "key": "try one's best",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 201,
-        "start": 530.19,
-        "end": 533.41,
-        "speaker": "Speaker",
-        "en": "Love you guys and I'll see you in my next video.",
-        "ipa": "/lʌv ju gaɪz ænd aɪl si ju ɪn maɪ nɛkst ˈvɪdioʊ/",
-        "zh": "爱你们，我们下个视频见。",
-        "highlights": [
-          {
-            "text": "see you",
-            "key": "see you",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 202,
-        "start": 533.45,
-        "end": 535.0,
-        "speaker": "Speaker",
-        "en": "And I'll do outro next time.",
-        "ipa": "/ænd aɪl du ˈaʊtroʊ nɛkst taɪm/",
-        "zh": "下次我一定拍片尾。",
-        "highlights": [
-          {
-            "text": "outro",
-            "key": "outro",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 203,
-        "start": 535.04,
-        "end": 535.57,
-        "speaker": "Speaker",
-        "en": "I promise.",
-        "ipa": "/aɪ ˈprɑməs/",
-        "zh": "我保证。",
-        "highlights": [
-          {
-            "text": "promise",
-            "key": "promise",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 204,
-        "start": 535.61,
-        "end": 539.93,
-        "speaker": "Speaker",
-        "en": "Bye, guys.",
-        "ipa": "/baɪ, gaɪz/",
-        "zh": "拜拜啦，大家。",
-        "highlights": [
-          {
-            "text": "Bye",
-            "key": "bye",
-            "chip": "orange"
-          }
-        ]
       }
     ],
     "level": "中级"
   },
   {
-    "id": "local-56-trimmed-56-part1",
-    "number": "EP 17",
-    "title": "滑雪场买雪票与租雪具：单板双板与 Goofy 站姿",
+    "id": "local-56-s2-skis",
+    "number": "EP 19",
+    "title": "滑雪板挑选与入门科普：单板双板与 Goofy 站姿",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
     "durationSec": 179,
-    "durationLabel": "02:59",
+    "durationLabel": "01:28",
     "date": "2026/11/25",
     "tags": [
       "文化体验"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/ski-s1-rent.jpg",
-    "mediaUrl": "./content/episodes/trimmed/ski-s1-rent.mp4",
-    "audioUrl": "./content/episodes/trimmed/ski-s1-rent.m4a",
+    "coverImage": "./content/episodes/trimmed/ski1-s2-skis.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/ski1-s2-skis.mp4",
+    "audioUrl": "./content/episodes/trimmed/ski1-s2-skis.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "户外旅行",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.05,
+        "end": 3.73,
+        "speaker": "Speaker",
+        "en": "As you can see, they have different sizes of skis.",
+        "ipa": "/æz juː kən siː, ðeɪ hæv ˈdɪfərənt ˈsaɪzɪz ʌv skiːz./",
+        "zh": "如你所见，他们有不同尺寸的滑雪板。",
+        "highlights": [
+          {
+            "text": "As you can see",
+            "key": "As you can see",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 3.77,
+        "end": 6.13,
+        "speaker": "Speaker",
+        "en": "Some are shorter and some are taller.",
+        "ipa": "/sʌm ɑr ˈʃɔrtər ænd sʌm ɑr ˈtɑlər./",
+        "zh": "有些较短，有些较长。",
+        "highlights": [
+          {
+            "text": "shorter",
+            "key": "shorter",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 6.22,
+        "end": 9.64,
+        "speaker": "Speaker",
+        "en": "I picked up my skis yesterday and normally if you do ski,",
+        "ipa": "/aɪ pɪkt ʌp maɪ skiːz ˈjɛstərdeɪ ænd ˈnɔrməli ɪf juː duː skiː,/",
+        "zh": "我昨天去拿了滑雪板，通常如果你滑双板的话，",
+        "highlights": [
+          {
+            "text": "picked up",
+            "key": "pick up",
+            "chip": "pink"
+          },
+          {
+            "text": "normally",
+            "key": "normally",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 10.06,
+        "end": 11.68,
+        "speaker": "Speaker",
+        "en": "they They go up to your chin level.",
+        "ipa": "/ðeɪ ðeɪ ɡoʊ ʌp tuː jʊər ʧɪn ˈlɛvəl./",
+        "zh": "它们的高度应该到你的下巴位置。",
+        "highlights": []
+      },
+      {
+        "id": 5,
+        "start": 11.94,
+        "end": 15.14,
+        "speaker": "Speaker",
+        "en": "Snowboarding is way different than skiing.",
+        "ipa": "/ˈsnoʊˌbɔrdɪŋ ɪz weɪ ˈdɪfərənt ðæn ˈskiɪŋ./",
+        "zh": "单板滑雪和双板滑雪大不相同。",
+        "highlights": [
+          {
+            "text": "way different",
+            "key": "way different",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 15.18,
+        "end": 19.72,
+        "speaker": "Speaker",
+        "en": "For example, you have two skis, one for each leg.",
+        "ipa": "/fɔr ɪɡˈzæmpəl, juː hæv tuː skiːz, wʌn fɔr iːʧ lɛɡ./",
+        "zh": "比如，你有两个滑雪板，每条腿一个。",
+        "highlights": [
+          {
+            "text": "For example",
+            "key": "For example",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 19.76,
+        "end": 23.79,
+        "speaker": "Speaker",
+        "en": "But with snowboarding, your feet are sideways on one board.",
+        "ipa": "/bʌt wɪð ˈsnoʊˌbɔrdɪŋ, jʊər fiːt ɑr ˈsaɪdˌweɪz ɑn wʌn bɔrd./",
+        "zh": "但单板滑雪时，你的双脚是侧向站在一块板上的。",
+        "highlights": [
+          {
+            "text": "sideways",
+            "key": "sideways",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 23.83,
+        "end": 28.84,
+        "speaker": "Speaker",
+        "en": "And when you rent a snowboard, they'll ask you how you want your foot position.",
+        "ipa": "/ænd wɛn juː rɛnt ə ˈsnoʊˌbɔrd, ðeɪl æsk juː haʊ juː wɑnt jʊər fʊt pəˈzɪʃən./",
+        "zh": "当你租单板滑雪板时，他们会问你希望脚部怎么摆放。",
+        "highlights": [
+          {
+            "text": "foot position",
+            "key": "foot position",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 29.06,
+        "end": 30.12,
+        "speaker": "Speaker",
+        "en": "For example, they'll say,",
+        "ipa": "/fɔr ɪɡˈzæmpəl, ðeɪl seɪ,/",
+        "zh": "例如，他们会问：",
+        "highlights": []
+      },
+      {
+        "id": 10,
+        "start": 30.38,
+        "end": 34.48,
+        "speaker": "Speaker",
+        "en": "\"Are you a regular or are you goofy?\" If they ask you if you're goofy,",
+        "ipa": "/\"ɑr juː ə ˈrɛɡjələr ɔr ɑr juː ˈɡufi?\" ɪf ðeɪ æsk juː ɪf yʊər ˈɡufi,/",
+        "zh": "“你是 regular（左脚在前）还是 goofy（右脚在前）？",
+        "highlights": [
+          {
+            "text": "regular",
+            "key": "regular",
+            "chip": "orange"
+          },
+          {
+            "text": "goofy",
+            "key": "goofy",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 35.12,
+        "end": 36.7,
+        "speaker": "Speaker",
+        "en": "that doesn't mean you make a lot of jokes.",
+        "ipa": "/ðæt ˈdʌzənt miːn juː meɪk ə lɑt ʌv dʒoʊks./",
+        "zh": "”如果他们问你是不是 “goofy”，那可不是说你很搞笑。",
+        "highlights": []
+      },
+      {
+        "id": 12,
+        "start": 37.01,
+        "end": 39.9,
+        "speaker": "Speaker",
+        "en": "No, they're talking about the foot position.",
+        "ipa": "/noʊ, ðɛr ˈtɔkɪŋ əˈbaʊt ðə fʊt pəˈzɪʃən./",
+        "zh": "不，他们说的是站姿。",
+        "highlights": [
+          {
+            "text": "talking about",
+            "key": "talk about",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 39.94,
+        "end": 46.41,
+        "speaker": "Speaker",
+        "en": "For example, if you're goofy, your right side, your right foot, will be at the front.",
+        "ipa": "/fɔr ɪɡˈzæmpəl, ɪf yʊər ˈɡufi, jʊər raɪt saɪd, jʊər raɪt fʊt, wɪl biː æt ðə frʌnt./",
+        "zh": "比如，如果你是 goofy 站姿，你的右侧、也就是右脚会在前面。",
+        "highlights": [
+          {
+            "text": "at the front",
+            "key": "at the front",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 46.45,
+        "end": 51.38,
+        "speaker": "Speaker",
+        "en": "But if you're regular, your left side will be at the front.",
+        "ipa": "/bʌt ɪf yʊər ˈrɛɡjələr, jʊər lɛft saɪd wɪl biː æt ðə frʌnt./",
+        "zh": "但如果你是 regular 站姿，左侧就会在前面。",
+        "highlights": [
+          {
+            "text": "left side",
+            "key": "left side",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 51.42,
+        "end": 53.82,
+        "speaker": "Speaker",
+        "en": "Are you goofy or are you regular?",
+        "ipa": "/ɑr juː ˈɡufi ɔr ɑr juː ˈrɛɡjələr?/",
+        "zh": "你是右脚在前（goofy）还是左脚在前（regular）？",
+        "highlights": [
+          {
+            "text": "or",
+            "key": "or",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 53.86,
+        "end": 55.16,
+        "speaker": "Speaker",
+        "en": "Let me know down below.",
+        "ipa": "/lɛt miː noʊ daʊn bəˈloʊ./",
+        "zh": "在下方留言告诉我吧。",
+        "highlights": [
+          {
+            "text": "Let me know",
+            "key": "Let me know",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 55.13,
+        "end": 57.86,
+        "speaker": "Speaker",
+        "en": "These are my rental skis as well as my poles,",
+        "ipa": "/ðiːz ɑːr maɪ ˈrɛntl skiːz æz wɛl æz maɪ poʊlz,/",
+        "zh": "这是我租的滑雪板和雪杖，",
+        "highlights": [
+          {
+            "text": "as well as",
+            "key": "以及，还有",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 57.86,
+        "end": 63.4,
+        "speaker": "Speaker",
+        "en": "and I'm going to leave them over here by the racks to show you guys around this ski resort.",
+        "ipa": "/ænd aɪm ˈɡoʊɪŋ tuː liːv ðɛm ˈoʊvər hɪər baɪ ðə ræks tuː ʃoʊ juː ɡaɪz əˈraʊnd ðɪs skiː rɪˈzɔːrt./",
+        "zh": "我打算把它们放在这边的架子旁，带大家逛逛这个滑雪度假村。",
+        "highlights": [
+          {
+            "text": "show you guys around",
+            "key": "带你们参观",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 63.64,
+        "end": 66.27,
+        "speaker": "Speaker",
+        "en": "When you rent skis, how do you know which skis are yours?",
+        "ipa": "/wɛn juː rɛnt skiːz, haʊ duː juː noʊ wɪtʃ skiːz ɑːr jɔːrz?/",
+        "zh": "当你租滑雪板时，你怎么知道哪副是你的呢？",
+        "highlights": [
+          {
+            "text": "rent",
+            "key": "租用",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 66.38,
+        "end": 70.06,
+        "speaker": "Speaker",
+        "en": "Because, look, there are snowboards here, multiple skis,",
+        "ipa": "/bɪˈkəz, lʊk, ðɛr ɑːr ˈsnoʊbɔːrdz hɪər, ˈmʌltɪpl skiːz,/",
+        "zh": "因为你看，这里有滑雪板、好几副滑雪板，",
+        "highlights": [
+          {
+            "text": "multiple",
+            "key": "多个的，多种的",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 70.06,
+        "end": 72.14,
+        "speaker": "Speaker",
+        "en": "and sometimes it can be difficult to remember.",
+        "ipa": "/ænd ˈsʌmtaɪmz ɪt kæn biː ˈdɪfɪkəlt tuː rɪˈmɛmbər./",
+        "zh": "有时候确实很难记住。",
+        "highlights": []
+      },
+      {
+        "id": 22,
+        "start": 72.55,
+        "end": 76.15,
+        "speaker": "Speaker",
+        "en": "Well, when you rent skis, you have your initials.",
+        "ipa": "/wɛl, wɛn juː rɛnt skiːz, juː hæv jɔːr ɪˈnɪʃlz./",
+        "zh": "嗯，当你租滑雪板时，上面会有你的名字首字母。",
+        "highlights": [
+          {
+            "text": "initials",
+            "key": "姓名首字母",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 76.2,
+        "end": 79.56,
+        "speaker": "Speaker",
+        "en": "My initials are A D, so that way I'll remember them,",
+        "ipa": "/maɪ ɪˈnɪʃlz ɑːr eɪ diː, soʊ ðæt weɪ aɪl rɪˈmɛmbər ðɛm,/",
+        "zh": "我的首字母是 A D，这样我就能记住它们了，",
+        "highlights": [
+          {
+            "text": "so that way",
+            "key": "这样的话",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 79.78,
+        "end": 84.88,
+        "speaker": "Speaker",
+        "en": "and I'll also remember the color of my skis as well as the color of my straps, which are red.",
+        "ipa": "/ænd aɪl ˈɔːlsoʊ rɪˈmɛmbər ðə ˈkʌlər əv maɪ skiːz æz wɛl æz ðə ˈkʌlər əv maɪ stræps, wɪtʃ ɑːr rɛd./",
+        "zh": "而且我还会记住滑雪板的颜色以及固定带的颜色，也就是是红色的。",
+        "highlights": []
+      },
+      {
+        "id": 25,
+        "start": 85.09,
+        "end": 87.68,
+        "speaker": "Speaker",
+        "en": "Let's leave these skis here on the rack.",
+        "ipa": "/lɛts liːv ðiz skiːz hɪər ɑːn ðə ræk./",
+        "zh": "我们把滑雪板放在架子上吧。",
+        "highlights": []
+      }
+    ],
+    "level": "初级"
+  },
+  {
+    "id": "local-56-s1-boots",
+    "number": "EP 18",
+    "title": "滑雪场买雪票与选雪靴：双板与单板靴尺码攻略",
+    "speaker": "Ariannita la Gringa",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": "初级",
+    "durationSec": 179,
+    "durationLabel": "01:32",
+    "date": "2026/11/25",
+    "tags": [
+      "文化体验"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
+    "coverImage": "./content/episodes/trimmed/ski1-s1-boots.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/ski1-s1-boots.mp4",
+    "audioUrl": "./content/episodes/trimmed/ski1-s1-boots.m4a",
     "mediaKind": "video",
     "sceneBadge": "户外旅行",
     "skipRanges": [],
@@ -93273,387 +92250,13 @@ export const LOCAL_EPISODES = [
             "chip": "indigo"
           }
         ]
-      },
-      {
-        "id": 25,
-        "start": 91.55,
-        "end": 95.23,
-        "speaker": "Speaker",
-        "en": "As you can see, they have different sizes of skis.",
-        "ipa": "/æz juː kən siː, ðeɪ hæv ˈdɪfərənt ˈsaɪzɪz ʌv skiːz./",
-        "zh": "如你所见，他们有不同尺寸的滑雪板。",
-        "highlights": [
-          {
-            "text": "As you can see",
-            "key": "As you can see",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "start": 95.27,
-        "end": 97.63,
-        "speaker": "Speaker",
-        "en": "Some are shorter and some are taller.",
-        "ipa": "/sʌm ɑr ˈʃɔrtər ænd sʌm ɑr ˈtɑlər./",
-        "zh": "有些较短，有些较长。",
-        "highlights": [
-          {
-            "text": "shorter",
-            "key": "shorter",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "start": 97.72,
-        "end": 101.14,
-        "speaker": "Speaker",
-        "en": "I picked up my skis yesterday and normally if you do ski,",
-        "ipa": "/aɪ pɪkt ʌp maɪ skiːz ˈjɛstərdeɪ ænd ˈnɔrməli ɪf juː duː skiː,/",
-        "zh": "我昨天去拿了滑雪板，通常如果你滑双板的话，",
-        "highlights": [
-          {
-            "text": "picked up",
-            "key": "pick up",
-            "chip": "pink"
-          },
-          {
-            "text": "normally",
-            "key": "normally",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "start": 101.56,
-        "end": 103.18,
-        "speaker": "Speaker",
-        "en": "they They go up to your chin level.",
-        "ipa": "/ðeɪ ðeɪ ɡoʊ ʌp tuː jʊər ʧɪn ˈlɛvəl./",
-        "zh": "它们的高度应该到你的下巴位置。",
-        "highlights": []
-      },
-      {
-        "id": 29,
-        "start": 103.44,
-        "end": 106.64,
-        "speaker": "Speaker",
-        "en": "Snowboarding is way different than skiing.",
-        "ipa": "/ˈsnoʊˌbɔrdɪŋ ɪz weɪ ˈdɪfərənt ðæn ˈskiɪŋ./",
-        "zh": "单板滑雪和双板滑雪大不相同。",
-        "highlights": [
-          {
-            "text": "way different",
-            "key": "way different",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 30,
-        "start": 106.68,
-        "end": 111.22,
-        "speaker": "Speaker",
-        "en": "For example, you have two skis, one for each leg.",
-        "ipa": "/fɔr ɪɡˈzæmpəl, juː hæv tuː skiːz, wʌn fɔr iːʧ lɛɡ./",
-        "zh": "比如，你有两个滑雪板，每条腿一个。",
-        "highlights": [
-          {
-            "text": "For example",
-            "key": "For example",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "start": 111.26,
-        "end": 115.29,
-        "speaker": "Speaker",
-        "en": "But with snowboarding, your feet are sideways on one board.",
-        "ipa": "/bʌt wɪð ˈsnoʊˌbɔrdɪŋ, jʊər fiːt ɑr ˈsaɪdˌweɪz ɑn wʌn bɔrd./",
-        "zh": "但单板滑雪时，你的双脚是侧向站在一块板上的。",
-        "highlights": [
-          {
-            "text": "sideways",
-            "key": "sideways",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 32,
-        "start": 115.33,
-        "end": 120.34,
-        "speaker": "Speaker",
-        "en": "And when you rent a snowboard, they'll ask you how you want your foot position.",
-        "ipa": "/ænd wɛn juː rɛnt ə ˈsnoʊˌbɔrd, ðeɪl æsk juː haʊ juː wɑnt jʊər fʊt pəˈzɪʃən./",
-        "zh": "当你租单板滑雪板时，他们会问你希望脚部怎么摆放。",
-        "highlights": [
-          {
-            "text": "foot position",
-            "key": "foot position",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 33,
-        "start": 120.56,
-        "end": 121.62,
-        "speaker": "Speaker",
-        "en": "For example, they'll say,",
-        "ipa": "/fɔr ɪɡˈzæmpəl, ðeɪl seɪ,/",
-        "zh": "例如，他们会问：",
-        "highlights": []
-      },
-      {
-        "id": 34,
-        "start": 121.88,
-        "end": 125.98,
-        "speaker": "Speaker",
-        "en": "\"Are you a regular or are you goofy?\" If they ask you if you're goofy,",
-        "ipa": "/\"ɑr juː ə ˈrɛɡjələr ɔr ɑr juː ˈɡufi?\" ɪf ðeɪ æsk juː ɪf yʊər ˈɡufi,/",
-        "zh": "“你是 regular（左脚在前）还是 goofy（右脚在前）？",
-        "highlights": [
-          {
-            "text": "regular",
-            "key": "regular",
-            "chip": "orange"
-          },
-          {
-            "text": "goofy",
-            "key": "goofy",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 35,
-        "start": 126.62,
-        "end": 128.2,
-        "speaker": "Speaker",
-        "en": "that doesn't mean you make a lot of jokes.",
-        "ipa": "/ðæt ˈdʌzənt miːn juː meɪk ə lɑt ʌv dʒoʊks./",
-        "zh": "”如果他们问你是不是 “goofy”，那可不是说你很搞笑。",
-        "highlights": []
-      },
-      {
-        "id": 36,
-        "start": 128.51,
-        "end": 131.4,
-        "speaker": "Speaker",
-        "en": "No, they're talking about the foot position.",
-        "ipa": "/noʊ, ðɛr ˈtɔkɪŋ əˈbaʊt ðə fʊt pəˈzɪʃən./",
-        "zh": "不，他们说的是站姿。",
-        "highlights": [
-          {
-            "text": "talking about",
-            "key": "talk about",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 37,
-        "start": 131.44,
-        "end": 137.91,
-        "speaker": "Speaker",
-        "en": "For example, if you're goofy, your right side, your right foot, will be at the front.",
-        "ipa": "/fɔr ɪɡˈzæmpəl, ɪf yʊər ˈɡufi, jʊər raɪt saɪd, jʊər raɪt fʊt, wɪl biː æt ðə frʌnt./",
-        "zh": "比如，如果你是 goofy 站姿，你的右侧、也就是右脚会在前面。",
-        "highlights": [
-          {
-            "text": "at the front",
-            "key": "at the front",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 137.95,
-        "end": 142.88,
-        "speaker": "Speaker",
-        "en": "But if you're regular, your left side will be at the front.",
-        "ipa": "/bʌt ɪf yʊər ˈrɛɡjələr, jʊər lɛft saɪd wɪl biː æt ðə frʌnt./",
-        "zh": "但如果你是 regular 站姿，左侧就会在前面。",
-        "highlights": [
-          {
-            "text": "left side",
-            "key": "left side",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 142.92,
-        "end": 145.32,
-        "speaker": "Speaker",
-        "en": "Are you goofy or are you regular?",
-        "ipa": "/ɑr juː ˈɡufi ɔr ɑr juː ˈrɛɡjələr?/",
-        "zh": "你是右脚在前（goofy）还是左脚在前（regular）？",
-        "highlights": [
-          {
-            "text": "or",
-            "key": "or",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 145.36,
-        "end": 146.66,
-        "speaker": "Speaker",
-        "en": "Let me know down below.",
-        "ipa": "/lɛt miː noʊ daʊn bəˈloʊ./",
-        "zh": "在下方留言告诉我吧。",
-        "highlights": [
-          {
-            "text": "Let me know",
-            "key": "Let me know",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "start": 146.63,
-        "end": 149.36,
-        "speaker": "Speaker",
-        "en": "These are my rental skis as well as my poles,",
-        "ipa": "/ðiːz ɑːr maɪ ˈrɛntl skiːz æz wɛl æz maɪ poʊlz,/",
-        "zh": "这是我租的滑雪板和雪杖，",
-        "highlights": [
-          {
-            "text": "as well as",
-            "key": "以及，还有",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 42,
-        "start": 149.36,
-        "end": 154.9,
-        "speaker": "Speaker",
-        "en": "and I'm going to leave them over here by the racks to show you guys around this ski resort.",
-        "ipa": "/ænd aɪm ˈɡoʊɪŋ tuː liːv ðɛm ˈoʊvər hɪər baɪ ðə ræks tuː ʃoʊ juː ɡaɪz əˈraʊnd ðɪs skiː rɪˈzɔːrt./",
-        "zh": "我打算把它们放在这边的架子旁，带大家逛逛这个滑雪度假村。",
-        "highlights": [
-          {
-            "text": "show you guys around",
-            "key": "带你们参观",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 155.14,
-        "end": 157.77,
-        "speaker": "Speaker",
-        "en": "When you rent skis, how do you know which skis are yours?",
-        "ipa": "/wɛn juː rɛnt skiːz, haʊ duː juː noʊ wɪtʃ skiːz ɑːr jɔːrz?/",
-        "zh": "当你租滑雪板时，你怎么知道哪副是你的呢？",
-        "highlights": [
-          {
-            "text": "rent",
-            "key": "租用",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 157.88,
-        "end": 161.56,
-        "speaker": "Speaker",
-        "en": "Because, look, there are snowboards here, multiple skis,",
-        "ipa": "/bɪˈkəz, lʊk, ðɛr ɑːr ˈsnoʊbɔːrdz hɪər, ˈmʌltɪpl skiːz,/",
-        "zh": "因为你看，这里有滑雪板、好几副滑雪板，",
-        "highlights": [
-          {
-            "text": "multiple",
-            "key": "多个的，多种的",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 161.56,
-        "end": 163.64,
-        "speaker": "Speaker",
-        "en": "and sometimes it can be difficult to remember.",
-        "ipa": "/ænd ˈsʌmtaɪmz ɪt kæn biː ˈdɪfɪkəlt tuː rɪˈmɛmbər./",
-        "zh": "有时候确实很难记住。",
-        "highlights": []
-      },
-      {
-        "id": 46,
-        "start": 164.05,
-        "end": 167.65,
-        "speaker": "Speaker",
-        "en": "Well, when you rent skis, you have your initials.",
-        "ipa": "/wɛl, wɛn juː rɛnt skiːz, juː hæv jɔːr ɪˈnɪʃlz./",
-        "zh": "嗯，当你租滑雪板时，上面会有你的名字首字母。",
-        "highlights": [
-          {
-            "text": "initials",
-            "key": "姓名首字母",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 167.7,
-        "end": 171.06,
-        "speaker": "Speaker",
-        "en": "My initials are A D, so that way I'll remember them,",
-        "ipa": "/maɪ ɪˈnɪʃlz ɑːr eɪ diː, soʊ ðæt weɪ aɪl rɪˈmɛmbər ðɛm,/",
-        "zh": "我的首字母是 A D，这样我就能记住它们了，",
-        "highlights": [
-          {
-            "text": "so that way",
-            "key": "这样的话",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 48,
-        "start": 171.28,
-        "end": 176.38,
-        "speaker": "Speaker",
-        "en": "and I'll also remember the color of my skis as well as the color of my straps, which are red.",
-        "ipa": "/ænd aɪl ˈɔːlsoʊ rɪˈmɛmbər ðə ˈkʌlər əv maɪ skiːz æz wɛl æz ðə ˈkʌlər əv maɪ stræps, wɪtʃ ɑːr rɛd./",
-        "zh": "而且我还会记住滑雪板的颜色以及固定带的颜色，也就是是红色的。",
-        "highlights": []
-      },
-      {
-        "id": 49,
-        "start": 176.59,
-        "end": 179.18,
-        "speaker": "Speaker",
-        "en": "Let's leave these skis here on the rack.",
-        "ipa": "/lɛts liːv ðiz skiːz hɪər ɑːn ðə ræk./",
-        "zh": "我们把滑雪板放在架子上吧。",
-        "highlights": []
       }
     ],
     "level": "初级"
   },
   {
     "id": "local-48-Drive-thru-part1",
-    "number": "EP 16",
+    "number": "EP 17",
     "title": "麦当劳三种点餐方式 & 差点被赶出门的小插曲",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -93666,7 +92269,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/mcd-s1-ways.jpg",
+    "coverImage": "./content/episodes/trimmed/mcd-s1-ways.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mcd-s1-ways.mp4",
     "audioUrl": "./content/episodes/trimmed/mcd-s1-ways.m4a",
     "mediaKind": "video",
@@ -94054,84 +92657,552 @@ export const LOCAL_EPISODES = [
     "level": "初级"
   },
   {
-    "id": "local-24-Living-Alone-Diaries-trimmed",
-    "number": "EP 15",
-    "title": "Living Alone Diaries（独居女孩的静谧晨间与午后）",
+    "id": "local-24-s2-afternoon",
+    "number": "EP 16",
+    "title": "独居女孩的悠闲午后：亲手做美食与居家充电",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 4,
     "durationSec": 311,
-    "durationLabel": "05:11",
+    "durationLabel": "02:47",
     "date": "2026/09/10",
     "tags": [
       "居家生活",
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E7%9A%84%E9%9D%99%E8%B0%A7%E6%99%A8%E9%97%B4%E4%B8%8E%E5%8D%88%E5%90%8E%EF%BC%89.jpg",
-    "mediaUrl": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E7%9A%84%E9%9D%99%E8%B0%A7%E6%99%A8%E9%97%B4%E4%B8%8E%E5%8D%88%E5%90%8E%EF%BC%89.introcut.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/Living%20Alone%20Diaries%EF%BC%88%E7%B2%BE%E7%BC%96%E7%89%88%EF%BC%9A%E7%8B%AC%E5%B1%85%E5%A5%B3%E5%AD%A9%E7%9A%84%E9%9D%99%E8%B0%A7%E6%99%A8%E9%97%B4%E4%B8%8E%E5%8D%88%E5%90%8E%EF%BC%89.introcut.trimmed.m4a",
+    "coverImage": "./content/episodes/trimmed/living-alone-s2-afternoon.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/living-alone-s2-afternoon.mp4",
+    "audioUrl": "./content/episodes/trimmed/living-alone-s2-afternoon.m4a",
     "mediaKind": "video",
     "sceneBadge": "居家生活",
-    "skipRanges": [
-      [
-        54.65,
-        55.92
-      ],
-      [
-        63.68,
-        69.87
-      ],
-      [
-        86.27,
-        88.8
-      ],
-      [
-        125.52,
-        126.46
-      ],
-      [
-        133.89,
-        135.13
-      ],
-      [
-        144.0,
-        187.11
-      ],
-      [
-        200.6,
-        203.01
-      ],
-      [
-        216.68,
-        217.44
-      ],
-      [
-        219.62,
-        220.22
-      ],
-      [
-        233.9,
-        234.51
-      ],
-      [
-        246.8,
-        268.5
-      ],
-      [
-        271.07,
-        278.34
-      ],
-      [
-        283.64,
-        286.02
-      ],
-      [
-        288.02,
-        293.43
-      ]
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 43.01,
+        "end": 44.07,
+        "speaker": "Speaker",
+        "en": "Slightly a fail.",
+        "ipa": "/ˈslaɪtli ə feɪl./",
+        "zh": "稍微有点翻车。",
+        "highlights": [
+          {
+            "text": "fail",
+            "key": "fail",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 44.57,
+        "end": 47.06,
+        "speaker": "Speaker",
+        "en": "I finished that easily in like two days.",
+        "ipa": "/aɪ ˈfɪnɪʃt ðæt ˈiːzɪli ɪn laɪk tuː deɪz./",
+        "zh": "我轻轻松松大概两天就刷完了。",
+        "highlights": [
+          {
+            "text": "easily",
+            "key": "easily",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 47.1,
+        "end": 48.14,
+        "speaker": "Speaker",
+        "en": "I love that show.",
+        "ipa": "/aɪ lʌv ðæt ʃoʊ./",
+        "zh": "我太喜欢那部剧了。",
+        "highlights": [
+          {
+            "text": "love",
+            "key": "love",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 48.18,
+        "end": 51.11,
+        "speaker": "Speaker",
+        "en": "I'm not gonna ruin it, don't worry, but it's on Netflix.",
+        "ipa": "/aɪm nɑːt ˈgɑːnə ˈruːɪn ɪt, doʊnt ˈwɜːri, bʌt ɪts ɑːn ˈnɛtflɪks./",
+        "zh": "我不会剧透的，放心吧，不过它在网飞上能看。",
+        "highlights": [
+          {
+            "text": "ruin it",
+            "key": "ruin it",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 51.15,
+        "end": 53.7,
+        "speaker": "Speaker",
+        "en": "So if you guys haven't watched it, please go watch it.",
+        "ipa": "/soʊ ɪf juː gaɪz ˈhævnt ˈwɑːtʃt ɪt, pliːz goʊ wɑːtʃ ɪt./",
+        "zh": "所以如果你们还没看过的话，赶紧去看吧。",
+        "highlights": [
+          {
+            "text": "haven't watched",
+            "key": "haven't watched",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 53.74,
+        "end": 56.5,
+        "speaker": "Speaker",
+        "en": "I wish there was like a video call feature on YouTube.",
+        "ipa": "/aɪ wɪʃ ðɛr wʌz laɪk ə ˈvɪdioʊ kɔːl ˈfiːtʃər ɑːn ˈjuːˌtuːb./",
+        "zh": "我要是油管上有视频通话功能就好了。",
+        "highlights": [
+          {
+            "text": "video call",
+            "key": "video call",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 58.91,
+        "end": 61.74,
+        "speaker": "Speaker",
+        "en": "I am also looking forward to finishing Normal People.",
+        "ipa": "/aɪ æm ˈɔːlsoʊ ˈlʊkɪŋ ˈfɔːrwərd tuː ˈfɪnɪʃɪŋ ˈnɔːrməl ˈpiːpəl./",
+        "zh": "我也很期待看完《正常人》。",
+        "highlights": [
+          {
+            "text": "looking forward to",
+            "key": "look forward to",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 61.78,
+        "end": 64.21,
+        "speaker": "Speaker",
+        "en": "I think I can finish the book today.",
+        "ipa": "/aɪ θɪŋk aɪ kæn ˈfɪnɪʃ ðə bʊk təˈdeɪ. ðɛr ɪz ə ˌtiːˈviː ˈsɪriːz wɪð ˈnɔrməl ˈpipəl ðæt ʤʌst keɪm aʊt./",
+        "zh": "我觉得我今天能看完这本书。",
+        "highlights": [
+          {
+            "text": "finish the book",
+            "key": "finish the book",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "start": 64.25,
+        "end": 68.31,
+        "speaker": "Speaker",
+        "en": "There is a TV series with Normal People that just came out.",
+        "ipa": "",
+        "zh": "有一部叫《正常人》的电视剧刚开播。",
+        "highlights": [
+          {
+            "text": "came out",
+            "key": "come out",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 68.35,
+        "end": 72.58,
+        "speaker": "Speaker",
+        "en": "I heard people cry watching the show, and honestly, I'm in the mood to cry.",
+        "ipa": "/aɪ hɜrd ˈpipəl kraɪ ˈwɑʧɪŋ ðə ʃoʊ, ænd ˈɑnstli, aɪm ɪn ðə mud tu kraɪ./",
+        "zh": "我听说很多人看这剧都哭了，说实话，我今天还真想哭一场。",
+        "highlights": [
+          {
+            "text": "in the mood",
+            "key": "in the mood",
+            "chip": "pink"
+          },
+          {
+            "text": "honestly",
+            "key": "honestly",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 73.34,
+        "end": 75.52,
+        "speaker": "Speaker",
+        "en": "So I'm gonna finish this book, hopefully today.",
+        "ipa": "/soʊ aɪm ˈgɑnə ˈfɪnɪʃ ðɪs bʊk, ˈhoʊpfəli təˈdeɪ./",
+        "zh": "所以我打算看完这本书，希望是今天吧。",
+        "highlights": [
+          {
+            "text": "gonna",
+            "key": "going to",
+            "chip": "pink"
+          },
+          {
+            "text": "hopefully",
+            "key": "hopefully",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 76.12,
+        "end": 78.25,
+        "speaker": "Speaker",
+        "en": "And watch Normal People.",
+        "ipa": "/ænd wɑʧ ˈnɔrməl ˈpipəl./",
+        "zh": "然后看《正常人》。",
+        "highlights": [
+          {
+            "text": "watch",
+            "key": "watch",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 78.29,
+        "end": 79.42,
+        "speaker": "Speaker",
+        "en": "I think it's on Hulu.",
+        "ipa": "/aɪ θɪŋk ɪts ɑn ˈhulu. fɔr lʌnʧ təˈdeɪ, aɪ æm ˈgɑnə bi ˈmeɪkɪŋ ˈsoʊbə ˈnudəlz./",
+        "zh": "我想它应该在 Hulu 上。",
+        "highlights": []
+      },
+      {
+        "id": 14,
+        "start": 79.46,
+        "end": 82.29,
+        "speaker": "Speaker",
+        "en": "For lunch today, I am gonna be making soba noodles.",
+        "ipa": "",
+        "zh": "今天的午餐，我打算做荞麦面。",
+        "highlights": [
+          {
+            "text": "soba noodles",
+            "key": "soba noodles",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 82.33,
+        "end": 84.58,
+        "speaker": "Speaker",
+        "en": "I have been obsessed with soba noodles.",
+        "ipa": "/aɪ hæv bɪn əbˈsɛst wɪð ˈsoʊbə ˈnudəlz./",
+        "zh": "我最近对荞麦面简直着迷了。",
+        "highlights": [
+          {
+            "text": "obsessed with",
+            "key": "obsessed with",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 84.62,
+        "end": 87.18,
+        "speaker": "Speaker",
+        "en": "I'm sure you can dress up your soba noodles,",
+        "ipa": "/aɪm ʃʊr ju kæn drɛs ʌp jʊər ˈsoʊbə ˈnudəlz,/",
+        "zh": "当然你可以把荞麦面做得花样百出，",
+        "highlights": [
+          {
+            "text": "dress up",
+            "key": "dress up",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 87.18,
+        "end": 89.8,
+        "speaker": "Speaker",
+        "en": "but I make it very simple: buckwheat noodles.",
+        "ipa": "/bʌt aɪ meɪk ɪt ˈvɛri ˈsɪmpəl: ˈbʌkˌhwɪt ˈnudəlz./",
+        "zh": "但我做得非常简单：就是纯荞麦面。",
+        "highlights": [
+          {
+            "text": "buckwheat noodles",
+            "key": "buckwheat noodles",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 90.41,
+        "end": 95.62,
+        "speaker": "Speaker",
+        "en": "Green onions, soba sauce, and you can use daikon.",
+        "ipa": "/grin ˈʌnjənz, ˈsoʊbə sɔs, ænd ju kæn juz ˈdaɪkɑn./",
+        "zh": "小葱、荞麦面酱汁，你还可以加点白萝卜泥。",
+        "highlights": [
+          {
+            "text": "Green onions",
+            "key": "green onion",
+            "chip": "indigo"
+          },
+          {
+            "text": "soba sauce",
+            "key": "soba sauce",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 96.04,
+        "end": 100.61,
+        "speaker": "Speaker",
+        "en": "But the daikon that I have right now is so like bitter tasting.",
+        "ipa": "/bʌt ðə ˈdaɪkɑn ðæt aɪ hæv raɪt naʊ ɪz soʊ laɪk ˈbɪtər ˈteɪstɪŋ./",
+        "zh": "但是我手头这根白萝卜尝起来有点苦。",
+        "highlights": [
+          {
+            "text": "bitter tasting",
+            "key": "bitter tasting",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 100.65,
+        "end": 102.7,
+        "speaker": "Speaker",
+        "en": "I just prefer it without it.",
+        "ipa": "/aɪ ʤʌst prɪˈfɜr ɪt wɪˈðaʊt ɪt./",
+        "zh": "所以我宁愿不放萝卜。",
+        "highlights": [
+          {
+            "text": "prefer",
+            "key": "prefer",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 124.4,
+        "end": 126.97,
+        "speaker": "Speaker",
+        "en": "Ice cubes, just to make it really cool.",
+        "ipa": "/aɪs kjubz, ʤʌst tu meɪk ɪt ˈriəli kul./",
+        "zh": "再加点冰块，让它变得冰冰凉凉的。",
+        "highlights": [
+          {
+            "text": "Ice cubes",
+            "key": "ice cube",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 134.24,
+        "end": 134.73,
+        "speaker": "Speaker",
+        "en": "Voila!",
+        "ipa": "/vɑˈlɑ! ðæt ɪz ˈnudəlz hɪr./",
+        "zh": "搞定！",
+        "highlights": [
+          {
+            "text": "Voila",
+            "key": "voila",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 134.77,
+        "end": 136.63,
+        "speaker": "Speaker",
+        "en": "That is noodles here.",
+        "ipa": "",
+        "zh": "面条这就做好了。",
+        "highlights": [
+          {
+            "text": "noodles",
+            "key": "noodles",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 136.67,
+        "end": 139.54,
+        "speaker": "Speaker",
+        "en": "Just take a little bit at a time.",
+        "ipa": "/ʤʌst teɪk ə ˈlɪtəl bɪt æt ə taɪm./",
+        "zh": "每次夹一小口吃就行。",
+        "highlights": [
+          {
+            "text": "at a time",
+            "key": "at a time",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "start": 141.92,
+        "end": 143.92,
+        "speaker": "Speaker",
+        "en": "I love how refreshing it is.",
+        "ipa": "/aɪ lʌv haʊ rɪˈfɛʃɪŋ ɪt ɪz./",
+        "zh": "我太喜欢这种清爽的口感了。",
+        "highlights": [
+          {
+            "text": "refreshing",
+            "key": "refreshing",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 149.33,
+        "end": 153.6,
+        "speaker": "Speaker",
+        "en": "Thank you guys for spending the morning and afternoon with me.",
+        "ipa": "/θæŋk ju gaɪz fɔr ˈspɛndɪŋ ðə ˈmɔrnɪŋ ænd ˈæftərˌnun wɪð mi./",
+        "zh": "谢谢大家一上午和整个下午都陪伴着我。",
+        "highlights": [
+          {
+            "text": "spending",
+            "key": "spend",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "start": 153.64,
+        "end": 157.04,
+        "speaker": "Speaker",
+        "en": "I know it wasn't much, especially during this time,",
+        "ipa": "/aɪ noʊ ɪt ˈwɑzənt mʌʧ, ɪˈspɛʃəli ˈdʊrɪŋ ðɪs taɪm,/",
+        "zh": "我知道也没什么特别的，尤其是在这段特殊时期里，",
+        "highlights": [
+          {
+            "text": "especially",
+            "key": "especially",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "start": 157.04,
+        "end": 161.91,
+        "speaker": "Speaker",
+        "en": "doing small little tasks in my daily life has brought me so much comfort.",
+        "ipa": "/ˈduɪŋ smɔl ˈlɪtəl... tæsks ɪn maɪ ˈdeɪli laɪf hæz brɔt mi soʊ mʌʧ ˈkʌmfərt./",
+        "zh": "做这些微不足道的日常生活中的小杂务，却给我带来了极大的慰藉。",
+        "highlights": [
+          {
+            "text": "daily life",
+            "key": "daily life",
+            "chip": "indigo"
+          },
+          {
+            "text": "comfort",
+            "key": "comfort",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "start": 161.95,
+        "end": 165.69,
+        "speaker": "Speaker",
+        "en": "I hope you guys enjoyed it, and I will see you guys in my next video!",
+        "ipa": "/aɪ hoʊp ju gaɪz ɛnˈʤɔɪd ɪt, ænd aɪ wɪl si ju gaɪz ɪn maɪ nɛkst ˈvɪdioʊ!/",
+        "zh": "希望大家喜欢今天的视频，我们下期视频见啦！",
+        "highlights": [
+          {
+            "text": "enjoyed it",
+            "key": "enjoy",
+            "chip": "orange"
+          },
+          {
+            "text": "next video",
+            "key": "next video",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "start": 166.15,
+        "end": 166.77,
+        "speaker": "Speaker",
+        "en": "Byeeeeeeeeee!",
+        "ipa": "/ˈbaɪiiiiiiiii!/",
+        "zh": "拜拜啦～",
+        "highlights": [
+          {
+            "text": "Byeeeeeeeeee",
+            "key": "bye",
+            "chip": "pink"
+          }
+        ]
+      }
     ],
+    "level": "中级"
+  },
+  {
+    "id": "local-24-s1-morning",
+    "number": "EP 15",
+    "title": "独居女孩的静谧晨间：晨起瑜伽与自制早餐",
+    "speaker": "Michelle Choi",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 4,
+    "durationSec": 311,
+    "durationLabel": "02:24",
+    "date": "2026/09/10",
+    "tags": [
+      "居家生活",
+      "美食探店"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
+    "coverImage": "./content/episodes/trimmed/living-alone-s1-morning.jpg?v=hd2",
+    "mediaUrl": "./content/episodes/trimmed/living-alone-s1-morning.mp4",
+    "audioUrl": "./content/episodes/trimmed/living-alone-s1-morning.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "居家生活",
+    "skipRanges": [],
     "sentences": [
       {
         "id": 1,
@@ -94737,505 +93808,6 @@ export const LOCAL_EPISODES = [
             "chip": "pink"
           }
         ]
-      },
-      {
-        "id": 40,
-        "start": 187.11,
-        "end": 188.17,
-        "speaker": "Speaker",
-        "en": "Slightly a fail.",
-        "ipa": "/ˈslaɪtli ə feɪl./",
-        "zh": "稍微有点翻车。",
-        "highlights": [
-          {
-            "text": "fail",
-            "key": "fail",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "start": 188.67,
-        "end": 191.16,
-        "speaker": "Speaker",
-        "en": "I finished that easily in like two days.",
-        "ipa": "/aɪ ˈfɪnɪʃt ðæt ˈiːzɪli ɪn laɪk tuː deɪz./",
-        "zh": "我轻轻松松大概两天就刷完了。",
-        "highlights": [
-          {
-            "text": "easily",
-            "key": "easily",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 42,
-        "start": 191.2,
-        "end": 192.24,
-        "speaker": "Speaker",
-        "en": "I love that show.",
-        "ipa": "/aɪ lʌv ðæt ʃoʊ./",
-        "zh": "我太喜欢那部剧了。",
-        "highlights": [
-          {
-            "text": "love",
-            "key": "love",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 43,
-        "start": 192.28,
-        "end": 195.21,
-        "speaker": "Speaker",
-        "en": "I'm not gonna ruin it, don't worry, but it's on Netflix.",
-        "ipa": "/aɪm nɑːt ˈgɑːnə ˈruːɪn ɪt, doʊnt ˈwɜːri, bʌt ɪts ɑːn ˈnɛtflɪks./",
-        "zh": "我不会剧透的，放心吧，不过它在网飞上能看。",
-        "highlights": [
-          {
-            "text": "ruin it",
-            "key": "ruin it",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 44,
-        "start": 195.25,
-        "end": 197.8,
-        "speaker": "Speaker",
-        "en": "So if you guys haven't watched it, please go watch it.",
-        "ipa": "/soʊ ɪf juː gaɪz ˈhævnt ˈwɑːtʃt ɪt, pliːz goʊ wɑːtʃ ɪt./",
-        "zh": "所以如果你们还没看过的话，赶紧去看吧。",
-        "highlights": [
-          {
-            "text": "haven't watched",
-            "key": "haven't watched",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "start": 197.84,
-        "end": 200.6,
-        "speaker": "Speaker",
-        "en": "I wish there was like a video call feature on YouTube.",
-        "ipa": "/aɪ wɪʃ ðɛr wʌz laɪk ə ˈvɪdioʊ kɔːl ˈfiːtʃər ɑːn ˈjuːˌtuːb./",
-        "zh": "我要是油管上有视频通话功能就好了。",
-        "highlights": [
-          {
-            "text": "video call",
-            "key": "video call",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 46,
-        "start": 203.01,
-        "end": 205.84,
-        "speaker": "Speaker",
-        "en": "I am also looking forward to finishing Normal People.",
-        "ipa": "/aɪ æm ˈɔːlsoʊ ˈlʊkɪŋ ˈfɔːrwərd tuː ˈfɪnɪʃɪŋ ˈnɔːrməl ˈpiːpəl./",
-        "zh": "我也很期待看完《正常人》。",
-        "highlights": [
-          {
-            "text": "looking forward to",
-            "key": "look forward to",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "start": 205.88,
-        "end": 208.31,
-        "speaker": "Speaker",
-        "en": "I think I can finish the book today.",
-        "ipa": "/aɪ θɪŋk aɪ kæn ˈfɪnɪʃ ðə bʊk təˈdeɪ. ðɛr ɪz ə ˌtiːˈviː ˈsɪriːz wɪð ˈnɔrməl ˈpipəl ðæt ʤʌst keɪm aʊt./",
-        "zh": "我觉得我今天能看完这本书。",
-        "highlights": [
-          {
-            "text": "finish the book",
-            "key": "finish the book",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 48,
-        "start": 208.35,
-        "end": 212.41,
-        "speaker": "Speaker",
-        "en": "There is a TV series with Normal People that just came out.",
-        "ipa": "",
-        "zh": "有一部叫《正常人》的电视剧刚开播。",
-        "highlights": [
-          {
-            "text": "came out",
-            "key": "come out",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 49,
-        "start": 212.45,
-        "end": 216.68,
-        "speaker": "Speaker",
-        "en": "I heard people cry watching the show, and honestly, I'm in the mood to cry.",
-        "ipa": "/aɪ hɜrd ˈpipəl kraɪ ˈwɑʧɪŋ ðə ʃoʊ, ænd ˈɑnstli, aɪm ɪn ðə mud tu kraɪ./",
-        "zh": "我听说很多人看这剧都哭了，说实话，我今天还真想哭一场。",
-        "highlights": [
-          {
-            "text": "in the mood",
-            "key": "in the mood",
-            "chip": "pink"
-          },
-          {
-            "text": "honestly",
-            "key": "honestly",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 50,
-        "start": 217.44,
-        "end": 219.62,
-        "speaker": "Speaker",
-        "en": "So I'm gonna finish this book, hopefully today.",
-        "ipa": "/soʊ aɪm ˈgɑnə ˈfɪnɪʃ ðɪs bʊk, ˈhoʊpfəli təˈdeɪ./",
-        "zh": "所以我打算看完这本书，希望是今天吧。",
-        "highlights": [
-          {
-            "text": "gonna",
-            "key": "going to",
-            "chip": "pink"
-          },
-          {
-            "text": "hopefully",
-            "key": "hopefully",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 220.22,
-        "end": 222.35,
-        "speaker": "Speaker",
-        "en": "And watch Normal People.",
-        "ipa": "/ænd wɑʧ ˈnɔrməl ˈpipəl./",
-        "zh": "然后看《正常人》。",
-        "highlights": [
-          {
-            "text": "watch",
-            "key": "watch",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 222.39,
-        "end": 223.52,
-        "speaker": "Speaker",
-        "en": "I think it's on Hulu.",
-        "ipa": "/aɪ θɪŋk ɪts ɑn ˈhulu. fɔr lʌnʧ təˈdeɪ, aɪ æm ˈgɑnə bi ˈmeɪkɪŋ ˈsoʊbə ˈnudəlz./",
-        "zh": "我想它应该在 Hulu 上。",
-        "highlights": []
-      },
-      {
-        "id": 53,
-        "start": 223.56,
-        "end": 226.39,
-        "speaker": "Speaker",
-        "en": "For lunch today, I am gonna be making soba noodles.",
-        "ipa": "",
-        "zh": "今天的午餐，我打算做荞麦面。",
-        "highlights": [
-          {
-            "text": "soba noodles",
-            "key": "soba noodles",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 226.43,
-        "end": 228.68,
-        "speaker": "Speaker",
-        "en": "I have been obsessed with soba noodles.",
-        "ipa": "/aɪ hæv bɪn əbˈsɛst wɪð ˈsoʊbə ˈnudəlz./",
-        "zh": "我最近对荞麦面简直着迷了。",
-        "highlights": [
-          {
-            "text": "obsessed with",
-            "key": "obsessed with",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 228.72,
-        "end": 231.28,
-        "speaker": "Speaker",
-        "en": "I'm sure you can dress up your soba noodles,",
-        "ipa": "/aɪm ʃʊr ju kæn drɛs ʌp jʊər ˈsoʊbə ˈnudəlz,/",
-        "zh": "当然你可以把荞麦面做得花样百出，",
-        "highlights": [
-          {
-            "text": "dress up",
-            "key": "dress up",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 56,
-        "start": 231.28,
-        "end": 233.9,
-        "speaker": "Speaker",
-        "en": "but I make it very simple: buckwheat noodles.",
-        "ipa": "/bʌt aɪ meɪk ɪt ˈvɛri ˈsɪmpəl: ˈbʌkˌhwɪt ˈnudəlz./",
-        "zh": "但我做得非常简单：就是纯荞麦面。",
-        "highlights": [
-          {
-            "text": "buckwheat noodles",
-            "key": "buckwheat noodles",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 57,
-        "start": 234.51,
-        "end": 239.72,
-        "speaker": "Speaker",
-        "en": "Green onions, soba sauce, and you can use daikon.",
-        "ipa": "/grin ˈʌnjənz, ˈsoʊbə sɔs, ænd ju kæn juz ˈdaɪkɑn./",
-        "zh": "小葱、荞麦面酱汁，你还可以加点白萝卜泥。",
-        "highlights": [
-          {
-            "text": "Green onions",
-            "key": "green onion",
-            "chip": "indigo"
-          },
-          {
-            "text": "soba sauce",
-            "key": "soba sauce",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 58,
-        "start": 240.14,
-        "end": 244.71,
-        "speaker": "Speaker",
-        "en": "But the daikon that I have right now is so like bitter tasting.",
-        "ipa": "/bʌt ðə ˈdaɪkɑn ðæt aɪ hæv raɪt naʊ ɪz soʊ laɪk ˈbɪtər ˈteɪstɪŋ./",
-        "zh": "但是我手头这根白萝卜尝起来有点苦。",
-        "highlights": [
-          {
-            "text": "bitter tasting",
-            "key": "bitter tasting",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 59,
-        "start": 244.75,
-        "end": 246.8,
-        "speaker": "Speaker",
-        "en": "I just prefer it without it.",
-        "ipa": "/aɪ ʤʌst prɪˈfɜr ɪt wɪˈðaʊt ɪt./",
-        "zh": "所以我宁愿不放萝卜。",
-        "highlights": [
-          {
-            "text": "prefer",
-            "key": "prefer",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 60,
-        "start": 268.5,
-        "end": 271.07,
-        "speaker": "Speaker",
-        "en": "Ice cubes, just to make it really cool.",
-        "ipa": "/aɪs kjubz, ʤʌst tu meɪk ɪt ˈriəli kul./",
-        "zh": "再加点冰块，让它变得冰冰凉凉的。",
-        "highlights": [
-          {
-            "text": "Ice cubes",
-            "key": "ice cube",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 61,
-        "start": 278.34,
-        "end": 278.83,
-        "speaker": "Speaker",
-        "en": "Voila!",
-        "ipa": "/vɑˈlɑ! ðæt ɪz ˈnudəlz hɪr./",
-        "zh": "搞定！",
-        "highlights": [
-          {
-            "text": "Voila",
-            "key": "voila",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 62,
-        "start": 278.87,
-        "end": 280.73,
-        "speaker": "Speaker",
-        "en": "That is noodles here.",
-        "ipa": "",
-        "zh": "面条这就做好了。",
-        "highlights": [
-          {
-            "text": "noodles",
-            "key": "noodles",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 63,
-        "start": 280.77,
-        "end": 283.64,
-        "speaker": "Speaker",
-        "en": "Just take a little bit at a time.",
-        "ipa": "/ʤʌst teɪk ə ˈlɪtəl bɪt æt ə taɪm./",
-        "zh": "每次夹一小口吃就行。",
-        "highlights": [
-          {
-            "text": "at a time",
-            "key": "at a time",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 64,
-        "start": 286.02,
-        "end": 288.02,
-        "speaker": "Speaker",
-        "en": "I love how refreshing it is.",
-        "ipa": "/aɪ lʌv haʊ rɪˈfɛʃɪŋ ɪt ɪz./",
-        "zh": "我太喜欢这种清爽的口感了。",
-        "highlights": [
-          {
-            "text": "refreshing",
-            "key": "refreshing",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 65,
-        "start": 293.43,
-        "end": 297.7,
-        "speaker": "Speaker",
-        "en": "Thank you guys for spending the morning and afternoon with me.",
-        "ipa": "/θæŋk ju gaɪz fɔr ˈspɛndɪŋ ðə ˈmɔrnɪŋ ænd ˈæftərˌnun wɪð mi./",
-        "zh": "谢谢大家一上午和整个下午都陪伴着我。",
-        "highlights": [
-          {
-            "text": "spending",
-            "key": "spend",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 66,
-        "start": 297.74,
-        "end": 301.14,
-        "speaker": "Speaker",
-        "en": "I know it wasn't much, especially during this time,",
-        "ipa": "/aɪ noʊ ɪt ˈwɑzənt mʌʧ, ɪˈspɛʃəli ˈdʊrɪŋ ðɪs taɪm,/",
-        "zh": "我知道也没什么特别的，尤其是在这段特殊时期里，",
-        "highlights": [
-          {
-            "text": "especially",
-            "key": "especially",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 67,
-        "start": 301.14,
-        "end": 306.01,
-        "speaker": "Speaker",
-        "en": "doing small little tasks in my daily life has brought me so much comfort.",
-        "ipa": "/ˈduɪŋ smɔl ˈlɪtəl... tæsks ɪn maɪ ˈdeɪli laɪf hæz brɔt mi soʊ mʌʧ ˈkʌmfərt./",
-        "zh": "做这些微不足道的日常生活中的小杂务，却给我带来了极大的慰藉。",
-        "highlights": [
-          {
-            "text": "daily life",
-            "key": "daily life",
-            "chip": "indigo"
-          },
-          {
-            "text": "comfort",
-            "key": "comfort",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 68,
-        "start": 306.05,
-        "end": 309.79,
-        "speaker": "Speaker",
-        "en": "I hope you guys enjoyed it, and I will see you guys in my next video!",
-        "ipa": "/aɪ hoʊp ju gaɪz ɛnˈʤɔɪd ɪt, ænd aɪ wɪl si ju gaɪz ɪn maɪ nɛkst ˈvɪdioʊ!/",
-        "zh": "希望大家喜欢今天的视频，我们下期视频见啦！",
-        "highlights": [
-          {
-            "text": "enjoyed it",
-            "key": "enjoy",
-            "chip": "orange"
-          },
-          {
-            "text": "next video",
-            "key": "next video",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 69,
-        "start": 310.25,
-        "end": 310.87,
-        "speaker": "Speaker",
-        "en": "Byeeeeeeeeee!",
-        "ipa": "/ˈbaɪiiiiiiiii!/",
-        "zh": "拜拜啦～",
-        "highlights": [
-          {
-            "text": "Byeeeeeeeeee",
-            "key": "bye",
-            "chip": "pink"
-          }
-        ]
       }
     ],
     "level": "中级"
@@ -95256,7 +93828,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/English%20Lesson%20At%20The%20Airport%20%28Part%201%29.jpg",
+    "coverImage": "./content/episodes/trimmed/English%20Lesson%20At%20The%20Airport%20%28Part%201%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/English%20Lesson%20At%20The%20Airport%20%28Part%201%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/English%20Lesson%20At%20The%20Airport%20%28Part%201%29.trimmed.m4a",
     "mediaKind": "video",
@@ -97742,7 +96314,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #E7D8C9 0%, #B88B72 100%)",
-    "coverImage": "./content/episodes/trimmed/alone%20in%20new%20york%20%28but%20not%20lonely%29%20%28Part%201%29.jpg",
+    "coverImage": "./content/episodes/trimmed/alone%20in%20new%20york%20%28but%20not%20lonely%29%20%28Part%201%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/alone%20in%20new%20york%20%28but%20not%20lonely%29%20%28Part%201%29.introcut.bgmcut.trimmed.midcut.mp4",
     "audioUrl": "./content/episodes/trimmed/alone%20in%20new%20york%20%28but%20not%20lonely%29%20%28Part%201%29.introcut.bgmcut.trimmed.midcut.m4a",
     "mediaKind": "video",
@@ -99064,7 +97636,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F4D9D0 0%, #D98B7A 100%)",
-    "coverImage": "./content/episodes/trimmed/rest-s1-types.jpg",
+    "coverImage": "./content/episodes/trimmed/rest-s1-types.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest-s1-types.mp4",
     "audioUrl": "./content/episodes/trimmed/rest-s1-types.m4a",
     "mediaKind": "video",
@@ -99397,7 +97969,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.webp",
+    "coverImage": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.webp?v=hd2",
     "mediaUrl": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.f401.mp4",
     "audioUrl": "./content/episodes/How%20To%20Order%20Coffee%20In%20English.f140-12.m4a",
     "mediaKind": "video",
@@ -102025,7 +100597,7 @@ export const LOCAL_EPISODES = [
       "访谈演讲"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.webp",
+    "coverImage": "./content/episodes/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.webp?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/73%20Questions%20with%20Victoria%20Beckham%20%EF%BD%9C%20Vogue.f616.introcut.trimmed.m4a",
     "mediaKind": "video",
@@ -104988,7 +103560,7 @@ export const LOCAL_EPISODES = [
       "居家生活"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%201%29.jpg",
+    "coverImage": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%201%29.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%201%29.trimmed.mp4",
     "audioUrl": "./content/episodes/trimmed/Household%20Chores%20In%20English%20%28Part%201%29.trimmed.m4a",
     "mediaKind": "video",
@@ -105923,7 +104495,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #DCE7E2 0%, #6D9A86 100%)",
-    "coverImage": "./content/episodes/trimmed/house1-s4-backyard.jpg",
+    "coverImage": "./content/episodes/trimmed/house1-s4-backyard.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/house1-s4-backyard.mp4",
     "audioUrl": "./content/episodes/trimmed/house1-s4-backyard.m4a",
     "mediaKind": "video",
@@ -106451,7 +105023,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/ff2-s2-drivethru.jpg",
+    "coverImage": "./content/episodes/trimmed/ff2-s2-drivethru.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/ff2-s2-drivethru.mp4",
     "audioUrl": "./content/episodes/trimmed/ff2-s2-drivethru.m4a",
     "mediaKind": "video",
@@ -107013,7 +105585,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/mall3-s2-sephora.jpg",
+    "coverImage": "./content/episodes/trimmed/mall3-s2-sephora.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall3-s2-sephora.mp4",
     "audioUrl": "./content/episodes/trimmed/mall3-s2-sephora.m4a",
     "mediaKind": "video",
@@ -107313,7 +105885,7 @@ export const LOCAL_EPISODES = [
       "生活英语"
     ],
     "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
-    "coverImage": "./content/episodes/trimmed/mall3-s3-luxury.jpg",
+    "coverImage": "./content/episodes/trimmed/mall3-s3-luxury.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/mall3-s3-luxury.mp4",
     "audioUrl": "./content/episodes/trimmed/mall3-s3-luxury.m4a",
     "mediaKind": "video",
@@ -107736,7 +106308,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/air2-s2-cabin.jpg",
+    "coverImage": "./content/episodes/trimmed/air2-s2-cabin.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/air2-s2-cabin.mp4",
     "audioUrl": "./content/episodes/trimmed/air2-s2-cabin.m4a",
     "mediaKind": "video",
@@ -108286,7 +106858,7 @@ export const LOCAL_EPISODES = [
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/air2-s3-baggage.jpg",
+    "coverImage": "./content/episodes/trimmed/air2-s3-baggage.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/air2-s3-baggage.mp4",
     "audioUrl": "./content/episodes/trimmed/air2-s3-baggage.m4a",
     "mediaKind": "video",
@@ -108759,7 +107331,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/rest2-s2-check.jpg",
+    "coverImage": "./content/episodes/trimmed/rest2-s2-check.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest2-s2-check.mp4",
     "audioUrl": "./content/episodes/trimmed/rest2-s2-check.m4a",
     "mediaKind": "video",
@@ -109239,7 +107811,7 @@ export const LOCAL_EPISODES = [
       "日常对话"
     ],
     "coverGradient": "linear-gradient(135deg, #F7E1D7 0%, #E6A995 100%)",
-    "coverImage": "./content/episodes/trimmed/rest2-s3-staff.jpg",
+    "coverImage": "./content/episodes/trimmed/rest2-s3-staff.jpg?v=hd2",
     "mediaUrl": "./content/episodes/trimmed/rest2-s3-staff.mp4",
     "audioUrl": "./content/episodes/trimmed/rest2-s3-staff.m4a",
     "mediaKind": "video",
