@@ -931,24 +931,47 @@ function initSnow() {
 initSnow();
 window.addEventListener('resize', initSnow);
 
-// 48-Frame 4K Retina Transparent Sequence
+// Optimized WebP Darcy Sequence (Center frame first; 17 frames ~0.85MB on mobile, 48 frames ~2.6MB on desktop)
 const FRAME_COUNT = 48;
 const CENTER_FRAME = 21;
 const frames = new Array(FRAME_COUNT);
-for (let i = 0; i < FRAME_COUNT; i++) {
+const isMobileLoad = window.innerWidth <= 820;
+const frameIndicesToLoad = isMobileLoad
+  ? [21, 0, 6, 12, 18, 24, 30, 36, 42, 47, 3, 9, 15, 27, 33, 39, 45]
+  : [CENTER_FRAME, ...Array.from({ length: FRAME_COUNT }, (_, i) => i).filter(i => i !== CENTER_FRAME)];
+
+function loadDarcyFrame(i) {
   const img = new Image();
+  img.decoding = 'async';
   img.onload = () => {
     frames[i] = img;
-    if (i === CENTER_FRAME) drawFrame(CENTER_FRAME);
+    if (i === CENTER_FRAME || lastDrawnIdx === -1) drawFrame(CENTER_FRAME);
   };
-  img.src = './assets/scenes/darcy_frames/f' + String(i).padStart(2, '0') + '.png?v=4k';
+  img.src = './assets/scenes/darcy_frames/f' + String(i).padStart(2, '0') + '.webp?v=1';
 }
 
+// Prioritize center frame immediately so Darcy appears right away
+loadDarcyFrame(frameIndicesToLoad[0]);
+setTimeout(() => {
+  for (let k = 1; k < frameIndicesToLoad.length; k++) {
+    loadDarcyFrame(frameIndicesToLoad[k]);
+  }
+}, 40);
+
 let lastDrawnIdx = -1;
+function findNearestLoadedFrame(targetIdx) {
+  if (frames[targetIdx]) return targetIdx;
+  for (let d = 1; d < FRAME_COUNT; d++) {
+    if (targetIdx - d >= 0 && frames[targetIdx - d]) return targetIdx - d;
+    if (targetIdx + d < FRAME_COUNT && frames[targetIdx + d]) return targetIdx + d;
+  }
+  return -1;
+}
 function drawFrame(frameFloat) {
-  const idx = Math.round(Math.max(0, Math.min(FRAME_COUNT - 1, frameFloat)));
+  const targetIdx = Math.round(Math.max(0, Math.min(FRAME_COUNT - 1, frameFloat)));
+  const idx = findNearestLoadedFrame(targetIdx);
+  if (idx === -1 || idx === lastDrawnIdx) return;
   const img = frames[idx];
-  if (!img || idx === lastDrawnIdx) return;
   lastDrawnIdx = idx;
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
@@ -974,7 +997,7 @@ function syncMobileLookDossier(sideKey) {
     : (isTW ? ['18 種人格', '37 幕多線劇情', '打開即玩'] : ['18 种人格', '37 幕多线剧情', '打开即玩']);
   document.getElementById('mobileLookBody').innerHTML =
     '<div class="mld-compact-row">' +
-      '<img class="dn-avatar" src="./assets/scenes/darcy_frames/f21.png?v=4k" alt="Darcy" />' +
+      '<img class="dn-avatar" src="./assets/scenes/darcy_frames/f21.webp?v=1" alt="Darcy" />' +
       '<div>' +
         '<div class="mld-compact-en">' + d.enQuote + '</div>' +
         '<div class="mld-compact-zh">' + zhQuote + '</div>' +
@@ -1142,7 +1165,7 @@ function renderDossier(elId, sideKey, lang) {
 
   document.getElementById(elId).innerHTML =
     '<div class="dn-header">' +
-      '<img class="dn-avatar" src="./assets/scenes/darcy_frames/f21.png?v=4k" alt="Darcy" />' +
+      '<img class="dn-avatar" src="./assets/scenes/darcy_frames/f21.webp?v=1" alt="Darcy" />' +
       '<div>' +
         '<div class="dn-quote-en">' + d.enQuote + '</div>' +
         '<div class="dn-quote-zh">' + zhQuote + '</div>' +

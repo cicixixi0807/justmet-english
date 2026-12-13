@@ -279,6 +279,38 @@
   body.theme-night .img-berry { display: none !important; }
   body.theme-night .img-light { display: block !important; }
 
+  /* Opening Entrance Animation on Page Load */
+  @keyframes introWordLeft {
+    0%   { opacity: 0; transform: translateX(-56px) scale(0.94); filter: blur(8px); }
+    100% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0); }
+  }
+  @keyframes introWordRight {
+    0%   { opacity: 0; transform: translateX(56px) scale(0.94); filter: blur(8px); }
+    100% { opacity: 1; transform: translateX(0) scale(1); filter: blur(0); }
+  }
+  @keyframes introHeadLeft {
+    0%   { opacity: 0; transform: translateX(-22px) translateY(10px) scale(0.76) rotate(-8deg); }
+    65%  { opacity: 1; transform: translateX(2px) translateY(-2px) scale(1.04) rotate(1deg); }
+    100% { opacity: 1; transform: translateX(0) translateY(0) scale(1) rotate(0deg); }
+  }
+  @keyframes introHeadRight {
+    0%   { opacity: 0; transform: translateX(22px) translateY(10px) scale(0.76) rotate(8deg); }
+    65%  { opacity: 1; transform: translateX(-2px) translateY(-2px) scale(1.04) rotate(-1deg); }
+    100% { opacity: 1; transform: translateX(0) translateY(0) scale(1) rotate(0deg); }
+  }
+  @keyframes introEnterDock {
+    0%   { opacity: 0; transform: translateX(-50%) translateY(22px) scale(0.95); }
+    100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+  }
+  .word-l { animation: introWordLeft 1.05s var(--ease) 0.08s both; }
+  .word-r { animation: introWordRight 1.05s var(--ease) 0.08s both; }
+  .heads-pair .head-wrap:first-child { animation: introHeadLeft 0.95s var(--spring) 0.34s both; }
+  .heads-pair .head-wrap:last-child  { animation: introHeadRight 0.95s var(--spring) 0.42s both; }
+  .enter-dock { animation: introEnterDock 0.85s var(--ease) 0.72s both; }
+  body.in-modules .word-l,
+  body.in-modules .word-r,
+  body.in-modules .enter-dock { animation: none; }
+
   .enter-dock {
     position: absolute; left: 50%; bottom: max(30px, env(safe-area-inset-bottom));
     transform: translateX(-50%); z-index: 30;
@@ -574,24 +606,27 @@ function replayTransition() {
   setTimeout(() => { enterModules(); }, 520);
 }
 
-// 48-FRAME 4K DARCY SCRUBBER
+// LIGHTWEIGHT WEBP DARCY PREVIEW (loads only center frame for fast splash)
 const dCanvas = document.getElementById('darcyCanvas');
 const dCtx    = dCanvas.getContext('2d');
 const modGlow = document.getElementById('modGlow');
 const FRAME_COUNT = 48, CENTER_FRAME = 21;
 const frames = new Array(FRAME_COUNT);
-for (let i = 0; i < FRAME_COUNT; i++) {
+(function loadCenterDarcy() {
   const img = new Image();
-  img.onload = () => { frames[i] = img; if (i === CENTER_FRAME) drawFrame(CENTER_FRAME); };
-  img.src = './assets/scenes/darcy_frames/f' + String(i).padStart(2, '0') + '.png?v=4k';
-}
+  img.onload = () => {
+    frames[CENTER_FRAME] = img;
+    drawFrame(CENTER_FRAME);
+  };
+  img.src = './assets/scenes/darcy_frames/f21.webp?v=1';
+})();
 let lastDrawnIdx = -1;
 function drawFrame(f) {
-  const idx = Math.round(Math.max(0, Math.min(FRAME_COUNT - 1, f)));
-  if (!frames[idx] || idx === lastDrawnIdx) return;
-  lastDrawnIdx = idx;
+  const img = frames[CENTER_FRAME];
+  if (!img || lastDrawnIdx === CENTER_FRAME) return;
+  lastDrawnIdx = CENTER_FRAME;
   dCtx.clearRect(0, 0, dCanvas.width, dCanvas.height);
-  dCtx.drawImage(frames[idx], 0, 0, dCanvas.width, dCanvas.height);
+  dCtx.drawImage(img, 0, 0, dCanvas.width, dCanvas.height);
 }
 
 let picking = false, targetNX = 0, curNX = 0, velNX = 0;
