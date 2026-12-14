@@ -3615,7 +3615,109 @@ html[data-dark="true"] .bottom-badge {
   color: var(--accent);
 }
 
+.tt-mobile-titlebar {
+  display: none;
+}
+
 @media (max-width: 900px) {
+  .tt-mobile-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: calc(6px + env(safe-area-inset-top, 0px)) 10px 7px;
+    background: linear-gradient(180deg, rgba(255, 252, 253, 0.96) 0%, rgba(250, 245, 248, 0.92) 100%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(200, 67, 109, 0.10);
+    flex-shrink: 0;
+    z-index: 12;
+  }
+
+  body[data-theme="night"] .tt-mobile-titlebar,
+  .dark-theme .tt-mobile-titlebar {
+    background: linear-gradient(180deg, rgba(28, 39, 56, 0.96) 0%, rgba(23, 32, 47, 0.94) 100%);
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .tt-mtb-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(200, 67, 109, 0.07);
+    color: var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  body[data-theme="night"] .tt-mtb-btn,
+  .dark-theme .tt-mtb-btn {
+    background: rgba(255, 255, 255, 0.08);
+    color: #F1F5F9;
+  }
+
+  .tt-mtb-center {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    text-align: center;
+  }
+
+  .tt-mtb-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .tt-mtb-ep {
+    flex-shrink: 0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 1.5px 6px;
+    border-radius: 999px;
+    background: rgba(200, 67, 109, 0.11);
+    color: #C8436D;
+    line-height: 1.35;
+  }
+
+  body[data-theme="night"] .tt-mtb-ep,
+  .dark-theme .tt-mtb-ep {
+    background: rgba(116, 179, 255, 0.16);
+    color: #93C5FD;
+  }
+
+  .tt-mtb-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .tt-mtb-site {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--ink-muted, #64748B);
+    opacity: 0.78;
+    line-height: 1.15;
+  }
+
   .tt-clean-practice-body {
     display: flex !important;
     flex-direction: column !important;

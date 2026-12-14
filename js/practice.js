@@ -1306,6 +1306,21 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       </div>
       <div class="practice-shell tt-clean-practice">
         <div id="top-nav-slot"></div>
+        <header class="tt-mobile-titlebar" id="mobile-titlebar">
+          <button class="tt-mtb-btn jelly" id="mtb-back-btn" title="返回课程库" aria-label="返回课程库">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="tt-mtb-center">
+            <div class="tt-mtb-title-row">
+              <span class="tt-mtb-ep mono">${escapeHtml(episode.number || '')}</span>
+              <span class="tt-mtb-title">${escapeHtml(episode.title || '')}</span>
+            </div>
+            <div class="tt-mtb-site mono">talktalk.justmetquiz.com</div>
+          </div>
+          <button class="tt-mtb-btn jelly" id="mtb-catalog-btn" title="课程目录" aria-label="课程目录">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/><circle cx="5" cy="12" r="1.2"/></svg>
+          </button>
+        </header>
 
         <div class="practice-body tt-clean-practice-body">
           <!-- 中左媒体区 -->
@@ -1440,6 +1455,12 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   }
 
   function bindShellEvents() {
+    document.getElementById('mtb-back-btn')?.addEventListener('click', () => {
+      document.getElementById('top-back-btn')?.click();
+    });
+    document.getElementById('mtb-catalog-btn')?.addEventListener('click', () => {
+      document.getElementById('top-catalog-btn')?.click();
+    });
     document.getElementById('toggle-top-nav')?.addEventListener('click', () => {
       showTopNav = !showTopNav;
       syncChromeUI();
