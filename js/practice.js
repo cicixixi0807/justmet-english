@@ -1172,15 +1172,19 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
                   <div class="sentence-actions">
                     ${
                       mode === 'dictation'
-                        ? `<button class="sent-act-btn reveal-dict-btn ${dictationReveal.has(sent.id) ? 'active' : ''}" data-sent-id="${sent.id}" title="${dictationReveal.has(sent.id) ? '隐藏答案' : '查看答案'}">👁</button>`
+                        ? `<button class="sent-act-btn reveal-dict-btn ${dictationReveal.has(sent.id) ? 'active' : ''}" data-sent-id="${sent.id}" title="${dictationReveal.has(sent.id) ? '隐藏答案' : '查看答案'}" aria-label="${dictationReveal.has(sent.id) ? '隐藏答案' : '查看答案'}"><svg width="14.5" height="14.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.3" fill="currentColor"/></svg></button>`
                         : ''
                     }
-                    <button class="sent-act-btn ${isStarred ? 'active' : ''}" data-act="star" data-idx="${idx}" title="收藏字幕">${isStarred ? '★' : '☆'}</button>
-                    <button class="sent-act-btn" data-act="copy" data-idx="${idx}" title="复制字幕">📋</button>
-                    <button class="sent-act-btn ${isRecThis ? 'recording' : ''}" data-act="record" data-idx="${idx}" title="${isRecThis ? '停止录音' : '开始录音'}">🎤</button>
-                    <button class="sent-act-btn" data-act="playrec" data-idx="${idx}" title="播放我的录音" ${hasRec ? '' : 'style="opacity:0.35;"'}>🎧</button>
-                    <button class="sent-act-btn" data-act="eval" data-idx="${idx}" title="发音评测">
-                      🤖<span class="score-mini-badge">${evalRes ? evalRes.overall : 0}</span>
+                    <button class="sent-act-btn ${isStarred ? 'active' : ''}" data-act="star" data-idx="${idx}" title="收藏字幕" aria-label="收藏字幕">${
+                      isStarred
+                        ? `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.55 5.18 5.72.83-4.13 4.03.98 5.69L12 16.54l-5.12 2.69.98-5.69-4.13-4.03 5.72-.83L12 3.5z"/></svg>`
+                        : `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.55 5.18 5.72.83-4.13 4.03.98 5.69L12 16.54l-5.12 2.69.98-5.69-4.13-4.03 5.72-.83L12 3.5z"/></svg>`
+                    }</button>
+                    <button class="sent-act-btn" data-act="copy" data-idx="${idx}" title="复制字幕" aria-label="复制字幕"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="10.5" height="10.5" rx="2.5" fill="currentColor" fill-opacity="0.18"/><path d="M15 9V6.5A2.5 2.5 0 0 0 12.5 4h-6A2.5 2.5 0 0 0 4 6.5v6A2.5 2.5 0 0 0 6.5 15H9"/></svg></button>
+                    <button class="sent-act-btn ${isRecThis ? 'recording' : ''}" data-act="record" data-idx="${idx}" title="${isRecThis ? '停止录音' : '开始录音'}" aria-label="${isRecThis ? '停止录音' : '开始录音'}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="10" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="18" x2="12" y2="21"/></svg></button>
+                    <button class="sent-act-btn" data-act="playrec" data-idx="${idx}" title="播放我的录音" aria-label="播放我的录音" ${hasRec ? '' : 'style="opacity:0.38;"'}><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13V12a7.5 7.5 0 0 1 15 0v1"/><rect x="3.5" y="13" width="3.5" height="6" rx="1.75" fill="currentColor"/><rect x="17" y="13" width="3.5" height="6" rx="1.75" fill="currentColor"/></svg></button>
+                    <button class="sent-act-btn sent-act-ai" data-act="eval" data-idx="${idx}" title="发音评测" aria-label="发音评测">
+                      <span class="ai-ico-txt">AI</span><span class="score-mini-badge">${evalRes ? evalRes.overall : 0}</span>
                     </button>
                   </div>
                 </div>

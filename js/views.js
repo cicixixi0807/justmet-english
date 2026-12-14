@@ -695,7 +695,7 @@ export function renderLibraryPage(root, navigate) {
             <!-- Mobile-only Compact Collapsible Calendar (F4: keeps EP 83 & EP 82 visible on first screen) -->
             <div class="tt-mobile-only-cal">
               <button type="button" class="tt-mobile-cal-toggle jelly" id="mobile-cal-toggle">
-                <span>📅 学习记录 · 本月 ${Object.keys(store.state.studyDates || {}).filter((k) => k.startsWith(`${calYear}-${String(calMonth + 1).padStart(2, '0')}`)).length} 天 · 连打 ${computeCurrentStreak(store.state.studyDates || {})} 天</span>
+                <span style="display:inline-flex;align-items:center;gap:7px;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="opacity:0.82;flex-shrink:0;"><rect x="3" y="4.5" width="18" height="16.5" rx="3" fill="currentColor" fill-opacity="0.12"/><line x1="16" y1="2.5" x2="16" y2="6.5"/><line x1="8" y1="2.5" x2="8" y2="6.5"/><line x1="3" y1="10" x2="21" y2="10"/></svg>学习记录 · 本月 ${Object.keys(store.state.studyDates || {}).filter((k) => k.startsWith(`${calYear}-${String(calMonth + 1).padStart(2, '0')}`)).length} 天 · 连打 ${computeCurrentStreak(store.state.studyDates || {})} 天</span>
                 <span>${mobileCalExpanded ? '收起 ▴' : '展开 ▾'}</span>
               </button>
               ${mobileCalExpanded ? `<div style="margin-top:8px;">${buildCalendarHtml(true)}</div>` : ''}
