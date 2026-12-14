@@ -717,11 +717,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
           html = html.replace(escapedTarget, replacement);
         } else {
           const val = dictationAnswers[clozeKey] || '';
-          const isRevealed = dictationReveal.has(sent.id);
           const isCorrect = val.trim().toLowerCase() === h.text.toLowerCase();
           const cls = val ? (isCorrect ? 'correct' : 'wrong') : '';
-          const displayVal = isRevealed ? h.text : val;
-          const replacement = `<input class="dictation-input ${isRevealed ? 'correct' : cls}" style="width:${widthCh}ch;" data-dict="${clozeKey}" data-ans="${escapeHtml(h.text)}" value="${escapeHtml(displayVal)}" autocomplete="off" spellcheck="false" />`;
+          const replacement = `<input class="dictation-input ${cls}" style="width:${widthCh}ch;" data-dict="${clozeKey}" data-ans="${escapeHtml(h.text)}" value="${escapeHtml(val)}" autocomplete="off" spellcheck="false" />`;
           html = html.replace(escapedTarget, replacement);
         }
       });
@@ -1164,6 +1162,11 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
                     ? `<div class="sentence-zh" style="${langDisplay === 'zh' ? `font-size:${s.fontSize}px;color:var(--text);font-weight:600;` : ''}">${escapeHtml(sent.zh || (langDisplay === 'zh' ? '（本句暂无中文翻译）' : ''))}</div>`
                     : ''
                 }
+                ${
+                  mode === 'dictation' && dictationReveal.has(sent.id)
+                    ? `<div class="dictation-answer-box" style="font-size:${Math.max(14, s.fontSize - 1)}px;">${escapeHtml(sent.en || '')}</div>`
+                    : ''
+                }
                 <div class="sentence-card-footer">
                   <span>#${sent.id} &nbsp; ${formatTime(sent.start)} - ${formatTime(sent.end)}</span>
                   <div class="sentence-actions">
@@ -1174,7 +1177,6 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
                     }
                     <button class="sent-act-btn ${isStarred ? 'active' : ''}" data-act="star" data-idx="${idx}" title="收藏字幕">${isStarred ? '★' : '☆'}</button>
                     <button class="sent-act-btn" data-act="copy" data-idx="${idx}" title="复制字幕">📋</button>
-                    <button class="sent-act-btn" data-act="play" data-idx="${idx}" title="播放原音">♪</button>
                     <button class="sent-act-btn ${isRecThis ? 'recording' : ''}" data-act="record" data-idx="${idx}" title="${isRecThis ? '停止录音' : '开始录音'}">🎤</button>
                     <button class="sent-act-btn" data-act="playrec" data-idx="${idx}" title="播放我的录音" ${hasRec ? '' : 'style="opacity:0.35;"'}>🎧</button>
                     <button class="sent-act-btn" data-act="eval" data-idx="${idx}" title="发音评测">
@@ -1307,14 +1309,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       <div class="practice-shell tt-clean-practice">
         <div id="top-nav-slot"></div>
         <header class="tt-mobile-titlebar" id="mobile-titlebar">
-          <button class="tt-mtb-btn jelly" id="mtb-back-btn" title="返回课程库" aria-label="返回课程库">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
+          <span class="tt-mtb-spacer" aria-hidden="true"></span>
           <div class="tt-mtb-center">
-            <div class="tt-mtb-title-row">
-              <span class="tt-mtb-ep mono">${escapeHtml(episode.number || '')}</span>
-              <span class="tt-mtb-title">${escapeHtml(episode.title || '')}</span>
-            </div>
+            <div class="tt-mtb-title">${escapeHtml(episode.title || '')}</div>
             <div class="tt-mtb-site mono">talktalk.justmetquiz.com</div>
           </div>
           <button class="tt-mtb-btn jelly" id="mtb-catalog-btn" title="课程目录" aria-label="课程目录">
@@ -1455,9 +1452,6 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   }
 
   function bindShellEvents() {
-    document.getElementById('mtb-back-btn')?.addEventListener('click', () => {
-      document.getElementById('top-back-btn')?.click();
-    });
     document.getElementById('mtb-catalog-btn')?.addEventListener('click', () => {
       document.getElementById('top-catalog-btn')?.click();
     });
@@ -1893,12 +1887,23 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   syncVisualViewport();
   window.visualViewport?.addEventListener('resize', syncVisualViewport);
 
+  const handlePracticeKeydown = (e) => {
+    if (e.code !== 'Space' && e.key !== ' ') return;
+    const target = e.target;
+    const tag = (target?.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select' || target?.isContentEditable) return;
+    e.preventDefault();
+    togglePlay();
+  };
+  window.addEventListener('keydown', handlePracticeKeydown);
+
   mountShell();
   document.title = episode.title || 'Justmet · TalkTalk';
   prefetchEpisodeKeywords(episode, () => isDisposed);
 
   return () => {
     isDisposed = true;
+    window.removeEventListener('keydown', handlePracticeKeydown);
     document.title = 'Justmet · TalkTalk';
     stopSweepLoop();
     stopPlayback();

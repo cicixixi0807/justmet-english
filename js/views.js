@@ -62,10 +62,6 @@ function renderMobileBottomNav(activeKey) {
         <span class="tt-bnav-ic">🔖</span>
         <span>生词</span>
       </a>
-      <a class="tt-bnav-item" href="https://justmet.pages.dev" target="_blank" rel="noopener">
-        <span class="tt-bnav-ic">💌</span>
-        <span>恋综</span>
-      </a>
     </nav>
   `;
 }
@@ -477,7 +473,9 @@ export function renderLibraryPage(root, navigate) {
           ep.tags.some((t) => t.toLowerCase().includes(q) || normalizeTopic(t).toLowerCase().includes(q))
       );
     }
-    if (filterLevel !== '全部') {
+    if (filterLevel === '收藏') {
+      list = list.filter((ep) => !!store.state.favoriteEpisodes[ep.id]);
+    } else if (filterLevel !== '全部') {
       list = list.filter((ep) => getLevelLabel(ep) === filterLevel);
     }
     if (filterDuration === '5分钟内') {
@@ -654,9 +652,13 @@ export function renderLibraryPage(root, navigate) {
             </div>
           </div>
           <div class="lib-search-row">
-            <div class="search-input-wrap">
-              <span>🔍</span>
-              <input class="lib-search-input" type="text" placeholder="搜索课程标题、讲者或话题关键词" value="${escapeHtml(filterText)}" />
+            <div class="lib-seg-bar" role="tablist" aria-label="课程难度筛选">
+              ${['全部', '初级', '中级', '高级', '收藏']
+                .map(
+                  (tab) =>
+                    `<button type="button" class="lib-seg-btn ${filterLevel === tab ? 'active' : ''}" data-seg-level="${tab}">${tab}</button>`
+                )
+                .join('')}
             </div>
             <button type="button" class="icon-circle jelly" id="lib-open-filter" title="筛选课程">⛛</button>
           </div>
@@ -675,11 +677,15 @@ export function renderLibraryPage(root, navigate) {
           </aside>
 
           <main class="lib-main tt-courses-page">
-            <!-- Unified Desktop Action & Search Bar seamlessly aligned with course grid -->
+            <!-- Unified Desktop Difficulty Segmented Bar & Action seamlessly aligned with course grid -->
             <div class="tt-desktop-inline-toolbar">
-              <div class="search-input-wrap tt-inline-search">
-                <span>🔍</span>
-                <input id="lib-search" class="lib-search-input" type="text" placeholder="搜索课程标题、讲者或话题关键词" value="${escapeHtml(filterText)}" />
+              <div class="lib-seg-bar tt-inline-seg" role="tablist" aria-label="课程难度筛选">
+                ${['全部', '初级', '中级', '高级', '收藏']
+                  .map(
+                    (tab) =>
+                      `<button type="button" class="lib-seg-btn ${filterLevel === tab ? 'active' : ''}" data-seg-level="${tab}">${tab}</button>`
+                  )
+                  .join('')}
               </div>
               <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
                 <button type="button" class="ctrl-pill primary jelly lib-resume-btn">继续学习 →</button>
@@ -788,19 +794,10 @@ export function renderLibraryPage(root, navigate) {
         if (resumeEp) navigate(`#/episode/${resumeEp.id}`);
       })
     );
-    root.querySelectorAll('.lib-search-input').forEach((inp) =>
-      inp.addEventListener('input', (e) => {
-        const pos = e.target.selectionStart;
-        const isDesktopInp = e.target.id === 'lib-search';
-        filterText = e.target.value;
+    root.querySelectorAll('[data-seg-level]').forEach((btn) =>
+      btn.addEventListener('click', () => {
+        filterLevel = btn.dataset.segLevel;
         renderInner();
-        const nextInput = isDesktopInp
-          ? document.getElementById('lib-search')
-          : root.querySelector('.tt-mobile-only-lib-header .lib-search-input');
-        if (nextInput) {
-          nextInput.focus();
-          if (pos !== null) nextInput.setSelectionRange(pos, pos);
-        }
       })
     );
 
