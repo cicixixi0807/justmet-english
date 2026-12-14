@@ -1309,7 +1309,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       <div class="practice-shell tt-clean-practice">
         <div id="top-nav-slot"></div>
         <header class="tt-mobile-titlebar" id="mobile-titlebar">
-          <span class="tt-mtb-spacer" aria-hidden="true"></span>
+          <button class="tt-mtb-avatar-btn jelly" id="mtb-home-btn" title="返回课程库" aria-label="返回课程库">
+            <img src="./assets/hosts/darcy_round192.webp" alt="Darcy" />
+          </button>
           <div class="tt-mtb-center">
             <div class="tt-mtb-title">${escapeHtml(episode.title || '')}</div>
             <div class="tt-mtb-site mono">talktalk.justmetquiz.com</div>
@@ -1452,6 +1454,9 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
   }
 
   function bindShellEvents() {
+    document.getElementById('mtb-home-btn')?.addEventListener('click', () => {
+      document.getElementById('top-back-btn')?.click();
+    });
     document.getElementById('mtb-catalog-btn')?.addEventListener('click', () => {
       document.getElementById('top-catalog-btn')?.click();
     });
