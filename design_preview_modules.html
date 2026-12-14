@@ -519,6 +519,37 @@
     transition: transform 0.22s var(--ease), opacity 0.2s ease;
   }
   .d-submit:hover { opacity: 0.94; transform: translateY(-1px); }
+  .d-xhs-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10.5px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(200, 67, 109, 0.24);
+    background: rgba(200, 67, 109, 0.06);
+    color: #B93860;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease);
+  }
+  .d-xhs-btn:hover {
+    background: rgba(200, 67, 109, 0.11);
+    border-color: rgba(200, 67, 109, 0.40);
+    transform: translateY(-1px);
+  }
+  body[data-theme="night"] .d-xhs-btn {
+    background: rgba(244, 114, 182, 0.10);
+    border-color: rgba(244, 114, 182, 0.32);
+    color: #F9A8D4;
+  }
+  body[data-theme="night"] .d-xhs-btn:hover {
+    background: rgba(244, 114, 182, 0.17);
+    border-color: rgba(244, 114, 182, 0.50);
+  }
   .d-foot-note {
     text-align: center; font-size: 11.5px; color: #94A3B8; margin-top: 12px;
   }
@@ -872,6 +903,10 @@
       <input class="d-input" id="regPass" type="password" placeholder="设置登录密码（至少 6 位）" autocomplete="new-password" minlength="6" required />
       <div class="d-err" id="regErr"></div>
       <button type="submit" class="d-submit">激活并进入自习室 →</button>
+      <a class="d-xhs-btn" href="https://xhslink.com/m/5iYHsSBskFb" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8z" fill="currentColor" fill-opacity="0.14"/><line x1="13" y1="6" x2="13" y2="18" stroke-dasharray="2.5 2.5"/></svg>
+        <span>还没有兑换码？前往小红书领取 ↗</span>
+      </a>
     </form>
     <form id="fLog" style="display:none;" onsubmit="submitAuth(event, 'log')">
       <input class="d-input" id="logAccount" type="text" placeholder="输入已绑定的手机号或邮箱" autocomplete="username" required />
