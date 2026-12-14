@@ -1310,7 +1310,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
         <div id="top-nav-slot"></div>
         <header class="tt-mobile-titlebar" id="mobile-titlebar">
           <button class="tt-mtb-avatar-btn jelly" id="mtb-home-btn" title="返回课程库" aria-label="返回课程库">
-            <img src="./assets/hosts/darcy_round192.webp" alt="Darcy" />
+            <img src="./assets/icon-192.png" alt="Justmet" />
           </button>
           <div class="tt-mtb-center">
             <div class="tt-mtb-title">${escapeHtml(episode.title || '')}</div>
