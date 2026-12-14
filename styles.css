@@ -4358,12 +4358,14 @@ html[data-dark="true"] .bottom-badge {
 }
 
 .cal-day-btn.streak-start {
-  border-radius: 999px 0 0 999px;
+  border-radius: 0;
+  background: linear-gradient(to right, transparent 50%, var(--streak-bg) 50%);
   color: transparent !important;
 }
 
 .cal-day-btn.streak-end {
-  border-radius: 0 999px 999px 0;
+  border-radius: 0;
+  background: linear-gradient(to left, transparent 50%, var(--streak-bg) 50%);
   color: transparent !important;
 }
 
@@ -4375,6 +4377,9 @@ html[data-dark="true"] .bottom-badge {
 .cal-day-btn.streak-end::after {
   content: attr(data-day);
   position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
   width: 34px;
   height: 34px;
   border-radius: 50%;
@@ -4383,14 +4388,6 @@ html[data-dark="true"] .bottom-badge {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.cal-day-btn.streak-start::after {
-  left: 0;
-}
-
-.cal-day-btn.streak-end::after {
-  right: 0;
 }
 
 /* Course Grid */
