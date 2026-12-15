@@ -4,6 +4,30 @@ import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213e'
 import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213e';
 import { store, applyThemeVars, showToast } from './store.js?v=20261215a';
 
+// Justmet · TalkTalk Brand Icon System (Scheme 4: Soft Pill-Ink geometric SVGs)
+const jmIco = (name, sz = 16) => {
+  const map = {
+    eye: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.3" fill="currentColor"/></svg>`,
+    eyeOff: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 10.6a2.3 2.3 0 0 0 2.8 2.8"/><path d="M9.5 6.3A9.8 9.8 0 0 1 12 6c6 0 9.5 6 9.5 6a16.5 16.5 0 0 1-3.2 3.9"/><path d="M6.2 8.1A16.5 16.5 0 0 0 2.5 12s3.5 6 9.5 6c1.1 0 2.1-.2 3.1-.5"/></svg>`,
+    mic: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3.5" width="6" height="10" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`,
+    stop: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/></svg>`,
+    headphones: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13V12a7.5 7.5 0 0 1 15 0v1"/><rect x="3.5" y="13" width="3.5" height="6" rx="1.75" fill="currentColor"/><rect x="17" y="13" width="3.5" height="6" rx="1.75" fill="currentColor"/></svg>`,
+    speaker: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5.5L6.5 9H3.5v6h3L11 18.5V5.5z" fill="currentColor" fill-opacity="0.22"/><path d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4"/><path d="M18.5 6.2a8.2 8.2 0 0 1 0 11.6"/></svg>`,
+    wave: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4.5" y1="10" x2="4.5" y2="14"/><line x1="9.5" y1="6" x2="9.5" y2="18"/><line x1="14.5" y1="4.5" x2="14.5" y2="19.5"/><line x1="19.5" y1="8.5" x2="19.5" y2="15.5"/></svg>`,
+    repeat: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 2.5 20.5 6 17 9.5"/><path d="M3.5 11.5V9.5A3.5 3.5 0 0 1 7 6h13.5"/><polyline points="7 21.5 3.5 18 7 14.5"/><path d="M20.5 12.5v2A3.5 3.5 0 0 1 17 18H3.5"/></svg>`,
+    speed: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.10"/><path d="M12 13l4-4"/><line x1="9.5" y1="3" x2="14.5" y2="3"/></svg>`,
+    doc: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h8L19 8v12a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V5a1.5 1.5 0 0 1 1.5-1.5z" fill="currentColor" fill-opacity="0.12"/><line x1="8.5" y1="12" x2="15.5" y2="12"/><line x1="8.5" y1="16" x2="13.5" y2="16"/></svg>`,
+    spark: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.2L19.2 10 14 12l-2 5.2L10 12 4.8 10 10 8.2 12 3z" fill="currentColor" fill-opacity="0.18"/></svg>`,
+    quote: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5h15M4.5 12h15M4.5 17.5h9.5"/></svg>`,
+    palette: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity="0.12"/><circle cx="9" cy="10" r="1.2" fill="currentColor"/><circle cx="13" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="12" r="1.2" fill="currentColor"/></svg>`,
+    bookmark: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 4h11a1 1 0 0 1 1 1v15.5l-6.5-4-6.5 4V5a1 1 0 0 1 1-1z" fill="currentColor" fill-opacity="0.16"/></svg>`,
+    book: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5" fill="currentColor" fill-opacity="0.12"/><line x1="8.5" y1="8.5" x2="15.5" y2="8.5"/><line x1="8.5" y1="12.5" x2="13.5" y2="12.5"/></svg>`,
+    skip: `<svg class="jm-ico" width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 6 14 12 5 18 5 6" fill="currentColor"/><line x1="18" y1="6" x2="18" y2="18"/></svg>`,
+    ai: `<span class="ai-ico-txt" style="font-size:${Math.round(sz * 0.72)}px;">AI</span>`
+  };
+  return map[name] || '';
+};
+
 function resolveHighlightLookupKey(h) {
   const rawKey = String(h?.key || '').trim();
   const rawText = String(h?.text || '').trim();
@@ -1033,7 +1057,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
       curCardSlot.innerHTML =
         !s.inVideoSubtitle && mode !== 'shadow'
           ? `<div class="current-sentence-card">
-               ${s.blindListening ? `<div class="blind-overlay"><span class="blind-pill">🙈 盲听中</span></div>` : ''}
+               ${s.blindListening ? `<div class="blind-overlay"><span class="blind-pill">${jmIco('eyeOff', 14)} 盲听中</span></div>` : ''}
                <div>
                  ${s.showIpa && mode === 'bilingual' && langDisplay !== 'zh' ? `<div class="sentence-ipa">${escapeHtml(curSent.ipa)}</div>` : ''}
                  ${
@@ -1092,13 +1116,13 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
           <div class="shadow-controls">
             <button class="shadow-circle-btn" id="sh-prev" title="上一句"><span class="shadow-circle-icon">‹</span></button>
             <button class="shadow-circle-btn soft-fill" id="sh-play-video" title="播放视频片段"><span class="shadow-circle-icon">${isPlaying ? '⏸' : '▶'}</span></button>
-            <button class="shadow-circle-btn highlight" id="sh-play-orig" title="播放原音"><span class="shadow-circle-icon">♪</span></button>
+            <button class="shadow-circle-btn highlight" id="sh-play-orig" title="播放原音"><span class="shadow-circle-icon">${jmIco('wave', 18)}</span></button>
             <button class="shadow-circle-btn ${recordingSentenceId === curSent.id ? 'recording' : ''}" id="sh-record" title="${recordingSentenceId === curSent.id ? '停止录音' : '开始录音'}">
-              <span class="shadow-circle-icon">${recordingSentenceId === curSent.id ? '⏹' : '🎤'}</span>
+              <span class="shadow-circle-icon">${recordingSentenceId === curSent.id ? jmIco('stop', 16) : jmIco('mic', 18)}</span>
             </button>
-            <button class="shadow-circle-btn" id="sh-play-rec" title="播放我的录音" ${hasCurRec ? '' : 'style="opacity:0.42;"'}><span class="shadow-circle-icon">🎧</span></button>
+            <button class="shadow-circle-btn" id="sh-play-rec" title="播放我的录音" ${hasCurRec ? '' : 'style="opacity:0.42;"'}><span class="shadow-circle-icon">${jmIco('headphones', 18)}</span></button>
             <button class="shadow-circle-btn" id="sh-next" title="下一句"><span class="shadow-circle-icon">›</span></button>
-            <button class="shadow-circle-btn" id="sh-eval" title="AI 口语评分（待上线）"><span class="shadow-circle-icon">🤖</span></button>
+            <button class="shadow-circle-btn" id="sh-eval" title="AI 口语评分（待上线）"><span class="shadow-circle-icon">${jmIco('ai', 18)}</span></button>
           </div>
 
           <span class="pill" style="background:var(--card);border:1px solid var(--border);color:var(--muted);font-weight:500;">
@@ -1368,7 +1392,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
               </div>
             </div>
 
-            <div class="blind-overlay" id="panel-blind-overlay" style="display:none;"><span class="blind-pill">🙈 盲听中</span></div>
+            <div class="blind-overlay" id="panel-blind-overlay" style="display:none;"><span class="blind-pill">${jmIco('eyeOff', 14)} 盲听中</span></div>
             <div id="subtitle-panel-body" style="display:flex;flex-direction:column;flex:1;min-height:0;"></div>
           </section>
         </div>
@@ -1376,10 +1400,10 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
         <!-- 播放控制栏（位于底部四入口上方：进度条 + 7 键位 + 「更多」完整工具抽屉） -->
         <div class="tt-clean-player-dock">
           <div class="more-tools-drawer" id="more-tools-drawer">
-            <button class="tool-chip-btn jelly is-on" id="tool-autocont-btn">⏭ 自动连播</button>
-            <button class="tool-chip-btn jelly" id="tool-audioonly-btn">🎧 纯音频</button>
-            <button class="tool-chip-btn jelly" id="tool-loop-btn">🔁 单句循环</button>
-            <button class="tool-chip-btn jelly" id="tool-pdf-btn">🖨 PDF 讲义</button>
+            <button class="tool-chip-btn jelly is-on" id="tool-autocont-btn">${jmIco('skip', 13)} 自动连播</button>
+            <button class="tool-chip-btn jelly" id="tool-audioonly-btn">${jmIco('headphones', 13)} 纯音频</button>
+            <button class="tool-chip-btn jelly" id="tool-loop-btn">${jmIco('repeat', 13)} 单句循环</button>
+            <button class="tool-chip-btn jelly" id="tool-pdf-btn">${jmIco('doc', 13)} PDF 讲义</button>
           </div>
 
           <div class="tt-progress-row">
@@ -1398,7 +1422,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
               <span class="p-lbl">倍速</span>
             </button>
             <button class="p-ctrl-btn jelly" id="clean-blind-btn">
-              <span class="p-ico">👁</span>
+              <span class="p-ico">${jmIco('eye', 18)}</span>
               <span class="p-lbl">盲听</span>
             </button>
             <button class="p-ctrl-btn jelly" id="clean-prev-btn">
@@ -1697,22 +1721,22 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
             <div class="modal-body">
               <div class="tt-more-grid">
                 <button class="tt-more-item" data-trig="bilingual"><span>⇄</span><strong>${langLabel}切换</strong></button>
-                <button class="tt-more-item" data-trig="ctl-speed"><span>⚡</span><strong>倍速 (${st.playbackRate}x)</strong></button>
-                <button class="tt-more-item" data-trig="ctl-loop"><span>🔁</span><strong>循环 (${st.loopCount === 0 ? '∞' : st.loopCount + 'x'})</strong></button>
-                <button class="tt-more-item ${st.audioOnly ? 'active' : ''}" data-trig="audioOnly"><span>🎧</span><strong>纯音频</strong></button>
-                <button class="tt-more-item ${st.blindListening ? 'active' : ''}" data-trig="ctl-blind"><span>👁</span><strong>盲听遮罩</strong></button>
-                <button class="tt-more-item ${st.showIpa ? 'active' : ''}" data-trig="ctl-ipa"><span>🔤</span><strong>整句 IPA</strong></button>
-                <button class="tt-more-item ${st.autoContinue ? 'active' : ''}" data-trig="ctl-autocont"><span>▶</span><strong>${st.autoContinue ? '连播开' : '句停开'}</strong></button>
+                <button class="tt-more-item" data-trig="ctl-speed"><span>${jmIco('speed', 16)}</span><strong>倍速 (${st.playbackRate}x)</strong></button>
+                <button class="tt-more-item" data-trig="ctl-loop"><span>${jmIco('repeat', 16)}</span><strong>循环 (${st.loopCount === 0 ? '∞' : st.loopCount + 'x'})</strong></button>
+                <button class="tt-more-item ${st.audioOnly ? 'active' : ''}" data-trig="audioOnly"><span>${jmIco('headphones', 16)}</span><strong>纯音频</strong></button>
+                <button class="tt-more-item ${st.blindListening ? 'active' : ''}" data-trig="ctl-blind"><span>${jmIco('eye', 16)}</span><strong>盲听遮罩</strong></button>
+                <button class="tt-more-item ${st.showIpa ? 'active' : ''}" data-trig="ctl-ipa"><span style="font-size:11px;font-weight:700;">IPA</span><strong>整句 IPA</strong></button>
+                <button class="tt-more-item ${st.autoContinue ? 'active' : ''}" data-trig="ctl-autocont"><span>${jmIco('skip', 16)}</span><strong>${st.autoContinue ? '连播开' : '句停开'}</strong></button>
                 <button class="tt-more-item ${st.inVideoSubtitle ? 'active' : ''}" data-trig="ctl-subpos"><span>▤</span><strong>字幕位置</strong></button>
                 <button class="tt-more-item" data-trig="ctl-ab"><span>AB</span><strong>AB 复读</strong></button>
                 <button class="tt-more-item ${st.screenVocab ? 'active' : ''}" data-trig="ctl-screenvocab"><span>词</span><strong>屏词</strong></button>
                 <button class="tt-more-item" data-trig="ctl-pip"><span>❐</span><strong>小窗</strong></button>
                 <button class="tt-more-item" data-trig="ctl-full"><span>⛶</span><strong>全屏</strong></button>
                 <button class="tt-more-item" data-trig="ctl-font"><span>T+</span><strong>字号</strong></button>
-                <button class="tt-more-item" data-trig="ctl-theme"><span>🎨</span><strong>护眼主题</strong></button>
-                <button class="tt-more-item" data-trig="ctl-pdf"><span>🖨</span><strong>PDF 讲义</strong></button>
-                <button class="tt-more-item" data-trig="rail-keywords"><span>🔖</span><strong>重点词 (${allEpisodeKeywords.length})</strong></button>
-                <button class="tt-more-item" data-trig="rail-vocab"><span>📒</span><strong>生词本 (${st.vocabBook.length})</strong></button>
+                <button class="tt-more-item" data-trig="ctl-theme"><span>${jmIco('palette', 16)}</span><strong>护眼主题</strong></button>
+                <button class="tt-more-item" data-trig="ctl-pdf"><span>${jmIco('doc', 16)}</span><strong>PDF 讲义</strong></button>
+                <button class="tt-more-item" data-trig="rail-keywords"><span>${jmIco('bookmark', 16)}</span><strong>重点词 (${allEpisodeKeywords.length})</strong></button>
+                <button class="tt-more-item" data-trig="rail-vocab"><span>${jmIco('book', 16)}</span><strong>生词本 (${st.vocabBook.length})</strong></button>
                 <button class="tt-more-item" data-trig="rail-catalog"><span>☰</span><strong>剧集目录</strong></button>
                 <button class="tt-more-item" data-trig="rail-learned"><span>✓</span><strong>标记已学</strong></button>
               </div>
@@ -2115,8 +2139,8 @@ async function openWordDictionaryModal(rawWord, episode, onUpdate, ctxSent = nul
         </div>
         <div class="modal-body">
           <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-            <button class="btn btn-soft" id="speak-us" style="padding:6px 12px;font-size:12px;">🔊 US <span id="dict-us-ipa">${escapeHtml(currentEntry.us || '')}</span></button>
-            <button class="btn btn-soft" id="speak-uk" style="padding:6px 12px;font-size:12px;">🔊 UK <span id="dict-uk-ipa">${escapeHtml(currentEntry.uk || currentEntry.us || '')}</span></button>
+            <button class="btn btn-soft" id="speak-us" style="padding:6px 12px;font-size:12px;">${jmIco('speaker', 13)} US <span id="dict-us-ipa">${escapeHtml(currentEntry.us || '')}</span></button>
+            <button class="btn btn-soft" id="speak-uk" style="padding:6px 12px;font-size:12px;">${jmIco('speaker', 13)} UK <span id="dict-uk-ipa">${escapeHtml(currentEntry.uk || currentEntry.us || '')}</span></button>
             <span style="font-size:12px;color:var(--muted);">本集出现 ${Math.max(1, occurrences)} 次</span>
           </div>
           <div id="dict-status-slot">${isCacheHit ? '' : renderStatusHtml('syncing')}</div>
@@ -2286,8 +2310,8 @@ function openKeywordsModal(keywords, episode, curSent, onPlaySentence, onVocabCh
           </div>
 
           <div class="vocab-controls">
-            <button class="ctrl-pill jelly" id="toggleAllZhBtn">${hideAllZh ? '👁 显示释义' : '👁 隐藏释义'}</button>
-            <button class="ctrl-pill jelly" id="toggleAllEnBtn">${hideAllEn ? '👁 显示英文' : '👁 隐藏英文'}</button>
+            <button class="ctrl-pill jelly" id="toggleAllZhBtn">${hideAllZh ? `${jmIco('eye', 14)} 显示释义` : `${jmIco('eyeOff', 14)} 隐藏释义`}</button>
+            <button class="ctrl-pill jelly" id="toggleAllEnBtn">${hideAllEn ? `${jmIco('eye', 14)} 显示英文` : `${jmIco('eyeOff', 14)} 隐藏英文`}</button>
           </div>
 
           <div class="vocab-scroll">
@@ -2311,13 +2335,13 @@ function openKeywordsModal(keywords, episode, curSent, onPlaySentence, onVocabCh
                             </button>
                           </div>
 
-                          <div class="vocab-section-label">📝 字幕原句</div>
+                          <div class="vocab-section-label">${jmIco('quote', 13)} 字幕原句</div>
                           <div class="vocab-quote-box">
                             <div>${hideAllEn ? '（英文已隐藏）' : `"${escapeHtml(item.sent?.en || '')}"`}</div>
                             <div class="vocab-quote-zh">${hideAllZh ? '（释义已隐藏）' : escapeHtml(item.sent?.zh || '')}</div>
                           </div>
 
-                          <div class="vocab-section-label">💡 表达解析</div>
+                          <div class="vocab-section-label">${jmIco('spark', 13)} 表达解析</div>
                           <div class="vocab-analysis">
                             <div><strong>1) 结构解析</strong></div>
                             <div>公式：${escapeHtml(item.analysis.formula)}</div>
@@ -2418,7 +2442,7 @@ function openVocabModal(onUpdate) {
                             <div style="font-size:13px;color:var(--muted);margin-top:3px;">${escapeHtml(d.meanings[0]?.zh || '')}</div>
                           </div>
                           <div style="display:flex;gap:6px;">
-                            <button class="icon-circle-sm vb-play" data-speak="${escapeHtml(d.headword)}">🔊</button>
+                            <button class="icon-circle-sm vb-play" data-speak="${escapeHtml(d.headword)}">${jmIco('speaker', 14)}</button>
                             <button class="icon-circle-sm vb-del" data-key="${escapeHtml(item.key)}">✕</button>
                           </div>
                         </div>

@@ -660,7 +660,7 @@ export function renderLibraryPage(root, navigate) {
                 )
                 .join('')}
             </div>
-            <button type="button" class="icon-circle jelly" id="lib-open-filter" title="筛选课程">⛛</button>
+            <button type="button" class="icon-circle jelly" id="lib-open-filter" title="筛选课程" aria-label="筛选课程"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3.5 2 3.5 10 12.6 10 19 14 21 14 12.6 22 3.5" fill="currentColor" fill-opacity="0.16"/></svg></button>
           </div>
         </div>
 

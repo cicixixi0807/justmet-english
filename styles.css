@@ -1294,6 +1294,27 @@ html[data-dark="true"] .sent-act-btn.sent-act-ai {
   line-height: 1;
 }
 
+.jm-ico {
+  display: inline-block;
+  vertical-align: -2.5px;
+  flex-shrink: 0;
+}
+
+.p-ico .jm-ico,
+.shadow-circle-icon .jm-ico,
+.tt-more-item span .jm-ico,
+.icon-circle-sm .jm-ico {
+  vertical-align: middle;
+  display: block;
+}
+
+.ctrl-pill .jm-ico,
+.tool-chip-btn .jm-ico,
+.vocab-section-label .jm-ico,
+.blind-pill .jm-ico {
+  margin-right: 4px;
+}
+
 .sent-act-btn.recording {
   background: #EF4444;
   color: #fff;
