@@ -2,7 +2,7 @@
 import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213e';
 import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213e';
 import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213e';
-import { store, applyThemeVars, showToast } from './store.js?v=20261213e';
+import { store, applyThemeVars, showToast } from './store.js?v=20261215a';
 
 function resolveHighlightLookupKey(h) {
   const rawKey = String(h?.key || '').trim();
