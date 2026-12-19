@@ -1,8 +1,13 @@
 // Just Met 宇宙路由与应用启动入口
-import { store, applyThemeVars } from './store.js?v=20261215a';
-import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20261215b';
-import { renderPracticeWorkspace } from './practice.js?v=20261215b';
-import { mountDarcyCompanion } from './darcy_companion.js?v=20261215a';
+import { store, applyThemeVars, showToast, isTrialMode, enableTrialMode, getTrialUnlockedIds, isCelebrityEpisode } from './store.js?v=20261219a';
+import { LIBRARIES } from './data.js?v=20261219a';
+import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20261219a';
+import { renderPracticeWorkspace } from './practice.js?v=20261219a';
+import { mountDarcyCompanion } from './darcy_companion.js?v=20261219a';
+
+if (new URLSearchParams(window.location.search).get('trial') === '1') {
+  enableTrialMode();
+}
 
 const appRoot = document.getElementById('app');
 let cleanupCurrentView = null;
@@ -27,6 +32,10 @@ function renderRoute() {
   const hash = window.location.hash || '#/login';
 
   if (hash === '#/login' || hash === '#/' || hash === '#') {
+    if (isTrialMode()) {
+      window.location.replace('./design_preview_modules.html?trial=1');
+      return;
+    }
     window.location.replace('./design_preview_transition.html');
     return;
   }
@@ -37,7 +46,7 @@ function renderRoute() {
   }
 
   if (hash === '#/universe') {
-    window.location.href = './design_preview_modules.html';
+    window.location.href = isTrialMode() ? './design_preview_modules.html?trial=1' : './design_preview_modules.html';
     return;
   }
 
@@ -58,15 +67,25 @@ function renderRoute() {
 
   if (hash.startsWith('#/episode/')) {
     const epId = hash.replace('#/episode/', '').split('?')[0];
+    if (isTrialMode()) {
+      const ep = LIBRARIES[0]?.episodes?.find((x) => x.id === epId);
+      const unlocked = getTrialUnlockedIds();
+      if (!ep || isCelebrityEpisode(ep) || !unlocked.includes(epId)) {
+        showToast('请先从试看课程库中挑选（最多任选 2 期）');
+        window.location.hash = '#/library';
+        return;
+      }
+    }
     cleanupCurrentView = renderPracticeWorkspace(appRoot, epId, navigate);
     return;
   }
 
-  window.location.replace('./design_preview_transition.html');
+  window.location.replace(isTrialMode() ? './design_preview_modules.html?trial=1' : './design_preview_transition.html');
 }
 
 // 线上环境（talktalk.justmetquiz.com）静默校验 30 天免登录会话与 2 台设备同时在线限制
 async function verifyProductionSession() {
+  if (isTrialMode()) return;
   const h = window.location.hostname;
   if (h === '127.0.0.1' || h === 'localhost' || h.startsWith('192.168.') || h === '') return;
   const token = store.state.authToken || '';

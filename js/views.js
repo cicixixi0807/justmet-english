@@ -1,6 +1,16 @@
 // Just Met 宇宙登录页、宇宙大厅、资料库详情页与素材导入弹窗
-import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261213e';
-import { store, showToast, USER_AVATARS } from './store.js?v=20261215a';
+import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261219a';
+import {
+  store,
+  showToast,
+  USER_AVATARS,
+  TRIAL_MAX_EPISODES,
+  TRIAL_XHS_URL,
+  isTrialMode,
+  isCelebrityEpisode,
+  getTrialUnlockedIds,
+  unlockTrialEpisode
+} from './store.js?v=20261219a';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -39,7 +49,9 @@ export function renderHeader(activeRoute) {
                    <span>${escapeHtml(user.name)}</span>
                  </div>
                  <button class="btn btn-outline" id="btn-logout" style="padding:7px 14px;font-size:12px;">退出</button>`
-              : `<a href="#/login" class="btn btn-primary" style="padding:8px 16px;font-size:13px;">进入小屋</a>`
+              : isTrialMode()
+                ? `<a href="./design_preview_modules.html?openAuth=1" class="btn btn-primary" style="padding:8px 16px;font-size:12.5px;">激活完整版 →</a>`
+                : `<a href="#/login" class="btn btn-primary" style="padding:8px 16px;font-size:13px;">进入小屋</a>`
           }
         </div>
       </div>
@@ -425,8 +437,13 @@ export function renderLibraryPage(root, navigate) {
   let calYear = today.getFullYear();
   let calMonth = today.getMonth();
 
+  const trialActive = isTrialMode();
+  const baseEpisodes = trialActive
+    ? lib.episodes.filter((ep) => !isCelebrityEpisode(ep))
+    : lib.episodes;
+
   const speakerFreq = {};
-  lib.episodes.forEach((e) => {
+  baseEpisodes.forEach((e) => {
     speakerFreq[e.speaker] = (speakerFreq[e.speaker] || 0) + 1;
   });
   const sortedSpeakers = Object.entries(speakerFreq)
@@ -463,7 +480,7 @@ export function renderLibraryPage(root, navigate) {
   };
 
   const getFilteredEpisodes = () => {
-    let list = [...lib.episodes];
+    let list = [...baseEpisodes];
     const q = filterText.trim().toLowerCase();
     if (q) {
       list = list.filter(
@@ -613,7 +630,7 @@ export function renderLibraryPage(root, navigate) {
           </div>
         </div>
         <div class="summary-row">
-          <div class="sum-box"><div class="sum-num mono" style="color:var(--accent)">${lib.episodes.length}</div><div class="sum-lbl">总期数</div></div>
+          <div class="sum-box"><div class="sum-num mono" style="color:var(--accent)">${baseEpisodes.length}</div><div class="sum-lbl">总期数</div></div>
           <div class="sum-box"><div class="sum-num mono" style="color:var(--streak-cap)">${monthChecked}</div><div class="sum-lbl">本月打卡</div></div>
           <div class="sum-box"><div class="sum-num mono" style="color:#5B9BF3">${streakCount}</div><div class="sum-lbl">连打</div></div>
           <div class="sum-box"><div class="sum-num mono" style="color:#C8436D">${favCount}</div><div class="sum-lbl">收藏</div></div>
@@ -626,12 +643,87 @@ export function renderLibraryPage(root, navigate) {
     `;
   };
 
+  const openTrialConfirmModal = (ep, unlockedCount) => {
+    const modalRoot = document.getElementById('modal-root');
+    if (!modalRoot) return;
+    const nextSlot = unlockedCount + 1;
+    modalRoot.innerHTML = `
+      <div class="modal-backdrop" id="trial-m-bg">
+        <div class="modal-card tt-trial-modal" style="max-width:420px;">
+          <div class="modal-header">
+            <h3>确认解锁第 ${nextSlot} / ${TRIAL_MAX_EPISODES} 期试看？</h3>
+            <button class="icon-circle-sm" id="trial-m-close">✕</button>
+          </div>
+          <div class="modal-body" style="gap:14px;">
+            <div class="tt-trial-ep-preview">
+              <span class="pill mono">${escapeHtml(ep.number)}</span>
+              <div style="font-size:14.5px;font-weight:700;margin-top:6px;line-height:1.45;">${escapeHtml(ep.title)}</div>
+              <div style="font-size:12px;color:var(--muted);margin-top:4px;">${escapeHtml(ep.speaker)} · ${escapeHtml(ep.durationLabel)}</div>
+            </div>
+            <p style="font-size:13px;line-height:1.65;color:var(--muted);margin:0;">
+              免登录试看共有 <strong style="color:var(--text);">${TRIAL_MAX_EPISODES} 次</strong> 任选机会（当前已用 ${unlockedCount} / ${TRIAL_MAX_EPISODES}），请慎重挑选哦。解锁后本集的双语字幕、跟读、挖空与重点词功能均可无限次反复体验。
+            </p>
+            <div style="display:flex;gap:10px;margin-top:4px;">
+              <button type="button" class="btn btn-outline" id="trial-m-cancel" style="flex:1;justify-content:center;">再看看</button>
+              <button type="button" class="btn btn-primary" id="trial-m-confirm" style="flex:1.4;justify-content:center;">确认解锁并进入 →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+    const closeM = () => { modalRoot.innerHTML = ''; };
+    document.getElementById('trial-m-close')?.addEventListener('click', closeM);
+    document.getElementById('trial-m-cancel')?.addEventListener('click', closeM);
+    document.getElementById('trial-m-bg')?.addEventListener('click', (e) => { if (e.target.id === 'trial-m-bg') closeM(); });
+    document.getElementById('trial-m-confirm')?.addEventListener('click', () => {
+      const res = unlockTrialEpisode(ep.id);
+      closeM();
+      if (res.ok) {
+        navigate(`#/episode/${ep.id}`);
+      } else {
+        openTrialLimitModal();
+      }
+    });
+  };
+
+  const openTrialLimitModal = () => {
+    const modalRoot = document.getElementById('modal-root');
+    if (!modalRoot) return;
+    modalRoot.innerHTML = `
+      <div class="modal-backdrop" id="trial-m-bg">
+        <div class="modal-card tt-trial-modal" style="max-width:430px;">
+          <div class="modal-header">
+            <h3>${TRIAL_MAX_EPISODES} 期试看名额已用完</h3>
+            <button class="icon-circle-sm" id="trial-m-close">✕</button>
+          </div>
+          <div class="modal-body" style="gap:14px;">
+            <p style="font-size:13.5px;line-height:1.7;color:var(--muted);margin:0;">
+              你已解锁的 <strong style="color:var(--text);">${TRIAL_MAX_EPISODES} 期试看课程</strong> 仍可随时免费反复回看。前往小红书领取完整版兑换码，即可解锁全部 <strong style="color:var(--text);">130 期</strong> 精选母语语料与名人专访，并享持续更新至 300 期！
+            </p>
+            <a class="btn btn-primary" href="${TRIAL_XHS_URL}" target="_blank" rel="noopener" style="width:100%;justify-content:center;padding:12px 16px;font-size:14px;">
+              前往小红书领取完整版兑换码 ↗
+            </a>
+            <a class="btn btn-outline" href="./design_preview_modules.html?openAuth=1" style="width:100%;justify-content:center;padding:11px 16px;font-size:13.5px;">
+              已有兑换码？去激活全部 130 期 →
+            </a>
+          </div>
+        </div>
+      </div>
+    `;
+    const closeM = () => { modalRoot.innerHTML = ''; };
+    document.getElementById('trial-m-close')?.addEventListener('click', closeM);
+    document.getElementById('trial-m-bg')?.addEventListener('click', (e) => { if (e.target.id === 'trial-m-bg') closeM(); });
+  };
+
   const renderInner = () => {
     const list = getFilteredEpisodes();
     const isNight = store.getTheme().dark;
-    const resumeEp =
-      lib.episodes.find((ep) => (store.state.episodeProgress[ep.id] || 0) > 0 && !store.state.learnedEpisodes[ep.id]) ||
-      lib.episodes[0];
+    const trialUnlocked = trialActive ? getTrialUnlockedIds() : [];
+    const trialRemain = Math.max(0, TRIAL_MAX_EPISODES - trialUnlocked.length);
+    const resumeEp = trialActive
+      ? baseEpisodes.find((ep) => trialUnlocked.includes(ep.id)) || null
+      : (baseEpisodes.find((ep) => (store.state.episodeProgress[ep.id] || 0) > 0 && !store.state.learnedEpisodes[ep.id]) ||
+        baseEpisodes[0]);
 
     const animateEnter = isFirstRender;
     isFirstRender = false;
@@ -701,6 +793,25 @@ export function renderLibraryPage(root, navigate) {
               ${mobileCalExpanded ? `<div style="margin-top:8px;">${buildCalendarHtml(true)}</div>` : ''}
             </div>
 
+            ${
+              trialActive
+                ? `<div class="tt-trial-banner">
+                     <div class="tt-trial-banner-text">
+                       <strong>✦ 试看体验模式</strong>
+                       <span>${
+                         trialRemain > 0
+                           ? `可从下方任选 <b>${TRIAL_MAX_EPISODES} 期</b> 完整体验（剩余 <b>${trialRemain} / ${TRIAL_MAX_EPISODES}</b> 期，请慎重挑选）`
+                           : `已选满 ${TRIAL_MAX_EPISODES} 期试看名额（已解锁的 ${TRIAL_MAX_EPISODES} 期仍可反复回看）`
+                       }</span>
+                     </div>
+                     <div class="tt-trial-banner-acts">
+                       <a class="tt-trial-xhs-pill" href="${TRIAL_XHS_URL}" target="_blank" rel="noopener">小红书领码解锁 130 期 ↗</a>
+                       <a class="tt-trial-auth-pill" href="./design_preview_modules.html?openAuth=1">激活兑换码</a>
+                     </div>
+                   </div>`
+                : ''
+            }
+
             <section class="course-grid">
               ${
                 list.length === 0
@@ -711,13 +822,15 @@ export function renderLibraryPage(root, navigate) {
                         const isLearned = !!store.state.learnedEpisodes[ep.id];
                         const isFav = !!store.state.favoriteEpisodes[ep.id];
                         const isLocked = !!ep.premium && !store.state.unlockedPremium;
+                        const isTrialUnlocked = trialActive && trialUnlocked.includes(ep.id);
+                        const isTrialBlocked = trialActive && !isTrialUnlocked && trialRemain <= 0;
                         const epNum = String(ep.number || '').replace(/^EP\s*/i, '');
                         const epBadgeLabel = /^\d+$/.test(epNum) ? `EP ${Number(epNum)}` : ep.number;
                         const levelLbl = getLevelLabel(ep);
                         const primaryTopic = Array.from(new Set(ep.tags.map(normalizeTopic)))[0] || '';
                         const delayMs = animateEnter ? Math.min(cardIdx, 11) * 40 : 0;
                         return `
-                          <article class="course-card jelly" data-ep-id="${ep.id}" data-locked="${isLocked ? '1' : '0'}" style="${animateEnter ? `--card-delay:${delayMs}ms;` : ''}">
+                          <article class="course-card jelly ${isTrialBlocked ? 'is-trial-locked' : ''}" data-ep-id="${ep.id}" data-locked="${isLocked ? '1' : '0'}" style="${animateEnter ? `--card-delay:${delayMs}ms;` : ''}">
                             <div class="course-cover">
                               ${ep.coverImage
                                 ? `<img class="course-cover-bg course-cover-img" src="${ep.coverImage}" loading="lazy" decoding="async" alt="" />`
@@ -725,7 +838,7 @@ export function renderLibraryPage(root, navigate) {
                               }
                               <div class="course-hover-play" aria-hidden="true">▶</div>
                               <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px;">
-                                <span class="course-ep-num mono">${epBadgeLabel}${isLocked ? ' · 🔒' : isLearned ? ' · ✓' : ''}</span>
+                                <span class="course-ep-num mono ${isTrialUnlocked ? 'is-trial-open' : ''}">${epBadgeLabel}${isTrialUnlocked ? ' · 已解锁试看' : isTrialBlocked ? ' · 需完整版' : isLocked ? ' · 🔒' : isLearned ? ' · ✓' : ''}</span>
                                 <button type="button" class="icon-circle-sm fav-ep-btn jelly ${isFav ? 'active' : ''}" data-fav-ep="${ep.id}" title="收藏课程" style="width:28px;height:28px;background:rgba(15,23,42,0.38);color:#fff;border-color:rgba(255,255,255,0.24);">${isFav ? '★' : '☆'}</button>
                               </div>
                               <span class="course-dur mono" style="position:relative;z-index:2;">${ep.durationLabel}</span>
@@ -791,7 +904,11 @@ export function renderLibraryPage(root, navigate) {
     });
     root.querySelectorAll('.lib-resume-btn').forEach((btn) =>
       btn.addEventListener('click', () => {
-        if (resumeEp) navigate(`#/episode/${resumeEp.id}`);
+        if (resumeEp) {
+          navigate(`#/episode/${resumeEp.id}`);
+        } else if (trialActive) {
+          showToast('请先从下方慎重挑选 1 期课程开始试看');
+        }
       })
     );
     root.querySelectorAll('[data-seg-level]').forEach((btn) =>
@@ -864,11 +981,26 @@ export function renderLibraryPage(root, navigate) {
     root.querySelectorAll('.course-card').forEach((card) => {
       card.addEventListener('click', (e) => {
         if (e.target.closest('.fav-ep-btn')) return;
+        const epId = card.dataset.epId;
+        if (trialActive) {
+          const unlocked = getTrialUnlockedIds();
+          if (unlocked.includes(epId)) {
+            navigate(`#/episode/${epId}`);
+            return;
+          }
+          if (unlocked.length >= TRIAL_MAX_EPISODES) {
+            openTrialLimitModal();
+            return;
+          }
+          const epObj = baseEpisodes.find((x) => x.id === epId);
+          if (epObj) openTrialConfirmModal(epObj, unlocked.length);
+          return;
+        }
         if (card.dataset.locked === '1') {
           openUpsellModal(() => renderInner());
           return;
         }
-        navigate(`#/episode/${card.dataset.epId}`);
+        navigate(`#/episode/${epId}`);
       });
     });
 

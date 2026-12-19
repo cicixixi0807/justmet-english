@@ -340,3 +340,72 @@ export function showToast(message) {
     setTimeout(() => el.remove(), 260);
   }, 2400);
 }
+
+// ===== 免登录试看模式（任选 2 期 + 彻底隐藏名人访谈以规避版权风险） =====
+export const TRIAL_MAX_EPISODES = 2;
+export const TRIAL_XHS_URL = 'https://xhslink.com/m/5iYHsSBskFb';
+const TRIAL_MODE_KEY = 'jm_trial_mode';
+const TRIAL_UNLOCKED_KEY = 'jm_trial_unlocked_eps';
+const CELEB_SPEAKERS = new Set([
+  'jennie',
+  'eileen gu',
+  'blackpink',
+  'emma watson',
+  'kendall jenner',
+  'victoria beckham'
+]);
+
+export function isCelebrityEpisode(ep) {
+  if (!ep) return false;
+  const spk = String(ep.speaker || '').trim().toLowerCase();
+  if (CELEB_SPEAKERS.has(spk)) return true;
+  const tags = Array.isArray(ep.tags) ? ep.tags : [];
+  return tags.some((t) => t === '名人访谈' || t === '访谈演讲');
+}
+
+export function enableTrialMode() {
+  try {
+    localStorage.setItem(TRIAL_MODE_KEY, '1');
+  } catch {}
+}
+
+export function clearTrialMode() {
+  try {
+    localStorage.removeItem(TRIAL_MODE_KEY);
+  } catch {}
+}
+
+export function isTrialMode() {
+  if (store.state.authToken || store.state.user?.name) return false;
+  try {
+    const q = new URLSearchParams(window.location.search).get('trial');
+    if (q === '1') {
+      localStorage.setItem(TRIAL_MODE_KEY, '1');
+      return true;
+    }
+    return localStorage.getItem(TRIAL_MODE_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+export function getTrialUnlockedIds() {
+  try {
+    const arr = JSON.parse(localStorage.getItem(TRIAL_UNLOCKED_KEY) || '[]');
+    if (!Array.isArray(arr)) return [];
+    return Array.from(new Set(arr.filter((x) => typeof x === 'string' && x))).slice(0, TRIAL_MAX_EPISODES);
+  } catch {
+    return [];
+  }
+}
+
+export function unlockTrialEpisode(epId) {
+  const cur = getTrialUnlockedIds();
+  if (cur.includes(epId)) return { ok: true, unlockedIds: cur };
+  if (cur.length >= TRIAL_MAX_EPISODES) return { ok: false, unlockedIds: cur };
+  const next = [...cur, epId];
+  try {
+    localStorage.setItem(TRIAL_UNLOCKED_KEY, JSON.stringify(next));
+  } catch {}
+  return { ok: true, unlockedIds: next };
+}

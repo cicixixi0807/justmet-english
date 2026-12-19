@@ -1292,14 +1292,26 @@ function getSavedUser() {
     return raw && raw.user && raw.user.name ? raw.user : null;
   } catch { return null; }
 }
+const _modParams = new URLSearchParams(window.location.search);
+const isTrialQuery = _modParams.get('trial') === '1';
+if (isTrialQuery) {
+  try { localStorage.setItem('jm_trial_mode', '1'); } catch {}
+}
+function isTrialVisitor() {
+  if (getSavedUser()) return false;
+  try { return isTrialQuery || localStorage.getItem('jm_trial_mode') === '1'; } catch { return isTrialQuery; }
+}
 function handleTalkTalkClick() {
   if (getSavedUser()) {
-    enterTalkTalkWithCurtain();
+    enterTalkTalkWithCurtain(false);
+  } else if (isTrialVisitor()) {
+    enterTalkTalkWithCurtain(true);
   } else {
     openEnglishDrawer();
   }
 }
-function enterTalkTalkWithCurtain() {
+function enterTalkTalkWithCurtain(asTrial = false) {
+  const targetUrl = asTrial ? './?trial=1#/library' : './#/library';
   const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   try {
     sessionStorage.setItem('jm_enter_curtain', '1');
@@ -1309,12 +1321,12 @@ function enterTalkTalkWithCurtain() {
     localStorage.setItem('justmet_universe_state_v1', JSON.stringify(st));
   } catch {}
   if (reduced) {
-    window.location.href = './#/library';
+    window.location.href = targetUrl;
     return;
   }
   document.body.classList.add('is-curtain-exit');
   setTimeout(() => {
-    window.location.href = './#/library';
+    window.location.href = targetUrl;
   }, 460);
 }
 
@@ -1428,6 +1440,7 @@ async function submitAuth(e, mode) {
   const avatar = avatars[hash % avatars.length];
 
   try {
+    localStorage.removeItem('jm_trial_mode');
     const state = JSON.parse(localStorage.getItem('justmet_universe_state_v1') || '{}');
     state.user = { name: rawName, email: account, avatar };
     state.sessionExpiresAt = Date.now() + 30 * 86400 * 1000;
@@ -1435,11 +1448,14 @@ async function submitAuth(e, mode) {
   } catch {}
 
   closeEnglishDrawer();
-  enterTalkTalkWithCurtain();
+  enterTalkTalkWithCurtain(false);
 }
-const urlCode = new URLSearchParams(window.location.search).get('code');
+const urlCode = _modParams.get('code');
 if (urlCode) {
   document.getElementById('codeField').value = urlCode;
+  switchTab('reg');
+  openEnglishDrawer();
+} else if (_modParams.get('openAuth') === '1') {
   switchTab('reg');
   openEnglishDrawer();
 }

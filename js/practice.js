@@ -2,7 +2,7 @@
 import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213e';
 import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213e';
 import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213e';
-import { store, applyThemeVars, showToast } from './store.js?v=20261215a';
+import { store, applyThemeVars, showToast, isTrialMode, isCelebrityEpisode, getTrialUnlockedIds, TRIAL_MAX_EPISODES } from './store.js?v=20261219a';
 
 // Justmet · TalkTalk Brand Icon System (Scheme 4: Soft Pill-Ink geometric SVGs)
 const jmIco = (name, sz = 16) => {
@@ -2467,14 +2467,19 @@ function openVocabModal(onUpdate) {
 }
 
 function openCatalogDrawer(library, currentEpId, onSelect) {
-  const curIdx = library.episodes.findIndex((e) => e.id === currentEpId);
-  const nextEp = library.episodes[curIdx + 1];
+  const trialActive = isTrialMode();
+  const trialUnlocked = trialActive ? getTrialUnlockedIds() : [];
+  const visibleEps = trialActive
+    ? library.episodes.filter((ep) => !isCelebrityEpisode(ep) && trialUnlocked.includes(ep.id))
+    : library.episodes;
+  const curIdx = visibleEps.findIndex((e) => e.id === currentEpId);
+  const nextEp = visibleEps[curIdx + 1];
 
   document.getElementById('modal-root').innerHTML = `
     <div class="drawer-backdrop" id="d-bg">
       <div class="drawer-panel">
         <div class="modal-header">
-          <h3>当前资料库目录</h3>
+          <h3>${trialActive ? `已解锁试看目录 (${visibleEps.length}/${TRIAL_MAX_EPISODES})` : '当前资料库目录'}</h3>
           <button class="icon-circle-sm" id="m-close">✕</button>
         </div>
         <div class="modal-body">
@@ -2486,7 +2491,7 @@ function openCatalogDrawer(library, currentEpId, onSelect) {
                  </button>`
               : ''
           }
-          ${library.episodes
+          ${visibleEps
             .map((ep) => {
               const prog = store.state.episodeProgress[ep.id] || 0;
               return `
