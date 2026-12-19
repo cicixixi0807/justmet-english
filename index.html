@@ -6,7 +6,12 @@
   <title>Justmet · TalkTalk</title>
   <script>
     if (!location.hash || location.hash === '#' || location.hash === '#/' || location.hash === '#/login') {
-      location.replace('./design_preview_transition.html');
+      if (new URLSearchParams(location.search).get('trial') === '1') {
+        try { localStorage.setItem('jm_trial_mode', '1'); } catch {}
+        location.replace('./design_preview_modules.html?trial=1');
+      } else {
+        location.replace('./design_preview_transition.html');
+      }
     }
   </script>
   <link rel="icon" type="image/png" sizes="256x256" href="./assets/jm-icon-256.png" />
