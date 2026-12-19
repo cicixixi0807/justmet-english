@@ -5256,6 +5256,175 @@ html[data-dark="true"] .tt-trial-auth-pill {
   opacity: 0.84;
 }
 
+/* First-time Library Onboarding Tour (Lively Side-Profile Darcy Bubble) */
+.tt-tour-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2600;
+  background: transparent;
+}
+
+.tt-tour-ring {
+  position: fixed;
+  border-radius: 18px;
+  box-shadow: 0 0 0 3px rgba(232, 93, 136, 0.90), 0 0 0 9999px rgba(15, 23, 42, 0.50);
+  pointer-events: none;
+  transition: top 0.26s cubic-bezier(0.22, 1, 0.36, 1), left 0.26s cubic-bezier(0.22, 1, 0.36, 1), width 0.26s cubic-bezier(0.22, 1, 0.36, 1), height 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-dark="true"] .tt-tour-ring {
+  box-shadow: 0 0 0 3px rgba(116, 179, 255, 0.92), 0 0 0 9999px rgba(8, 13, 24, 0.62);
+}
+
+.tt-tour-bubble {
+  position: fixed;
+  z-index: 2610;
+  border-radius: 22px;
+  padding: 16px 18px 15px;
+  background: #FFFFFF;
+  color: #231920;
+  border: 1px solid rgba(200, 67, 109, 0.14);
+  box-shadow: 0 20px 52px rgba(15, 23, 42, 0.28);
+  transition: top 0.26s cubic-bezier(0.22, 1, 0.36, 1), left 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html[data-dark="true"] .tt-tour-bubble {
+  background: #233146;
+  color: #F8FAFC;
+  border-color: rgba(147, 197, 253, 0.24);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.52);
+}
+
+.tt-tour-arrow {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: inherit;
+  transform: rotate(45deg);
+}
+
+.tt-tour-arrow.arrow-top {
+  top: -8px;
+  border-left: 1px solid rgba(200, 67, 109, 0.14);
+  border-top: 1px solid rgba(200, 67, 109, 0.14);
+}
+
+.tt-tour-arrow.arrow-bottom {
+  bottom: -8px;
+  border-right: 1px solid rgba(200, 67, 109, 0.14);
+  border-bottom: 1px solid rgba(200, 67, 109, 0.14);
+}
+
+.tt-tour-arrow.arrow-left {
+  left: -8px;
+  border-left: 1px solid rgba(200, 67, 109, 0.14);
+  border-bottom: 1px solid rgba(200, 67, 109, 0.14);
+}
+
+html[data-dark="true"] .tt-tour-arrow.arrow-top,
+html[data-dark="true"] .tt-tour-arrow.arrow-bottom,
+html[data-dark="true"] .tt-tour-arrow.arrow-left {
+  border-color: rgba(147, 197, 253, 0.24);
+}
+
+.tt-tour-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.tt-tour-darcy {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
+.tt-tour-head-main {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tt-tour-title {
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.tt-tour-step {
+  font-size: 11.5px;
+  opacity: 0.56;
+  flex-shrink: 0;
+}
+
+.tt-tour-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: #6E5865;
+}
+
+html[data-dark="true"] .tt-tour-desc {
+  color: #CBD5E1;
+}
+
+.tt-tour-foot {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tt-tour-skip {
+  border: none;
+  background: transparent;
+  color: inherit;
+  opacity: 0.56;
+  font-size: 12.5px;
+  cursor: pointer;
+  padding: 4px 2px;
+}
+
+.tt-tour-acts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tt-tour-prev {
+  border: 1px solid rgba(100, 116, 139, 0.34);
+  background: transparent;
+  color: inherit;
+  border-radius: 12px;
+  padding: 7px 13px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tt-tour-next {
+  border: none;
+  border-radius: 12px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  background: #C8436D;
+  color: #FFFFFF;
+}
+
+html[data-dark="true"] .tt-tour-next {
+  background: #6FA6FF;
+  color: #0F172A;
+}
+
 .toast-root {
   top: auto !important;
   bottom: 92px !important;

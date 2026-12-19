@@ -1027,6 +1027,169 @@ export function renderLibraryPage(root, navigate) {
       }
     }
   } catch {}
+
+  // 首次进入板块页 4 步 Darcy 灵动引导气泡（仅展示一次，新用户与试看用户均适用）
+  try {
+    const TOUR_KEY = 'jm_lib_tour_done_v1';
+    if (localStorage.getItem(TOUR_KEY) !== '1') {
+      setTimeout(() => {
+        if (!window.location.hash.startsWith('#/library')) return;
+        launchLibraryOnboardingTour(TOUR_KEY);
+      }, 620);
+    }
+  } catch {}
+}
+
+function launchLibraryOnboardingTour(storageKey) {
+  if (document.getElementById('tt-tour-overlay')) return;
+  const isMobile = window.innerWidth <= 900;
+
+  const rawSteps = [
+    {
+      selector: isMobile ? '.tt-mobile-only-lib-header .lib-seg-bar' : '.tt-desktop-inline-toolbar .lib-seg-bar',
+      title: '按水平一键选课！',
+      desc: '刚起步可先从「初级」日常口语练起，星标喜欢的课程后，随时点「收藏」直达复习。',
+      prefer: 'bottom'
+    },
+    {
+      selector: isMobile ? '#lib-open-filter' : '.desktop-sidebar .sidebar-filter-card',
+      title: '这里可以精准筛选课程！',
+      desc: isMobile
+        ? '点开筛选图标，能按「美食探店 / 居家生活 / 商场购物」等话题、时长和讲者快速挑课。'
+        : '在这里可以按「美食探店 / 居家生活 / 商场购物」等话题、时长和讲者快速挑课。',
+      prefer: isMobile ? 'bottom' : 'right'
+    },
+    {
+      selector: isMobile ? '#mobile-cal-toggle' : '.desktop-sidebar .calendar-card',
+      title: '学习打卡自动记录！',
+      desc: isMobile
+        ? '每天练完会自动点亮日历、累计连打天数，点「展开」就能看到你整月的学习轨迹。'
+        : '每天练完会自动点亮日历、累计连打天数，随时查看你的整月学习轨迹。',
+      prefer: isMobile ? 'bottom' : 'right'
+    },
+    {
+      selector: isMobile ? '.tt-bottom-nav' : '.site-nav',
+      title: '生词本与大厅随时切换！',
+      desc: '看课时点任意单词都能收进「生词」本复习；点「大厅」随时回去找 Darcy。',
+      prefer: isMobile ? 'top' : 'bottom'
+    }
+  ];
+
+  const steps = rawSteps.filter((s) => {
+    const el = document.querySelector(s.selector);
+    if (!el) return false;
+    const r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0;
+  });
+  if (steps.length === 0) return;
+
+  const overlay = document.createElement('div');
+  overlay.id = 'tt-tour-overlay';
+  overlay.className = 'tt-tour-overlay';
+  overlay.innerHTML = `
+    <div class="tt-tour-ring" id="tt-tour-ring"></div>
+    <div class="tt-tour-bubble" id="tt-tour-bubble" role="dialog" aria-modal="true">
+      <div class="tt-tour-arrow" id="tt-tour-arrow"></div>
+      <div class="tt-tour-head">
+        <img class="tt-tour-darcy" src="./assets/scenes/darcy_frames/f36.webp" alt="Darcy" />
+        <div class="tt-tour-head-main">
+          <div class="tt-tour-title" id="tt-tour-title"></div>
+          <span class="tt-tour-step mono" id="tt-tour-step"></span>
+        </div>
+      </div>
+      <p class="tt-tour-desc" id="tt-tour-desc"></p>
+      <div class="tt-tour-foot">
+        <button type="button" class="tt-tour-skip" id="tt-tour-skip">跳过引导</button>
+        <div class="tt-tour-acts">
+          <button type="button" class="tt-tour-prev" id="tt-tour-prev">上一步</button>
+          <button type="button" class="tt-tour-next" id="tt-tour-next">下一步</button>
+        </div>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+
+  let idx = 0;
+
+  const finish = () => {
+    try { localStorage.setItem(storageKey, '1'); } catch {}
+    window.removeEventListener('resize', positionStep);
+    window.removeEventListener('hashchange', finish);
+    overlay.remove();
+  };
+
+  const positionStep = () => {
+    const step = steps[idx];
+    const target = document.querySelector(step.selector);
+    if (!target) { finish(); return; }
+    const rect = target.getBoundingClientRect();
+    const ring = document.getElementById('tt-tour-ring');
+    const bubble = document.getElementById('tt-tour-bubble');
+    const arrow = document.getElementById('tt-tour-arrow');
+    if (!ring || !bubble || !arrow) return;
+
+    const pad = 5;
+    ring.style.top = `${Math.max(4, rect.top - pad)}px`;
+    ring.style.left = `${Math.max(4, rect.left - pad)}px`;
+    ring.style.width = `${Math.min(window.innerWidth - 8, rect.width + pad * 2)}px`;
+    ring.style.height = `${rect.height + pad * 2}px`;
+
+    document.getElementById('tt-tour-title').textContent = step.title;
+    document.getElementById('tt-tour-desc').textContent = step.desc;
+    document.getElementById('tt-tour-step').textContent = `${idx + 1} / ${steps.length}`;
+    document.getElementById('tt-tour-prev').style.display = idx === 0 ? 'none' : 'inline-flex';
+    document.getElementById('tt-tour-next').textContent = idx === steps.length - 1 ? '知道了' : '下一步';
+
+    const bw = Math.min(352, window.innerWidth - 28);
+    bubble.style.width = `${bw}px`;
+    const bh = bubble.offsetHeight || 176;
+
+    arrow.className = 'tt-tour-arrow';
+    arrow.style.left = '';
+    arrow.style.top = '';
+
+    const targetCenterX = rect.left + rect.width / 2;
+    const targetCenterY = rect.top + rect.height / 2;
+
+    if (step.prefer === 'right' && rect.right + 20 + bw < window.innerWidth) {
+      const bLeft = rect.right + 16;
+      const bTop = Math.max(16, Math.min(window.innerHeight - bh - 16, targetCenterY - bh / 2));
+      bubble.style.left = `${bLeft}px`;
+      bubble.style.top = `${bTop}px`;
+      arrow.classList.add('arrow-left');
+      arrow.style.top = `${Math.max(22, Math.min(bh - 28, targetCenterY - bTop - 7))}px`;
+    } else if (step.prefer === 'top' || (rect.bottom + 18 + bh > window.innerHeight && rect.top - 18 - bh > 12)) {
+      const bLeft = Math.max(14, Math.min(window.innerWidth - bw - 14, targetCenterX - bw / 2));
+      const bTop = Math.max(14, rect.top - bh - 16);
+      bubble.style.left = `${bLeft}px`;
+      bubble.style.top = `${bTop}px`;
+      arrow.classList.add('arrow-bottom');
+      arrow.style.left = `${Math.max(22, Math.min(bw - 30, targetCenterX - bLeft - 7))}px`;
+    } else {
+      const bLeft = Math.max(14, Math.min(window.innerWidth - bw - 14, targetCenterX - bw / 2));
+      const bTop = Math.min(window.innerHeight - bh - 14, rect.bottom + 16);
+      bubble.style.left = `${bLeft}px`;
+      bubble.style.top = `${bTop}px`;
+      arrow.classList.add('arrow-top');
+      arrow.style.left = `${Math.max(22, Math.min(bw - 30, targetCenterX - bLeft - 7))}px`;
+    }
+  };
+
+  document.getElementById('tt-tour-skip')?.addEventListener('click', finish);
+  document.getElementById('tt-tour-prev')?.addEventListener('click', () => {
+    if (idx > 0) { idx -= 1; positionStep(); }
+  });
+  document.getElementById('tt-tour-next')?.addEventListener('click', () => {
+    if (idx < steps.length - 1) { idx += 1; positionStep(); }
+    else finish();
+  });
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) finish();
+  });
+  window.addEventListener('resize', positionStep);
+  window.addEventListener('hashchange', finish);
+
+  requestAnimationFrame(positionStep);
 }
 
 // 4. 全局生词本页面（按 单词 / 词组 / 句子 分类）
@@ -1184,6 +1347,7 @@ export function renderVocabPage(root, navigate) {
       }
     }
   } catch {}
+
 }
 
 // 5. 自有素材导入弹窗（支持粘贴双语台词快速生成新剧集）
