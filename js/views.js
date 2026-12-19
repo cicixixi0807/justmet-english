@@ -38,7 +38,7 @@ export function renderHeader(activeRoute) {
           <a href="#/library" class="nav-link ${activeRoute === 'library' ? 'active' : ''}">英语自习室</a>
           <a href="#/vocab" class="nav-link ${activeRoute === 'vocab' ? 'active' : ''}">生词本 (${store.state.vocabBook.length})</a>
           <a href="#/membership" class="nav-link ${activeRoute === 'membership' ? 'active' : ''}">✦ 进阶权益</a>
-          <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="nav-link">恋综模拟器 ↗</a>
+          <a href="https://cn.justmetquiz.com" target="_blank" rel="noopener" class="nav-link">恋综模拟器 ↗</a>
         </nav>
         <div class="header-right">
           <button type="button" class="ctrl-pill jelly header-theme-toggle-btn">${isNight ? '夜间' : '日间'}</button>
@@ -113,7 +113,7 @@ export function renderLoginPage(root, navigate) {
           </div>
         </div>
         <div style="display:flex;gap:10px;align-items:center;">
-          <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 15px;font-size:13px;">打开恋综模拟器 ↗</a>
+          <a href="https://cn.justmetquiz.com" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 15px;font-size:13px;">打开恋综模拟器 ↗</a>
           <button class="btn btn-soft" id="top-guest-enter" style="padding:8px 15px;font-size:13px;">直接进入英语自习室</button>
         </div>
       </div>
@@ -164,7 +164,7 @@ export function renderLoginPage(root, navigate) {
                 代入一档虚构恋综女嘉宾，走完 DAY 0 问卷与 DAY 1–6 剧情选择，解锁你的专属恋综人格类型与深度个性化报告。
               </p>
               <div class="product-actions">
-                <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 16px;font-size:13px;">前往体验恋综模拟器 ↗</a>
+                <a href="https://cn.justmetquiz.com" target="_blank" rel="noopener" class="btn btn-outline" style="padding:8px 16px;font-size:13px;">前往体验恋综模拟器 ↗</a>
               </div>
               <div class="disclaimer-tiny">※ 娱乐化互动体验，依恋与关系倾向内容并非专业心理诊断</div>
             </article>
@@ -203,7 +203,7 @@ export function renderLoginPage(root, navigate) {
 
           <div class="quick-entry-grid">
             <button class="btn btn-soft" id="quick-english">🎧 直接练英语</button>
-            <a class="btn btn-outline" href="https://justmet.pages.dev" target="_blank" rel="noopener">💌 玩恋综模拟器</a>
+            <a class="btn btn-outline" href="https://cn.justmetquiz.com" target="_blank" rel="noopener">💌 玩恋综模拟器</a>
           </div>
 
           <p style="text-align:center;font-size:12px;color:var(--muted);margin-top:16px;">
@@ -396,14 +396,14 @@ export function renderUniverseHub(root, navigate) {
         <article class="product-card romance" style="padding:26px;">
           <div class="product-badge-row">
             <span class="pill" style="background:#F8DFEA;color:#9D3C66;">互动测评 · 已上线</span>
-            <span style="font-size:12px;color:var(--muted);">justmet.pages.dev</span>
+            <span style="font-size:12px;color:var(--muted);">cn.justmetquiz.com</span>
           </div>
           <h2 class="product-title" style="font-size:22px;">《刚认识不久》· 重生之我上恋综了</h2>
           <p class="product-desc">
             cici · Eddie 搭档主持，小屋管家 Darcy 暖心营业。37 道沉浸式恋综剧情选择，测出你的 18 种恋综人格类型并解锁专属完整报告。
           </p>
           <div class="product-actions">
-            <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="btn btn-primary" style="background:#B5527A;">进入恋综模拟器 ↗</a>
+            <a href="https://cn.justmetquiz.com" target="_blank" rel="noopener" class="btn btn-primary" style="background:#B5527A;">进入恋综模拟器 ↗</a>
           </div>
           <div class="disclaimer-tiny">※ 节目名仅作情境说明，依恋与恋爱脑相关内容为娱乐概括，非专业诊断</div>
         </article>

@@ -857,7 +857,7 @@ export function renderPracticeWorkspace(root, episodeId, navigate) {
                <a href="#/library" style="color:var(--accent);font-weight:600;">返回英语自习室</a>
              </div>
              <div style="display:flex;align-items:center;gap:10px;">
-               <a href="https://justmet.pages.dev" target="_blank" rel="noopener" class="pill">💌 恋综模拟器 ↗</a>
+               <a href="https://cn.justmetquiz.com" target="_blank" rel="noopener" class="pill">💌 恋综模拟器 ↗</a>
                <button class="btn btn-outline" id="btn-hide-top" style="padding:4px 12px;font-size:12px;">收起顶栏</button>
              </div>
            </div>`
