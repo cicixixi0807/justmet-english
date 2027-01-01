@@ -352,7 +352,18 @@ const CELEB_SPEAKERS = new Set([
   'blackpink',
   'emma watson',
   'kendall jenner',
-  'victoria beckham'
+  'victoria beckham',
+  'jackson wang',
+  'rosé',
+  'rose',
+  'hailey bieber',
+  'olivia rodrigo',
+  'ariana grande',
+  'cynthia erivo',
+  'angelina jolie',
+  'meghan',
+  'jensen huang',
+  'kevin parker'
 ]);
 
 export function isCelebrityEpisode(ep) {
