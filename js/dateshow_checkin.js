@@ -5,7 +5,7 @@
   const JUMP_ORIGIN = 'https://cn.justmetquiz.com/';
   const PRIMARY_LABEL_NEW = '刷卡接受邀请入住小屋 →';
   const PRIMARY_LABEL_BACK = '回到小屋 →';
-  const SWIPE_MS = 480;
+  const SWIPE_MS = 560;
   let lastFocus = null;
   let submitLock = false;
   let logosReady = false;
@@ -98,11 +98,9 @@
     return kind === 'back' ? PRIMARY_LABEL_BACK : PRIMARY_LABEL_NEW;
   }
 
-  function setPrimaryLabel(btn, text) {
-    if (!btn) return;
-    const label = btn.querySelector('.ds-primary-label');
-    if (label) label.textContent = text;
-    else btn.textContent = text;
+  function codeWrap(kind) {
+    const input = document.getElementById(kind === 'back' ? 'dateShowCodeBack' : 'dateShowCodeNew');
+    return input ? input.closest('.ds-inputwrap') : null;
   }
 
   function clearSwipeTimers() {
@@ -115,10 +113,12 @@
     submitLock = false;
     ['new', 'back'].forEach((kind) => {
       const btn = primaryBtn(kind);
-      if (!btn) return;
-      btn.classList.remove('swiping');
-      btn.disabled = false;
-      setPrimaryLabel(btn, originalPrimaryLabel(kind));
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = originalPrimaryLabel(kind);
+      }
+      const wrap = codeWrap(kind);
+      if (wrap) wrap.classList.remove('is-swiping');
     });
   }
 
@@ -136,13 +136,16 @@
     const btn = primaryBtn(kind);
     submitLock = true;
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (btn) {
-      btn.disabled = true;
-      btn.classList.add('swiping');
+    if (btn) btn.disabled = true;
+    const wrap = codeWrap(kind);
+    if (wrap) {
+      wrap.classList.remove('is-swiping');
+      void wrap.offsetWidth;
+      wrap.classList.add('is-swiping');
     }
     swipeTimers.push(setTimeout(() => {
       window.location.href = url;
-    }, reduceMotion ? 0 : SWIPE_MS));
+    }, reduceMotion ? 60 : SWIPE_MS));
   }
 
   function validateAndJump(kind) {
@@ -275,8 +278,8 @@
       validateAndJump('back');
     });
 
-    window.addEventListener('pageshow', (e) => {
-      if (e.persisted) restorePrimaryButtons();
+    window.addEventListener('pageshow', () => {
+      restorePrimaryButtons();
     });
 
     document.addEventListener('keydown', (e) => {

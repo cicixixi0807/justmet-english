@@ -803,7 +803,7 @@
     transition-delay: 0.1s;
   }
 </style>
-<link rel="stylesheet" href="./dateshow_checkin.css?v=5" />
+<link rel="stylesheet" href="./dateshow_checkin.css?v=7" />
 </head>
 <body class="look-center" data-theme="day">
 <script>
@@ -929,16 +929,16 @@
       <button type="button" class="ds-tab" role="tab" aria-selected="false" data-tab="back" id="dateShowTabBack">返回小屋</button>
     </div>
     <form class="ds-form ds-form-new" id="dateShowFormNew" novalidate>
-      <label class="ds-field"><span>房卡号</span><div class="ds-inputwrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="4.5"/><path d="m11.3 12.2 8.2 8.2M16 17l2.4-2.4M18.5 19.5l2-2"/></svg><input class="ds-code" id="dateShowCodeNew" placeholder="JR-XXXX-XXXX / JM-XXXX-XXXX" aria-label="房卡号" autocomplete="off" spellcheck="false"></div></label>
+      <label class="ds-field"><span>房卡号</span><div class="ds-inputwrap ds-codewrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="4.5"/><path d="m11.3 12.2 8.2 8.2M16 17l2.4-2.4M18.5 19.5l2-2"/></svg><input class="ds-code" id="dateShowCodeNew" placeholder="JR-XXXX-XXXX / JM-XXXX-XXXX" aria-label="房卡号" autocomplete="off" spellcheck="false"><span class="ds-sw" aria-hidden="true"></span></div></label>
       <label class="ds-field"><span>嘉宾昵称</span><div class="ds-inputwrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-4 3-6 7-6s6.5 2 7 6"/></svg><input id="dateShowNick" placeholder="写下你的名字" aria-label="嘉宾昵称" maxlength="12" autocomplete="off"></div></label>
       <p class="ds-err" id="dateShowErrNew" role="alert"></p>
-      <button class="ds-primary" type="submit"><span class="ds-swipe-fill" aria-hidden="true"></span><span class="ds-swipe-knob" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="ds-primary-label">刷卡接受邀请入住小屋 →</span></button>
+      <button class="ds-primary" type="submit">刷卡接受邀请入住小屋 →</button>
     </form>
     <form class="ds-form ds-form-back" id="dateShowFormBack" hidden novalidate>
       <p class="backcopy">换了浏览器或清除了缓存？输入原来的房卡号，就能回到小屋。</p>
-      <label class="ds-field"><span>原房卡号</span><div class="ds-inputwrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="4.5"/><path d="m11.3 12.2 8.2 8.2M16 17l2.4-2.4M18.5 19.5l2-2"/></svg><input class="ds-code" id="dateShowCodeBack" placeholder="JR-XXXX-XXXX / JM-XXXX-XXXX" aria-label="原房卡号" autocomplete="off" spellcheck="false"></div></label>
+      <label class="ds-field"><span>原房卡号</span><div class="ds-inputwrap ds-codewrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="4.5"/><path d="m11.3 12.2 8.2 8.2M16 17l2.4-2.4M18.5 19.5l2-2"/></svg><input class="ds-code" id="dateShowCodeBack" placeholder="JR-XXXX-XXXX / JM-XXXX-XXXX" aria-label="原房卡号" autocomplete="off" spellcheck="false"><span class="ds-sw" aria-hidden="true"></span></div></label>
       <p class="ds-err" id="dateShowErrBack" role="alert"></p>
-      <button class="ds-primary" type="submit"><span class="ds-swipe-fill" aria-hidden="true"></span><span class="ds-swipe-knob" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="ds-primary-label">回到小屋 →</span></button>
+      <button class="ds-primary" type="submit">回到小屋 →</button>
     </form>
     <a class="ds-buy" id="dateShowBuy" href="https://xhslink.com/m/6d5Y9eyeRFu" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z"/><path d="M12 6v12" stroke-dasharray="2 2"/></svg><span>还没有房卡？去小红书获取 ↗</span></a>
     <p class="ds-foot">入住后本设备自动记住你 · 保留房卡号可再次进入</p>
@@ -1555,6 +1555,6 @@ function loop() {
 }
 requestAnimationFrame(loop);
 </script>
-<script src="./js/dateshow_checkin.js?v=4"></script>
+<script src="./js/dateshow_checkin.js?v=6"></script>
 </body>
 </html>
