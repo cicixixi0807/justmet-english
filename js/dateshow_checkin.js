@@ -1,22 +1,20 @@
 (function () {
-  const MASK_ID = 'dateShowMask';
-  const MODAL_ID = 'dateShowModal';
+  const GATE_ID = 'jm-gate';
   const CODE_RE = /^(JR|JM)-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
   const JUMP_ORIGIN = 'https://cn.justmetquiz.com/';
-  const PRIMARY_LABEL_NEW = '刷卡接受邀请入住小屋 →';
-  const PRIMARY_LABEL_BACK = '回到小屋 →';
   const SWIPE_MS = 560;
+  const HOUSE_LOCAL = './assets/dateshow/house.webp';
+  const HOUSE_REMOTE = 'https://cn.justmetquiz.com/landing/house.webp';
+  const DARCY_LOCAL = './assets/dateshow/darcy_round192.webp';
+  const DARCY_REMOTE = 'https://cn.justmetquiz.com/jm/hosts/darcy_round192.e8d5daf1.webp';
   let lastFocus = null;
   let submitLock = false;
-  let logosReady = false;
-  let pillHome = null;
   let swipeTimers = [];
 
-  function maskEl() { return document.getElementById(MASK_ID); }
-  function modalEl() { return document.getElementById(MODAL_ID); }
+  function gateEl() { return document.getElementById(GATE_ID); }
   function isOpen() {
-    const mask = maskEl();
-    return !!(mask && mask.classList.contains('open'));
+    const gate = gateEl();
+    return !!(gate && !gate.hidden);
   }
   window.isDateShowCheckinOpen = isOpen;
 
@@ -24,83 +22,28 @@
     return document.body.getAttribute('data-theme') === 'night' ? 'night' : 'day';
   }
 
-  function liftThemePill() {
-    const pill = document.querySelector('.palette-pill');
-    if (!pill || pill.classList.contains('ds-theme-lifted')) return;
-    pillHome = { parent: pill.parentNode, next: pill.nextSibling };
-    document.body.appendChild(pill);
-    pill.classList.add('ds-theme-lifted');
-  }
-
-  function restoreThemePill() {
-    const pill = document.querySelector('.palette-pill');
-    if (!pill || !pillHome) return;
-    pillHome.parent.insertBefore(pill, pillHome.next);
-    pill.classList.remove('ds-theme-lifted');
-    pillHome = null;
-  }
-
-  function fillLogos() {
-    if (logosReady) return;
-    const darks = document.querySelectorAll('.brand-back .logo-dark');
-    const lights = document.querySelectorAll('.brand-back .logo-light');
-    const modal = modalEl();
-    if (!modal) return;
-    modal.querySelectorAll('.ds-logo-dark').forEach((img, i) => {
-      if (darks[i]) img.src = darks[i].currentSrc || darks[i].src;
-    });
-    modal.querySelectorAll('.ds-logo-light').forEach((img, i) => {
-      if (lights[i]) img.src = lights[i].currentSrc || lights[i].src;
-    });
-    logosReady = true;
-  }
-
   function formatRoomCode(value) {
     const a = String(value || '').normalize('NFKC').toUpperCase().replace(/[^0-9A-Z]/g, '').slice(0, 10);
     return [a.slice(0, 2), a.slice(2, 6), a.slice(6, 10)].filter(Boolean).join('-');
   }
 
-  function setTab(tab) {
-    const modal = modalEl();
-    if (!modal) return;
-    const isBack = tab === 'back';
-    modal.querySelectorAll('.ds-tab').forEach((btn) => {
-      const active = btn.getAttribute('data-tab') === tab;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-selected', String(active));
+  function bindFmt(inp) {
+    inp.addEventListener('input', () => {
+      const v = inp.value;
+      const c = inp.selectionStart == null ? v.length : inp.selectionStart;
+      const kept = String(v.slice(0, c)).normalize('NFKC').toUpperCase().replace(/[^0-9A-Z]/g, '').length;
+      const out = formatRoomCode(v);
+      if (out === v) return;
+      inp.value = out;
+      let p = 0;
+      let n = 0;
+      while (p < out.length && n < kept) {
+        if (out[p] !== '-') n += 1;
+        p += 1;
+      }
+      if (p < out.length && out[p] === '-' && kept > 0 && (kept === 2 || kept === 6)) p += 1;
+      try { inp.setSelectionRange(p, p); } catch (e) {}
     });
-    document.getElementById('dateShowFormNew').hidden = isBack;
-    document.getElementById('dateShowFormBack').hidden = !isBack;
-    clearErrors();
-  }
-
-  function clearErrors() {
-    ['dateShowErrNew', 'dateShowErrBack'].forEach((id) => {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.textContent = '';
-      el.classList.remove('show');
-    });
-  }
-
-  function showError(id, message) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    el.textContent = message;
-    el.classList.add('show');
-  }
-
-  function primaryBtn(kind) {
-    return document.querySelector(kind === 'back' ? '#dateShowFormBack .ds-primary' : '#dateShowFormNew .ds-primary');
-  }
-
-  function originalPrimaryLabel(kind) {
-    return kind === 'back' ? PRIMARY_LABEL_BACK : PRIMARY_LABEL_NEW;
-  }
-
-  function codeWrap(kind) {
-    const input = document.getElementById(kind === 'back' ? 'dateShowCodeBack' : 'dateShowCodeNew');
-    return input ? input.closest('.ds-inputwrap') : null;
   }
 
   function clearSwipeTimers() {
@@ -108,124 +51,138 @@
     swipeTimers = [];
   }
 
-  function restorePrimaryButtons() {
+  function resetGateState() {
     clearSwipeTimers();
     submitLock = false;
-    ['new', 'back'].forEach((kind) => {
-      const btn = primaryBtn(kind);
-      if (btn) {
-        btn.disabled = false;
-        btn.textContent = originalPrimaryLabel(kind);
+    const gate = gateEl();
+    if (!gate) return;
+    gate.classList.remove('ok', 'bad');
+    const go = gate.querySelector('.go');
+    if (go) go.disabled = false;
+    const slot = gate.querySelector('.slot');
+    if (slot) slot.classList.remove('shk');
+    const code = gate.querySelector('#dateShowCode');
+    if (code) code.readOnly = false;
+    const err = gate.querySelector('.er');
+    if (err) err.textContent = '';
+  }
+
+  function showError(message, shakeSlot) {
+    const gate = gateEl();
+    if (!gate) return;
+    const err = gate.querySelector('.er');
+    if (err) err.textContent = message;
+    gate.classList.add('bad');
+    gate.classList.remove('ok');
+    if (shakeSlot) {
+      const slot = gate.querySelector('.slot');
+      if (slot) {
+        slot.classList.remove('shk');
+        void slot.offsetWidth;
+        slot.classList.add('shk');
       }
-      const wrap = codeWrap(kind);
-      if (wrap) wrap.classList.remove('is-swiping');
-    });
+    }
   }
 
-  function buildJumpUrl(code, name, tab) {
-    const params = new URLSearchParams();
-    params.set('code', code);
-    if (tab === 'first' && name) params.set('name', name);
-    params.set('autostart', '1');
-    params.set('theme', currentTheme());
-    params.set('tab', tab);
-    return JUMP_ORIGIN + '?' + params.toString();
+  function buildJumpUrl(code, name) {
+    const tab = name ? 'first' : 'return';
+    let url = JUMP_ORIGIN + '?code=' + encodeURIComponent(code);
+    if (name) url += '&name=' + encodeURIComponent(name);
+    url += '&autostart=1&theme=' + encodeURIComponent(currentTheme()) + '&tab=' + tab;
+    return url;
   }
 
-  function startSwipeAndJump(kind, url) {
-    const btn = primaryBtn(kind);
+  function startSwipeAndJump(url) {
+    const gate = gateEl();
+    const go = gate && gate.querySelector('.go');
     submitLock = true;
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (btn) btn.disabled = true;
-    const wrap = codeWrap(kind);
-    if (wrap) {
-      wrap.classList.remove('is-swiping');
-      void wrap.offsetWidth;
-      wrap.classList.add('is-swiping');
+    if (go) go.disabled = true;
+    if (gate) {
+      gate.classList.remove('ok', 'bad');
+      void gate.offsetWidth;
+      gate.classList.add('ok');
     }
+    const code = gate && gate.querySelector('#dateShowCode');
+    if (code) code.readOnly = true;
     swipeTimers.push(setTimeout(() => {
       window.location.href = url;
     }, reduceMotion ? 60 : SWIPE_MS));
   }
 
-  function validateAndJump(kind) {
+  function validateAndJump() {
     if (submitLock) return;
-    const isBack = kind === 'back';
-    const codeInput = document.getElementById(isBack ? 'dateShowCodeBack' : 'dateShowCodeNew');
-    const errId = isBack ? 'dateShowErrBack' : 'dateShowErrNew';
+    const gate = gateEl();
+    if (!gate) return;
+    const codeInput = gate.querySelector('#dateShowCode');
+    const nameInput = gate.querySelector('#dateShowNick');
     const code = formatRoomCode(codeInput.value);
     codeInput.value = code;
+    const rawName = nameInput ? String(nameInput.value || '') : '';
+    const name = rawName.trim();
+    gate.classList.remove('bad');
+    const err = gate.querySelector('.er');
+    if (err) err.textContent = '';
     if (!code) {
-      showError(errId, '先把房卡号填上哦');
+      showError('先把房卡号填上哦', true);
       codeInput.focus();
       return;
     }
     if (!CODE_RE.test(code)) {
-      showError(errId, '这张房卡没能打开门，再检查一下～');
+      showError('这张房卡没能打开门，再检查一下～', true);
       codeInput.focus();
       return;
     }
-    let name = '';
-    if (!isBack) {
-      const nick = document.getElementById('dateShowNick');
-      name = (nick.value || '').trim();
-      if (!name) {
-        showError(errId, '先写下你的名字');
-        nick.focus();
-        return;
-      }
+    if (name.length > 12 || rawName.length > 12) {
+      showError('名字最多 12 个字', false);
+      if (nameInput) nameInput.focus();
+      return;
     }
-    clearErrors();
-    startSwipeAndJump(isBack ? 'back' : 'new', buildJumpUrl(code, name, isBack ? 'return' : 'first'));
+    startSwipeAndJump(buildJumpUrl(code, name));
   }
 
-  function focusables() {
-    const modal = modalEl();
-    if (!modal) return [];
-    return Array.from(modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
-      .filter((el) => !el.disabled && !el.closest('[hidden]') && el.offsetParent !== null);
+  function fallbackImg(img, remote) {
+    if (!img) return;
+    img.addEventListener('error', () => {
+      if (img.dataset.fallback === '1') return;
+      img.dataset.fallback = '1';
+      img.src = remote;
+    });
   }
 
   function openDateShowCheckin() {
-    const mask = maskEl();
-    const modal = modalEl();
-    if (!mask || !modal) return;
-    if (isOpen()) return;
-    fillLogos();
+    const gate = gateEl();
+    if (!gate || isOpen()) return;
     lastFocus = document.activeElement;
-    mask.hidden = false;
-    mask.classList.add('open');
+    resetGateState();
+    gate.hidden = false;
+    const sc = gate.querySelector('.sc');
+    if (sc) sc.scrollTop = 0;
     document.body.classList.add('ds-checkin-open');
     document.documentElement.style.overflow = 'hidden';
     document.body.style.overflow = 'hidden';
-    liftThemePill();
     const mld = document.getElementById('mobileLookDossier');
     if (mld) mld.classList.remove('show');
-    setTab('new');
+    const bg = gate.querySelector('.bg');
+    if (bg) {
+      bg.style.animation = 'none';
+      void bg.offsetWidth;
+      bg.style.animation = '';
+    }
     setTimeout(() => {
-      const first = document.getElementById('dateShowCodeNew');
-      const body = modal.querySelector('.ds-modal-body');
-      if (body) body.scrollTop = 0;
-      try {
-        (first || modal).focus({ preventScroll: true });
-      } catch (e) {
-        (first || modal).focus();
-      }
-      if (body) body.scrollTop = 0;
+      const first = gate.querySelector('#dateShowNick') || gate.querySelector('#dateShowCode');
+      try { (first || gate).focus({ preventScroll: true }); } catch (e) { (first || gate).focus(); }
     }, 40);
   }
 
   function closeDateShowCheckin() {
-    const mask = maskEl();
-    if (!mask || !isOpen()) return;
-    mask.classList.remove('open');
-    mask.hidden = true;
+    const gate = gateEl();
+    if (!gate || !isOpen()) return;
+    gate.hidden = true;
     document.body.classList.remove('ds-checkin-open');
     document.documentElement.style.overflow = '';
     document.body.style.overflow = '';
-    restoreThemePill();
-    restorePrimaryButtons();
-    clearErrors();
+    resetGateState();
     const entry = document.getElementById('dateShowEntry') || document.querySelector('.choice-right');
     if (entry && typeof entry.focus === 'function') {
       try { entry.focus(); } catch (e) {}
@@ -238,68 +195,50 @@
   window.closeDateShowCheckin = closeDateShowCheckin;
 
   function bind() {
-    const mask = maskEl();
-    const modal = modalEl();
-    if (!mask || !modal) return;
-    fillLogos();
-
-    const entry = document.querySelector('.choice-right');
-    if (entry && !entry.hasAttribute('tabindex')) entry.setAttribute('tabindex', '-1');
-
-    mask.addEventListener('click', (e) => {
-      if (e.target === mask) closeDateShowCheckin();
-    });
-    modal.addEventListener('click', (e) => e.stopPropagation());
-    document.getElementById('dateShowClose').addEventListener('click', closeDateShowCheckin);
-
-    modal.querySelectorAll('.ds-tab').forEach((btn) => {
-      btn.addEventListener('click', () => setTab(btn.getAttribute('data-tab')));
-    });
-
-    modal.querySelectorAll('.ds-code').forEach((inp) => {
-      inp.addEventListener('input', () => {
-        const start = inp.selectionStart;
-        const before = inp.value;
-        inp.value = formatRoomCode(inp.value);
-        if (document.activeElement === inp && typeof start === 'number') {
-          const delta = inp.value.length - before.length;
-          const pos = Math.max(0, start + delta);
-          try { inp.setSelectionRange(pos, pos); } catch (e) {}
+    const gate = gateEl();
+    if (!gate) return;
+    fallbackImg(gate.querySelector('.bg'), HOUSE_REMOTE);
+    const sc = gate.querySelector('.sc');
+    if (sc) sc.scrollTop = 0;
+    fallbackImg(gate.querySelector('.dc img'), DARCY_REMOTE);
+    const form = gate.querySelector('form');
+    const codeInput = gate.querySelector('#dateShowCode');
+    const nameInput = gate.querySelector('#dateShowNick');
+    const closeBtn = gate.querySelector('.bk');
+    if (closeBtn) closeBtn.addEventListener('click', closeDateShowCheckin);
+    if (codeInput) {
+      bindFmt(codeInput);
+      codeInput.addEventListener('input', () => {
+        if (gate.classList.contains('bad')) {
+          gate.classList.remove('bad');
+          const err = gate.querySelector('.er');
+          if (err) err.textContent = '';
         }
       });
-    });
-
-    document.getElementById('dateShowFormNew').addEventListener('submit', (e) => {
-      e.preventDefault();
-      validateAndJump('new');
-    });
-    document.getElementById('dateShowFormBack').addEventListener('submit', (e) => {
-      e.preventDefault();
-      validateAndJump('back');
-    });
-
+    }
+    if (nameInput) {
+      nameInput.addEventListener('input', () => {
+        if (gate.classList.contains('bad')) {
+          gate.classList.remove('bad');
+          const err = gate.querySelector('.er');
+          if (err) err.textContent = '';
+        }
+      });
+    }
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        validateAndJump();
+      });
+    }
     window.addEventListener('pageshow', () => {
-      restorePrimaryButtons();
+      resetGateState();
     });
-
     document.addEventListener('keydown', (e) => {
       if (!isOpen()) return;
       if (e.key === 'Escape') {
         e.preventDefault();
         closeDateShowCheckin();
-        return;
-      }
-      if (e.key !== 'Tab') return;
-      const items = focusables();
-      if (!items.length) return;
-      const first = items[0];
-      const last = items[items.length - 1];
-      if (e.shiftKey && document.activeElement === first) {
-        e.preventDefault();
-        last.focus();
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault();
-        first.focus();
       }
     });
   }
