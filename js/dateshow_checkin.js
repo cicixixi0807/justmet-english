@@ -3,10 +3,9 @@
   const MODAL_ID = 'dateShowModal';
   const CODE_RE = /^(JR|JM)-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
   const JUMP_ORIGIN = 'https://cn.justmetquiz.com/';
-  const SWIPE_LABEL_START = '刷卡感应中…';
-  const SWIPE_LABEL_DONE = '✓ 滴 · 房门已开';
   const PRIMARY_LABEL_NEW = '刷卡接受邀请入住小屋 →';
   const PRIMARY_LABEL_BACK = '回到小屋 →';
+  const SWIPE_MS = 480;
   let lastFocus = null;
   let submitLock = false;
   let logosReady = false;
@@ -117,7 +116,7 @@
     ['new', 'back'].forEach((kind) => {
       const btn = primaryBtn(kind);
       if (!btn) return;
-      btn.classList.remove('swiping', 'swiped');
+      btn.classList.remove('swiping');
       btn.disabled = false;
       setPrimaryLabel(btn, originalPrimaryLabel(kind));
     });
@@ -139,21 +138,11 @@
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (btn) {
       btn.disabled = true;
-      btn.classList.remove('swiped');
       btn.classList.add('swiping');
-      setPrimaryLabel(btn, SWIPE_LABEL_START);
     }
-    const unlockAt = reduceMotion ? 80 : 420;
-    const jumpAt = reduceMotion ? 280 : 880;
-    swipeTimers.push(setTimeout(() => {
-      if (!btn) return;
-      btn.classList.remove('swiping');
-      btn.classList.add('swiped');
-      setPrimaryLabel(btn, SWIPE_LABEL_DONE);
-    }, unlockAt));
     swipeTimers.push(setTimeout(() => {
       window.location.href = url;
-    }, jumpAt));
+    }, reduceMotion ? 0 : SWIPE_MS));
   }
 
   function validateAndJump(kind) {

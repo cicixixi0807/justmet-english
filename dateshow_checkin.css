@@ -202,14 +202,15 @@ body[data-theme="night"] .ds-modal .v4-tagline::after {
 
 .ds-modal .corner-brand {
   position: absolute;
-  left: -3px;
-  top: -4px;
+  left: 1px;
+  top: 0;
   height: 31px;
   width: max-content;
   z-index: 5;
   color: #4A1428;
   opacity: 0.9;
   white-space: nowrap;
+  overflow: visible;
 }
 body[data-theme="night"] .ds-modal .corner-brand { color: #F7F1EB; }
 .ds-modal .corner-brand-lockup {
@@ -234,10 +235,17 @@ body[data-theme="night"] .ds-modal .corner-brand { color: #F7F1EB; }
   display: block;
   height: 15px;
   width: auto;
+  max-width: none;
   flex: none;
   margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+  overflow: visible;
   transform: none;
   filter: none;
+  clip-path: none;
 }
 .ds-modal .corner-brand-lockup img.ds-logo-light { display: none; }
 body[data-theme="night"] .ds-modal .corner-brand-lockup img.ds-logo-dark { display: none; }
@@ -251,8 +259,8 @@ body[data-theme="night"] .ds-modal .corner-brand-lockup img.ds-logo-light { disp
 
 .ds-modal .ds-close {
   position: absolute;
-  right: -3px;
-  top: -4px;
+  right: 0;
+  top: 0;
   z-index: 5;
   width: 31px;
   height: 31px;
@@ -400,127 +408,85 @@ body[data-theme="night"] .ds-modal .ds-err { color: #F2C987; }
   appearance: none;
   -webkit-tap-highlight-color: transparent;
   transform: translateZ(0);
-  transition: transform .18s cubic-bezier(.22,1,.36,1), box-shadow .28s ease, background .28s ease, color .28s ease;
 }
 .ds-modal .ds-primary-label {
   position: relative;
   z-index: 3;
   display: inline-block;
 }
-.ds-modal .ds-primary::before,
-.ds-modal .ds-primary::after {
-  content: "";
+.ds-modal .ds-swipe-fill,
+.ds-modal .ds-swipe-knob {
   position: absolute;
   pointer-events: none;
   opacity: 0;
 }
-.ds-modal .ds-primary::before {
-  top: -8%;
-  bottom: -8%;
-  left: 0;
-  width: 54%;
+.ds-modal .ds-swipe-fill {
+  inset: 0 auto 0 0;
   z-index: 1;
-  background: linear-gradient(100deg,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(255, 228, 186, 0.72) 16%,
-    rgba(255, 255, 255, 1) 42%,
-    #FFE7B8 54%,
-    rgba(255, 196, 120, 0.88) 68%,
-    rgba(255, 255, 255, 0) 100%);
-  transform: translate3d(-130%, 0, 0) skewX(-16deg);
-  box-shadow: 0 0 22px 10px rgba(255, 244, 220, 0.55);
+  width: 0;
+  background: rgba(255, 255, 255, 0.22);
 }
-.ds-modal .ds-primary::after {
-  top: auto;
-  bottom: 4px;
-  left: -30px;
-  z-index: 2;
-  width: 22px;
-  height: 14px;
-  margin-top: 0;
-  border-radius: 3px;
-  background:
-    linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0) 46%),
-    linear-gradient(135deg, #FFE7B0 0%, #F2B866 55%, #E09A3A 100%);
-  box-shadow: 0 0 0 1px rgba(255, 244, 214, 0.95), 0 0 10px 2px rgba(255, 214, 140, 0.95);
-  transform: translate3d(0, 0, 0) rotate(-8deg);
+.ds-modal .ds-swipe-knob {
+  top: 4px;
+  left: 4px;
+  z-index: 4;
+  width: 38px;
+  height: calc(100% - 8px);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFDFD;
+  color: #B83763;
+  box-shadow: 0 1px 3px rgba(74, 20, 40, 0.18);
+}
+.ds-modal .ds-swipe-knob svg {
+  display: block;
+  width: 16px;
+  height: 16px;
 }
 .ds-modal .ds-primary.swiping {
   pointer-events: none;
-  animation: jmCardTap .42s cubic-bezier(.22,1,.36,1) forwards;
 }
-.ds-modal .ds-primary.swiping::before {
+.ds-modal .ds-primary.swiping .ds-swipe-fill {
   opacity: 1;
-  animation: jmCardSweep .42s linear forwards;
+  animation: jmSwipeFill .48s cubic-bezier(.22,1,.36,1) forwards;
 }
-.ds-modal .ds-primary.swiping::after {
+.ds-modal .ds-primary.swiping .ds-swipe-knob {
   opacity: 1;
-  animation: jmCardSlide .42s linear forwards;
+  animation: jmSwipeKnob .48s cubic-bezier(.22,1,.36,1) forwards;
 }
-body[data-theme="day"] .ds-modal .ds-primary.swiping {
-  background: linear-gradient(110deg, #D24A74, #C8436D);
-  box-shadow: 0 0 0 3px rgba(255, 230, 190, 0.7), 0 8px 22px rgba(200, 67, 109, 0.42);
+.ds-modal .ds-primary.swiping .ds-primary-label {
+  animation: jmSwipeLabel .48s cubic-bezier(.22,1,.36,1) forwards;
 }
-body[data-theme="night"] .ds-modal .ds-primary::before {
-  background: linear-gradient(100deg,
-    rgba(242, 184, 102, 0) 0%,
-    rgba(242, 184, 102, 0.7) 16%,
-    rgba(255, 214, 96, 1) 42%,
-    #F0B84A 54%,
-    rgba(214, 146, 42, 0.92) 68%,
-    rgba(242, 184, 102, 0) 100%);
-  box-shadow: 0 0 22px 10px rgba(242, 184, 102, 0.55);
+body[data-theme="night"] .ds-modal .ds-swipe-fill {
+  background: rgba(28, 45, 73, 0.16);
 }
-body[data-theme="night"] .ds-modal .ds-primary.swiping {
-  background: linear-gradient(110deg, #FFF4DE, #F3E2C0);
-  box-shadow: 0 0 0 3px rgba(242, 184, 102, 0.78), 0 8px 24px rgba(242, 184, 102, 0.42);
+body[data-theme="night"] .ds-modal .ds-swipe-knob {
+  background: #1C2D49;
+  color: #F7F1EB;
+  box-shadow: 0 1px 3px rgba(3, 7, 16, 0.28);
 }
-.ds-modal .ds-primary.swiped {
-  pointer-events: none;
-  animation: jmUnlockPop .28s cubic-bezier(.22,1,.36,1) forwards;
+@keyframes jmSwipeFill {
+  0% { width: 0; }
+  100% { width: 100%; }
 }
-.ds-modal .ds-primary.swiped::before,
-.ds-modal .ds-primary.swiped::after {
-  opacity: 0;
-  animation: none;
+@keyframes jmSwipeKnob {
+  0% { left: 4px; }
+  100% { left: calc(100% - 42px); }
 }
-body[data-theme="day"] .ds-modal .ds-primary.swiped {
-  background: linear-gradient(110deg, #A62E56, #8C2346);
-  box-shadow: 0 0 0 3px rgba(232, 196, 120, 0.72), 0 0 22px rgba(200, 67, 109, 0.48);
-}
-body[data-theme="night"] .ds-modal .ds-primary.swiped {
-  background: linear-gradient(110deg, #F6D48A, #E4B056);
-  color: #1A1408;
-  box-shadow: 0 0 0 3px rgba(255, 224, 150, 0.85), 0 0 24px rgba(242, 184, 102, 0.55);
-}
-@keyframes jmCardSweep {
-  0% { transform: translate3d(-130%, 0, 0) skewX(-16deg); }
-  100% { transform: translate3d(230%, 0, 0) skewX(-16deg); }
-}
-@keyframes jmCardSlide {
-  0% { left: -30px; opacity: 0; transform: translate3d(0, 0, 0) rotate(-10deg); }
-  12% { opacity: 1; }
-  100% { left: calc(100% + 8px); opacity: 0.2; transform: translate3d(0, 0, 0) rotate(7deg); }
-}
-@keyframes jmCardTap {
-  0% { transform: translateZ(0) scale(1); }
-  22% { transform: translateZ(0) scale(0.96); }
-  100% { transform: translateZ(0) scale(1); }
-}
-@keyframes jmUnlockPop {
-  0% { transform: translateZ(0) scale(1); }
-  45% { transform: translateZ(0) scale(1.035); }
-  100% { transform: translateZ(0) scale(1.012); }
+@keyframes jmSwipeLabel {
+  0% { opacity: 1; }
+  100% { opacity: 0.28; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ds-modal .ds-primary.swiping,
-  .ds-modal .ds-primary.swiping::before,
-  .ds-modal .ds-primary.swiping::after,
-  .ds-modal .ds-primary.swiped {
+  .ds-modal .ds-primary.swiping .ds-swipe-fill,
+  .ds-modal .ds-primary.swiping .ds-swipe-knob,
+  .ds-modal .ds-primary.swiping .ds-primary-label {
     animation: none;
   }
-  .ds-modal .ds-primary.swiping::before,
-  .ds-modal .ds-primary.swiping::after {
+  .ds-modal .ds-primary.swiping .ds-swipe-fill,
+  .ds-modal .ds-primary.swiping .ds-swipe-knob {
     opacity: 0;
   }
 }
@@ -530,8 +496,7 @@ body[data-theme="night"] .ds-modal .ds-primary {
   box-shadow: 0 4px 14px rgba(3, 7, 16, 0.25);
 }
 .ds-modal .ds-primary:disabled { opacity: 0.72; cursor: default; }
-.ds-modal .ds-primary.swiping:disabled,
-.ds-modal .ds-primary.swiped:disabled { opacity: 1; cursor: default; }
+.ds-modal .ds-primary.swiping:disabled { opacity: 1; cursor: default; }
 
 .ds-modal .ds-buy {
   margin-top: 10px;
