@@ -3,10 +3,15 @@
   const MODAL_ID = 'dateShowModal';
   const CODE_RE = /^(JR|JM)-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
   const JUMP_ORIGIN = 'https://cn.justmetquiz.com/';
+  const SWIPE_LABEL_START = '刷卡感应中…';
+  const SWIPE_LABEL_DONE = '✓ 滴 · 房门已开';
+  const PRIMARY_LABEL_NEW = '刷卡接受邀请入住小屋 →';
+  const PRIMARY_LABEL_BACK = '回到小屋 →';
   let lastFocus = null;
   let submitLock = false;
   let logosReady = false;
   let pillHome = null;
+  let swipeTimers = [];
 
   function maskEl() { return document.getElementById(MASK_ID); }
   function modalEl() { return document.getElementById(MODAL_ID); }
@@ -86,13 +91,55 @@
     el.classList.add('show');
   }
 
-  function jumpWithCode(code) {
+  function primaryBtn(kind) {
+    return document.querySelector(kind === 'back' ? '#dateShowFormBack .ds-primary' : '#dateShowFormNew .ds-primary');
+  }
+
+  function originalPrimaryLabel(kind) {
+    return kind === 'back' ? PRIMARY_LABEL_BACK : PRIMARY_LABEL_NEW;
+  }
+
+  function clearSwipeTimers() {
+    swipeTimers.forEach((id) => clearTimeout(id));
+    swipeTimers = [];
+  }
+
+  function restorePrimaryButtons() {
+    clearSwipeTimers();
+    submitLock = false;
+    ['new', 'back'].forEach((kind) => {
+      const btn = primaryBtn(kind);
+      if (!btn) return;
+      btn.classList.remove('swiping');
+      btn.disabled = false;
+      btn.textContent = originalPrimaryLabel(kind);
+    });
+  }
+
+  function buildJumpUrl(code, name, tab) {
     const params = new URLSearchParams();
     params.set('code', code);
+    if (tab === 'first' && name) params.set('name', name);
+    params.set('autostart', '1');
     params.set('theme', currentTheme());
-    const url = JUMP_ORIGIN + '?' + params.toString();
-    window.open(url, '_blank', 'noopener');
-    return url;
+    params.set('tab', tab);
+    return JUMP_ORIGIN + '?' + params.toString();
+  }
+
+  function startSwipeAndJump(kind, url) {
+    const btn = primaryBtn(kind);
+    submitLock = true;
+    if (btn) {
+      btn.disabled = true;
+      btn.classList.add('swiping');
+      btn.textContent = SWIPE_LABEL_START;
+    }
+    swipeTimers.push(setTimeout(() => {
+      if (btn) btn.textContent = SWIPE_LABEL_DONE;
+    }, 260));
+    swipeTimers.push(setTimeout(() => {
+      window.location.href = url;
+    }, 520));
   }
 
   function validateAndJump(kind) {
@@ -112,23 +159,18 @@
       codeInput.focus();
       return;
     }
+    let name = '';
     if (!isBack) {
       const nick = document.getElementById('dateShowNick');
-      if (!(nick.value || '').trim()) {
+      name = (nick.value || '').trim();
+      if (!name) {
         showError(errId, '先写下你的名字');
         nick.focus();
         return;
       }
     }
     clearErrors();
-    submitLock = true;
-    const btn = document.querySelector(isBack ? '#dateShowFormBack .ds-primary' : '#dateShowFormNew .ds-primary');
-    if (btn) btn.disabled = true;
-    jumpWithCode(code);
-    setTimeout(() => {
-      submitLock = false;
-      if (btn) btn.disabled = false;
-    }, 900);
+    startSwipeAndJump(isBack ? 'back' : 'new', buildJumpUrl(code, name, isBack ? 'return' : 'first'));
   }
 
   function focusables() {
@@ -176,6 +218,7 @@
     document.documentElement.style.overflow = '';
     document.body.style.overflow = '';
     restoreThemePill();
+    restorePrimaryButtons();
     clearErrors();
     const entry = document.getElementById('dateShowEntry') || document.querySelector('.choice-right');
     if (entry && typeof entry.focus === 'function') {
@@ -227,6 +270,10 @@
     document.getElementById('dateShowFormBack').addEventListener('submit', (e) => {
       e.preventDefault();
       validateAndJump('back');
+    });
+
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) restorePrimaryButtons();
     });
 
     document.addEventListener('keydown', (e) => {
