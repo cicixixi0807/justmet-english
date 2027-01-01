@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" sizes="256x256" href="./assets/jm-icon-256.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700;900&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;700;900&family=Noto+Serif+TC:wght@400;700;900&display=swap" rel="stylesheet" />
 <style>
   :root {
     --bg-a: #FFFDFD;
@@ -803,7 +803,7 @@
     transition-delay: 0.1s;
   }
 </style>
-<link rel="stylesheet" href="./dateshow_checkin.css?v=2" />
+<link rel="stylesheet" href="./dateshow_checkin.css?v=3" />
 </head>
 <body class="look-center" data-theme="day">
 <script>
@@ -900,9 +900,10 @@
         </div>
       </div>
       <button type="button" class="ds-close" id="dateShowClose" aria-label="关闭"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-      <div class="ds-content">
-        <h1 id="dateShowTitle">新嘉宾，请领钥匙</h1>
-        <p>欢迎入住刚认识不久小屋，刷卡开启你的恋综故事</p>
+      <div class="ds-content v4-titles">
+        <h1 id="dateShowTitle">《刚认识不久》</h1>
+        <p class="v4-secondary">重生之我上恋综了</p>
+        <p class="v4-tagline">测测你会成为哪位恋综女嘉宾</p>
       </div>
       <svg viewBox="0 0 280 112" class="nightart ds-villa ds-villa-day" style="width:275px;height:110px" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <defs>
@@ -1554,6 +1555,6 @@ function loop() {
 }
 requestAnimationFrame(loop);
 </script>
-<script src="./js/dateshow_checkin.js?v=1"></script>
+<script src="./js/dateshow_checkin.js?v=2"></script>
 </body>
 </html>
