@@ -195,9 +195,9 @@ body[data-theme="night"] .ds-modal .corner-brand { color: #F7F1EB; }
   transform: none;
   filter: none;
 }
-.ds-modal .ds-logo-light { display: none; }
-body[data-theme="night"] .ds-modal .ds-logo-dark { display: none; }
-body[data-theme="night"] .ds-modal .ds-logo-light { display: block; }
+.ds-modal .corner-brand-lockup img.ds-logo-light { display: none; }
+body[data-theme="night"] .ds-modal .corner-brand-lockup img.ds-logo-dark { display: none; }
+body[data-theme="night"] .ds-modal .corner-brand-lockup img.ds-logo-light { display: block; }
 .ds-modal .corner-brand-word {
   display: block;
   color: inherit;
