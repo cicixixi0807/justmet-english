@@ -1,6 +1,24042 @@
 // 本文件由 scripts/sync_episodes.py 自动生成，请勿手工修改
 export const LOCAL_EPISODES = [
   {
+    "id": "new-vlog-peptalk-c2",
+    "number": "EP 176",
+    "title": "聚焦当下的力量：用每日坚持积攒人生底气",
+    "speaker": "Pep Talk",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 2,
+    "durationSec": 119,
+    "durationLabel": "01:59",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-peptalk-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-peptalk-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-peptalk-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Pep Talk",
+        "start": 0.65,
+        "end": 5.04,
+        "en": "to achieve and to live the life that I truly desire.",
+        "zh": "达成的目标，并活出我真正渴望的人生。",
+        "highlights": [
+          {
+            "text": "live the life",
+            "key": "过上……的生活",
+            "chip": "pink"
+          },
+          {
+            "text": "truly desire",
+            "key": "真正渴望",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Pep Talk",
+        "start": 6.25,
+        "end": 9.56,
+        "en": "This is the life that I know I truly deserve.",
+        "zh": "我知道，这就是我真正值得拥有的人生。",
+        "highlights": [
+          {
+            "text": "truly deserve",
+            "key": "真正值得拥有",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Pep Talk",
+        "start": 12.21,
+        "end": 15.16,
+        "en": "I know I'm fully capable of this.",
+        "zh": "我知道我完全有能力做到。",
+        "highlights": [
+          {
+            "text": "fully capable of",
+            "key": "完全有能力做到……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Pep Talk",
+        "start": 15.53,
+        "end": 18.25,
+        "en": "I believe in myself.",
+        "zh": "我相信自己。",
+        "highlights": [
+          {
+            "text": "believe in myself",
+            "key": "相信自己",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Pep Talk",
+        "start": 18.25,
+        "end": 20.41,
+        "en": "I can do it.",
+        "zh": "我能做到的。",
+        "highlights": [
+          {
+            "text": "I can do it",
+            "key": "我做得到",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Pep Talk",
+        "start": 20.41,
+        "end": 27.36,
+        "en": "All I have to do is just show up, to make that tiny decision to show up today.",
+        "zh": "我唯一要做的，就是到场行动起来，做出今天迈出第一步的那个小决定。",
+        "highlights": [
+          {
+            "text": "All I have to do",
+            "key": "我唯一要做的",
+            "chip": "pink"
+          },
+          {
+            "text": "tiny decision",
+            "key": "小小的决定",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Pep Talk",
+        "start": 28.25,
+        "end": 31.8,
+        "en": "Each time I show up, I'm adding energy.",
+        "zh": "每次我选择行动，都在为自己注入能量。",
+        "highlights": [
+          {
+            "text": "adding energy",
+            "key": "注入能量",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Pep Talk",
+        "start": 32.53,
+        "end": 34.81,
+        "en": "I'm adding direction.",
+        "zh": "我也在为自己明确方向。",
+        "highlights": [
+          {
+            "text": "adding direction",
+            "key": "增添方向感",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Pep Talk",
+        "start": 34.81,
+        "end": 37.21,
+        "en": "I'm adding momentum.",
+        "zh": "我在为自己积蓄前进的势能。",
+        "highlights": [
+          {
+            "text": "momentum",
+            "key": "势头/前进动力",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Pep Talk",
+        "start": 37.21,
+        "end": 41.32,
+        "en": "I'm adding flow towards my goals and my dreams.",
+        "zh": "我在让自己顺畅地流向我的目标与梦想。",
+        "highlights": [
+          {
+            "text": "flow towards",
+            "key": "顺畅流向/趋近",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Pep Talk",
+        "start": 42.33,
+        "end": 50.61,
+        "en": "Over time, it will grow and compound into a greater life beyond what I can imagine right now.",
+        "zh": "假以时日，它会不断成长并产生复利，化作超越我现在想象的更精彩的人生。",
+        "highlights": [
+          {
+            "text": "Over time",
+            "key": "假以时日",
+            "chip": "pink"
+          },
+          {
+            "text": "beyond what I can imagine",
+            "key": "超越我现在所能想象",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Pep Talk",
+        "start": 50.61,
+        "end": 54.44,
+        "en": "I don't have to concern myself with the result or the outcome.",
+        "zh": "我不必过度忧虑最终的成绩或结果。",
+        "highlights": [
+          {
+            "text": "concern myself with",
+            "key": "为……操心",
+            "chip": "gold"
+          },
+          {
+            "text": "outcome",
+            "key": "最终结果",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Pep Talk",
+        "start": 55.05,
+        "end": 62.61,
+        "en": "I just have to focus on my power in the now, to just show up, to",
+        "zh": "我只需要专注于当下的力量，只管行动起来，去",
+        "highlights": [
+          {
+            "text": "focus on",
+            "key": "专注于",
+            "chip": "teal"
+          },
+          {
+            "text": "power in the now",
+            "key": "当下的力量",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Pep Talk",
+        "start": 62.61,
+        "end": 68.48,
+        "en": "add that one, that one session, that one streak to my day.",
+        "zh": "为我的一天加上这一个‘1’，加上这一次练习、这一天的连续打卡。",
+        "highlights": [
+          {
+            "text": "session",
+            "key": "一次练习/时段",
+            "chip": "pink"
+          },
+          {
+            "text": "streak",
+            "key": "连续打卡记录",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Pep Talk",
+        "start": 69.21,
+        "end": 77.12,
+        "en": "My ones will compound into a greater number, a greater result, a greater outcome for my life.",
+        "zh": "我的每一个‘1’都会产生复利，汇聚成更大的数字、更好的成绩，以及更圆满的人生收获。",
+        "highlights": [
+          {
+            "text": "compound into",
+            "key": "复利积累成",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Pep Talk",
+        "start": 78.89,
+        "end": 81.8,
+        "en": "If I don't show up, it's a zero.",
+        "zh": "如果我没有去行动，那就是一个零。",
+        "highlights": [
+          {
+            "text": "show up",
+            "key": "行动/到场",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Pep Talk",
+        "start": 82.29,
+        "end": 85.88,
+        "en": "And the zeros always add up to zero.",
+        "zh": "而零和零相加，结果永远都是零。",
+        "highlights": [
+          {
+            "text": "add up to",
+            "key": "总计为/相加等于",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Pep Talk",
+        "start": 87.05,
+        "end": 95.2,
+        "en": "That is why I choose to show up today, right now, because I love myself.",
+        "zh": "这就是为什么我选择就在今天、就在此时此刻行动起来，因为我爱自己。",
+        "highlights": [
+          {
+            "text": "right now",
+            "key": "就在此时此刻",
+            "chip": "gold"
+          },
+          {
+            "text": "love myself",
+            "key": "爱自己",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Pep Talk",
+        "start": 96.17,
+        "end": 97.97,
+        "en": "I believe in myself.",
+        "zh": "我相信自己。",
+        "highlights": [
+          {
+            "text": "believe in",
+            "key": "信任/相信",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Pep Talk",
+        "start": 97.97,
+        "end": 99.4,
+        "en": "I trust myself.",
+        "zh": "我信赖自己。",
+        "highlights": [
+          {
+            "text": "trust myself",
+            "key": "信赖自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Pep Talk",
+        "start": 100.61,
+        "end": 102.77,
+        "en": "I know I can do this.",
+        "zh": "我知道我能搞定这件事。",
+        "highlights": [
+          {
+            "text": "can do this",
+            "key": "能搞定这件事",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Pep Talk",
+        "start": 102.77,
+        "end": 105.12,
+        "en": "I'm ready to show up.",
+        "zh": "我已经准备好行动了。",
+        "highlights": [
+          {
+            "text": "ready to",
+            "key": "准备好去……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Pep Talk",
+        "start": 106.85,
+        "end": 108.73,
+        "en": "I love myself.",
+        "zh": "我爱自己。",
+        "highlights": [
+          {
+            "text": "love myself",
+            "key": "爱自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Pep Talk",
+        "start": 108.73,
+        "end": 110.89,
+        "en": "I believe in myself.",
+        "zh": "我相信自己。",
+        "highlights": [
+          {
+            "text": "believe in myself",
+            "key": "相信自己",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Pep Talk",
+        "start": 110.89,
+        "end": 113.13,
+        "en": "I trust myself.",
+        "zh": "我信赖自己。",
+        "highlights": [
+          {
+            "text": "trust myself",
+            "key": "信赖自己",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Pep Talk",
+        "start": 113.13,
+        "end": 115.73,
+        "en": "I know I can do this.",
+        "zh": "我知道我一定可以的。",
+        "highlights": [
+          {
+            "text": "know I can",
+            "key": "知道自己能行",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Pep Talk",
+        "start": 115.73,
+        "end": 118.32,
+        "en": "Just show up.",
+        "zh": "现在就行动吧。",
+        "highlights": [
+          {
+            "text": "Just show up",
+            "key": "只管去行动",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-peptalk-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-peptalk-c1",
+    "number": "EP 175",
+    "title": "没动力时听一听：迈出第一步的复利力量",
+    "speaker": "Pep Talk",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 2,
+    "durationSec": 145,
+    "durationLabel": "02:25",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-peptalk-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-peptalk-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-peptalk-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Pep Talk",
+        "start": 0.65,
+        "end": 1.76,
+        "en": "Tap the link below.",
+        "zh": "点击下方的链接。",
+        "highlights": [
+          {
+            "text": "Tap the link below",
+            "key": "点击下方链接",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Pep Talk",
+        "start": 3.89,
+        "end": 5.81,
+        "en": "Welcome back, my love.",
+        "zh": "欢迎回来，亲爱的。",
+        "highlights": [
+          {
+            "text": "Welcome back",
+            "key": "欢迎回来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Pep Talk",
+        "start": 5.81,
+        "end": 9.88,
+        "en": "Here's your daily reminder to just show up.",
+        "zh": "这是送给你的每日提醒：只管行动起来，出现在场就好。",
+        "highlights": [
+          {
+            "text": "daily reminder",
+            "key": "每日提醒",
+            "chip": "gold"
+          },
+          {
+            "text": "just show up",
+            "key": "只要到场/迈出行动第一步",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Pep Talk",
+        "start": 10.53,
+        "end": 18.21,
+        "en": "Show up regardless, no matter the circumstances, no matter how you're feeling, no matter how",
+        "zh": "无论如何都要去行动，不管环境如何，不管你今天心情怎样，也不管",
+        "highlights": [
+          {
+            "text": "regardless",
+            "key": "无论如何/不管怎样",
+            "chip": "teal"
+          },
+          {
+            "text": "no matter the circumstances",
+            "key": "无论处境如何",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Pep Talk",
+        "start": 18.21,
+        "end": 25.92,
+        "en": "easy or how difficult it may be today to carve out that space and make that time to show up.",
+        "zh": "今天腾出空间、挤出时间去开始行动这件事，对你来说是容易还是艰难。",
+        "highlights": [
+          {
+            "text": "carve out that space",
+            "key": "挤出那块空间/余地",
+            "chip": "pink"
+          },
+          {
+            "text": "make that time",
+            "key": "腾出时间",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Pep Talk",
+        "start": 26.67,
+        "end": 28.91,
+        "en": "Just show up.",
+        "zh": "只要先迈出那一步。",
+        "highlights": [
+          {
+            "text": "Just show up",
+            "key": "只要先开始行动",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Pep Talk",
+        "start": 28.91,
+        "end": 35.02,
+        "en": "Showing up builds that muscle for consistency, and consistency builds momentum.",
+        "zh": "坚持到场会锻炼出你的自律肌肉，而持续的坚持会积累出势头。",
+        "highlights": [
+          {
+            "text": "consistency",
+            "key": "坚持/一贯性",
+            "chip": "pink"
+          },
+          {
+            "text": "builds momentum",
+            "key": "积蓄势头/形成惯性",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Pep Talk",
+        "start": 36.35,
+        "end": 44.15,
+        "en": "Every small action that you take, every choice that you make to show up, to move even just one step",
+        "zh": "你采取的每一个微小行动，你做出的每一次开始行动的选择，哪怕只是朝着目标迈出哪怕一步",
+        "highlights": [
+          {
+            "text": "small action",
+            "key": "微小行动",
+            "chip": "gold"
+          },
+          {
+            "text": "one step",
+            "key": "一小步",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Pep Talk",
+        "start": 44.15,
+        "end": 48.18,
+        "en": "towards your desired direction is infinitely powerful.",
+        "zh": "走向你向往的方向，都蕴含着无限的力量。",
+        "highlights": [
+          {
+            "text": "desired direction",
+            "key": "心之所向的方向",
+            "chip": "teal"
+          },
+          {
+            "text": "infinitely powerful",
+            "key": "拥有无限力量",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Pep Talk",
+        "start": 49.19,
+        "end": 52.79,
+        "en": "One is infinitely greater than zero.",
+        "zh": "1 永远比 0 强大无数倍。",
+        "highlights": [
+          {
+            "text": "infinitely greater than",
+            "key": "无限大于",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Pep Talk",
+        "start": 52.79,
+        "end": 60.22,
+        "en": "If you add up many ones, one day at a time, that's how you'll compound to greater results.",
+        "zh": "如果你一天天把许多个 1 累加起来，就是这样通过复利积累出更惊人的成果。",
+        "highlights": [
+          {
+            "text": "add up",
+            "key": "累加起来",
+            "chip": "teal"
+          },
+          {
+            "text": "compound to",
+            "key": "复利积累成……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Pep Talk",
+        "start": 60.77,
+        "end": 68.46,
+        "en": "The potential of that number, if you continue consistently adding one step after one step after one step,",
+        "zh": "只要你持续不断地迈出一步、再一步、又一步，这个数字背后的潜力",
+        "highlights": [
+          {
+            "text": "potential",
+            "key": "潜力",
+            "chip": "pink"
+          },
+          {
+            "text": "one step after one step",
+            "key": "一步接一步地",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Pep Talk",
+        "start": 69.03,
+        "end": 73.3,
+        "en": "is infinite. Now, consider adding up zeros.",
+        "zh": "是无穷无尽的。现在，试着想想把零加在一起会怎样。",
+        "highlights": [
+          {
+            "text": "infinite",
+            "key": "无限的/无穷的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Pep Talk",
+        "start": 74.13,
+        "end": 82.37,
+        "en": "Add a zero for not showing up, another zero for skipping another day, another zero for pushing it back.",
+        "zh": "没去行动记一个零，又偷懒跳过一天再加一个零，一再往后推迟再加一个零。",
+        "highlights": [
+          {
+            "text": "skipping another day",
+            "key": "又跳过一天",
+            "chip": "pink"
+          },
+          {
+            "text": "pushing it back",
+            "key": "一再往后推迟",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Pep Talk",
+        "start": 82.37,
+        "end": 87.64,
+        "en": "No matter how many zeros you add, it always ends up at zero.",
+        "zh": "无论你叠加多少个零，最后的结果永远还是零。",
+        "highlights": [
+          {
+            "text": "No matter how many",
+            "key": "无论有多少",
+            "chip": "gold"
+          },
+          {
+            "text": "ends up at",
+            "key": "最终归结为",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Pep Talk",
+        "start": 88.33,
+        "end": 91.97,
+        "en": "That's what happens when you let your excuses win.",
+        "zh": "当你放任借口占了上风时，结果就是这样。",
+        "highlights": [
+          {
+            "text": "let your excuses win",
+            "key": "让借口占了上风",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Pep Talk",
+        "start": 91.97,
+        "end": 94.61,
+        "en": "So just show up.",
+        "zh": "所以，只管行动起来吧。",
+        "highlights": [
+          {
+            "text": "just show up",
+            "key": "尽管行动起来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Pep Talk",
+        "start": 94.61,
+        "end": 97.6,
+        "en": "Showing up consistently is powerful.",
+        "zh": "持之以恒地出现与行动，本身就充满力量。",
+        "highlights": [
+          {
+            "text": "Showing up consistently",
+            "key": "持之以恒地坚持行动",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Pep Talk",
+        "start": 98.29,
+        "end": 106.33,
+        "en": "It's a choice, a simple shift in your mind, a simple decision in the moment,",
+        "zh": "这只是一种选择，是你思维里一次简单的切换，是你在当下做出的一个小决定，",
+        "highlights": [
+          {
+            "text": "shift in your mind",
+            "key": "思维的转变",
+            "chip": "teal"
+          },
+          {
+            "text": "in the moment",
+            "key": "在当下这一刻",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Pep Talk",
+        "start": 106.33,
+        "end": 109.09,
+        "en": "telling yourself, 'I'm showing up.'",
+        "zh": "告诉自己：‘我要开始行动了。’",
+        "highlights": [
+          {
+            "text": "telling yourself",
+            "key": "告诉自己",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Pep Talk",
+        "start": 109.09,
+        "end": 110.69,
+        "en": "I'm doing this today.",
+        "zh": "我今天就要做这件事。",
+        "highlights": [
+          {
+            "text": "doing this today",
+            "key": "今天就做这件事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Pep Talk",
+        "start": 110.69,
+        "end": 112.93,
+        "en": "I'm doing this now.",
+        "zh": "我现在就去做。",
+        "highlights": [
+          {
+            "text": "now",
+            "key": "现在就",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Pep Talk",
+        "start": 112.93,
+        "end": 118.98,
+        "en": "No more waiting, no more procrastinating, no more pushing it for another day.",
+        "zh": "不再等待，不再拖延，也不再把事情留到改天。",
+        "highlights": [
+          {
+            "text": "procrastinating",
+            "key": "拖延",
+            "chip": "pink"
+          },
+          {
+            "text": "another day",
+            "key": "改天/另找一天",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Pep Talk",
+        "start": 118.98,
+        "end": 121.65,
+        "en": "No more pushing it off to someday.",
+        "zh": "不要再把它无限期推到‘有朝一日’。",
+        "highlights": [
+          {
+            "text": "pushing it off",
+            "key": "一再拖延/推迟",
+            "chip": "gold"
+          },
+          {
+            "text": "someday",
+            "key": "有朝一日",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Pep Talk",
+        "start": 122.9,
+        "end": 123.45,
+        "en": "Today.",
+        "zh": "就是今天。",
+        "highlights": [
+          {
+            "text": "Today",
+            "key": "就在今天",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Pep Talk",
+        "start": 124.38,
+        "end": 129.66,
+        "en": "Today I am showing up because I believe in myself.",
+        "zh": "今天我选择站出来行动，因为我相信自己。",
+        "highlights": [
+          {
+            "text": "believe in myself",
+            "key": "相信自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Pep Talk",
+        "start": 129.66,
+        "end": 135.89,
+        "en": "I believe in my potential and I believe in my power to make a positive change in my life.",
+        "zh": "我相信自己的潜力，也相信自己有能力在生活中做出积极的改变。",
+        "highlights": [
+          {
+            "text": "make a positive change",
+            "key": "做出积极的改变",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Pep Talk",
+        "start": 136.58,
+        "end": 144.34,
+        "en": "With each step, I am harnessing my energy to become who I want to be, to achieve what I want",
+        "zh": "每迈出一步，我都在凝聚自己的能量，去成为我想成为的人，去实现我渴望",
+        "highlights": [
+          {
+            "text": "With each step",
+            "key": "随着每一步",
+            "chip": "teal"
+          },
+          {
+            "text": "harnessing my energy",
+            "key": "调动/凝聚我的能量",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-peptalk-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-home-c4",
+    "number": "EP 174",
+    "title": "关掉镜头慢慢布置：家居改造与生活沉淀的反思",
+    "speaker": "Home Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 148,
+    "durationLabel": "02:28",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-home-c4.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-home-c4.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-home-c4.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Home Vlog",
+        "start": 0.65,
+        "end": 6.93,
+        "en": "And at this point, I finally was able to pick up where I left off with the kitchen.",
+        "zh": "到了这个阶段，我终于能够接着之前中断的进度，继续改造厨房了。",
+        "highlights": [
+          {
+            "text": "pick up where I left off",
+            "key": "从之前停下的地方继续",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Home Vlog",
+        "start": 6.97,
+        "end": 15.13,
+        "en": "And I finally learned probably the most important lesson I learned while decorating this house, which was",
+        "zh": "我也终于领悟到了装修布置这栋房子期间学到的最重要一课，那就是",
+        "highlights": [
+          {
+            "text": "important lesson",
+            "key": "重要的一课",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Home Vlog",
+        "start": 15.13,
+        "end": 22.32,
+        "en": "basically that I needed to turn off the camera sometimes in order to best problem-solve a space.",
+        "zh": "其实有时候我必须关掉相机，才能用最好的状态去解决一个空间的设计难题。",
+        "highlights": [
+          {
+            "text": "turn off the camera",
+            "key": "关掉镜头",
+            "chip": "gold"
+          },
+          {
+            "text": "problem-solve",
+            "key": "解决问题",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Home Vlog",
+        "start": 22.33,
+        "end": 30.33,
+        "en": "There are so many things in a home that really can only be properly problem-solved by, like, living in them and",
+        "zh": "家里有很多细节，真的只有通过实际住进去生活、",
+        "highlights": [
+          {
+            "text": "living in them",
+            "key": "在其中实际生活",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Home Vlog",
+        "start": 30.33,
+        "end": 38.49,
+        "en": "trial and error and thinking about it and sitting on it and roasting on it and tinkering with things and not needing it to be",
+        "zh": "不断试错、反复思考、搁置沉淀、反复琢磨、一点点微调，而且不强求它立刻变成",
+        "highlights": [
+          {
+            "text": "trial and error",
+            "key": "反复试错",
+            "chip": "gold"
+          },
+          {
+            "text": "tinkering with",
+            "key": "小修小改/摆弄调试",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Home Vlog",
+        "start": 38.49,
+        "end": 40.17,
+        "en": "a final result.",
+        "zh": "一个最终定稿的效果。",
+        "highlights": [
+          {
+            "text": "final result",
+            "key": "最终结果",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Home Vlog",
+        "start": 40.17,
+        "end": 44.48,
+        "en": "That is what I did to decorate the rest of the kitchen.",
+        "zh": "我就是用这种方式完成了厨房剩下部分的布置。",
+        "highlights": [
+          {
+            "text": "the rest of",
+            "key": "剩下的部分",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Home Vlog",
+        "start": 44.81,
+        "end": 48.97,
+        "en": "And then I turned the camera back on just when I was ready to reveal it.",
+        "zh": "直到一切准备就绪、可以展示成品的时候，我才重新打开了相机。",
+        "highlights": [
+          {
+            "text": "turned the camera back on",
+            "key": "重新打开相机",
+            "chip": "pink"
+          },
+          {
+            "text": "ready to reveal it",
+            "key": "准备好展示成果",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Home Vlog",
+        "start": 48.97,
+        "end": 57.21,
+        "en": "And I was finally so pleased with the end result, but I really needed to just, like, shut myself away for a while and just stew",
+        "zh": "最终呈现出来的效果让我非常满意，但我当时真的需要暂时把自己关起来，好好酝酿、",
+        "highlights": [
+          {
+            "text": "pleased with",
+            "key": "对……感到满意",
+            "chip": "gold"
+          },
+          {
+            "text": "shut myself away",
+            "key": "暂时把自己隔绝起来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Home Vlog",
+        "start": 57.21,
+        "end": 59.05,
+        "en": "and stew on it.",
+        "zh": "反复琢磨一阵子。",
+        "highlights": [
+          {
+            "text": "stew on it",
+            "key": "反复琢磨/纠结思考",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Home Vlog",
+        "start": 59.05,
+        "end": 67.13,
+        "en": "This has been one of my biggest feelings recently is just how limited a design",
+        "zh": "这也是我最近最深的感受之一，就是当你以‘大改造’的形式去拍视频时，设计",
+        "highlights": [
+          {
+            "text": "biggest feelings",
+            "key": "最深的感受",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Home Vlog",
+        "start": 67.13,
+        "end": 70.57,
+        "en": "is when you're doing it in the format of a makeover.",
+        "zh": "本身会受到多大的局限。",
+        "highlights": [
+          {
+            "text": "in the format of",
+            "key": "以……的形式",
+            "chip": "pink"
+          },
+          {
+            "text": "makeover",
+            "key": "翻新大改造",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Home Vlog",
+        "start": 70.57,
+        "end": 75.37,
+        "en": "When it's like a one-video makeover that has a beginning and an end.",
+        "zh": "也就是那种一期视频就要交代完起承转合的限时大改造。",
+        "highlights": [
+          {
+            "text": "a beginning and an end",
+            "key": "有始有终",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Home Vlog",
+        "start": 75.37,
+        "end": 76.48,
+        "en": "And this is how",
+        "zh": "而这正是",
+        "highlights": [
+          {
+            "text": "this is how",
+            "key": "这就是……的方式",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Home Vlog",
+        "start": 77.53,
+        "end": 79.68,
+        "en": "YouTube video makeovers have to work.",
+        "zh": "YouTube 家居改造视频不得不遵循的模式。",
+        "highlights": [
+          {
+            "text": "have to work",
+            "key": "不得不这样运作",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Home Vlog",
+        "start": 79.69,
+        "end": 81.85,
+        "en": "They're inherently episodic.",
+        "zh": "它们天生就是分集完结式的叙事结构。",
+        "highlights": [
+          {
+            "text": "inherently",
+            "key": "内在地/天生地",
+            "chip": "gold"
+          },
+          {
+            "text": "episodic",
+            "key": "分集的/阶段完结式的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Home Vlog",
+        "start": 81.85,
+        "end": 89.53,
+        "en": "It's how even, you know, professional interior designers work because they can't just be in your home for years adjusting one picture",
+        "zh": "其实哪怕是专业的室内设计师也是这么工作的，因为他们不可能一连好几年待在你家里，就为了调整一个相框",
+        "highlights": [
+          {
+            "text": "interior designers",
+            "key": "室内设计师",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Home Vlog",
+        "start": 89.53,
+        "end": 93.37,
+        "en": "frame and putting up a new nail and looking at the... It's like you kind of have to get in and out.",
+        "zh": "或者多钉一颗钉子、再端详半天……某种程度上你就是得快进快出、按期交付。",
+        "highlights": [
+          {
+            "text": "get in and out",
+            "key": "快进快出/迅速完成撤场",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Home Vlog",
+        "start": 93.37,
+        "end": 96.16,
+        "en": "It's the same when I do makeovers for subscribers.",
+        "zh": "我帮粉丝做改造的时候也是一样的道理。",
+        "highlights": [
+          {
+            "text": "for subscribers",
+            "key": "为订阅观众",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Home Vlog",
+        "start": 96.17,
+        "end": 98.81,
+        "en": "Like I can't just be living in their house for 2 years.",
+        "zh": "我总不能在人家家里一住住上两年吧。",
+        "highlights": [
+          {
+            "text": "living in",
+            "key": "住在……里",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Home Vlog",
+        "start": 98.81,
+        "end": 101.6,
+        "en": "And I just feel like... I feel that it's necessary.",
+        "zh": "我觉得……虽然这种模式确实有其必要性，",
+        "highlights": [
+          {
+            "text": "necessary",
+            "key": "必要的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Home Vlog",
+        "start": 101.93,
+        "end": 109.45,
+        "en": "And I feel that it falls so short of the ideal of living in your home, layering over time, adding one",
+        "zh": "但我总觉得它离理想状态还差很远——理想的家应该是住进去之后随着时间慢慢叠加质感，今天添",
+        "highlights": [
+          {
+            "text": "falls so short of",
+            "key": "远远达不到……",
+            "chip": "pink"
+          },
+          {
+            "text": "layering over time",
+            "key": "随时间推移层层叠加",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Home Vlog",
+        "start": 109.45,
+        "end": 115.29,
+        "en": "thing, subtracting one thing, trying one thing, finding it doesn't work, replacing it with something different next year.",
+        "zh": "一件东西，明天减掉一件东西，试试这个摆法，发现不合适就明年再换成别样的。",
+        "highlights": [
+          {
+            "text": "subtracting",
+            "key": "减去/拿掉",
+            "chip": "gold"
+          },
+          {
+            "text": "replacing it with",
+            "key": "把它替换成……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Home Vlog",
+        "start": 115.29,
+        "end": 118.81,
+        "en": "Like genuinely, that is the best way to decorate a home.",
+        "zh": "说真的，那才是布置一个家最好的方式。",
+        "highlights": [
+          {
+            "text": "genuinely",
+            "key": "由衷地/说真的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Home Vlog",
+        "start": 118.81,
+        "end": 122.41,
+        "en": "And I've really struggled with it through living in this place.",
+        "zh": "而住在这栋房子里的这段时间，我一直都在为这件事感到纠结。",
+        "highlights": [
+          {
+            "text": "struggled with",
+            "key": "在……上纠结/苦恼",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Home Vlog",
+        "start": 122.41,
+        "end": 130.33,
+        "en": "So, I experimented with a whole new video format actually, um, in decorating this home where I tried to not film makeovers,",
+        "zh": "所以在布置这个家的过程中，我其实尝试了一种全新的视频形式——尽量不去拍那种一次性大改造，",
+        "highlights": [
+          {
+            "text": "experimented with",
+            "key": "尝试/实验……",
+            "chip": "pink"
+          },
+          {
+            "text": "video format",
+            "key": "视频形式",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Home Vlog",
+        "start": 130.33,
+        "end": 132.73,
+        "en": "but film just a bit at a time.",
+        "zh": "而是每次只记录一小点进展。",
+        "highlights": [
+          {
+            "text": "a bit at a time",
+            "key": "每次一点点",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Home Vlog",
+        "start": 132.73,
+        "end": 136.32,
+        "en": "And honestly, it was really hard to get people to watch those videos in that format.",
+        "zh": "老实说，那种形式做出来的视频，真的很难吸引大家点进来看。",
+        "highlights": [
+          {
+            "text": "get people to watch",
+            "key": "吸引观众来看",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Home Vlog",
+        "start": 136.33,
+        "end": 139.85,
+        "en": "People want a beginning, a middle, and an end to a story, and they want it to be done.",
+        "zh": "观众想看的是一个有开头、有过程、有结尾的完整故事，而且希望看到它彻底完工。",
+        "highlights": [
+          {
+            "text": "beginning, a middle, and an end",
+            "key": "开头、过程与结尾",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Home Vlog",
+        "start": 139.85,
+        "end": 141.05,
+        "en": "They want it to be episodic.",
+        "zh": "大家想看的就是一集一完结的爽感。",
+        "highlights": [
+          {
+            "text": "episodic",
+            "key": "分集完结式的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Home Vlog",
+        "start": 141.05,
+        "end": 144.25,
+        "en": "That is what YouTube is suited to do.",
+        "zh": "这正是 YouTube 这个平台最擅长的叙事节奏。",
+        "highlights": [
+          {
+            "text": "suited to",
+            "key": "适合做……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Home Vlog",
+        "start": 144.25,
+        "end": 145.36,
+        "en": "So, I get it.",
+        "zh": "所以，我能理解。",
+        "highlights": [
+          {
+            "text": "I get it",
+            "key": "我理解/我懂",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Home Vlog",
+        "start": 145.45,
+        "end": 146.8,
+        "en": "And I'm kind of continually",
+        "zh": "而我也一直在持续",
+        "highlights": [
+          {
+            "text": "continually",
+            "key": "持续不断地",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-home-c4/master.m3u8"
+  },
+  {
+    "id": "new-vlog-home-c3",
+    "number": "EP 173",
+    "title": "极简底妆与法式光泽：日常爱用护肤彩妆分享",
+    "speaker": "Home Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 139,
+    "durationLabel": "02:19",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-home-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-home-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-home-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Home Vlog",
+        "start": 0.65,
+        "end": 8.13,
+        "en": "If you are looking to get some coverage and let your skin shine and look like skin, like look at my skin up close here.",
+        "zh": "如果你想带点遮瑕度，同时又让皮肤透出自然光泽、保留原生肌质感，可以近距离看看我现在的皮肤。",
+        "highlights": [
+          {
+            "text": "get some coverage",
+            "key": "获得一定遮瑕度",
+            "chip": "gold"
+          },
+          {
+            "text": "up close",
+            "key": "近距离地",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Home Vlog",
+        "start": 8.17,
+        "end": 10.33,
+        "en": "It is so beautiful.",
+        "zh": "这妆效真的太绝美了。",
+        "highlights": [
+          {
+            "text": "so beautiful",
+            "key": "非常好看",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Home Vlog",
+        "start": 10.33,
+        "end": 13.85,
+        "en": "It lets your skin shine through and I don't have perfect skin.",
+        "zh": "它能透出你原本的皮肤质感，而且我本身皮肤也并不是完美无瑕的。",
+        "highlights": [
+          {
+            "text": "shine through",
+            "key": "自然透出来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Home Vlog",
+        "start": 13.85,
+        "end": 15.28,
+        "en": "This is what I'm wearing day-to-day.",
+        "zh": "这就是我每天日常都会用的底妆。",
+        "highlights": [
+          {
+            "text": "day-to-day",
+            "key": "日复一日/日常地",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Home Vlog",
+        "start": 15.45,
+        "end": 21.61,
+        "en": "But these are the three products that I would say are like my desert island Typology products.",
+        "zh": "不过如果要选三款‘流落荒岛必带’的 Typology 单品，我会选这三样。",
+        "highlights": [
+          {
+            "text": "desert island",
+            "key": "流落荒岛必带的/终极挚爱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Home Vlog",
+        "start": 21.61,
+        "end": 24.17,
+        "en": "The first is going to be their tinted serum.",
+        "zh": "第一款是他们家的有色精华粉底液。",
+        "highlights": [
+          {
+            "text": "tinted serum",
+            "key": "有色精华（养肤粉底）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Home Vlog",
+        "start": 24.17,
+        "end": 27.29,
+        "en": "I actually keep two colors.",
+        "zh": "其实我常备了两个色号。",
+        "highlights": [
+          {
+            "text": "keep two colors",
+            "key": "备着两个颜色",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Home Vlog",
+        "start": 27.29,
+        "end": 32.09,
+        "en": "I keep Type 1 and Type 2 because I, like, tan easily.",
+        "zh": "我留了 1 号和 2 号色，因为我特别容易晒黑。",
+        "highlights": [
+          {
+            "text": "tan easily",
+            "key": "容易晒黑",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Home Vlog",
+        "start": 32.09,
+        "end": 34.65,
+        "en": "My skin color changes easily throughout the year.",
+        "zh": "一年四季我的肤色变化挺明显的。",
+        "highlights": [
+          {
+            "text": "throughout the year",
+            "key": "一整年期间",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Home Vlog",
+        "start": 34.65,
+        "end": 38.89,
+        "en": "And so I'll just mix them to get, like, my exact shade throughout the year.",
+        "zh": "所以我就会把两个颜色混在一起调，这样一年四季都能调出最贴合的色号。",
+        "highlights": [
+          {
+            "text": "exact shade",
+            "key": "精准贴合的色号",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Home Vlog",
+        "start": 38.89,
+        "end": 46.72,
+        "en": "Hack. I think anybody who has less than perfect skin knows the vicious cycle of caking on makeup or foundation and powders",
+        "zh": "实用小技巧！我想皮肤不够完美的人都懂那种恶性循环：拼命往脸上厚涂粉底液和散粉",
+        "highlights": [
+          {
+            "text": "vicious cycle",
+            "key": "恶性循环",
+            "chip": "teal"
+          },
+          {
+            "text": "caking on",
+            "key": "厚重涂抹/糊上厚厚一层",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Home Vlog",
+        "start": 46.73,
+        "end": 52.41,
+        "en": "which irritates your skin and then you feel more like you have to wear makeup every day.",
+        "zh": "结果反而刺激了皮肤，然后你又觉得自己每天更得靠化妆遮盖。",
+        "highlights": [
+          {
+            "text": "irritates your skin",
+            "key": "刺激皮肤",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Home Vlog",
+        "start": 52.41,
+        "end": 56.01,
+        "en": "It becomes a vicious cycle and your skin gets worse and it's horrible.",
+        "zh": "这就成了一个死循环，皮肤状态越来越差，简直糟透了。",
+        "highlights": [
+          {
+            "text": "gets worse",
+            "key": "变得更糟",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Home Vlog",
+        "start": 56.01,
+        "end": 59.61,
+        "en": "Typology tinted skincare has gotten me out of that cycle.",
+        "zh": "Typology 的有色养肤系列让我彻底跳出了那个恶性循环。",
+        "highlights": [
+          {
+            "text": "gotten me out of",
+            "key": "让我摆脱了……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Home Vlog",
+        "start": 59.61,
+        "end": 61.13,
+        "en": "It's so light.",
+        "zh": "它质地超级轻薄。",
+        "highlights": [
+          {
+            "text": "so light",
+            "key": "非常轻薄",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Home Vlog",
+        "start": 61.13,
+        "end": 62.89,
+        "en": "It feels like it breathes.",
+        "zh": "涂在脸上感觉皮肤还在自由呼吸。",
+        "highlights": [
+          {
+            "text": "feels like it breathes",
+            "key": "感觉很透气",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Home Vlog",
+        "start": 62.89,
+        "end": 65.53,
+        "en": "Desert island product number two is going to be the Glow Drops.",
+        "zh": "荒岛必带清单第二款，就是这款亮采精华露。",
+        "highlights": [
+          {
+            "text": "Glow Drops",
+            "key": "光泽精华滴露",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Home Vlog",
+        "start": 65.53,
+        "end": 73.13,
+        "en": "I could tell you about how this has vitamin C and aloe vera and blah blah blah, but honestly, I just love the way it makes my skin",
+        "zh": "我大可以跟你们念叨它里面含维生素 C、芦荟之类的成分，但老实说，我单纯就是爱它让我皮肤透出",
+        "highlights": [
+          {
+            "text": "aloe vera",
+            "key": "芦荟",
+            "chip": "pink"
+          },
+          {
+            "text": "the way it makes",
+            "key": "它带来的那种感觉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Home Vlog",
+        "start": 73.13,
+        "end": 74.64,
+        "en": "glow. Feeling effortless,",
+        "zh": "光泽的样子。整个人感觉毫不费力、",
+        "highlights": [
+          {
+            "text": "effortless",
+            "key": "松弛毫不费力的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Home Vlog",
+        "start": 75.77,
+        "end": 83.29,
+        "en": "preppy, French-chic, air-breeze queen that I want to be in my dreams, and um, and it's good for my",
+        "zh": "学院风又带点法式优雅，像我梦寐以求的那种自带清风感的女王，而且对我的",
+        "highlights": [
+          {
+            "text": "French-chic",
+            "key": "法式时髦/法式优雅",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Home Vlog",
+        "start": 83.29,
+        "end": 86.81,
+        "en": "skin. The final desert island product is going to be their lip oils.",
+        "zh": "皮肤也很友好。最后一件荒岛必带单品，就是他们家的唇油。",
+        "highlights": [
+          {
+            "text": "lip oils",
+            "key": "润唇油",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Home Vlog",
+        "start": 86.81,
+        "end": 89.2,
+        "en": "I have about 10 different colors of their lip oils.",
+        "zh": "他家的唇油我大概囤了十个不同的颜色。",
+        "highlights": [
+          {
+            "text": "different colors",
+            "key": "不同的颜色",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Home Vlog",
+        "start": 89.21,
+        "end": 92.97,
+        "en": "First, I like to go in and do kind of a nude lip liner.",
+        "zh": "首先我喜欢先用一支裸色系的唇线笔勾勒一下。",
+        "highlights": [
+          {
+            "text": "go in",
+            "key": "上手/开始涂抹",
+            "chip": "pink"
+          },
+          {
+            "text": "lip liner",
+            "key": "唇线笔",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Home Vlog",
+        "start": 92.97,
+        "end": 100.57,
+        "en": "I don't have a very defined lip line, so I find that I really like to add that lip definition",
+        "zh": "我的唇线本身不太清晰，所以我发现自己特别喜欢把唇形轮廓勾勒得更立体一点",
+        "highlights": [
+          {
+            "text": "defined lip line",
+            "key": "清晰的唇线",
+            "chip": "gold"
+          },
+          {
+            "text": "lip definition",
+            "key": "唇部轮廓立体感",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Home Vlog",
+        "start": 100.57,
+        "end": 108.17,
+        "en": "and then I go in with the powder pink and it just... I just feel light and",
+        "zh": "然后再叠加这支浅粉色的唇油，涂完就感觉整个人特别轻盈、",
+        "highlights": [
+          {
+            "text": "powder pink",
+            "key": "浅粉色/粉调",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Home Vlog",
+        "start": 108.17,
+        "end": 110.65,
+        "en": "glowy and then I get to walk around like this.",
+        "zh": "水润有光泽，然后就能美美地这样出门逛街了。",
+        "highlights": [
+          {
+            "text": "glowy",
+            "key": "水润发光的",
+            "chip": "gold"
+          },
+          {
+            "text": "walk around",
+            "key": "四处走动",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Home Vlog",
+        "start": 110.65,
+        "end": 114.01,
+        "en": "I wore this on my wedding day in, like, their red tint.",
+        "zh": "我结婚那天涂的就是他家的红色系款。",
+        "highlights": [
+          {
+            "text": "wedding day",
+            "key": "结婚当天",
+            "chip": "teal"
+          },
+          {
+            "text": "red tint",
+            "key": "红色调/润色红",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Home Vlog",
+        "start": 114.01,
+        "end": 117.45,
+        "en": "I just... I have it in literally so many colors.",
+        "zh": "我真的……囤了超多颜色。",
+        "highlights": [
+          {
+            "text": "literally",
+            "key": "简直/真真正正地",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Home Vlog",
+        "start": 117.45,
+        "end": 118.17,
+        "en": "I love it.",
+        "zh": "我太爱它了。",
+        "highlights": [
+          {
+            "text": "I love it",
+            "key": "我爱死它了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Home Vlog",
+        "start": 118.17,
+        "end": 122.81,
+        "en": "If you're desperate to have that beautiful skin, Typology is a must-have in my opinion.",
+        "zh": "如果你特别渴望拥有那种通透好皮肤，在我看来 Typology 绝对是必备好物。",
+        "highlights": [
+          {
+            "text": "desperate to",
+            "key": "迫切渴望……",
+            "chip": "gold"
+          },
+          {
+            "text": "must-have",
+            "key": "必备单品",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Home Vlog",
+        "start": 122.81,
+        "end": 125.93,
+        "en": "And you can try Typology using the link I'll put below.",
+        "zh": "你们可以通过我放在下方的链接去试试 Typology。",
+        "highlights": [
+          {
+            "text": "put below",
+            "key": "放在下方",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Home Vlog",
+        "start": 125.93,
+        "end": 133.05,
+        "en": "And this week only, you can use that link to receive a free organic peppermint hydrolate with a purchase of $50 or more.",
+        "zh": "而且仅限本周，通过那个链接下单满 50 美元，还可以获赠一瓶有机薄荷纯露。",
+        "highlights": [
+          {
+            "text": "this week only",
+            "key": "仅限本周",
+            "chip": "gold"
+          },
+          {
+            "text": "with a purchase of",
+            "key": "消费满……即可",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Home Vlog",
+        "start": 133.05,
+        "end": 134.42,
+        "en": "That's valid just for this week.",
+        "zh": "这个活动仅在本周内有效。",
+        "highlights": [
+          {
+            "text": "valid",
+            "key": "有效的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Home Vlog",
+        "start": 134.41,
+        "end": 138.32,
+        "en": "And if you try it, you will understand why I love Typology so much.",
+        "zh": "只要你试过一次，就会明白我为什么这么爱 Typology 了。",
+        "highlights": [
+          {
+            "text": "try it",
+            "key": "试试看",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-home-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-home-c2",
+    "number": "EP 172",
+    "title": "复古厨房改造大获成功：锅具挂架、瓷砖与新猫成员",
+    "speaker": "Home Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 148,
+    "durationLabel": "02:28",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-home-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-home-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-home-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Home Vlog",
+        "start": 0.65,
+        "end": 2.32,
+        "en": "That's the coolest-looking thing I've ever seen.",
+        "zh": "那是我见过的最酷炫的东西了。",
+        "highlights": [
+          {
+            "text": "coolest-looking",
+            "key": "外观最酷的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Home Vlog",
+        "start": 3.93,
+        "end": 5.76,
+        "en": "Oh, yeah. I'm glad you like it.",
+        "zh": "哦是嘛，很高兴你喜欢。",
+        "highlights": [
+          {
+            "text": "glad you like it",
+            "key": "很高兴你喜欢",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Home Vlog",
+        "start": 6.09,
+        "end": 10.4,
+        "en": "I don't personally, but I have no problem with it, but I don't like it.",
+        "zh": "我个人倒没觉得多喜欢，不过我不排斥它，只是不算喜欢吧。",
+        "highlights": [
+          {
+            "text": "have no problem with",
+            "key": "对……没有意见",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Home Vlog",
+        "start": 11.37,
+        "end": 13.12,
+        "en": "I'm sorry. You don't like that?",
+        "zh": "不好意思，你是说你不喜欢那个吗？",
+        "highlights": [
+          {
+            "text": "I'm sorry",
+            "key": "不好意思/你说什么",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Home Vlog",
+        "start": 13.21,
+        "end": 14.64,
+        "en": "No, I think it looks good.",
+        "zh": "没没，我觉得它看起来挺好的。",
+        "highlights": [
+          {
+            "text": "looks good",
+            "key": "看起来不错",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Home Vlog",
+        "start": 16.17,
+        "end": 19.44,
+        "en": "Just... this is a very important class.",
+        "zh": "只是……这堂课还挺重要的。",
+        "highlights": [
+          {
+            "text": "very important",
+            "key": "非常重要",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Home Vlog",
+        "start": 20.65,
+        "end": 23.69,
+        "en": "Finally, then we had some wins in the kitchen.",
+        "zh": "接着，我们在厨房这块终于迎来了几次改造胜利。",
+        "highlights": [
+          {
+            "text": "had some wins",
+            "key": "取得了几次成功",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Home Vlog",
+        "start": 23.69,
+        "end": 24.17,
+        "en": "I don't know.",
+        "zh": "我也不好说。",
+        "highlights": [
+          {
+            "text": "I don't know",
+            "key": "说实话/我也拿不准",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Home Vlog",
+        "start": 24.17,
+        "end": 26.49,
+        "en": "The kitchen might also be tied for ugliest room in this house.",
+        "zh": "厨房大概也能并列成为这栋房子里最丑的房间之一。",
+        "highlights": [
+          {
+            "text": "tied for",
+            "key": "并列第一/打平",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Home Vlog",
+        "start": 26.49,
+        "end": 33.37,
+        "en": "There's a lot of... somehow there's a lot of rooms in the running for ugliest room in the house despite this being a beautiful home.",
+        "zh": "不知怎么的，明明这房子整体很美，却有一堆房间都在角逐‘全屋最丑房间’的称号。",
+        "highlights": [
+          {
+            "text": "in the running for",
+            "key": "有望角逐/参与竞争",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Home Vlog",
+        "start": 33.37,
+        "end": 41.77,
+        "en": "So, in the kitchen, finally, I hung up this, like, pot rack that was actually, uh, double-rod",
+        "zh": "于是在厨房里，我终于挂上了这个锅具挂架，它其实就是用双杆",
+        "highlights": [
+          {
+            "text": "hung up",
+            "key": "挂起来",
+            "chip": "pink"
+          },
+          {
+            "text": "pot rack",
+            "key": "锅具挂架",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Home Vlog",
+        "start": 41.77,
+        "end": 47.77,
+        "en": "curtain rods. And um, this has worked so incredibly for our storage and functionality.",
+        "zh": "窗帘杆改的。而且呃，这对提升我们的收纳和实用性简直太管用了。",
+        "highlights": [
+          {
+            "text": "curtain rods",
+            "key": "窗帘杆",
+            "chip": "gold"
+          },
+          {
+            "text": "storage and functionality",
+            "key": "收纳与实用性",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Home Vlog",
+        "start": 47.77,
+        "end": 50.09,
+        "en": "So many pots, so many pans.",
+        "zh": "能挂好多汤锅、好多平底锅。",
+        "highlights": [
+          {
+            "text": "pots",
+            "key": "汤锅/深锅",
+            "chip": "teal"
+          },
+          {
+            "text": "pans",
+            "key": "平底锅",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Home Vlog",
+        "start": 50.09,
+        "end": 56.73,
+        "en": "Um, I did have to get my brother to help drill this and, like, secure it into the brick wall, but I love it.",
+        "zh": "呃，我是得找我哥帮忙在砖墙上打孔、把它牢牢固定住，但我超爱这个成品。",
+        "highlights": [
+          {
+            "text": "secure it into",
+            "key": "把它固定进……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Home Vlog",
+        "start": 56.73,
+        "end": 58.09,
+        "en": "It's been so great.",
+        "zh": "用下来一直特别顺手。",
+        "highlights": [
+          {
+            "text": "so great",
+            "key": "超级棒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Home Vlog",
+        "start": 58.09,
+        "end": 63.61,
+        "en": "It's so much better than having pans, like, in a cabinet, which we really didn't have enough room for anyway.",
+        "zh": "这比把平底锅塞在橱柜里好太多了，况且我们本来也没有那么多橱柜空间。",
+        "highlights": [
+          {
+            "text": "cabinet",
+            "key": "橱柜",
+            "chip": "gold"
+          },
+          {
+            "text": "didn't have enough room",
+            "key": "没有足够的空间",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Home Vlog",
+        "start": 63.61,
+        "end": 64.41,
+        "en": "10 out of 10.",
+        "zh": "满分十分！",
+        "highlights": [
+          {
+            "text": "10 out of 10",
+            "key": "满分十分",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Home Vlog",
+        "start": 64.41,
+        "end": 65.13,
+        "en": "100 out of 10.",
+        "zh": "一百分（满分十分的话）！",
+        "highlights": [
+          {
+            "text": "100 out of 10",
+            "key": "爆表满分",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Home Vlog",
+        "start": 65.13,
+        "end": 67.2,
+        "en": "I'm giving myself 100 out of 10 for this.",
+        "zh": "这个创意我给自己打满分中的一百分。",
+        "highlights": [
+          {
+            "text": "giving myself",
+            "key": "给自己打分",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Home Vlog",
+        "start": 67.77,
+        "end": 75.45,
+        "en": "And I did get this, like, custom color peel-and-stick zellige tile designed for the",
+        "zh": "而且我还定制了这种自粘式的摩洛哥手工釉面砖贴纸，专门贴在",
+        "highlights": [
+          {
+            "text": "peel-and-stick",
+            "key": "撕开即贴的/自粘式",
+            "chip": "teal"
+          },
+          {
+            "text": "zellige tile",
+            "key": "摩洛哥釉面瓷砖",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Home Vlog",
+        "start": 75.45,
+        "end": 76.0,
+        "en": "backsplash.",
+        "zh": "灶台防溅墙上。",
+        "highlights": [
+          {
+            "text": "backsplash",
+            "key": "灶台防溅挡板/墙面",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Home Vlog",
+        "start": 77.53,
+        "end": 78.56,
+        "en": "Finally had",
+        "zh": "总算有了",
+        "highlights": [
+          {
+            "text": "Finally",
+            "key": "终于",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Home Vlog",
+        "start": 79.93,
+        "end": 83.37,
+        "en": "the inspiration to go with this, like, purply color.",
+        "zh": "灵感，决定大胆选这种偏紫调的颜色。",
+        "highlights": [
+          {
+            "text": "go with",
+            "key": "选择/搭配",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Home Vlog",
+        "start": 83.37,
+        "end": 85.37,
+        "en": "Finally, I feel like I nailed this.",
+        "zh": "这一次，我终于觉得自己彻底拿捏住了。",
+        "highlights": [
+          {
+            "text": "nailed this",
+            "key": "完美搞定/拿捏住了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Home Vlog",
+        "start": 85.37,
+        "end": 92.89,
+        "en": "I don't know what was going on with me before this moment, but these were like some of the first actual wins I feel like I started having in",
+        "zh": "我也不知道这之前我到底是怎么了，但这些算是我觉得自己在这栋房子里真正迎来的头几场",
+        "highlights": [
+          {
+            "text": "going on with me",
+            "key": "我当时怎么回事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Home Vlog",
+        "start": 92.89,
+        "end": 95.61,
+        "en": "this house. Thank the heavens.",
+        "zh": "胜利。谢天谢地。",
+        "highlights": [
+          {
+            "text": "Thank the heavens",
+            "key": "谢天谢地",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Home Vlog",
+        "start": 95.61,
+        "end": 97.44,
+        "en": "I really did need some of these wins.",
+        "zh": "我当时真的太需要这种正向反馈了。",
+        "highlights": [
+          {
+            "text": "need some of these wins",
+            "key": "需要这样的小成就",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Home Vlog",
+        "start": 99.13,
+        "end": 103.04,
+        "en": "It was somewhere in here that I hit, uh, a million subscribers on YouTube.",
+        "zh": "大概也就是在这个时候，我的 YouTube 频道突破了一百万订阅。",
+        "highlights": [
+          {
+            "text": "hit",
+            "key": "达到（某里程碑）",
+            "chip": "teal"
+          },
+          {
+            "text": "subscribers",
+            "key": "订阅者/粉丝",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Home Vlog",
+        "start": 103.61,
+        "end": 107.46,
+        "en": "Oh, and we celebrated by adopting a cat.",
+        "zh": "哦对了，我们庆祝的方式是领养了一只猫咪。",
+        "highlights": [
+          {
+            "text": "celebrated by",
+            "key": "通过……来庆祝",
+            "chip": "pink"
+          },
+          {
+            "text": "adopting a cat",
+            "key": "领养一只猫",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Home Vlog",
+        "start": 107.61,
+        "end": 109.12,
+        "en": "Whitley joined our family.",
+        "zh": "Whitley 正式加入了我们的家庭。",
+        "highlights": [
+          {
+            "text": "joined our family",
+            "key": "加入了我们的家庭",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Home Vlog",
+        "start": 109.37,
+        "end": 111.13,
+        "en": "Whitley joined our home.",
+        "zh": "Whitley 来到了我们的家。",
+        "highlights": [
+          {
+            "text": "joined our home",
+            "key": "成为了家里一员",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Home Vlog",
+        "start": 111.13,
+        "end": 116.57,
+        "en": "He is 90% rat, 10% cat, 100% my baby.",
+        "zh": "它 90% 像小老鼠，10% 像小猫，100% 是我的心肝宝贝。",
+        "highlights": [
+          {
+            "text": "my baby",
+            "key": "我的心肝宝贝",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Home Vlog",
+        "start": 116.57,
+        "end": 118.72,
+        "en": "10,000 points out of 10,",
+        "zh": "十分制的话给它一万分，",
+        "highlights": [
+          {
+            "text": "points out of 10",
+            "key": "满分十分中的得分",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Home Vlog",
+        "start": 119.93,
+        "end": 120.48,
+        "en": "honey.",
+        "zh": "小宝贝。",
+        "highlights": [
+          {
+            "text": "honey",
+            "key": "亲爱的/小宝贝",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Home Vlog",
+        "start": 121.69,
+        "end": 123.68,
+        "en": "That's probably not a good place to be.",
+        "zh": "待在那个地方可不太安全哦。",
+        "highlights": [
+          {
+            "text": "not a good place to be",
+            "key": "待那儿可不太妙",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Home Vlog",
+        "start": 124.57,
+        "end": 127.05,
+        "en": "Okay. Thank you for participating, though.",
+        "zh": "好吧，不过还是谢谢你的积极参与。",
+        "highlights": [
+          {
+            "text": "participating",
+            "key": "参与其中",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Home Vlog",
+        "start": 127.05,
+        "end": 134.65,
+        "en": "Thank you. So, now that I had a cat, I thought a fun way to celebrate would be to give the cat a stair runner rug that",
+        "zh": "谢谢啦。于是既然养了猫，我觉得一个好玩的庆祝方式就是给猫买一块楼梯走廊地毯，让",
+        "highlights": [
+          {
+            "text": "now that",
+            "key": "既然/由于现在",
+            "chip": "pink"
+          },
+          {
+            "text": "stair runner rug",
+            "key": "楼梯长条地毯",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Home Vlog",
+        "start": 134.65,
+        "end": 137.93,
+        "en": "he could dig his claws into and rip up.",
+        "zh": "它可以尽情把爪子抠进去抓着玩。",
+        "highlights": [
+          {
+            "text": "dig his claws into",
+            "key": "把爪子抠进去",
+            "chip": "gold"
+          },
+          {
+            "text": "rip up",
+            "key": "抓烂/撕扯",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Home Vlog",
+        "start": 137.93,
+        "end": 139.21,
+        "en": "I got this one.",
+        "zh": "我挑了这一款。",
+        "highlights": [
+          {
+            "text": "got this one",
+            "key": "买了这一款",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Home Vlog",
+        "start": 139.21,
+        "end": 140.65,
+        "en": "I installed it myself.",
+        "zh": "还是我自己动手铺装的。",
+        "highlights": [
+          {
+            "text": "installed it myself",
+            "key": "自己动手安装",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Home Vlog",
+        "start": 140.65,
+        "end": 146.73,
+        "en": "That, you know, it was the first time I ever done that and I think it was good for a DIY.",
+        "zh": "说真的，这是我人生头一回干这活，作为自己动手的 DIY 项目，我觉得效果很不错了。",
+        "highlights": [
+          {
+            "text": "for a DIY",
+            "key": "就手工DIY而言",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Home Vlog",
+        "start": 146.73,
+        "end": 147.6,
+        "en": "I recommend.",
+        "zh": "非常推荐尝试。",
+        "highlights": [
+          {
+            "text": "recommend",
+            "key": "推荐",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-home-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-home-c1",
+    "number": "EP 171",
+    "title": "入住暗调复古老宅：采光难题与同居收纳磨合",
+    "speaker": "Home Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 147,
+    "durationLabel": "02:27",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-home-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-home-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-home-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Home Vlog",
+        "start": 0.65,
+        "end": 4.21,
+        "en": "For example, this home is beautiful, but holy hell is it dark.",
+        "zh": "举个例子，这栋房子虽然很美，但老天啊，里面实在是太暗了。",
+        "highlights": [
+          {
+            "text": "holy hell",
+            "key": "天呐/我的天",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Home Vlog",
+        "start": 4.25,
+        "end": 10.89,
+        "en": "When we signed a lease for this place, I did not realize we were essentially moving into a near-windowless basement.",
+        "zh": "当初签租约的时候，我压根没意识到我们几乎等于搬进了一个没几扇窗户的地下室。",
+        "highlights": [
+          {
+            "text": "signed a lease",
+            "key": "签租房合同",
+            "chip": "teal"
+          },
+          {
+            "text": "windowless",
+            "key": "没有窗户的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Home Vlog",
+        "start": 10.89,
+        "end": 18.81,
+        "en": "The entire main floor, where we spend all our waking hours, is essentially a tunnel with one window at the front and one window at the back and nothing in between.",
+        "zh": "我们平时清醒时几乎全都待在主楼层，而整层楼简直就像一条隧道，只有前后各一扇窗，中间什么采光都没有。",
+        "highlights": [
+          {
+            "text": "waking hours",
+            "key": "清醒活动的时间",
+            "chip": "pink"
+          },
+          {
+            "text": "in between",
+            "key": "在中间",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Home Vlog",
+        "start": 18.81,
+        "end": 26.57,
+        "en": "The number of hours I have spent just trying to light this place enough in order to film it has probably taken years",
+        "zh": "光是为了拍视频把这屋子打亮，我花掉的时间大概都能折寿好几年",
+        "highlights": [
+          {
+            "text": "in order to",
+            "key": "为了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Home Vlog",
+        "start": 26.57,
+        "end": 33.2,
+        "en": "off of my life, not to mention the challenge of trying to beautifully decorate a space that has little to no natural light.",
+        "zh": "了，更别提要在几乎没有自然光的空间里把它布置得美美的，这挑战有多大了。",
+        "highlights": [
+          {
+            "text": "not to mention",
+            "key": "更不用说",
+            "chip": "pink"
+          },
+          {
+            "text": "little to no",
+            "key": "几乎没有",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Home Vlog",
+        "start": 33.21,
+        "end": 36.41,
+        "en": "It's actually a designer's nightmare and I don't know what I was thinking.",
+        "zh": "这简直是设计师的噩梦，我都不知道自己当时脑子怎么想的。",
+        "highlights": [
+          {
+            "text": "nightmare",
+            "key": "噩梦",
+            "chip": "gold"
+          },
+          {
+            "text": "what I was thinking",
+            "key": "我当时在想什么",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Home Vlog",
+        "start": 36.41,
+        "end": 39.69,
+        "en": "And while we're festively complaining, the woodwork is beautiful.",
+        "zh": "趁着吐槽得正起劲，也顺便夸一句，这里的木工雕花确实很美。",
+        "highlights": [
+          {
+            "text": "woodwork",
+            "key": "木工装潢",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Home Vlog",
+        "start": 39.69,
+        "end": 40.97,
+        "en": "Obviously, it's beautiful.",
+        "zh": "显而易见，它真的很漂亮。",
+        "highlights": [
+          {
+            "text": "Obviously",
+            "key": "显而易见地",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Home Vlog",
+        "start": 40.97,
+        "end": 42.33,
+        "en": "Okay, I don't have to keep saying that.",
+        "zh": "好吧，我不用一直重复夸了。",
+        "highlights": [
+          {
+            "text": "keep saying",
+            "key": "一直反复说",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Home Vlog",
+        "start": 42.33,
+        "end": 43.37,
+        "en": "I'm grateful, etc.",
+        "zh": "我很感恩这套房子啦，诸如此类。",
+        "highlights": [
+          {
+            "text": "grateful",
+            "key": "心存感激的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Home Vlog",
+        "start": 43.37,
+        "end": 47.53,
+        "en": "But oh my gosh, it provides some real challenges to design with.",
+        "zh": "但天哪，围绕它来做室内设计真的带来了不少硬核挑战。",
+        "highlights": [
+          {
+            "text": "real challenges",
+            "key": "实实在在的挑战",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Home Vlog",
+        "start": 47.53,
+        "end": 49.53,
+        "en": "It is very opinionated.",
+        "zh": "这种深色木饰面太有‘主见’了，很挑搭配。",
+        "highlights": [
+          {
+            "text": "opinionated",
+            "key": "风格强烈/有主见的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Home Vlog",
+        "start": 49.53,
+        "end": 54.81,
+        "en": "And what is the right design move when all of the furniture you own is also brown wood?",
+        "zh": "而且当你自己原本的所有家具也都是棕色木头时，到底该怎么设计才对啊？",
+        "highlights": [
+          {
+            "text": "design move",
+            "key": "设计决策/方案",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Home Vlog",
+        "start": 54.81,
+        "end": 57.21,
+        "en": "Do we just drown in a sea of brown?",
+        "zh": "难道我们就这样淹没在一片棕色的海洋里吗？",
+        "highlights": [
+          {
+            "text": "drown in a sea of",
+            "key": "淹没在一片……之中",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Home Vlog",
+        "start": 57.21,
+        "end": 62.25,
+        "en": "Do we recklessly and irresponsibly trash everything I own and buy a whole new set of furniture?",
+        "zh": "还是不管不顾、铺张浪费地把现有家具全扔掉，重新买一整套新的？",
+        "highlights": [
+          {
+            "text": "recklessly",
+            "key": "鲁莽不顾后果地",
+            "chip": "pink"
+          },
+          {
+            "text": "a whole new set of",
+            "key": "一整套全新的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Home Vlog",
+        "start": 62.25,
+        "end": 63.69,
+        "en": "I sure hope not.",
+        "zh": "我可千万希望别走到那一步。",
+        "highlights": [
+          {
+            "text": "sure hope not",
+            "key": "真心希望别这样",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Home Vlog",
+        "start": 63.69,
+        "end": 65.05,
+        "en": "So, that's a problem.",
+        "zh": "所以这就是个大难题。",
+        "highlights": [
+          {
+            "text": "that's a problem",
+            "key": "这真是个问题",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Home Vlog",
+        "start": 65.05,
+        "end": 72.65,
+        "en": "And while I'm failing to figure out how to design endless pass-through spaces in the background of all this, I got to figure out how to incorporate my",
+        "zh": "而且就在我连那些没完没了的过道连通空间都还没搞定怎么设计的同时，我还得想办法把我",
+        "highlights": [
+          {
+            "text": "pass-through spaces",
+            "key": "过道式连通空间",
+            "chip": "teal"
+          },
+          {
+            "text": "incorporate",
+            "key": "融合/纳入",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Home Vlog",
+        "start": 72.65,
+        "end": 75.93,
+        "en": "lovely fiancé's tragic bachelor decor.",
+        "zh": "亲爱未婚夫那惨不忍睹的单身汉家装风格也融入进来。",
+        "highlights": [
+          {
+            "text": "fiancé's",
+            "key": "未婚夫的",
+            "chip": "pink"
+          },
+          {
+            "text": "bachelor decor",
+            "key": "单身汉式家居装饰",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Home Vlog",
+        "start": 75.93,
+        "end": 76.49,
+        "en": "I'm just kidding.",
+        "zh": "我开玩笑的啦。",
+        "highlights": [
+          {
+            "text": "just kidding",
+            "key": "开玩笑的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Home Vlog",
+        "start": 76.49,
+        "end": 77.29,
+        "en": "It's not tragic.",
+        "zh": "其实也没那么惨。",
+        "highlights": [
+          {
+            "text": "tragic",
+            "key": "惨不忍睹的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Home Vlog",
+        "start": 77.29,
+        "end": 77.93,
+        "en": "Blah blah blah.",
+        "zh": "巴拉巴拉巴拉。",
+        "highlights": [
+          {
+            "text": "Blah blah blah",
+            "key": "诸如此类/巴拉巴拉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Home Vlog",
+        "start": 77.93,
+        "end": 78.65,
+        "en": "I respect him.",
+        "zh": "我很尊重他的审美。",
+        "highlights": [
+          {
+            "text": "respect him",
+            "key": "尊重他",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Home Vlog",
+        "start": 78.65,
+        "end": 79.77,
+        "en": "But come on, look at this.",
+        "zh": "但是拜托，你们看看这画面。",
+        "highlights": [
+          {
+            "text": "come on",
+            "key": "拜托/得了吧",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Home Vlog",
+        "start": 79.77,
+        "end": 81.93,
+        "en": "It's... He has three bikes.",
+        "zh": "这……他有三辆自行车。",
+        "highlights": [
+          {
+            "text": "three bikes",
+            "key": "三辆自行车",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Home Vlog",
+        "start": 81.93,
+        "end": 82.48,
+        "en": "Three.",
+        "zh": "整整三辆。",
+        "highlights": [
+          {
+            "text": "Three",
+            "key": "整整三辆",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Home Vlog",
+        "start": 82.73,
+        "end": 90.0,
+        "en": "So, I got to figure out how to turn this historic windowless basement into something cozy, sexy, vibey, while strategically",
+        "zh": "所以我得想办法把这个毫无窗户的百年老宅‘地下室’改造成温馨、性感又有格调的空间，同时还要讲究策略地",
+        "highlights": [
+          {
+            "text": "vibey",
+            "key": "有氛围感/有格调的",
+            "chip": "pink"
+          },
+          {
+            "text": "strategically",
+            "key": "巧妙有策略地",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Home Vlog",
+        "start": 90.49,
+        "end": 91.04,
+        "en": "integrating/burning",
+        "zh": "去融合（或者说暗中销毁）",
+        "highlights": [
+          {
+            "text": "integrating",
+            "key": "融合/整合",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Home Vlog",
+        "start": 92.49,
+        "end": 95.69,
+        "en": "Justin's belongings without impairing our relationship.",
+        "zh": "Justin 的那些物品，同时还不能伤了我们俩的感情。",
+        "highlights": [
+          {
+            "text": "belongings",
+            "key": "个人物品",
+            "chip": "pink"
+          },
+          {
+            "text": "impairing our relationship",
+            "key": "损害我们的感情",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Home Vlog",
+        "start": 95.69,
+        "end": 98.01,
+        "en": "And oh yeah, the kitchen looks like this.",
+        "zh": "哦对了，厨房还长这样。",
+        "highlights": [
+          {
+            "text": "looks like this",
+            "key": "看起来像这样",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Home Vlog",
+        "start": 98.01,
+        "end": 99.85,
+        "en": "I can't... I can't even get into it.",
+        "zh": "我简直……连吐槽都不知道从何说起。",
+        "highlights": [
+          {
+            "text": "get into it",
+            "key": "展开细说",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Home Vlog",
+        "start": 99.85,
+        "end": 103.29,
+        "en": "And meanwhile, the whole place is so dark that my cameras don't even work.",
+        "zh": "与此同时，整栋房子黑到我的相机几乎都拍不出东西。",
+        "highlights": [
+          {
+            "text": "meanwhile",
+            "key": "与此同时",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Home Vlog",
+        "start": 103.29,
+        "end": 108.49,
+        "en": "Did I mention that I have an interior design YouTube channel and my literal livelihood depends on this?",
+        "zh": "我有没有提过我运营着一个室内设计 YouTube 频道，而我实打实的生计就指望这个吃饭呢？",
+        "highlights": [
+          {
+            "text": "interior design",
+            "key": "室内设计",
+            "chip": "gold"
+          },
+          {
+            "text": "livelihood depends on",
+            "key": "生计全靠……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Home Vlog",
+        "start": 108.49,
+        "end": 109.69,
+        "en": "Live, laugh, love.",
+        "zh": "生活、欢笑、去爱吧。",
+        "highlights": [
+          {
+            "text": "Live, laugh, love",
+            "key": "热爱生活，笑口常开",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Home Vlog",
+        "start": 109.69,
+        "end": 110.8,
+        "en": "Let's kick it.",
+        "zh": "话不多说，开整吧。",
+        "highlights": [
+          {
+            "text": "Let's kick it",
+            "key": "咱们开始吧",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Home Vlog",
+        "start": 114.01,
+        "end": 120.25,
+        "en": "So, we got started, of course, by just moving all of our existing stuff into the home.",
+        "zh": "于是我们第一步，当然就是先把各自现有的家当全都搬进新家。",
+        "highlights": [
+          {
+            "text": "got started",
+            "key": "正式开始",
+            "chip": "pink"
+          },
+          {
+            "text": "existing stuff",
+            "key": "现有的物品",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Home Vlog",
+        "start": 120.25,
+        "end": 122.97,
+        "en": "Justin's belongings, my belongings.",
+        "zh": "Justin 的东西，加上我的东西。",
+        "highlights": [
+          {
+            "text": "Justin's belongings",
+            "key": "Justin 的物品",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Home Vlog",
+        "start": 122.97,
+        "end": 124.97,
+        "en": "We had been living separately.",
+        "zh": "我们之前一直都是分开住的。",
+        "highlights": [
+          {
+            "text": "living separately",
+            "key": "分开居住",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Home Vlog",
+        "start": 124.97,
+        "end": 129.77,
+        "en": "This was the first time we'd moved in together, so I knew there was going to be a lot of paring down.",
+        "zh": "这是我们第一次搬到一起住，所以我早就知道肯定少不了大量的断舍离。",
+        "highlights": [
+          {
+            "text": "moved in together",
+            "key": "搬到一起同居",
+            "chip": "teal"
+          },
+          {
+            "text": "paring down",
+            "key": "精简/断舍离",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Home Vlog",
+        "start": 129.77,
+        "end": 137.36,
+        "en": "We needed to do a lot of, like, whose set of pans do we keep and whose, uh",
+        "zh": "我们得做一大堆取舍，比如留谁的那套锅，还有留谁的……呃",
+        "highlights": [
+          {
+            "text": "set of pans",
+            "key": "一套平底锅",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Home Vlog",
+        "start": 138.49,
+        "end": 141.93,
+        "en": "toothbrush holders? I can't think of another item.",
+        "zh": "牙刷架？一时半会我想不起别的物件了。",
+        "highlights": [
+          {
+            "text": "toothbrush holders",
+            "key": "牙刷架",
+            "chip": "teal"
+          },
+          {
+            "text": "can't think of",
+            "key": "想不起来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Home Vlog",
+        "start": 141.93,
+        "end": 144.81,
+        "en": "But um, but I also knew that that would take time.",
+        "zh": "不过呃，我也知道这个磨合过程需要时间。",
+        "highlights": [
+          {
+            "text": "take time",
+            "key": "需要时间",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Home Vlog",
+        "start": 144.81,
+        "end": 146.73,
+        "en": "I didn't want to overwhelm Justin.",
+        "zh": "我不想一下子把 Justin 逼得太紧、让他吃不消。",
+        "highlights": [
+          {
+            "text": "overwhelm",
+            "key": "让……感到压力过大/吃不消",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-home-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-xmas26-c4",
+    "number": "EP 170",
+    "title": "圣诞暖心礼物：香薰煮锅、手工刺绣与回忆录食谱",
+    "speaker": "Holiday Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 149,
+    "durationLabel": "02:29",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-xmas26-c4.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-xmas26-c4.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-xmas26-c4.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Holiday Vlog",
+        "start": 0.65,
+        "end": 6.3,
+        "en": "So, in here is... I think that she got this from the same person, or like maybe this inspired the idea.",
+        "zh": "这个袋子里装的是……我觉得她应该是在同一家店买的，或者说就是这个给了她灵感。",
+        "highlights": [
+          {
+            "text": "inspired the idea",
+            "key": "启发了这个想法",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Holiday Vlog",
+        "start": 6.34,
+        "end": 6.76,
+        "en": "I don't know.",
+        "zh": "我也不确定。",
+        "highlights": [
+          {
+            "text": "I don't know",
+            "key": "我不确定",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Holiday Vlog",
+        "start": 6.76,
+        "end": 9.6,
+        "en": "This is a simmer pot.",
+        "zh": "这是一个香薰慢煮锅。",
+        "highlights": [
+          {
+            "text": "simmer pot",
+            "key": "香薰慢煮锅",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Holiday Vlog",
+        "start": 9.6,
+        "end": 12.25,
+        "en": "So, it's a glass pot that can go on the stove.",
+        "zh": "它就是一个可以直接放在炉灶上加热的玻璃锅。",
+        "highlights": [
+          {
+            "text": "go on the stove",
+            "key": "放在炉灶上煮",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Holiday Vlog",
+        "start": 12.25,
+        "end": 15.52,
+        "en": "I never actually made a simmer pot before, but I've always wanted to.",
+        "zh": "其实我以前从没自己煮过香薰锅，但一直很想试试。",
+        "highlights": [
+          {
+            "text": "always wanted to",
+            "key": "一直很想做",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Holiday Vlog",
+        "start": 15.52,
+        "end": 23.45,
+        "en": "I feel like that's such a fun thing to just have on, especially if I have people over and like I just want something like nice and cozy and smelling",
+        "zh": "我觉得在家里一直小火煮着特别有仪式感，尤其是有朋友来家里做客，想让屋里暖融融的、闻起来",
+        "highlights": [
+          {
+            "text": "have people over",
+            "key": "邀请朋友来家里做客",
+            "chip": "pink"
+          },
+          {
+            "text": "nice and cozy",
+            "key": "温馨舒适",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Holiday Vlog",
+        "start": 23.45,
+        "end": 24.25,
+        "en": "good in my home.",
+        "zh": "香香的时候。",
+        "highlights": [
+          {
+            "text": "in my home",
+            "key": "在自己家里",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Holiday Vlog",
+        "start": 24.25,
+        "end": 28.88,
+        "en": "So, she got me this pack of simmer pot mixes.",
+        "zh": "所以她还给我配了一套慢煮锅的香料包。",
+        "highlights": [
+          {
+            "text": "mixes",
+            "key": "混合配料包",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Holiday Vlog",
+        "start": 28.88,
+        "end": 31.2,
+        "en": "So, this one is Mistletoe Magic.",
+        "zh": "比如这一包叫‘槲寄生魔法’。",
+        "highlights": [
+          {
+            "text": "Mistletoe",
+            "key": "槲寄生",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Holiday Vlog",
+        "start": 31.21,
+        "end": 38.73,
+        "en": "It says on here that when you're done with it, you can strain the liquid and add honey and drink it for an",
+        "zh": "上面写着，等煮完之后，你可以把汤汁过滤出来，加点蜂蜜当成",
+        "highlights": [
+          {
+            "text": "strain the liquid",
+            "key": "把液体过滤出来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Holiday Vlog",
+        "start": 38.73,
+        "end": 40.08,
+        "en": "immune-boosting tea.",
+        "zh": "增强免疫力的茶饮来喝。",
+        "highlights": [
+          {
+            "text": "immune-boosting",
+            "key": "增强免疫力的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Holiday Vlog",
+        "start": 40.08,
+        "end": 41.76,
+        "en": "So, same with this one, Winter Wellness.",
+        "zh": "这一包‘冬日养生’也是一样的用法。",
+        "highlights": [
+          {
+            "text": "same with this one",
+            "key": "这个也一样",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Holiday Vlog",
+        "start": 41.76,
+        "end": 43.65,
+        "en": "Same idea, you can drink it.",
+        "zh": "同样的做法，煮完可以直接喝。",
+        "highlights": [
+          {
+            "text": "Same idea",
+            "key": "一样的思路/做法",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Holiday Vlog",
+        "start": 43.65,
+        "end": 47.21,
+        "en": "I never thought to do that, but I'm really excited to try it.",
+        "zh": "我以前从没想过还能这样喝，不过我超级期待试一试。",
+        "highlights": [
+          {
+            "text": "never thought to do that",
+            "key": "从没想过这么做",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Holiday Vlog",
+        "start": 47.21,
+        "end": 49.63,
+        "en": "And then there's a vanilla chai one as well.",
+        "zh": "另外还有一包香草印度香料茶风味的。",
+        "highlights": [
+          {
+            "text": "vanilla chai",
+            "key": "香草香料茶",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Holiday Vlog",
+        "start": 49.65,
+        "end": 53.05,
+        "en": "And then also in there, she got me this honey.",
+        "zh": "然后盒子里她还给我配了这瓶蜂蜜。",
+        "highlights": [
+          {
+            "text": "in there",
+            "key": "在里面",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Holiday Vlog",
+        "start": 53.52,
+        "end": 54.36,
+        "en": "Is this local?",
+        "zh": "这是本地产的吗？",
+        "highlights": [
+          {
+            "text": "local",
+            "key": "本地的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Holiday Vlog",
+        "start": 54.36,
+        "end": 58.76,
+        "en": "Yep, local honey in this little... I'm going to use this for coffee too, like honestly.",
+        "zh": "没错，小罐装的本地蜂蜜……说实话，我肯定也会拿它来调咖啡。",
+        "highlights": [
+          {
+            "text": "honestly",
+            "key": "说实话",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Holiday Vlog",
+        "start": 58.76,
+        "end": 62.04,
+        "en": "But you can add this to the simmer pot and then drink it like a tea, like I said.",
+        "zh": "不过就像我刚才说的，你可以把它加进慢煮锅的汁里当茶喝。",
+        "highlights": [
+          {
+            "text": "like I said",
+            "key": "就像我刚才说的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Holiday Vlog",
+        "start": 62.04,
+        "end": 67.52,
+        "en": "And then she also got me this little shot glass because the woman that she bought these from said that this is what she does.",
+        "zh": "她还给我买了这个小烈酒杯，因为卖香料包的那位女士说她自己平时就是这么喝的。",
+        "highlights": [
+          {
+            "text": "shot glass",
+            "key": "小一口杯/烈酒杯",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Holiday Vlog",
+        "start": 67.52,
+        "end": 72.08,
+        "en": "She takes a shot of the liquid and like adds honey to it and just like takes a shot every morning.",
+        "zh": "她每天早上都会舀一小杯煮好的香料水，加点蜂蜜，像喝浓缩饮一样一口干了。",
+        "highlights": [
+          {
+            "text": "takes a shot",
+            "key": "一口喝下一小杯",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Holiday Vlog",
+        "start": 72.08,
+        "end": 73.17,
+        "en": "I got my own wellness shots.",
+        "zh": "这下我有自己的专属养生浓缩饮了。",
+        "highlights": [
+          {
+            "text": "wellness shots",
+            "key": "养生浓缩饮",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Holiday Vlog",
+        "start": 73.17,
+        "end": 74.19,
+        "en": "We got wellness shots at home.",
+        "zh": "咱们在家就能喝上养生饮了。",
+        "highlights": [
+          {
+            "text": "at home",
+            "key": "在家里",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Holiday Vlog",
+        "start": 74.19,
+        "end": 78.96,
+        "en": "There's one more home item and it is truly so beautiful and one of a kind.",
+        "zh": "还有最后一件家居好物，真的美极了，而且独一无二。",
+        "highlights": [
+          {
+            "text": "one of a kind",
+            "key": "独一无二的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Holiday Vlog",
+        "start": 78.95,
+        "end": 83.42,
+        "en": "I actually might show you that last though, because I do have to get up to show you the whole thing.",
+        "zh": "不过那件我可能放到最后再展示，因为我得站起来才能把它的全貌拍给你们看。",
+        "highlights": [
+          {
+            "text": "get up",
+            "key": "起身/站起来",
+            "chip": "gold"
+          },
+          {
+            "text": "the whole thing",
+            "key": "整个全貌",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Holiday Vlog",
+        "start": 84.19,
+        "end": 91.79,
+        "en": "And I don't know how exactly I'm getting that home because it is heavy, but I love it so much and it will be coming home to",
+        "zh": "而且我还没想好到底怎么把它运回我家，因为它真的很沉，但我实在太喜欢了，无论如何我都会想办法把它",
+        "highlights": [
+          {
+            "text": "getting that home",
+            "key": "把那个带回家",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Holiday Vlog",
+        "start": 91.79,
+        "end": 92.79,
+        "en": "me some way, somehow.",
+        "zh": "带回自己家的。",
+        "highlights": [
+          {
+            "text": "some way, somehow",
+            "key": "千方百计/总会有办法",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Holiday Vlog",
+        "start": 92.79,
+        "end": 98.39,
+        "en": "I asked for some Rhode eye patches, like the under-eye masks, because I've never tried them before.",
+        "zh": "我许愿要了 Rhode 的眼膜贴，就是那种下眼睑急救眼膜，因为我以前从没用过。",
+        "highlights": [
+          {
+            "text": "eye patches",
+            "key": "眼膜贴",
+            "chip": "pink"
+          },
+          {
+            "text": "under-eye masks",
+            "key": "下眼睑护理膜",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Holiday Vlog",
+        "start": 98.39,
+        "end": 100.67,
+        "en": "And this is another thing that I just would not buy for myself.",
+        "zh": "这也是那种我自己平时舍不得下手买的东西。",
+        "highlights": [
+          {
+            "text": "buy for myself",
+            "key": "买给自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Holiday Vlog",
+        "start": 100.67,
+        "end": 102.26,
+        "en": "So, put on my Christmas list.",
+        "zh": "所以就把它写进了圣诞礼物清单里。",
+        "highlights": [
+          {
+            "text": "Christmas list",
+            "key": "圣诞愿望清单",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Holiday Vlog",
+        "start": 102.27,
+        "end": 103.51,
+        "en": "I'm really excited to try these.",
+        "zh": "我真的超级期待试试这些。",
+        "highlights": [
+          {
+            "text": "excited to try",
+            "key": "很期待尝试",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Holiday Vlog",
+        "start": 103.51,
+        "end": 104.27,
+        "en": "I hope they're good.",
+        "zh": "希望效果好用。",
+        "highlights": [
+          {
+            "text": "hope they're good",
+            "key": "希望它们好用",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Holiday Vlog",
+        "start": 104.27,
+        "end": 106.03,
+        "en": "Maybe I'll stick them in the fridge and try them out.",
+        "zh": "说不定我可以先放进冰箱冰一下再拿出来敷。",
+        "highlights": [
+          {
+            "text": "stick them in the fridge",
+            "key": "把它们放进冰箱",
+            "chip": "pink"
+          },
+          {
+            "text": "try them out",
+            "key": "试用一下",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Holiday Vlog",
+        "start": 106.03,
+        "end": 109.87,
+        "en": "And then I also asked for this little cross-stitch kit.",
+        "zh": "然后我还想要了这个小巧的十字绣材料包。",
+        "highlights": [
+          {
+            "text": "cross-stitch kit",
+            "key": "十字绣手工包",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Holiday Vlog",
+        "start": 109.87,
+        "end": 117.56,
+        "en": "I love getting a craft or an activity on Christmas that I can either do, like, while I'm home or just like have something fun to do and look forward to",
+        "zh": "我很喜欢在圣诞节收到这种手工或消遣活动类礼物，要么在老家过节时就能动手做，要么至少有个好玩的事可以期待着",
+        "highlights": [
+          {
+            "text": "craft or an activity",
+            "key": "手工或休闲活动",
+            "chip": "pink"
+          },
+          {
+            "text": "look forward to",
+            "key": "期待去做",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Holiday Vlog",
+        "start": 117.39,
+        "end": 117.87,
+        "en": "when I get back.",
+        "zh": "等回去以后慢慢做。",
+        "highlights": [
+          {
+            "text": "get back",
+            "key": "回去/回来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Holiday Vlog",
+        "start": 117.87,
+        "end": 120.39,
+        "en": "Comes with all the, like, supplies and everything, the embroidery hoop.",
+        "zh": "里面配套材料全都有，连绣花绷子也带了。",
+        "highlights": [
+          {
+            "text": "Comes with",
+            "key": "附带有……",
+            "chip": "pink"
+          },
+          {
+            "text": "embroidery hoop",
+            "key": "绣花绷子",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Holiday Vlog",
+        "start": 120.39,
+        "end": 124.15,
+        "en": "And I thought that I could put the finished product in my little reading corner.",
+        "zh": "而且我想等成品绣好以后，可以摆在我的小阅读角里。",
+        "highlights": [
+          {
+            "text": "finished product",
+            "key": "成品",
+            "chip": "gold"
+          },
+          {
+            "text": "reading corner",
+            "key": "阅读角",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Holiday Vlog",
+        "start": 124.15,
+        "end": 130.83,
+        "en": "I wanted something that would be, like, practical, like I could have fun making it, but then also hang it somewhere that it, like, would fit in already in my room.",
+        "zh": "我想选一个既实用又有意思的物件，制作过程很开心，做好后还能直接挂在房间里原本就很搭的角落。",
+        "highlights": [
+          {
+            "text": "practical",
+            "key": "实用的",
+            "chip": "teal"
+          },
+          {
+            "text": "fit in",
+            "key": "融为一体/很搭",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Holiday Vlog",
+        "start": 130.83,
+        "end": 133.15,
+        "en": "Finally, we have books.",
+        "zh": "最后要介绍的是书。",
+        "highlights": [
+          {
+            "text": "Finally",
+            "key": "最后",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Holiday Vlog",
+        "start": 133.15,
+        "end": 135.62,
+        "en": "I got three books and a cookbook.",
+        "zh": "我收到了三本普通读物和一本食谱书。",
+        "highlights": [
+          {
+            "text": "cookbook",
+            "key": "烹饪食谱书",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Holiday Vlog",
+        "start": 135.63,
+        "end": 136.19,
+        "en": "It's so funny.",
+        "zh": "特别搞笑的是。",
+        "highlights": [
+          {
+            "text": "so funny",
+            "key": "特别搞笑",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Holiday Vlog",
+        "start": 136.19,
+        "end": 137.03,
+        "en": "I opened this cookbook.",
+        "zh": "我拆开这本食谱书的时候，",
+        "highlights": [
+          {
+            "text": "opened",
+            "key": "拆开/打开",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Holiday Vlog",
+        "start": 137.03,
+        "end": 140.43,
+        "en": "I already have this because this is my friend Tori, actually.",
+        "zh": "其实我早就有这本了，因为作者就是我的朋友 Tori。",
+        "highlights": [
+          {
+            "text": "already have this",
+            "key": "已经有了这本",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Holiday Vlog",
+        "start": 140.43,
+        "end": 145.08,
+        "en": "I went to high school with Tori and she wrote a cookbook/memoir and I already bought it.",
+        "zh": "我和 Tori 是高中同学，她写了一本食谱兼回忆录，我之前早就买过了。",
+        "highlights": [
+          {
+            "text": "went to high school with",
+            "key": "和……是高中同学",
+            "chip": "gold"
+          },
+          {
+            "text": "memoir",
+            "key": "回忆录",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Holiday Vlog",
+        "start": 144.99,
+        "end": 148.67,
+        "en": "A cookbook memoir of protein balls, red flags and bite-sized life lessons.",
+        "zh": "《一本融合蛋白能量球、危险信号与浓缩人生感悟的食谱回忆录》。",
+        "highlights": [
+          {
+            "text": "red flags",
+            "key": "危险信号/警示红旗",
+            "chip": "teal"
+          },
+          {
+            "text": "bite-sized",
+            "key": "简短精悍的/一口大小的",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-xmas26-c4/master.m3u8"
+  },
+  {
+    "id": "new-vlog-xmas26-c3",
+    "number": "EP 169",
+    "title": "圣诞礼物开箱：袜子、皇后乐队T恤与护发好物",
+    "speaker": "Holiday Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-xmas26-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-xmas26-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-xmas26-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Holiday Vlog",
+        "start": 0.65,
+        "end": 6.69,
+        "en": "Something's wrong, but I cannot go a few months without my socks getting holes in them, and I have to keep throwing them away.",
+        "zh": "真不知道哪儿出问题了，我的袜子过不了几个月就会磨破洞，我只能不停地扔掉换新。",
+        "highlights": [
+          {
+            "text": "getting holes in them",
+            "key": "磨出洞来",
+            "chip": "gold"
+          },
+          {
+            "text": "throwing them away",
+            "key": "把它们扔掉",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Holiday Vlog",
+        "start": 6.73,
+        "end": 8.33,
+        "en": "I asked for some Bombas socks.",
+        "zh": "所以我许愿想要几双 Bombas 的袜子。",
+        "highlights": [
+          {
+            "text": "asked for",
+            "key": "许愿想要/索要",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Holiday Vlog",
+        "start": 8.33,
+        "end": 10.45,
+        "en": "These are the, uh, quarter.",
+        "zh": "这几双是中短筒款。",
+        "highlights": [
+          {
+            "text": "quarter",
+            "key": "中短筒（袜长）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Holiday Vlog",
+        "start": 10.45,
+        "end": 15.12,
+        "en": "So, I'm really excited about these, and I'm really, really, really, really hoping that these can last me.",
+        "zh": "所以收到它们我超开心，也真心祈祷这几双能耐穿一点。",
+        "highlights": [
+          {
+            "text": "last me",
+            "key": "够我穿很久/耐用",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Holiday Vlog",
+        "start": 15.13,
+        "end": 16.04,
+        "en": "They're like this",
+        "zh": "它们的长度大概到这个",
+        "highlights": [
+          {
+            "text": "like this",
+            "key": "大概像这样",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Holiday Vlog",
+        "start": 17.01,
+        "end": 19.81,
+        "en": "height, and I really, really like these ones.",
+        "zh": "高度，我真的非常非常喜欢这几双。",
+        "highlights": [
+          {
+            "text": "really, really like",
+            "key": "真的超级喜欢",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Holiday Vlog",
+        "start": 19.81,
+        "end": 22.72,
+        "en": "I do have a pair of Bombas socks, and they don't have holes in them yet.",
+        "zh": "我确实有一双 Bombas 袜子，到现在还没破洞呢。",
+        "highlights": [
+          {
+            "text": "a pair of",
+            "key": "一双……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Holiday Vlog",
+        "start": 22.73,
+        "end": 24.53,
+        "en": "So, I'm actually really excited to get socks.",
+        "zh": "所以收到袜子礼物其实让我超兴奋。",
+        "highlights": [
+          {
+            "text": "excited to get",
+            "key": "很高兴收到",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Holiday Vlog",
+        "start": 24.53,
+        "end": 25.33,
+        "en": "I'm an adult.",
+        "zh": "我已经是个成年人了。",
+        "highlights": [
+          {
+            "text": "an adult",
+            "key": "成年人",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Holiday Vlog",
+        "start": 25.33,
+        "end": 26.73,
+        "en": "That's just what... That's what it is.",
+        "zh": "大人嘛，就是会为这种实用礼物开心。",
+        "highlights": [
+          {
+            "text": "That's what it is",
+            "key": "事实就是这样",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Holiday Vlog",
+        "start": 26.73,
+        "end": 30.68,
+        "en": "Going along with socks, I got some cute fuzzy socks.",
+        "zh": "同样是袜子类，我还收到几双可爱的毛绒袜。",
+        "highlights": [
+          {
+            "text": "Going along with",
+            "key": "紧接着/同样是",
+            "chip": "teal"
+          },
+          {
+            "text": "fuzzy socks",
+            "key": "毛绒袜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Holiday Vlog",
+        "start": 30.69,
+        "end": 34.57,
+        "en": "There's little books, and then all of these, like, little books in the air.",
+        "zh": "上面有小书本的图案，还有好多像飘在空中的小书。",
+        "highlights": [
+          {
+            "text": "in the air",
+            "key": "在空中",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Holiday Vlog",
+        "start": 34.57,
+        "end": 35.53,
+        "en": "So freaking cute.",
+        "zh": "简直可爱到爆。",
+        "highlights": [
+          {
+            "text": "freaking cute",
+            "key": "超级可爱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Holiday Vlog",
+        "start": 35.53,
+        "end": 36.89,
+        "en": "So soft. I'm going to wear these to bed tonight.",
+        "zh": "太软乎了，我今晚就要穿着它们睡觉。",
+        "highlights": [
+          {
+            "text": "wear these to bed",
+            "key": "穿着这些去睡觉",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Holiday Vlog",
+        "start": 36.89,
+        "end": 42.89,
+        "en": "I think this is the only other apparel item that I got, but my dad saw this shirt.",
+        "zh": "我想这大概是我收到的最后一件服饰类礼物了，我爸看到了这件T恤。",
+        "highlights": [
+          {
+            "text": "apparel item",
+            "key": "服饰单品",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Holiday Vlog",
+        "start": 42.89,
+        "end": 45.33,
+        "en": "Queen live at Wembley Stadium.",
+        "zh": "皇后乐队温布利球场演唱会纪念款。",
+        "highlights": [
+          {
+            "text": "live at",
+            "key": "在……的现场演出",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Holiday Vlog",
+        "start": 45.33,
+        "end": 46.29,
+        "en": "Yeah, that's iconic.",
+        "zh": "是啊，那场太经典了。",
+        "highlights": [
+          {
+            "text": "iconic",
+            "key": "标志性的/经典的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Holiday Vlog",
+        "start": 46.29,
+        "end": 47.54,
+        "en": "I love Queen, and I love London.",
+        "zh": "我超爱皇后乐队，也超爱伦敦。",
+        "highlights": [
+          {
+            "text": "love Queen",
+            "key": "超爱皇后乐队",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Holiday Vlog",
+        "start": 47.53,
+        "end": 48.17,
+        "en": "I love Wembley.",
+        "zh": "我也爱温布利。",
+        "highlights": [
+          {
+            "text": "I love",
+            "key": "我超爱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Holiday Vlog",
+        "start": 48.17,
+        "end": 49.45,
+        "en": "Next theme is going to be hair.",
+        "zh": "下一个主题是护发类礼物。",
+        "highlights": [
+          {
+            "text": "Next theme",
+            "key": "下一个主题",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Holiday Vlog",
+        "start": 49.45,
+        "end": 56.85,
+        "en": "So, I am really trying to get on my hair journey of making my hair, like, softer, less frizzy.",
+        "zh": "最近我一直在认真护发，想让头发变得更柔顺、不那么毛躁。",
+        "highlights": [
+          {
+            "text": "hair journey",
+            "key": "护发进阶之路",
+            "chip": "pink"
+          },
+          {
+            "text": "less frizzy",
+            "key": "没那么毛躁",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Holiday Vlog",
+        "start": 56.85,
+        "end": 61.09,
+        "en": "I feel like my hair is frizzy as... So, I have heard people talk about this.",
+        "zh": "我觉得我的头发毛躁到不行，而我听说好多人都在推荐这个。",
+        "highlights": [
+          {
+            "text": "heard people talk about",
+            "key": "听大家讨论过",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Holiday Vlog",
+        "start": 61.09,
+        "end": 62.01,
+        "en": "I've never bought it.",
+        "zh": "我以前从来没买过。",
+        "highlights": [
+          {
+            "text": "never bought it",
+            "key": "从没买过",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Holiday Vlog",
+        "start": 62.01,
+        "end": 63.85,
+        "en": "Sorry, it's like reflective right now.",
+        "zh": "不好意思，这个瓶身现在有点反光。",
+        "highlights": [
+          {
+            "text": "reflective",
+            "key": "反光的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Holiday Vlog",
+        "start": 63.85,
+        "end": 65.37,
+        "en": "Okay. You can just... It's a mirror.",
+        "zh": "好吧，你们看……它亮得跟镜子一样。",
+        "highlights": [
+          {
+            "text": "It's a mirror",
+            "key": "简直像面镜子",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Holiday Vlog",
+        "start": 65.37,
+        "end": 69.57,
+        "en": "This is the Color Wow Dream Coat Supernatural Spray.",
+        "zh": "这是 Color Wow 的梦幻抗毛躁护发喷雾。",
+        "highlights": [
+          {
+            "text": "Supernatural Spray",
+            "key": "神奇护理喷雾",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Holiday Vlog",
+        "start": 69.57,
+        "end": 77.17,
+        "en": "From what I understand, I have to put this on when my hair is wet, and then I have to use tension, so like a round brush dryer thing, which I",
+        "zh": "据我了解，要在头发湿的时候喷上它，然后配合拉直的张力，就是用那种圆形吹风梳，我自己",
+        "highlights": [
+          {
+            "text": "From what I understand",
+            "key": "据我所知",
+            "chip": "teal"
+          },
+          {
+            "text": "round brush dryer",
+            "key": "圆形吹风卷发梳",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Holiday Vlog",
+        "start": 77.17,
+        "end": 83.97,
+        "en": "have, to like set it in, and then it's supposed to just, I don't know, humidity sealant, activated by heat, long-lasting.",
+        "zh": "正好有一把，用它定型进去，然后它好像就能防潮锁水、遇热激活，效果很持久。",
+        "highlights": [
+          {
+            "text": "set it in",
+            "key": "定型锁住",
+            "chip": "pink"
+          },
+          {
+            "text": "activated by heat",
+            "key": "遇热激活",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Holiday Vlog",
+        "start": 83.97,
+        "end": 84.8,
+        "en": "So, we'll see.",
+        "zh": "到时候拭目以待吧。",
+        "highlights": [
+          {
+            "text": "we'll see",
+            "key": "到时候再看效果",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Holiday Vlog",
+        "start": 84.81,
+        "end": 86.29,
+        "en": "We'll see if I can get myself a good blowout with this.",
+        "zh": "看看我用它能不能给自己吹出一个好看的蓬松直发造型。",
+        "highlights": [
+          {
+            "text": "a good blowout",
+            "key": "好看的吹风造型",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Holiday Vlog",
+        "start": 86.29,
+        "end": 87.37,
+        "en": "I've been wanting to try this.",
+        "zh": "我一直很想试试这款。",
+        "highlights": [
+          {
+            "text": "been wanting to try",
+            "key": "一直很想尝试",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Holiday Vlog",
+        "start": 87.37,
+        "end": 90.37,
+        "en": "I also got this volumizing mousse.",
+        "zh": "我还收到了这瓶丰盈蓬松慕斯。",
+        "highlights": [
+          {
+            "text": "volumizing mousse",
+            "key": "丰盈蓬松慕斯",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Holiday Vlog",
+        "start": 90.37,
+        "end": 98.01,
+        "en": "I've never thought to use mousse because it scared me, like washing my hair and then getting right out of the shower and putting product in my freshly washed hair, but right out of the shower, like my",
+        "zh": "我以前从没想过用慕斯，因为总有点抗拒——刚洗完澡出来就在刚洗净的头发上抹定型产品——但每次刚洗完头，我的",
+        "highlights": [
+          {
+            "text": "right out of the shower",
+            "key": "刚洗完澡出来",
+            "chip": "pink"
+          },
+          {
+            "text": "freshly washed hair",
+            "key": "刚洗净的头发",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Holiday Vlog",
+        "start": 98.01,
+        "end": 100.65,
+        "en": "hair has absolutely no volume.",
+        "zh": "头发就完全没有蓬松感。",
+        "highlights": [
+          {
+            "text": "absolutely no volume",
+            "key": "毫无蓬松感",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Holiday Vlog",
+        "start": 100.65,
+        "end": 102.53,
+        "en": "I have very fine hair.",
+        "zh": "我的发质非常细软。",
+        "highlights": [
+          {
+            "text": "fine hair",
+            "key": "细软发质",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Holiday Vlog",
+        "start": 102.53,
+        "end": 103.69,
+        "en": "I just have a lot of it.",
+        "zh": "只是发量比较多而已。",
+        "highlights": [
+          {
+            "text": "a lot of it",
+            "key": "发量很多",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Holiday Vlog",
+        "start": 103.69,
+        "end": 110.65,
+        "en": "I probably should get it trimmed at this point cuz it's just frizzy AF, and it's been a while since I've gotten it trimmed, but it doesn't hold a curl ever.",
+        "zh": "现在估计该去修剪一下了，因为发尾真的毛躁得不行，好久没修剪了，而且我的头发向来完全定不住卷。",
+        "highlights": [
+          {
+            "text": "get it trimmed",
+            "key": "修剪头发",
+            "chip": "gold"
+          },
+          {
+            "text": "hold a curl",
+            "key": "维持卷度",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Holiday Vlog",
+        "start": 110.65,
+        "end": 112.05,
+        "en": "Like even when it's dirty, it doesn't hold a curl.",
+        "zh": "哪怕头发没洗有点出油的时候，也一样留不住卷。",
+        "highlights": [
+          {
+            "text": "even when",
+            "key": "哪怕在……的时候",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Holiday Vlog",
+        "start": 112.05,
+        "end": 117.01,
+        "en": "So, I am really hoping that some mousse can help me maybe hold a curl.",
+        "zh": "所以我真心希望用点慕斯能帮我把卷度定住。",
+        "highlights": [
+          {
+            "text": "really hoping that",
+            "key": "真心希望",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Holiday Vlog",
+        "start": 117.01,
+        "end": 118.57,
+        "en": "We'll see, but I'm on my journey.",
+        "zh": "走着瞧吧，反正我已经开启护发模式了。",
+        "highlights": [
+          {
+            "text": "on my journey",
+            "key": "在我的进阶路上",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Holiday Vlog",
+        "start": 118.57,
+        "end": 120.53,
+        "en": "I'm trying to, like, get my... together.",
+        "zh": "我正在努力把状态调整好。",
+        "highlights": [
+          {
+            "text": "trying to",
+            "key": "正在努力",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Holiday Vlog",
+        "start": 120.53,
+        "end": 122.25,
+        "en": "My brother, I guess I'll just jump around.",
+        "zh": "我哥送的礼物，我就跳着顺序介绍了啊。",
+        "highlights": [
+          {
+            "text": "jump around",
+            "key": "跳着讲/穿插介绍",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Holiday Vlog",
+        "start": 122.25,
+        "end": 124.13,
+        "en": "This is also hair-related.",
+        "zh": "这个也和头发有关。",
+        "highlights": [
+          {
+            "text": "hair-related",
+            "key": "与护发相关的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Holiday Vlog",
+        "start": 124.13,
+        "end": 125.05,
+        "en": "I asked for these.",
+        "zh": "这几样是我主动要的。",
+        "highlights": [
+          {
+            "text": "asked for these",
+            "key": "主动要了这些",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Holiday Vlog",
+        "start": 125.05,
+        "end": 127.61,
+        "en": "I asked for them last year when my brother asked me what I wanted.",
+        "zh": "去年我哥问我想要什么礼物时，我就要了这个。",
+        "highlights": [
+          {
+            "text": "what I wanted",
+            "key": "我想要什么",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Holiday Vlog",
+        "start": 127.61,
+        "end": 135.37,
+        "en": "And so I was just like, 'Can we run it back this year?' because I... These are so expensive, but I absolutely love this shampoo",
+        "zh": "所以今年我就说：‘今年能再来一套同款吗？’因为这套真的太贵了，但我实在太爱这款洗发水",
+        "highlights": [
+          {
+            "text": "run it back",
+            "key": "再来一次/复购同款",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Holiday Vlog",
+        "start": 135.37,
+        "end": 138.24,
+        "en": "and conditioner, the Davines OI line.",
+        "zh": "和护发素了，就是 Davines 的 OI 系列。",
+        "highlights": [
+          {
+            "text": "conditioner",
+            "key": "护发素",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "speaker": "Holiday Vlog",
+        "start": 138.69,
+        "end": 142.77,
+        "en": "I have gone through several of the shampoo and conditioner and now they're so expensive.",
+        "zh": "我已经空瓶了好几套洗护，但现在涨得好贵。",
+        "highlights": [
+          {
+            "text": "gone through",
+            "key": "用完/空瓶",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "speaker": "Holiday Vlog",
+        "start": 142.77,
+        "end": 145.09,
+        "en": "Like I don't need them, but they are a fun treat.",
+        "zh": "倒也不是非用不可，但用起来就像一种很棒的犒劳。",
+        "highlights": [
+          {
+            "text": "a fun treat",
+            "key": "一种愉快的犒劳",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "speaker": "Holiday Vlog",
+        "start": 145.09,
+        "end": 147.17,
+        "en": "So like that's the type of thing that I would ask for for Christmas.",
+        "zh": "所以这就是我会在圣诞节愿望清单里要的东西。",
+        "highlights": [
+          {
+            "text": "the type of thing",
+            "key": "那一类东西",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "speaker": "Holiday Vlog",
+        "start": 147.17,
+        "end": 149.45,
+        "en": "And my brother came through.",
+        "zh": "而我哥真的超给力。",
+        "highlights": [
+          {
+            "text": "came through",
+            "key": "没让人失望/给力办到了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "speaker": "Holiday Vlog",
+        "start": 149.45,
+        "end": 150.01,
+        "en": "I'm so excited.",
+        "zh": "我太开心了。",
+        "highlights": [
+          {
+            "text": "so excited",
+            "key": "超级开心",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-xmas26-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-xmas26-c2",
+    "number": "EP 168",
+    "title": "圣诞礼物采购清单：羊绒衫与百搭基础款",
+    "speaker": "Holiday Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-xmas26-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-xmas26-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-xmas26-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Holiday Vlog",
+        "start": 0.65,
+        "end": 4.73,
+        "en": "I gifted my brother a cashmere sweater from Quince last year for Christmas and he loves it.",
+        "zh": "去年圣诞节我送了哥哥一件 Quince 的羊绒衫，他特别喜欢。",
+        "highlights": [
+          {
+            "text": "gifted",
+            "key": "赠送（礼物）",
+            "chip": "pink"
+          },
+          {
+            "text": "cashmere sweater",
+            "key": "羊绒衫",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Holiday Vlog",
+        "start": 4.77,
+        "end": 9.25,
+        "en": "It's one of his favorite pieces to wear, like one of the nicer pieces he has.",
+        "zh": "那是他最爱穿的单品之一，算是他衣柜里质感比较好的衣服了。",
+        "highlights": [
+          {
+            "text": "favorite pieces",
+            "key": "最爱的单品",
+            "chip": "gold"
+          },
+          {
+            "text": "nicer pieces",
+            "key": "质感更好的单品",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Holiday Vlog",
+        "start": 9.25,
+        "end": 11.25,
+        "en": "So I decided to get him another one.",
+        "zh": "所以我决定再给他买一件。",
+        "highlights": [
+          {
+            "text": "decided to",
+            "key": "决定去……",
+            "chip": "teal"
+          },
+          {
+            "text": "get him another one",
+            "key": "再给他买一件",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Holiday Vlog",
+        "start": 11.25,
+        "end": 15.53,
+        "en": "I did pull these out of the bags to show you them and I will be putting them right back in the bags and wrapping them up.",
+        "zh": "我把这些从袋子里拿出来给你们展示一下，待会儿就马上装回去包装好。",
+        "highlights": [
+          {
+            "text": "pull these out",
+            "key": "把这些拿出来",
+            "chip": "pink"
+          },
+          {
+            "text": "wrapping them up",
+            "key": "把它们包装起来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Holiday Vlog",
+        "start": 15.53,
+        "end": 17.56,
+        "en": "This is the sweater that I got him.",
+        "zh": "这就是我给他买的那件毛衣。",
+        "highlights": [
+          {
+            "text": "that I got him",
+            "key": "我给他买的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Holiday Vlog",
+        "start": 17.57,
+        "end": 19.81,
+        "en": "It is this beautiful olive color.",
+        "zh": "它是这种很好看的橄榄绿。",
+        "highlights": [
+          {
+            "text": "olive color",
+            "key": "橄榄绿色",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Holiday Vlog",
+        "start": 19.81,
+        "end": 21.21,
+        "en": "It's so light and soft.",
+        "zh": "它非常轻盈又柔软。",
+        "highlights": [
+          {
+            "text": "light and soft",
+            "key": "轻盈柔软",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Holiday Vlog",
+        "start": 21.21,
+        "end": 23.53,
+        "en": "I'm really, really excited to give this to him.",
+        "zh": "我真的超级期待把这个送给他。",
+        "highlights": [
+          {
+            "text": "really excited to",
+            "key": "特别期待去……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Holiday Vlog",
+        "start": 23.53,
+        "end": 31.21,
+        "en": "And then to go with that, I also grabbed him a cotton, just like, white T-shirt to go underneath because I feel like this is an essential.",
+        "zh": "然后为了搭配那件毛衣，我还顺手给他拿了一件纯棉白T恤当内搭，因为我觉得这简直是必备单品。",
+        "highlights": [
+          {
+            "text": "to go with that",
+            "key": "用来搭配那个",
+            "chip": "pink"
+          },
+          {
+            "text": "to go underneath",
+            "key": "穿在里面当内搭",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Holiday Vlog",
+        "start": 31.21,
+        "end": 36.24,
+        "en": "But I got him a nice, basic, classic, quality white cotton T-shirt to go underneath.",
+        "zh": "不过我给他挑了一件版型经典、质量不错的纯棉基础款白T恤做内搭。",
+        "highlights": [
+          {
+            "text": "classic, quality",
+            "key": "经典且有质感的",
+            "chip": "gold"
+          },
+          {
+            "text": "white cotton T-shirt",
+            "key": "纯棉白T恤",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Holiday Vlog",
+        "start": 36.24,
+        "end": 39.6,
+        "en": "And then I also found this sweater for my mom.",
+        "zh": "接着我还给我妈妈挑了这件毛衣。",
+        "highlights": [
+          {
+            "text": "found this sweater",
+            "key": "挑中了这件毛衣",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Holiday Vlog",
+        "start": 39.6,
+        "end": 42.27,
+        "en": "I am obsessed with Quince's cotton sweaters.",
+        "zh": "我简直迷上了 Quince 家的纯棉毛衣。",
+        "highlights": [
+          {
+            "text": "obsessed with",
+            "key": "对……着迷/超爱",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Holiday Vlog",
+        "start": 42.6,
+        "end": 44.43,
+        "en": "I have several of them at this point.",
+        "zh": "到现在为止我已经买了好几件了。",
+        "highlights": [
+          {
+            "text": "at this point",
+            "key": "到目前为止",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Holiday Vlog",
+        "start": 44.43,
+        "end": 46.48,
+        "en": "They're absolutely my favorite sweaters that I own.",
+        "zh": "它们绝对是我所有毛衣里最喜欢的一批。",
+        "highlights": [
+          {
+            "text": "absolutely my favorite",
+            "key": "绝对是我最爱的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Holiday Vlog",
+        "start": 46.48,
+        "end": 47.48,
+        "en": "They're so comfortable.",
+        "zh": "穿起来超级舒服。",
+        "highlights": [
+          {
+            "text": "so comfortable",
+            "key": "非常舒适",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Holiday Vlog",
+        "start": 47.48,
+        "end": 48.87,
+        "en": "I love wearing cotton.",
+        "zh": "我很喜欢穿纯棉材质。",
+        "highlights": [
+          {
+            "text": "wearing cotton",
+            "key": "穿纯棉衣物",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Holiday Vlog",
+        "start": 48.87,
+        "end": 52.16,
+        "en": "And I saw this one in this beautiful blue color.",
+        "zh": "然后我看到这件是这种非常漂亮的蓝色。",
+        "highlights": [
+          {
+            "text": "in this beautiful blue color",
+            "key": "这么漂亮的蓝色款",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Holiday Vlog",
+        "start": 52.16,
+        "end": 56.94,
+        "en": "My mom said that she wanted more, like, tops to wear, but I know she really loves comfort as well.",
+        "zh": "我妈说她想多添几件上衣，但我知道她也很讲究穿着舒适。",
+        "highlights": [
+          {
+            "text": "tops to wear",
+            "key": "日常穿的上衣",
+            "chip": "gold"
+          },
+          {
+            "text": "loves comfort",
+            "key": "喜欢舒适感",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Holiday Vlog",
+        "start": 57.43,
+        "end": 61.27,
+        "en": "So I got this for her and I think that she's going to love it.",
+        "zh": "所以我给她买了这件，我觉得她一定会喜欢。",
+        "highlights": [
+          {
+            "text": "going to love it",
+            "key": "一定会喜欢它",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Holiday Vlog",
+        "start": 61.27,
+        "end": 66.51,
+        "en": "I also meant to get this for her, but then I actually already wore it.",
+        "zh": "这件本来也是打算买给她的，但其实我自己已经穿过了。",
+        "highlights": [
+          {
+            "text": "meant to",
+            "key": "本来打算",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Holiday Vlog",
+        "start": 66.74,
+        "end": 67.81,
+        "en": "I wore it last week.",
+        "zh": "我上周就穿过一次了。",
+        "highlights": [
+          {
+            "text": "wore it",
+            "key": "穿过它",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Holiday Vlog",
+        "start": 67.81,
+        "end": 71.13,
+        "en": "I still might give it to her, but like, is that insane when I've already worn it?",
+        "zh": "我还是可能会送给她，不过我已经穿过了还送，是不是有点离谱？",
+        "highlights": [
+          {
+            "text": "is that insane",
+            "key": "那样是不是太离谱了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Holiday Vlog",
+        "start": 71.13,
+        "end": 72.74,
+        "en": "I sent her a photo of me wearing it.",
+        "zh": "我发了一张我穿着这件衣服的照片给她。",
+        "highlights": [
+          {
+            "text": "a photo of me wearing it",
+            "key": "我穿着它的照片",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Holiday Vlog",
+        "start": 72.74,
+        "end": 73.89,
+        "en": "She was like, 'I love that sweater.'",
+        "zh": "她当时就说：‘我好喜欢那件毛衣。’",
+        "highlights": [
+          {
+            "text": "She was like",
+            "key": "她当时就说",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Holiday Vlog",
+        "start": 73.89,
+        "end": 75.45,
+        "en": "I'm like, 'Yeah, it was supposed to be yours.'",
+        "zh": "我就说：‘对啊，那本来就是要送你的。’",
+        "highlights": [
+          {
+            "text": "supposed to be",
+            "key": "本来应该是",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Holiday Vlog",
+        "start": 75.45,
+        "end": 79.57,
+        "en": "It is this absolutely gorgeous cardigan.",
+        "zh": "这真的是一件超级精致漂亮的开衫。",
+        "highlights": [
+          {
+            "text": "absolutely gorgeous",
+            "key": "极其好看/绝美",
+            "chip": "gold"
+          },
+          {
+            "text": "cardigan",
+            "key": "开衫毛衣",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Holiday Vlog",
+        "start": 79.57,
+        "end": 82.18,
+        "en": "I love this kind of, like, neckline on a sweater.",
+        "zh": "我超喜欢毛衣上这种领口设计。",
+        "highlights": [
+          {
+            "text": "neckline",
+            "key": "领口设计",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Holiday Vlog",
+        "start": 82.18,
+        "end": 83.98,
+        "en": "It's so wintery and fun.",
+        "zh": "很有冬日氛围，又很俏皮。",
+        "highlights": [
+          {
+            "text": "wintery and fun",
+            "key": "很有冬日感又俏皮",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Holiday Vlog",
+        "start": 83.98,
+        "end": 87.22,
+        "en": "The buttons also are beautiful gold.",
+        "zh": "纽扣也是很精致的金色。",
+        "highlights": [
+          {
+            "text": "buttons",
+            "key": "纽扣",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Holiday Vlog",
+        "start": 87.22,
+        "end": 93.72,
+        "en": "Maybe I'll just bring it home and not, like, wrap it for her, but be like, 'Hey, this is the situation and maybe we can share it.'",
+        "zh": "也许我就直接带回家，不特地给她包起来了，就跟她说：‘嗨，情况就是这样，要不咱俩换着穿吧。’",
+        "highlights": [
+          {
+            "text": "bring it home",
+            "key": "把它带回家",
+            "chip": "teal"
+          },
+          {
+            "text": "this is the situation",
+            "key": "情况就是这样",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Holiday Vlog",
+        "start": 93.72,
+        "end": 96.53,
+        "en": "I also got this sweater that I'm wearing right now for myself.",
+        "zh": "另外我还给自己买了身上穿的这件毛衣。",
+        "highlights": [
+          {
+            "text": "wearing right now",
+            "key": "现在正穿着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Holiday Vlog",
+        "start": 96.69,
+        "end": 102.25,
+        "en": "This is a Mongolian cashmere short-sleeve, like, boxy sweater.",
+        "zh": "这是一件蒙古羊绒的短袖宽松方正版型毛衣。",
+        "highlights": [
+          {
+            "text": "short-sleeve",
+            "key": "短袖的",
+            "chip": "teal"
+          },
+          {
+            "text": "boxy sweater",
+            "key": "宽松方正版型毛衣",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Holiday Vlog",
+        "start": 102.25,
+        "end": 105.0,
+        "en": "But I feel like this is perfect, especially because I live in Charleston.",
+        "zh": "但我觉得这件特别适合我，尤其是因为我住在查尔斯顿。",
+        "highlights": [
+          {
+            "text": "especially because",
+            "key": "尤其是因为",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Holiday Vlog",
+        "start": 105.0,
+        "end": 108.92,
+        "en": "Even when it's supposed to be fall and winter, it still can be like 60, 70 degrees.",
+        "zh": "就算到了本该是秋冬的季节，这里气温也经常还有六七十华氏度。",
+        "highlights": [
+          {
+            "text": "supposed to be",
+            "key": "按理说应该是",
+            "chip": "teal"
+          },
+          {
+            "text": "60, 70 degrees",
+            "key": "六七十华氏度",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Holiday Vlog",
+        "start": 108.92,
+        "end": 111.07,
+        "en": "So I thought this would be super cute to wear to work, too.",
+        "zh": "所以我觉得穿这件去上班也会特别好看。",
+        "highlights": [
+          {
+            "text": "wear to work",
+            "key": "穿去上班",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Holiday Vlog",
+        "start": 111.07,
+        "end": 112.8,
+        "en": "I feel like I could really dress this up or down.",
+        "zh": "我觉得这件不管是正式场合还是休闲穿搭都能驾驭。",
+        "highlights": [
+          {
+            "text": "dress this up or down",
+            "key": "可正式可休闲地搭配",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Holiday Vlog",
+        "start": 112.8,
+        "end": 116.19,
+        "en": "And then lastly, I got another one of these cotton boxy T-shirts.",
+        "zh": "然后最后，我又入了一件这种纯棉宽松版型的T恤。",
+        "highlights": [
+          {
+            "text": "lastly",
+            "key": "最后",
+            "chip": "gold"
+          },
+          {
+            "text": "boxy T-shirts",
+            "key": "宽松方正版型T恤",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Holiday Vlog",
+        "start": 116.19,
+        "end": 120.56,
+        "en": "I got one in black, I want to say last month, and I absolutely love it.",
+        "zh": "我记得大概上个月买了一件黑色的，真的超级喜欢。",
+        "highlights": [
+          {
+            "text": "I want to say",
+            "key": "我记得大概是",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Holiday Vlog",
+        "start": 120.56,
+        "end": 121.72,
+        "en": "I've been wearing it so much.",
+        "zh": "这段时间我穿它的频率超高。",
+        "highlights": [
+          {
+            "text": "wearing it so much",
+            "key": "经常穿它",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Holiday Vlog",
+        "start": 121.72,
+        "end": 122.56,
+        "en": "These are just so comfortable.",
+        "zh": "这系列穿起来就是特别舒服。",
+        "highlights": [
+          {
+            "text": "just so comfortable",
+            "key": "实在太舒服了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Holiday Vlog",
+        "start": 122.56,
+        "end": 123.75,
+        "en": "This is the perfect T-shirt to me.",
+        "zh": "对我来说这就是最完美的T恤。",
+        "highlights": [
+          {
+            "text": "perfect T-shirt to me",
+            "key": "对我而言最完美的T恤",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Holiday Vlog",
+        "start": 123.75,
+        "end": 128.63,
+        "en": "Quince also offers free shipping and 365-day returns on all orders, which is amazing.",
+        "zh": "Quince 全场订单都支持免运费和 365 天无理由退货，这点真的太赞了。",
+        "highlights": [
+          {
+            "text": "free shipping",
+            "key": "免运费",
+            "chip": "gold"
+          },
+          {
+            "text": "365-day returns",
+            "key": "365天退货服务",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Holiday Vlog",
+        "start": 128.63,
+        "end": 131.12,
+        "en": "And they've started shipping to the UK and Canada as well.",
+        "zh": "而且他们现在也开始支持寄送到英国和加拿大了。",
+        "highlights": [
+          {
+            "text": "shipping to",
+            "key": "发货至/配送到",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Holiday Vlog",
+        "start": 131.12,
+        "end": 138.63,
+        "en": "I'm going to put a QR code somewhere here on the screen and you can download Quince's app and they actually have in-app exclusive deals if",
+        "zh": "我会在屏幕这附近放一个二维码，大家可以下载 Quince 的 App，如果你们",
+        "highlights": [
+          {
+            "text": "QR code",
+            "key": "二维码",
+            "chip": "gold"
+          },
+          {
+            "text": "exclusive deals",
+            "key": "专属优惠",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Holiday Vlog",
+        "start": 138.63,
+        "end": 139.24,
+        "en": "you get the app.",
+        "zh": "下载了 App，里面其实还有应用内专属折扣。",
+        "highlights": [
+          {
+            "text": "get the app",
+            "key": "下载这款应用",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Holiday Vlog",
+        "start": 139.24,
+        "end": 140.56,
+        "en": "It's free to get the app.",
+        "zh": "下载这个 App 是完全不收费的。",
+        "highlights": [
+          {
+            "text": "free to get",
+            "key": "可免费下载",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Holiday Vlog",
+        "start": 140.56,
+        "end": 144.6,
+        "en": "I'll put a link down in the description as well and also link everything that I just showed you.",
+        "zh": "我也会把链接放在下方简介栏里，并把刚才展示的所有单品链接都附上。",
+        "highlights": [
+          {
+            "text": "down in the description",
+            "key": "在下方简介栏里",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "speaker": "Holiday Vlog",
+        "start": 144.6,
+        "end": 145.24,
+        "en": "Love you, Quince.",
+        "zh": "爱你哦，Quince。",
+        "highlights": [
+          {
+            "text": "Love you",
+            "key": "爱你",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "speaker": "Holiday Vlog",
+        "start": 145.24,
+        "end": 147.59,
+        "en": "Thank you so much again for sponsoring a portion of today's video.",
+        "zh": "再次非常感谢你们赞助今天这期视频的部分内容。",
+        "highlights": [
+          {
+            "text": "sponsoring",
+            "key": "赞助",
+            "chip": "gold"
+          },
+          {
+            "text": "a portion of",
+            "key": "其中一部分",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "speaker": "Holiday Vlog",
+        "start": 147.6,
+        "end": 149.95,
+        "en": "So I think I'm probably just going to wear that sweater.",
+        "zh": "所以我想我大概就穿那件毛衣吧。",
+        "highlights": [
+          {
+            "text": "probably just going to",
+            "key": "大概就打算",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-xmas26-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-xmas26-c1",
+    "number": "EP 167",
+    "title": "平安夜派对筹备与惊喜送达的圣诞礼物",
+    "speaker": "Holiday Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-xmas26-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-xmas26-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-xmas26-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Holiday Vlog",
+        "start": 0.65,
+        "end": 2.13,
+        "en": "Good morning, everybody.",
+        "zh": "大家早安。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Holiday Vlog",
+        "start": 2.17,
+        "end": 4.37,
+        "en": "It is Christmas Eve.",
+        "zh": "今天是平安夜啦。",
+        "highlights": [
+          {
+            "text": "Christmas Eve",
+            "key": "平安夜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Holiday Vlog",
+        "start": 4.37,
+        "end": 5.72,
+        "en": "It's actually not morning anymore.",
+        "zh": "其实这会儿已经不算早上了。",
+        "highlights": [
+          {
+            "text": "anymore",
+            "key": "不再",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Holiday Vlog",
+        "start": 5.73,
+        "end": 9.89,
+        "en": "It is 1:12 p.m., but I am just now starting to get ready.",
+        "zh": "现在都下午一点十二分了，但我才刚刚开始收拾准备。",
+        "highlights": [
+          {
+            "text": "get ready",
+            "key": "做准备、收拾打扮",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Holiday Vlog",
+        "start": 9.89,
+        "end": 13.42,
+        "en": "I'm going over to our annual family Christmas Eve party.",
+        "zh": "我等会儿要去参加我们家一年一度的平安夜派对。",
+        "highlights": [
+          {
+            "text": "annual",
+            "key": "一年一度的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Holiday Vlog",
+        "start": 13.43,
+        "end": 16.37,
+        "en": "We're going earlier this year, so we're leaving at 3:00.",
+        "zh": "今年去得比往年早，三点就得出门。",
+        "highlights": [
+          {
+            "text": "leaving",
+            "key": "出发、离开",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Holiday Vlog",
+        "start": 16.37,
+        "end": 24.41,
+        "en": "I have a little under 2 hours to get myself ready, figure out what I'm going to wear, and make my yearly charcuterie",
+        "zh": "我还有不到两个小时的时间来收拾自己、想好穿什么，还要做我每年必做的冷切拼盘",
+        "highlights": [
+          {
+            "text": "figure out",
+            "key": "想好、弄清楚",
+            "chip": "teal"
+          },
+          {
+            "text": "charcuterie",
+            "key": "冷切肉奶酪拼盘",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Holiday Vlog",
+        "start": 24.41,
+        "end": 30.13,
+        "en": "board, which I honestly am honored when I get personally asked to do that every year because it makes me feel good.",
+        "zh": "说实话，每年都被专门点名让我来做这个拼盘，我觉得特别荣幸，心里美滋滋的。",
+        "highlights": [
+          {
+            "text": "honored",
+            "key": "感到荣幸的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Holiday Vlog",
+        "start": 30.13,
+        "end": 31.93,
+        "en": "It makes me feel like I'm good at it.",
+        "zh": "这让我觉得自己在这方面挺拿手的。",
+        "highlights": [
+          {
+            "text": "good at it",
+            "key": "擅长做某事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Holiday Vlog",
+        "start": 31.93,
+        "end": 39.09,
+        "en": "I spent the first part of the morning finishing up a video edit that I needed to get up today, and I posted that, and I feel so good.",
+        "zh": "一早上的大半时间我都在赶今天必须发的一支视频剪辑，刚刚发完，整个人神清气爽。",
+        "highlights": [
+          {
+            "text": "finishing up",
+            "key": "完成、收尾",
+            "chip": "gold"
+          },
+          {
+            "text": "posted",
+            "key": "发布",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Holiday Vlog",
+        "start": 39.09,
+        "end": 39.95,
+        "en": "I feel on top of the world.",
+        "zh": "我现在感觉爽翻了，仿佛站在世界之巅。",
+        "highlights": [
+          {
+            "text": "on top of the world",
+            "key": "欣喜若狂、感觉棒极了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Holiday Vlog",
+        "start": 39.95,
+        "end": 44.31,
+        "en": "Like the last actual deliverable that I had before Christmas.",
+        "zh": "那算是我圣诞节前最后一个正儿八经要交的稿了。",
+        "highlights": [
+          {
+            "text": "deliverable",
+            "key": "待交付成果/任务",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Holiday Vlog",
+        "start": 44.31,
+        "end": 50.83,
+        "en": "I still have another before the end of the year, but I am free to go for Christmas.",
+        "zh": "年底前其实还有一个任务，但整个圣诞假期我总算彻底自由了。",
+        "highlights": [
+          {
+            "text": "end of the year",
+            "key": "年底",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Holiday Vlog",
+        "start": 50.83,
+        "end": 55.63,
+        "en": "So today is going to be a very, very fun day, but also very jam-packed.",
+        "zh": "所以今天会是非常开心、但也安排得满满当当的一天。",
+        "highlights": [
+          {
+            "text": "jam-packed",
+            "key": "塞得满满当当的、日程极满",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Holiday Vlog",
+        "start": 55.63,
+        "end": 58.99,
+        "en": "We've got, like I said, Christmas Eve party.",
+        "zh": "就像我说的，我们有平安夜派对。",
+        "highlights": [
+          {
+            "text": "Christmas Eve party",
+            "key": "平安夜派对",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Holiday Vlog",
+        "start": 58.99,
+        "end": 60.11,
+        "en": "I make the board.",
+        "zh": "我负责做冷切拼盘。",
+        "highlights": [
+          {
+            "text": "make the board",
+            "key": "制作拼盘",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Holiday Vlog",
+        "start": 60.11,
+        "end": 65.43,
+        "en": "I'm going to go hang out with family, do our yearly gift exchange, gift kind of game.",
+        "zh": "我会去跟家人聚一聚，玩我们每年一次的交换礼物小游戏。",
+        "highlights": [
+          {
+            "text": "gift exchange",
+            "key": "交换礼物",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Holiday Vlog",
+        "start": 65.43,
+        "end": 67.35,
+        "en": "It's like white elephant-esque.",
+        "zh": "有点类似于“白象交换礼物”那种玩法。",
+        "highlights": [
+          {
+            "text": "white elephant-esque",
+            "key": "类似白象礼物的（趣味交换）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Holiday Vlog",
+        "start": 67.35,
+        "end": 75.11,
+        "en": "Everybody puts their name in when we get there, and then after we eat, we pick names, and then the gifts are given out in order of",
+        "zh": "大家一到场就把名字放进盒子里，吃完饭后开始抽签，然后礼物就按抽到",
+        "highlights": [
+          {
+            "text": "pick names",
+            "key": "抽签选名字",
+            "chip": "pink"
+          },
+          {
+            "text": "given out",
+            "key": "分发",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Holiday Vlog",
+        "start": 75.11,
+        "end": 76.51,
+        "en": "the names that are pulled.",
+        "zh": "名字的先后顺序依次派发。",
+        "highlights": [
+          {
+            "text": "pulled",
+            "key": "被抽出、被抽中",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Holiday Vlog",
+        "start": 76.51,
+        "end": 78.31,
+        "en": "And it is so much fun every year.",
+        "zh": "每年这个环节都特别好玩。",
+        "highlights": [
+          {
+            "text": "so much fun",
+            "key": "超级有趣",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Holiday Vlog",
+        "start": 78.31,
+        "end": 82.99,
+        "en": "I feel like I've vlogged bits and pieces of that in years past, and it is just a hoot and a holler.",
+        "zh": "我记得前几年的视频里好像也拍过零星片段，现场简直笑声不断、热闹极了。",
+        "highlights": [
+          {
+            "text": "bits and pieces",
+            "key": "零星片段",
+            "chip": "teal"
+          },
+          {
+            "text": "a hoot and a holler",
+            "key": "热闹非凡、爆笑连连",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Holiday Vlog",
+        "start": 82.99,
+        "end": 84.47,
+        "en": "So I'm very excited about that.",
+        "zh": "所以我对此超级期待。",
+        "highlights": [
+          {
+            "text": "excited about",
+            "key": "对……感到兴奋",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Holiday Vlog",
+        "start": 84.47,
+        "end": 88.14,
+        "en": "And then when we get home, I need to wrap all of my gifts.",
+        "zh": "等派对结束回到家，我还得把所有礼物都包装好。",
+        "highlights": [
+          {
+            "text": "wrap",
+            "key": "包装（礼物）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Holiday Vlog",
+        "start": 88.14,
+        "end": 90.7,
+        "en": "Every single gift that I have, I need to wrap.",
+        "zh": "我手头买的每一份礼物全都需要打包。",
+        "highlights": [
+          {
+            "text": "Every single",
+            "key": "每一个、所有",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Holiday Vlog",
+        "start": 90.7,
+        "end": 92.66,
+        "en": "Yeah, I just haven't had time.",
+        "zh": "对，我之前一直没抽出空来弄。",
+        "highlights": [
+          {
+            "text": "haven't had time",
+            "key": "一直没时间",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Holiday Vlog",
+        "start": 92.66,
+        "end": 94.69,
+        "en": "I got home 2 days ago.",
+        "zh": "我两天前才刚回到家。",
+        "highlights": [
+          {
+            "text": "got home",
+            "key": "回到家",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Holiday Vlog",
+        "start": 94.82,
+        "end": 96.77,
+        "en": "I was out of the house all day yesterday.",
+        "zh": "昨天又在外面跑了一整天。",
+        "highlights": [
+          {
+            "text": "out of the house",
+            "key": "出门在外",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Holiday Vlog",
+        "start": 97.38,
+        "end": 98.94,
+        "en": "I did have time to go to Trader Joe's yesterday.",
+        "zh": "不过昨天我倒是挤出时间去了趟缺德舅（Trader Joe's）超市。",
+        "highlights": [
+          {
+            "text": "Trader Joe's",
+            "key": "美国著名连锁超市缺德舅",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Holiday Vlog",
+        "start": 98.94,
+        "end": 105.17,
+        "en": "Thank God I made time in the day because I needed to go pick up all my charcuterie board supplies.",
+        "zh": "谢天谢地我抽出了时间，因为我得去采购做拼盘需要的所有食材。",
+        "highlights": [
+          {
+            "text": "made time",
+            "key": "抽出时间",
+            "chip": "teal"
+          },
+          {
+            "text": "supplies",
+            "key": "所需物品/食材",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Holiday Vlog",
+        "start": 105.46,
+        "end": 108.06,
+        "en": "And I love getting all my stuff for a board from Trader Joe's.",
+        "zh": "而且我特别喜欢在缺德舅买齐做拼盘的所有东西。",
+        "highlights": [
+          {
+            "text": "stuff",
+            "key": "东西、材料",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Holiday Vlog",
+        "start": 108.06,
+        "end": 109.7,
+        "en": "I just feel like they have the best stuff.",
+        "zh": "总觉得他们家的东西最好吃、最全。",
+        "highlights": [
+          {
+            "text": "the best stuff",
+            "key": "最棒的好货",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Holiday Vlog",
+        "start": 109.7,
+        "end": 113.89,
+        "en": "So I got everything that I needed for that, and I haven't wrapped a single friggin' thing.",
+        "zh": "所以拼盘要用的东西我是买齐了，但礼物却连一件都没来得及包。",
+        "highlights": [
+          {
+            "text": "friggin'",
+            "key": "（口语强调）压根儿、他妈的（委婉语）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Holiday Vlog",
+        "start": 114.06,
+        "end": 117.86,
+        "en": "So I have been ordering my gifts to my parents' house, so I've got like a pile over here.",
+        "zh": "我一直把网购的礼物直接寄到爸妈家，所以这边已经堆了一大摞了。",
+        "highlights": [
+          {
+            "text": "ordering",
+            "key": "网购下单",
+            "chip": "pink"
+          },
+          {
+            "text": "a pile",
+            "key": "一大堆",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Holiday Vlog",
+        "start": 117.86,
+        "end": 125.73,
+        "en": "And oh my god, I said a couple vlogs ago that I ordered a suitcase for my brother, and it told me when I ordered it that it would be here",
+        "zh": "天哪，前几支视频里我还提过给弟弟订了个行李箱，下单时系统明明写着能赶在",
+        "highlights": [
+          {
+            "text": "suitcase",
+            "key": "行李箱",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Holiday Vlog",
+        "start": 126.02,
+        "end": 127.12,
+        "en": "by Christmas Eve.",
+        "zh": "平安夜之前送到。",
+        "highlights": [
+          {
+            "text": "by Christmas Eve",
+            "key": "在平安夜前",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Holiday Vlog",
+        "start": 127.12,
+        "end": 129.76,
+        "en": "And then I checked the tracking, and it said it was going to be after Christmas.",
+        "zh": "结果后来我查物流，上面却显示要等到圣诞节之后才到。",
+        "highlights": [
+          {
+            "text": "checked the tracking",
+            "key": "查询物流信息",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Holiday Vlog",
+        "start": 129.76,
+        "end": 134.72,
+        "en": "And then they sent an email being like, \"I'm so sorry,\" basically that it's not going to be here by Christmas.",
+        "zh": "然后商家还发邮件来，意思就是“非常抱歉，这件货圣诞节前赶不到了”。",
+        "highlights": [
+          {
+            "text": "sent an email",
+            "key": "发了一封邮件",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Holiday Vlog",
+        "start": 134.72,
+        "end": 137.28,
+        "en": "Like, \"We tried, but here's a gift card because we feel bad.\"",
+        "zh": "语气大概就是：“我们尽力了，实在过意不去，送您一张礼品卡吧。”",
+        "highlights": [
+          {
+            "text": "gift card",
+            "key": "礼品卡",
+            "chip": "pink"
+          },
+          {
+            "text": "feel bad",
+            "key": "感到愧疚/抱歉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Holiday Vlog",
+        "start": 137.28,
+        "end": 138.59,
+        "en": "It showed up today.",
+        "zh": "结果它今天竟然送到了！",
+        "highlights": [
+          {
+            "text": "showed up",
+            "key": "出现、送到",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Holiday Vlog",
+        "start": 139.52,
+        "end": 141.88,
+        "en": "It's here. I'm like, it's a Christmas miracle.",
+        "zh": "它真到了！我心想，这简直是圣诞奇迹啊。",
+        "highlights": [
+          {
+            "text": "Christmas miracle",
+            "key": "圣诞奇迹",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Holiday Vlog",
+        "start": 141.88,
+        "end": 142.52,
+        "en": "This is insane.",
+        "zh": "这也太离谱、太惊喜了。",
+        "highlights": [
+          {
+            "text": "insane",
+            "key": "太疯狂/不可思议了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Holiday Vlog",
+        "start": 142.52,
+        "end": 143.84,
+        "en": "So I'm going to wrap—I'm so happy.",
+        "zh": "所以我这就去包装——我太开心了。",
+        "highlights": [
+          {
+            "text": "happy",
+            "key": "开心的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Holiday Vlog",
+        "start": 143.84,
+        "end": 146.64,
+        "en": "That's the last gift that I had that I was waiting on.",
+        "zh": "那本来是我一直在等的最后一份礼物了。",
+        "highlights": [
+          {
+            "text": "waiting on",
+            "key": "等待着……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Holiday Vlog",
+        "start": 146.64,
+        "end": 147.92,
+        "en": "Little did I know this was not true.",
+        "zh": "殊不知，事实并非如此。",
+        "highlights": [
+          {
+            "text": "Little did I know",
+            "key": "殊不知、我哪里知道",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Holiday Vlog",
+        "start": 147.92,
+        "end": 149.88,
+        "en": "I ordered one of my mom's gifts from Macy's.",
+        "zh": "我还在梅西百货给妈妈订了另一份礼物呢。",
+        "highlights": [
+          {
+            "text": "ordered",
+            "key": "订购",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-xmas26-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-summer-c4",
+    "number": "EP 166",
+    "title": "复古背心与城市漫步时的夏日歌单",
+    "speaker": "Summer Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 145,
+    "durationLabel": "02:25",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-summer-c4.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-summer-c4.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-summer-c4.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Summer Vlog",
+        "start": 0.65,
+        "end": 6.29,
+        "en": "I believe they're from when she was in Vietnam or maybe when she first immigrated to California.",
+        "zh": "我猜这些衣服是妈妈当年在越南时买的，或者是她刚移民到加州那会儿的。",
+        "highlights": [
+          {
+            "text": "immigrated to",
+            "key": "移民到",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Summer Vlog",
+        "start": 6.33,
+        "end": 13.93,
+        "en": "And the fact that they've lasted throughout all the years and been passed down to me, and it's a tank top, I feel like tank tops are most prone",
+        "zh": "重点是它们穿了这么多年依然完好，还传到了我手里；要知道它只是一件背心，我觉得背心平时最容易",
+        "highlights": [
+          {
+            "text": "passed down",
+            "key": "传下来",
+            "chip": "teal"
+          },
+          {
+            "text": "tank top",
+            "key": "无袖背心",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Summer Vlog",
+        "start": 13.93,
+        "end": 16.73,
+        "en": "to like wear, just speaks to the quality of it.",
+        "zh": "磨损了，这正说明它的质量有多好。",
+        "highlights": [
+          {
+            "text": "wear",
+            "key": "磨损",
+            "chip": "pink"
+          },
+          {
+            "text": "speaks to",
+            "key": "足见、说明了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Summer Vlog",
+        "start": 16.73,
+        "end": 18.29,
+        "en": "So, they're very special to me.",
+        "zh": "所以它们对我来说意义非凡。",
+        "highlights": [
+          {
+            "text": "special to me",
+            "key": "对我很特别",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Summer Vlog",
+        "start": 18.29,
+        "end": 22.17,
+        "en": "And because I have more arm tattoos now, I just like showing them off.",
+        "zh": "而且现在我手臂上的纹身变多了，我就喜欢穿背心把它们秀出来。",
+        "highlights": [
+          {
+            "text": "tattoos",
+            "key": "纹身",
+            "chip": "pink"
+          },
+          {
+            "text": "showing them off",
+            "key": "展示、炫耀",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Summer Vlog",
+        "start": 22.17,
+        "end": 23.45,
+        "en": "That is the accessory.",
+        "zh": "纹身本身就是我的配饰。",
+        "highlights": [
+          {
+            "text": "accessory",
+            "key": "配饰",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Summer Vlog",
+        "start": 23.45,
+        "end": 26.85,
+        "en": "My latest one, she's a little crusty because it's healing right now.",
+        "zh": "最新刺的这个现在有点结痂，因为还在恢复期。",
+        "highlights": [
+          {
+            "text": "crusty",
+            "key": "结痂的、粗糙的",
+            "chip": "pink"
+          },
+          {
+            "text": "healing",
+            "key": "愈合中",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Summer Vlog",
+        "start": 26.85,
+        "end": 29.41,
+        "en": "It's from Gabby, aka Gentle Oriental.",
+        "zh": "是 Gabby 帮我纹的，她的账号叫 Gentle Oriental。",
+        "highlights": [
+          {
+            "text": "aka",
+            "key": "又名、即",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Summer Vlog",
+        "start": 29.41,
+        "end": 34.93,
+        "en": "This is a flash that they designed for Halloween last year, and it's a black cat being scared.",
+        "zh": "这是她去年万圣节设计的现成手稿图，是一只受惊炸毛的黑猫。",
+        "highlights": [
+          {
+            "text": "flash",
+            "key": "纹身手稿现图",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Summer Vlog",
+        "start": 34.93,
+        "end": 37.25,
+        "en": "I can't believe it took me so long to get a cat tattoo.",
+        "zh": "真不敢相信我过了这么久才纹一只猫咪。",
+        "highlights": [
+          {
+            "text": "took me so long",
+            "key": "花了我这么久",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Summer Vlog",
+        "start": 37.25,
+        "end": 40.66,
+        "en": "Of course, when I go out and get sun exposure, I have to make sure this is covered up.",
+        "zh": "当然啦，出门晒太阳的时候我一定要把它遮好。",
+        "highlights": [
+          {
+            "text": "sun exposure",
+            "key": "日晒",
+            "chip": "gold"
+          },
+          {
+            "text": "covered up",
+            "key": "遮盖起来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Summer Vlog",
+        "start": 40.65,
+        "end": 44.69,
+        "en": "But at night time or when I'm indoors, I'm like, \"Yay, look at my new tattoo.",
+        "zh": "不过到了晚上或者待在室内时，我就会得意地说：“耶，快看我的新纹身！",
+        "highlights": [
+          {
+            "text": "indoors",
+            "key": "在室内",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Summer Vlog",
+        "start": 44.69,
+        "end": 48.01,
+        "en": "Did you know I got a new tattoo?\" And I love living in a walkable city, okay?",
+        "zh": "你知道我纹了个新纹身吗？”而且我超爱住在适合步行的城市里，懂吗？",
+        "highlights": [
+          {
+            "text": "walkable city",
+            "key": "适合步行的城市",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Summer Vlog",
+        "start": 48.01,
+        "end": 55.6,
+        "en": "Imagine me, I have my tank top on, my bag on, the sky is blue, it's clear, the weather is 70°, it's perfect,",
+        "zh": "想象一下：我穿着背心、背着包，天空湛蓝清澈，气温七十华氏度（约21℃），完美极了，",
+        "highlights": [
+          {
+            "text": "clear",
+            "key": "晴朗清澈的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Summer Vlog",
+        "start": 55.61,
+        "end": 59.93,
+        "en": "and I have the best album soundtracking my power walk to the train station.",
+        "zh": "耳机里还放着最棒的专辑，为我快步走向地铁站的这段路配上专属背景乐。",
+        "highlights": [
+          {
+            "text": "soundtracking",
+            "key": "为……配乐",
+            "chip": "teal"
+          },
+          {
+            "text": "power walk",
+            "key": "健步快走",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Summer Vlog",
+        "start": 59.93,
+        "end": 68.29,
+        "en": "I don't know the technology behind it or any terminology, but the sound quality of the Technics are so",
+        "zh": "我不懂背后的什么黑科技或专业术语，但 Technics 这款耳机的音质",
+        "highlights": [
+          {
+            "text": "terminology",
+            "key": "专业术语",
+            "chip": "pink"
+          },
+          {
+            "text": "sound quality",
+            "key": "音质",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Summer Vlog",
+        "start": 68.29,
+        "end": 71.69,
+        "en": "much better than any other wireless earbud I've ever used.",
+        "zh": "真的比我用过的任何一款无线耳机都要好太多。",
+        "highlights": [
+          {
+            "text": "wireless earbud",
+            "key": "无线耳机",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Summer Vlog",
+        "start": 71.69,
+        "end": 76.65,
+        "en": "The standout feature of these for me is the high-fidelity listening experience.",
+        "zh": "对我来说，它最突出的亮点就是高保真的听觉体验。",
+        "highlights": [
+          {
+            "text": "standout feature",
+            "key": "突出亮点",
+            "chip": "pink"
+          },
+          {
+            "text": "high-fidelity",
+            "key": "高保真的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Summer Vlog",
+        "start": 76.65,
+        "end": 84.21,
+        "en": "So, it's not the best with noise cancellation, but what I value is being able to hear music clearly without like really driving the",
+        "zh": "虽然它的降噪不算顶尖，但我看重的是不用拼命把音量",
+        "highlights": [
+          {
+            "text": "noise cancellation",
+            "key": "降噪",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Summer Vlog",
+        "start": 84.21,
+        "end": 88.01,
+        "en": "volume up, which is what I found I have to do with my AirPods.",
+        "zh": "开得很大声就能把音乐听得很清晰，以前用 AirPods 我就总得开大音量。",
+        "highlights": [
+          {
+            "text": "volume up",
+            "key": "调高音量",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Summer Vlog",
+        "start": 88.01,
+        "end": 91.61,
+        "en": "And the design feels very chic, but still a little bit understated.",
+        "zh": "而且它的外观设计很别致，同时又带着一点低调质感。",
+        "highlights": [
+          {
+            "text": "chic",
+            "key": "别致时髦的",
+            "chip": "teal"
+          },
+          {
+            "text": "understated",
+            "key": "低调内敛的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Summer Vlog",
+        "start": 91.61,
+        "end": 96.32,
+        "en": "I like that the earbud is a matte silver, so it usually matches my ear jewelry.",
+        "zh": "我很喜欢它哑光银的配色，平时正好能和我的耳饰很搭。",
+        "highlights": [
+          {
+            "text": "matte silver",
+            "key": "哑光银",
+            "chip": "pink"
+          },
+          {
+            "text": "matches",
+            "key": "搭配、相称",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Summer Vlog",
+        "start": 96.37,
+        "end": 102.05,
+        "en": "And as for the albums I'm power walking to, I have been using this listening app called Qobuz.",
+        "zh": "至于我快走时听的专辑，我最近一直在用一款叫 Qobuz 的听歌软件。",
+        "highlights": [
+          {
+            "text": "as for",
+            "key": "至于",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Summer Vlog",
+        "start": 102.05,
+        "end": 105.01,
+        "en": "First up, we got Stage Girl by Eli.",
+        "zh": "首先推荐的是 Eli 的《Stage Girl》。",
+        "highlights": [
+          {
+            "text": "First up",
+            "key": "首先登场的是",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Summer Vlog",
+        "start": 105.01,
+        "end": 109.61,
+        "en": "I love Eli; she is making pop music fun and pop again.",
+        "zh": "我超爱 Eli，她让流行音乐重新变得既有趣又够流行。",
+        "highlights": [
+          {
+            "text": "pop music",
+            "key": "流行音乐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Summer Vlog",
+        "start": 109.61,
+        "end": 114.13,
+        "en": "And she embodies 2000s pop star womanhood, girlhood.",
+        "zh": "而且她身上完美体现了千禧年代流行女歌手的那种女性魅力与少女感。",
+        "highlights": [
+          {
+            "text": "embodies",
+            "key": "体现、化身",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Summer Vlog",
+        "start": 114.13,
+        "end": 118.45,
+        "en": "My favorite songs are Stars, Marianne, I Wish I Was a Girl.",
+        "zh": "我最喜欢的几首是《Stars》《Marianne》和《I Wish I Was a Girl》。",
+        "highlights": [
+          {
+            "text": "favorite",
+            "key": "最喜欢的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Summer Vlog",
+        "start": 118.45,
+        "end": 122.01,
+        "en": "And we got Kehlani, the self-titled album by Kehlani.",
+        "zh": "还有 Kehlani 的同名专辑《Kehlani》。",
+        "highlights": [
+          {
+            "text": "self-titled album",
+            "key": "同名专辑",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Summer Vlog",
+        "start": 122.01,
+        "end": 129.61,
+        "en": "For a body of work that has so many features on it, I think that Kehlani balances paying homage to the greats",
+        "zh": "作为一张有这么多合作歌手助阵的作品，我觉得 Kehlani 很好地平衡了向前辈致敬与自我表达——",
+        "highlights": [
+          {
+            "text": "body of work",
+            "key": "作品集/整张专辑",
+            "chip": "gold"
+          },
+          {
+            "text": "paying homage to",
+            "key": "向……致敬",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Summer Vlog",
+        "start": 129.61,
+        "end": 137.01,
+        "en": "in her industry, in her genres, while still keeping a piece of herself and her story in every song.",
+        "zh": "既致敬了业内和同流派的传奇人物，又在每首歌里保留了她自己的印记和故事。",
+        "highlights": [
+          {
+            "text": "genres",
+            "key": "音乐流派",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Summer Vlog",
+        "start": 137.01,
+        "end": 140.57,
+        "en": "And last but not least, Midnight Sun: Girls Trip by Zara Larsson.",
+        "zh": "最后压轴的是 Zara Larsson 的《Midnight Sun: Girls Trip》。",
+        "highlights": [
+          {
+            "text": "last but not least",
+            "key": "最后但同样重要的是",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Summer Vlog",
+        "start": 140.57,
+        "end": 144.25,
+        "en": "I mean, if we want to talk about albums that are perfect for summer, this is the one.",
+        "zh": "真的，要聊到最适合夏天的专辑，非这张莫属了。",
+        "highlights": [
+          {
+            "text": "this is the one",
+            "key": "就是它了、非它莫属",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-summer-c4/master.m3u8"
+  },
+  {
+    "id": "new-vlog-summer-c3",
+    "number": "EP 165",
+    "title": "夏日通勤包袋里的胶片相机与持妆好物",
+    "speaker": "Summer Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 146,
+    "durationLabel": "02:26",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-summer-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-summer-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-summer-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Summer Vlog",
+        "start": 0.65,
+        "end": 6.21,
+        "en": "And my second bag is this Loewe x Junya Watanabe collaboration.",
+        "zh": "我的第二个包包是这款 Loewe 和渡边淳弥的联名款。",
+        "highlights": [
+          {
+            "text": "collaboration",
+            "key": "联名款、合作",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Summer Vlog",
+        "start": 6.25,
+        "end": 7.41,
+        "en": "I found this at Tokyo 7.",
+        "zh": "这是我在 Tokyo 7 淘到的。",
+        "highlights": [
+          {
+            "text": "found",
+            "key": "淘到、发现",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Summer Vlog",
+        "start": 7.41,
+        "end": 9.61,
+        "en": "If you're in New York, you know what Tokyo 7 is.",
+        "zh": "如果你在纽约，肯定知道 Tokyo 7 这家中古店。",
+        "highlights": [
+          {
+            "text": "in New York",
+            "key": "在纽约",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Summer Vlog",
+        "start": 9.61,
+        "end": 11.21,
+        "en": "This bag is me in a bag.",
+        "zh": "这只包简直就是“包如其人”。",
+        "highlights": [
+          {
+            "text": "me in a bag",
+            "key": "包如其人、完全写着我的名字",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Summer Vlog",
+        "start": 11.21,
+        "end": 14.29,
+        "en": "I love the multi-material patchwork.",
+        "zh": "我超爱这种多材质拼接的设计。",
+        "highlights": [
+          {
+            "text": "patchwork",
+            "key": "拼布、拼接设计",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Summer Vlog",
+        "start": 14.29,
+        "end": 21.85,
+        "en": "It's denim on the front with bits of suede and tartan, polka dot, and on the back, it's black leather.",
+        "zh": "正面是牛仔布搭配一点麂皮、苏格兰格纹和波点元素，背面则是黑色皮革。",
+        "highlights": [
+          {
+            "text": "suede",
+            "key": "麂皮",
+            "chip": "pink"
+          },
+          {
+            "text": "polka dot",
+            "key": "波点图案",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Summer Vlog",
+        "start": 21.85,
+        "end": 29.53,
+        "en": "It has two very spacious main pockets, and to match that theme, my friend picked me up a Korea-exclusive",
+        "zh": "它有两个特别宽敞的主袋，为了呼应这个风格，我朋友还帮我买了一只韩国限定的",
+        "highlights": [
+          {
+            "text": "spacious",
+            "key": "宽敞的",
+            "chip": "gold"
+          },
+          {
+            "text": "picked me up",
+            "key": "顺便帮我买了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Summer Vlog",
+        "start": 29.53,
+        "end": 33.41,
+        "en": "Miffy plushie. This is Melanie in overalls and a backward cap.",
+        "zh": "米菲毛绒挂件。这其实是穿背带裤、反戴鸭舌帽的梅拉妮。",
+        "highlights": [
+          {
+            "text": "plushie",
+            "key": "毛绒玩偶",
+            "chip": "teal"
+          },
+          {
+            "text": "overalls",
+            "key": "背带裤",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Summer Vlog",
+        "start": 33.41,
+        "end": 35.08,
+        "en": "I feel like this is me.",
+        "zh": "我觉得这简直就是我本人。",
+        "highlights": [
+          {
+            "text": "feel like",
+            "key": "觉得",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Summer Vlog",
+        "start": 35.37,
+        "end": 35.77,
+        "en": "This is me.",
+        "zh": "这就是我本我。",
+        "highlights": [
+          {
+            "text": "This is me",
+            "key": "这就是我",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Summer Vlog",
+        "start": 35.77,
+        "end": 43.37,
+        "en": "When I saw it, I was like, \"Man, am I not going to pay an eBay reseller like $60 to get this right now?\" But then I remembered my friend was in Korea, so I asked",
+        "zh": "我当时看到就心想：“天哪，我岂不是要花六十美元在 eBay 上找黄牛买了吗？”但随即想起朋友刚好在韩国，就拜托",
+        "highlights": [
+          {
+            "text": "reseller",
+            "key": "转售商、黄牛",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Summer Vlog",
+        "start": 43.37,
+        "end": 44.77,
+        "en": "him to pick one up for me.",
+        "zh": "他顺路帮我带了一个。",
+        "highlights": [
+          {
+            "text": "pick one up",
+            "key": "顺便买一个",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Summer Vlog",
+        "start": 44.77,
+        "end": 45.69,
+        "en": "Thank you, Ethan.",
+        "zh": "谢谢你，伊桑。",
+        "highlights": [
+          {
+            "text": "Thank you",
+            "key": "谢谢你",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Summer Vlog",
+        "start": 45.69,
+        "end": 46.37,
+        "en": "You're the best.",
+        "zh": "你太棒了。",
+        "highlights": [
+          {
+            "text": "the best",
+            "key": "最棒的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Summer Vlog",
+        "start": 46.37,
+        "end": 48.81,
+        "en": "And some things I keep in my bag: my film camera.",
+        "zh": "再看看我包里常备的东西：首先是我的胶片相机。",
+        "highlights": [
+          {
+            "text": "film camera",
+            "key": "胶片相机",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Summer Vlog",
+        "start": 48.81,
+        "end": 54.13,
+        "en": "My first film camera was manual, and I think having a point-and-shoot makes me use it a lot more.",
+        "zh": "我的第一台胶片机是纯手动的，我觉得换台傻瓜机反而会让我更频繁地拿出来拍。",
+        "highlights": [
+          {
+            "text": "manual",
+            "key": "手动的",
+            "chip": "teal"
+          },
+          {
+            "text": "point-and-shoot",
+            "key": "傻瓜相机、便携自动相机",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Summer Vlog",
+        "start": 54.13,
+        "end": 55.61,
+        "en": "Plus, my manual's broken right now.",
+        "zh": "而且我那台手动机现在也坏了。",
+        "highlights": [
+          {
+            "text": "broken",
+            "key": "坏掉的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Summer Vlog",
+        "start": 55.61,
+        "end": 56.56,
+        "en": "I need to go get it fixed.",
+        "zh": "我得拿去修一下了。",
+        "highlights": [
+          {
+            "text": "get it fixed",
+            "key": "拿去修理",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Summer Vlog",
+        "start": 56.57,
+        "end": 58.85,
+        "en": "This is the Yashica T4 Zoom.",
+        "zh": "这台是雅西卡 T4 变焦版。",
+        "highlights": [
+          {
+            "text": "Zoom",
+            "key": "变焦版",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Summer Vlog",
+        "start": 58.85,
+        "end": 60.21,
+        "en": "You can find it on eBay.",
+        "zh": "在 eBay 上就能买到。",
+        "highlights": [
+          {
+            "text": "find it",
+            "key": "找到它",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Summer Vlog",
+        "start": 60.21,
+        "end": 66.73,
+        "en": "If you want to get into film, just know it's going to be expensive, and the lab that you go to to get your film developed matters.",
+        "zh": "如果你想入坑胶片摄影，心里要有数这玩意儿很烧钱，而且你去冲印胶卷的冲扫店也很重要。",
+        "highlights": [
+          {
+            "text": "get into",
+            "key": "入坑、开始涉足",
+            "chip": "teal"
+          },
+          {
+            "text": "developed",
+            "key": "冲洗（胶卷）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Summer Vlog",
+        "start": 66.73,
+        "end": 74.33,
+        "en": "So, the quality of their scans can really affect how much editing capacity you have, or if you want something more polished",
+        "zh": "因为底片扫描的质量会直接影响你后期调色的空间，或者你是否想要更加精致",
+        "highlights": [
+          {
+            "text": "scans",
+            "key": "扫描件",
+            "chip": "pink"
+          },
+          {
+            "text": "polished",
+            "key": "精致的、打磨到位的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Summer Vlog",
+        "start": 74.33,
+        "end": 81.85,
+        "en": "and finished. There's just something special about shooting on film because you take the photo, you can't look at it, and then you get it developed, and it's like a little present to",
+        "zh": "有完成度的成片。拍胶片就是有种很特别的感觉：按下快门时看不到照片，等冲扫出来后，就像送给自己一份小礼物，",
+        "highlights": [
+          {
+            "text": "shooting on film",
+            "key": "拍胶片",
+            "chip": "gold"
+          },
+          {
+            "text": "little present",
+            "key": "小礼物",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Summer Vlog",
+        "start": 81.85,
+        "end": 83.97,
+        "en": "yourself once you get your scans back.",
+        "zh": "拿到扫描件的那一刻充满惊喜。",
+        "highlights": [
+          {
+            "text": "scans back",
+            "key": "拿回扫描件",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Summer Vlog",
+        "start": 83.97,
+        "end": 86.01,
+        "en": "And this summer, we are wearing our SPF.",
+        "zh": "还有今年夏天，防晒必须涂起来。",
+        "highlights": [
+          {
+            "text": "SPF",
+            "key": "防晒霜/防晒系数",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Summer Vlog",
+        "start": 86.01,
+        "end": 88.85,
+        "en": "I keep this sunscreen stick in my bag.",
+        "zh": "我包里一直放着这支防晒棒。",
+        "highlights": [
+          {
+            "text": "sunscreen stick",
+            "key": "防晒棒",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Summer Vlog",
+        "start": 88.85,
+        "end": 91.73,
+        "en": "Before I leave the house, underneath my makeup, I use this new one.",
+        "zh": "出门前在底妆下面，我会先涂这支新买的。",
+        "highlights": [
+          {
+            "text": "underneath",
+            "key": "在……下面",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Summer Vlog",
+        "start": 91.73,
+        "end": 96.49,
+        "en": "I like that it doesn't leave a cast, and it doesn't feel sticky or weird.",
+        "zh": "我喜欢它不会泛白，涂起来也不黏腻、没有奇怪的肤感。",
+        "highlights": [
+          {
+            "text": "leave a cast",
+            "key": "留白印/泛白",
+            "chip": "gold"
+          },
+          {
+            "text": "sticky",
+            "key": "黏腻的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Summer Vlog",
+        "start": 96.49,
+        "end": 100.41,
+        "en": "And for the humidity, it gets muggy in New York, it got muggy in DC.",
+        "zh": "说到潮湿天气，纽约很闷热，华盛顿以前也很潮湿闷热。",
+        "highlights": [
+          {
+            "text": "humidity",
+            "key": "潮湿、湿度",
+            "chip": "teal"
+          },
+          {
+            "text": "muggy",
+            "key": "闷热潮湿的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Summer Vlog",
+        "start": 100.41,
+        "end": 103.2,
+        "en": "I used this also all over Southeast Asia.",
+        "zh": "我在东南亚玩了一圈全程也都在用这支。",
+        "highlights": [
+          {
+            "text": "all over",
+            "key": "遍及、到处",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Summer Vlog",
+        "start": 103.61,
+        "end": 104.21,
+        "en": "It's the best.",
+        "zh": "真的超级好用。",
+        "highlights": [
+          {
+            "text": "It's the best",
+            "key": "它是最棒的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Summer Vlog",
+        "start": 104.21,
+        "end": 107.41,
+        "en": "This is the All Day Tight Makeup Setting Fix Spray.",
+        "zh": "这瓶是 So Natural 的全天候紧致定妆喷雾。",
+        "highlights": [
+          {
+            "text": "Setting Fix Spray",
+            "key": "定妆喷雾",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Summer Vlog",
+        "start": 107.41,
+        "end": 115.01,
+        "en": "I don't know what they put into this, but I feel like it's Charlotte Tilbury and One/Size put into like the perfect",
+        "zh": "我不知道它里面加了什么神奇成分，但用起来简直就像是把 Charlotte Tilbury 和 One/Size 融合成最完美的",
+        "highlights": [
+          {
+            "text": "perfect",
+            "key": "完美的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Summer Vlog",
+        "start": 115.01,
+        "end": 118.77,
+        "en": "combo because it's light, it smells good.",
+        "zh": "组合，因为它质地轻盈，味道也好闻。",
+        "highlights": [
+          {
+            "text": "combo",
+            "key": "组合、搭配",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Summer Vlog",
+        "start": 118.77,
+        "end": 119.65,
+        "en": "This is my holy grail.",
+        "zh": "这就是我的本命定妆神物。",
+        "highlights": [
+          {
+            "text": "holy grail",
+            "key": "本命好物、圣杯级产品",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Summer Vlog",
+        "start": 119.65,
+        "end": 121.73,
+        "en": "I don't know why more people don't talk about this.",
+        "zh": "真不明白为什么没有更多人安利它。",
+        "highlights": [
+          {
+            "text": "talk about",
+            "key": "谈论、安利",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Summer Vlog",
+        "start": 121.73,
+        "end": 123.49,
+        "en": "I'm pretty sure it's a best seller in Korea.",
+        "zh": "我敢说它在韩国绝对是畅销爆款。",
+        "highlights": [
+          {
+            "text": "best seller",
+            "key": "畅销品",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Summer Vlog",
+        "start": 123.49,
+        "end": 125.21,
+        "en": "And about makeup that doesn't budge.",
+        "zh": "再来聊聊怎么做到妆容纹丝不动。",
+        "highlights": [
+          {
+            "text": "doesn't budge",
+            "key": "纹丝不动、不脱妆",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Summer Vlog",
+        "start": 125.21,
+        "end": 132.77,
+        "en": "I get like pimples 'cause, you know, I get on my period or like I eat a lot of dairy and like I honestly can't",
+        "zh": "我经常冒痘痘，你知道的，要么赶上生理期，要么吃太多乳制品，而我真的没法",
+        "highlights": [
+          {
+            "text": "pimples",
+            "key": "痘痘",
+            "chip": "pink"
+          },
+          {
+            "text": "dairy",
+            "key": "乳制品",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Summer Vlog",
+        "start": 132.77,
+        "end": 139.29,
+        "en": "sacrifice dairy. When I do have a pimple or a breakout or a blemish, I find that this combo is chef's kiss.",
+        "zh": "戒掉奶制品。所以每当我长痘、爆痘或有瑕疵时，这套遮瑕组合简直绝配。",
+        "highlights": [
+          {
+            "text": "breakout",
+            "key": "爆痘",
+            "chip": "gold"
+          },
+          {
+            "text": "chef's kiss",
+            "key": "绝佳、完美（点赞手势）",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Summer Vlog",
+        "start": 139.29,
+        "end": 144.37,
+        "en": "This is the NARS creamy pot concealer and then like the liquid stick version.",
+        "zh": "分别是 NARS 的罐装遮瑕膏，加上棒状的遮瑕蜜。",
+        "highlights": [
+          {
+            "text": "concealer",
+            "key": "遮瑕膏",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Summer Vlog",
+        "start": 144.37,
+        "end": 145.69,
+        "en": "It's in the shade Medium 1.",
+        "zh": "色号是 Medium 1。",
+        "highlights": [
+          {
+            "text": "shade",
+            "key": "色号",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-summer-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-summer-c2",
+    "number": "EP 164",
+    "title": "科幻世界观与手绘青蛙漫画的阅读推荐",
+    "speaker": "Summer Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 148,
+    "durationLabel": "02:28",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-summer-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-summer-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-summer-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Summer Vlog",
+        "start": 0.65,
+        "end": 4.32,
+        "en": "And there are humans who have abilities to quell these quakes.",
+        "zh": "故事里有一些拥有平息这些地震能力的人类。",
+        "highlights": [
+          {
+            "text": "quell",
+            "key": "平息、镇压",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Summer Vlog",
+        "start": 4.33,
+        "end": 11.88,
+        "en": "They harness a power, a form of magic that's able to move the tectonic plates or prevent earthquakes from happening.",
+        "zh": "他们掌控着一种力量，一种能够移动地质板块或阻止地震发生的魔法。",
+        "highlights": [
+          {
+            "text": "harness",
+            "key": "驾驭、利用",
+            "chip": "pink"
+          },
+          {
+            "text": "tectonic plates",
+            "key": "地质构造板块",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Summer Vlog",
+        "start": 11.97,
+        "end": 16.93,
+        "en": "But the orogenes are considered subordinated, like a lesser part of the human race.",
+        "zh": "但这些“震源师”却被视作低人一等的群体，仿佛人类中的次等存在。",
+        "highlights": [
+          {
+            "text": "subordinated",
+            "key": "处于从属地位的",
+            "chip": "gold"
+          },
+          {
+            "text": "lesser",
+            "key": "次等的、低一等的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Summer Vlog",
+        "start": 16.93,
+        "end": 24.12,
+        "en": "And as Jemisin switches between first, second, and third perspective, they slowly peel back each layer of sociopolitical histories,",
+        "zh": "随着作者杰米辛在第一、第二和第三人称视角间切换，她一层层揭开社会政治历史的真相，",
+        "highlights": [
+          {
+            "text": "perspective",
+            "key": "视角",
+            "chip": "teal"
+          },
+          {
+            "text": "peel back",
+            "key": "揭开、剥开",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Summer Vlog",
+        "start": 24.65,
+        "end": 32.16,
+        "en": "revealing the world and origin of seasons and orogenes, and how it came to be the colonized, the colonizer, the enslaved, the master,",
+        "zh": "揭示出“第五季”和“震源师”的世界与起源，以及被殖民者与殖民者、奴隶与主人之间是如何形成的，",
+        "highlights": [
+          {
+            "text": "revealing",
+            "key": "揭示",
+            "chip": "pink"
+          },
+          {
+            "text": "origin",
+            "key": "起源",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Summer Vlog",
+        "start": 32.37,
+        "end": 34.25,
+        "en": "the liberated versus the freed.",
+        "zh": "以及获得解放与被释放之间的区别。",
+        "highlights": [
+          {
+            "text": "liberated",
+            "key": "获得解放的",
+            "chip": "gold"
+          },
+          {
+            "text": "versus",
+            "key": "对比、与……相对",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Summer Vlog",
+        "start": 34.25,
+        "end": 36.21,
+        "en": "And she's really good at world-building.",
+        "zh": "而且她非常擅长构建宏大的世界观。",
+        "highlights": [
+          {
+            "text": "world-building",
+            "key": "世界观构建",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Summer Vlog",
+        "start": 36.21,
+        "end": 43.53,
+        "en": "I think this is one of the series where I'm like, I need like a wiki for this to understand the full timeline.",
+        "zh": "我觉得这就是那种会让我感慨“我得查百科词条才能理清完整时间线”的系列作品。",
+        "highlights": [
+          {
+            "text": "timeline",
+            "key": "时间线",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Summer Vlog",
+        "start": 43.53,
+        "end": 50.21,
+        "en": "And once again, what stuck out to me were women's relationships, mostly the messiness of being a mother and being a daughter.",
+        "zh": "再一次打动我的依然是女性之间的关系，主要是作为母亲与作为女儿之间的复杂纠葛。",
+        "highlights": [
+          {
+            "text": "stuck out to me",
+            "key": "让我印象深刻",
+            "chip": "pink"
+          },
+          {
+            "text": "messiness",
+            "key": "复杂纠葛、混乱状态",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Summer Vlog",
+        "start": 50.21,
+        "end": 57.81,
+        "en": "I love speculative fiction, and yet I don't remember the last time I read a fantasy or sci-fi series, and this",
+        "zh": "我很喜欢推想小说，可我已经不记得上次读奇幻或科幻系列是什么时候了，而这本",
+        "highlights": [
+          {
+            "text": "speculative fiction",
+            "key": "推想小说（含科幻/奇幻）",
+            "chip": "gold"
+          },
+          {
+            "text": "sci-fi",
+            "key": "科幻",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Summer Vlog",
+        "start": 57.81,
+        "end": 59.73,
+        "en": "was a great one to re-spark that flame.",
+        "zh": "恰好重新点燃了我对这类作品的热情。",
+        "highlights": [
+          {
+            "text": "re-spark",
+            "key": "重新点燃",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Summer Vlog",
+        "start": 59.73,
+        "end": 67.85,
+        "en": "And the last book is physical, a graphic novel called A Frog in the Fall (and later on) by Linnea Sterte,",
+        "zh": "最后一本是实体书，是一部名叫《秋日青蛙与后来》的图像小说，作者是 Linnea Sterte，",
+        "highlights": [
+          {
+            "text": "graphic novel",
+            "key": "图像小说",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Summer Vlog",
+        "start": 67.85,
+        "end": 70.36,
+        "en": "Peow. I apologize for my pronunciation.",
+        "zh": "由 Peow 出版。不好意思，我发音可能不准。",
+        "highlights": [
+          {
+            "text": "apologize for",
+            "key": "为……道歉",
+            "chip": "pink"
+          },
+          {
+            "text": "pronunciation",
+            "key": "发音",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Summer Vlog",
+        "start": 70.77,
+        "end": 74.61,
+        "en": "I first found this book in a bookshop in the Philippines.",
+        "zh": "我最早是在菲律宾的一家书店里发现这本书的。",
+        "highlights": [
+          {
+            "text": "bookshop",
+            "key": "书店",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Summer Vlog",
+        "start": 74.61,
+        "end": 80.89,
+        "en": "It wasn't for sale, but I had some time and sat in like the cafe portion and read the entire thing.",
+        "zh": "那本书当时是非卖品，不过我刚好有空，就坐在书店的咖啡区把整本都看完了。",
+        "highlights": [
+          {
+            "text": "for sale",
+            "key": "待售",
+            "chip": "pink"
+          },
+          {
+            "text": "portion",
+            "key": "区域、部分",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Summer Vlog",
+        "start": 80.89,
+        "end": 83.89,
+        "en": "It's a pretty quick read; you can do it in like 45 minutes, I think.",
+        "zh": "读起来很快，我觉得大概四十五分钟就能看完。",
+        "highlights": [
+          {
+            "text": "quick read",
+            "key": "很快能读完的书",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Summer Vlog",
+        "start": 83.89,
+        "end": 87.81,
+        "en": "I love that everything is hand-drawn and hand-written.",
+        "zh": "我很喜欢书里一切都是手绘和手写的风格。",
+        "highlights": [
+          {
+            "text": "hand-drawn",
+            "key": "手绘的",
+            "chip": "pink"
+          },
+          {
+            "text": "hand-written",
+            "key": "手写的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Summer Vlog",
+        "start": 87.81,
+        "end": 95.85,
+        "en": "So, there are parts in the book where there's a mistake in the dialogue, and the author just scratches it out and continues",
+        "zh": "所以书里有些地方对话写错了，作者就直接划掉接着",
+        "highlights": [
+          {
+            "text": "dialogue",
+            "key": "对话",
+            "chip": "gold"
+          },
+          {
+            "text": "scratches it out",
+            "key": "划掉、涂掉",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Summer Vlog",
+        "start": 95.85,
+        "end": 101.09,
+        "en": "writing. And there's something very charming and honest about that that I enjoyed.",
+        "zh": "往下写。这种处理方式有种特别迷人又真诚的质感，我很喜欢。",
+        "highlights": [
+          {
+            "text": "charming",
+            "key": "迷人的、有魅力的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Summer Vlog",
+        "start": 101.09,
+        "end": 105.25,
+        "en": "And what stood out to me the most was the form of this book.",
+        "zh": "而最吸引我的还是这本书的装帧形式。",
+        "highlights": [
+          {
+            "text": "stood out",
+            "key": "脱颖而出、引人注目",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Summer Vlog",
+        "start": 105.25,
+        "end": 113.41,
+        "en": "You can see it comes with a colored sleeve and then exposed binding, and it's these beautiful blue ink",
+        "zh": "你看它外面有个彩色书套，里面是裸脊锁线装订，全书都是这种绝美的蓝墨水",
+        "highlights": [
+          {
+            "text": "sleeve",
+            "key": "书套、封套",
+            "chip": "pink"
+          },
+          {
+            "text": "exposed binding",
+            "key": "裸脊装订",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Summer Vlog",
+        "start": 113.41,
+        "end": 120.05,
+        "en": "long landscape drawings of a frog experiencing winter for the first time and leaving home.",
+        "zh": "长幅风景画，讲述一只青蛙第一次经历冬天并离开家的故事。",
+        "highlights": [
+          {
+            "text": "landscape",
+            "key": "风景、横向长幅",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Summer Vlog",
+        "start": 120.05,
+        "end": 128.08,
+        "en": "The frog, aka the main character, is trying to reach a tropical island with these toads who are traveling from the Japanese countryside",
+        "zh": "这只青蛙也就是主角，正试图和几只从日本乡下出发的蟾蜍一起前往一座热带岛屿，",
+        "highlights": [
+          {
+            "text": "aka",
+            "key": "也就是、即（also known as）",
+            "chip": "pink"
+          },
+          {
+            "text": "main character",
+            "key": "主角",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Summer Vlog",
+        "start": 128.25,
+        "end": 134.05,
+        "en": "to the ocean and hopefully to this very warm, beautiful climate where winter never comes.",
+        "zh": "一路奔向大海，希望能去往那个温暖美丽、永远没有冬天的国度。",
+        "highlights": [
+          {
+            "text": "climate",
+            "key": "气候",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Summer Vlog",
+        "start": 134.05,
+        "end": 137.53,
+        "en": "And they meet other animals and characters along the way.",
+        "zh": "沿途它们还遇到了其他小动物和形形色色的角色。",
+        "highlights": [
+          {
+            "text": "along the way",
+            "key": "沿途、一路上",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Summer Vlog",
+        "start": 137.53,
+        "end": 145.09,
+        "en": "But my favorite panels were definitely these two-page landscape drawings where you can kind of see just like the",
+        "zh": "不过我最喜欢的画面绝对是那些跨页风景长卷，在画面上你能感受到",
+        "highlights": [
+          {
+            "text": "panels",
+            "key": "漫画分格/画幅",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Summer Vlog",
+        "start": 145.09,
+        "end": 147.69,
+        "en": "expanse of the sky or the horizon.",
+        "zh": "天空或地平线那片辽阔无垠的视野。",
+        "highlights": [
+          {
+            "text": "expanse",
+            "key": "辽阔区域、宽广",
+            "chip": "gold"
+          },
+          {
+            "text": "horizon",
+            "key": "地平线",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-summer-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-summer-c1",
+    "number": "EP 163",
+    "title": "纽约夏日好物与阅读心态的成长蜕变",
+    "speaker": "Summer Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-summer-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-summer-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-summer-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Summer Vlog",
+        "start": 0.65,
+        "end": 5.21,
+        "en": "Hey everyone, it is Lynn again and it's finally summer in the city.",
+        "zh": "嗨大家好，又是我琳恩，这座城市终于迎来夏天了。",
+        "highlights": [
+          {
+            "text": "finally",
+            "key": "终于",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Summer Vlog",
+        "start": 5.25,
+        "end": 12.93,
+        "en": "I was never a big fan of summer 'cause I wasn't super into like really hot temperatures, but now that I have lived in like DC, now I live in New York, I feel",
+        "zh": "以前我从来不太喜欢夏天，因为不太能忍受太高的气温，但自从在华盛顿住过，现在又搬到纽约，我觉得",
+        "highlights": [
+          {
+            "text": "a big fan of",
+            "key": "非常喜欢……",
+            "chip": "gold"
+          },
+          {
+            "text": "super into",
+            "key": "特别喜欢、迷恋",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Summer Vlog",
+        "start": 12.93,
+        "end": 20.69,
+        "en": "like the city just comes to life when the weather's warm, everyone's out and about, and the energy is just so different.",
+        "zh": "天气一暖和，整座城市就好像焕发了生机，大家都出门活动，整个氛围截然不同。",
+        "highlights": [
+          {
+            "text": "comes to life",
+            "key": "焕发生机",
+            "chip": "teal"
+          },
+          {
+            "text": "out and about",
+            "key": "出门活动、四处走动",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Summer Vlog",
+        "start": 20.69,
+        "end": 28.25,
+        "en": "So, now it's my second favorite season after fall, and there's been so many things I've been enjoying that have been prepping me for like",
+        "zh": "所以现在夏天成了我除了秋天之外最喜欢的季节，最近我也爱上了不少好物，帮我告别",
+        "highlights": [
+          {
+            "text": "second favorite",
+            "key": "第二喜欢的",
+            "chip": "pink"
+          },
+          {
+            "text": "prepping me for",
+            "key": "让我为……做好准备",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Summer Vlog",
+        "start": 28.25,
+        "end": 29.69,
+        "en": "winter melting away.",
+        "zh": "逐渐消融的寒冬。",
+        "highlights": [
+          {
+            "text": "melting away",
+            "key": "渐渐消融、褪去",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Summer Vlog",
+        "start": 29.69,
+        "end": 33.01,
+        "en": "You know, we had a pretty cold winter here on the East Coast.",
+        "zh": "要知道，我们东海岸今年冬天可是相当冷的。",
+        "highlights": [
+          {
+            "text": "pretty cold",
+            "key": "相当冷",
+            "chip": "pink"
+          },
+          {
+            "text": "East Coast",
+            "key": "美国东海岸",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Summer Vlog",
+        "start": 33.01,
+        "end": 36.93,
+        "en": "Even though my allergies have like gone full swing.",
+        "zh": "尽管我的过敏症状已经全面爆发了。",
+        "highlights": [
+          {
+            "text": "allergies",
+            "key": "过敏",
+            "chip": "gold"
+          },
+          {
+            "text": "full swing",
+            "key": "全面展开、进入高潮",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Summer Vlog",
+        "start": 36.93,
+        "end": 39.81,
+        "en": "Um, if I sound congested in this video, it's because I am.",
+        "zh": "嗯，如果这支视频里听起来我鼻音很重，那确实就是鼻塞了。",
+        "highlights": [
+          {
+            "text": "congested",
+            "key": "鼻塞的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Summer Vlog",
+        "start": 39.81,
+        "end": 43.25,
+        "en": "So, here are a few things that I've been enjoying as the weather gets warmer.",
+        "zh": "那么，下面分享几样随着天气转暖我最近特别喜欢的东西。",
+        "highlights": [
+          {
+            "text": "gets warmer",
+            "key": "渐渐变暖",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Summer Vlog",
+        "start": 43.25,
+        "end": 44.57,
+        "en": "I'm going to be super rambling in this video.",
+        "zh": "这支视频里我可能会聊得特别随性发散。",
+        "highlights": [
+          {
+            "text": "rambling",
+            "key": "东拉西扯的、漫谈的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Summer Vlog",
+        "start": 44.57,
+        "end": 48.13,
+        "en": "I don't have an order or categories that I'm going to stick to.",
+        "zh": "我没有什么固定的顺序或分类要严格遵守。",
+        "highlights": [
+          {
+            "text": "categories",
+            "key": "分类",
+            "chip": "teal"
+          },
+          {
+            "text": "stick to",
+            "key": "坚持、遵循",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Summer Vlog",
+        "start": 48.13,
+        "end": 51.21,
+        "en": "I have everything written down here and we're just going to jump right on it.",
+        "zh": "我把要聊的都记在这里了，咱们这就直接开聊吧。",
+        "highlights": [
+          {
+            "text": "written down",
+            "key": "写下来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Summer Vlog",
+        "start": 51.21,
+        "end": 53.49,
+        "en": "First off, I got an e-reader.",
+        "zh": "首先，我入手了一台电子书阅读器。",
+        "highlights": [
+          {
+            "text": "e-reader",
+            "key": "电子书阅读器",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Summer Vlog",
+        "start": 53.49,
+        "end": 55.92,
+        "en": "This is the Kobo Libra Color.",
+        "zh": "就是这款 Kobo Libra Color。",
+        "highlights": [
+          {
+            "text": "Color",
+            "key": "彩色款",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Summer Vlog",
+        "start": 56.17,
+        "end": 63.65,
+        "en": "I was like anti-e-reader for a while because I was like I have so many unread physical books in my home.",
+        "zh": "我以前有段时间挺排斥电子书的，因为我想着家里还有那么多没看完的纸质书。",
+        "highlights": [
+          {
+            "text": "physical books",
+            "key": "纸质书",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Summer Vlog",
+        "start": 63.65,
+        "end": 65.21,
+        "en": "I don't need an e-reader.",
+        "zh": "我不需要电子阅读器。",
+        "highlights": [
+          {
+            "text": "don't need",
+            "key": "不需要",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Summer Vlog",
+        "start": 65.21,
+        "end": 72.77,
+        "en": "I read so much on my phone because it was convenient to get books that way, and especially at night, and I realized if I'm going",
+        "zh": "但我用手机看书实在太频繁了，毕竟那样找书很方便，尤其是晚上睡前，于是我意识到如果我总是",
+        "highlights": [
+          {
+            "text": "convenient",
+            "key": "方便的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Summer Vlog",
+        "start": 72.77,
+        "end": 79.01,
+        "en": "to be reading on my phone, I would rather have a dedicated device, especially since I traveled a lot at the beginning of this year.",
+        "zh": "用手机看书，我宁愿有一台专门的阅读设备，特别是我今年年初经常出差旅行。",
+        "highlights": [
+          {
+            "text": "would rather",
+            "key": "宁愿",
+            "chip": "pink"
+          },
+          {
+            "text": "dedicated device",
+            "key": "专用设备",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Summer Vlog",
+        "start": 79.01,
+        "end": 80.13,
+        "en": "I settled on the Kobo.",
+        "zh": "最后我选定了 Kobo。",
+        "highlights": [
+          {
+            "text": "settled on",
+            "key": "选定、敲定",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Summer Vlog",
+        "start": 80.13,
+        "end": 81.08,
+        "en": "I love it.",
+        "zh": "我超爱它的。",
+        "highlights": [
+          {
+            "text": "love it",
+            "key": "超喜欢它",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Summer Vlog",
+        "start": 81.09,
+        "end": 83.21,
+        "en": "It fits easily into all my bags.",
+        "zh": "它可以轻松塞进我所有的包包里。",
+        "highlights": [
+          {
+            "text": "fits easily",
+            "key": "轻松装入",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Summer Vlog",
+        "start": 83.21,
+        "end": 85.69,
+        "en": "It's the bigger size with the buttons.",
+        "zh": "这是带实体翻页键的大尺寸款。",
+        "highlights": [
+          {
+            "text": "buttons",
+            "key": "按键",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Summer Vlog",
+        "start": 85.69,
+        "end": 86.57,
+        "en": "It lights up.",
+        "zh": "它自带背光。",
+        "highlights": [
+          {
+            "text": "lights up",
+            "key": "发亮、带背光",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Summer Vlog",
+        "start": 86.57,
+        "end": 89.29,
+        "en": "It also becomes paper-like when you turn down the brightness.",
+        "zh": "把亮度调低时，屏幕看起来就像纸张一样。",
+        "highlights": [
+          {
+            "text": "paper-like",
+            "key": "类纸质感的",
+            "chip": "teal"
+          },
+          {
+            "text": "turn down",
+            "key": "调低",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Summer Vlog",
+        "start": 89.29,
+        "end": 91.17,
+        "en": "I also got my case from Kobo.",
+        "zh": "保护壳我也一起买了 Kobo 原厂的。",
+        "highlights": [
+          {
+            "text": "case",
+            "key": "保护壳",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Summer Vlog",
+        "start": 91.17,
+        "end": 93.65,
+        "en": "I did not buy the pen that comes with this.",
+        "zh": "配套的手写笔我倒是没买。",
+        "highlights": [
+          {
+            "text": "comes with",
+            "key": "随附、配套",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Summer Vlog",
+        "start": 93.65,
+        "end": 101.25,
+        "en": "It was too expensive for like something I would never use, and also my friend Meg has an e-reader and she downloads fanfiction",
+        "zh": "对我根本用不上的东西来说太贵了；另外我朋友 Meg 也有阅读器，她会下载同人小说",
+        "highlights": [
+          {
+            "text": "fanfiction",
+            "key": "同人小说",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Summer Vlog",
+        "start": 101.25,
+        "end": 104.89,
+        "en": "from AO3 to read on her e-reader and I'm like, I'm influenced.",
+        "zh": "从 AO3 上下来传到阅读器里看，我当时就想：我被种草了。",
+        "highlights": [
+          {
+            "text": "influenced",
+            "key": "被安利、被种草",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Summer Vlog",
+        "start": 104.89,
+        "end": 106.24,
+        "en": "I need to go live that life.",
+        "zh": "我也得过上这种神仙日子。",
+        "highlights": [
+          {
+            "text": "live that life",
+            "key": "过上那种生活",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Summer Vlog",
+        "start": 106.25,
+        "end": 108.89,
+        "en": "What is more important though are the books I've read recently.",
+        "zh": "不过更重要的是我最近读的书。",
+        "highlights": [
+          {
+            "text": "recently",
+            "key": "最近",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Summer Vlog",
+        "start": 108.89,
+        "end": 113.69,
+        "en": "My relationship with reading has changed a lot since my childhood to now.",
+        "zh": "从童年到现在，我和阅读之间的关系变化很大。",
+        "highlights": [
+          {
+            "text": "relationship with",
+            "key": "与……的关系",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Summer Vlog",
+        "start": 113.69,
+        "end": 116.49,
+        "en": "As a kid, I really read books to escape.",
+        "zh": "小时候，我看书真的就是为了逃避现实、沉浸在另一个世界里。",
+        "highlights": [
+          {
+            "text": "As a kid",
+            "key": "小时候",
+            "chip": "teal"
+          },
+          {
+            "text": "escape",
+            "key": "逃离、抽离现实",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Summer Vlog",
+        "start": 116.49,
+        "end": 119.53,
+        "en": "I wasn't looking for things I related to necessarily.",
+        "zh": "我并不一定非要在书里寻找能产生共鸣的内容。",
+        "highlights": [
+          {
+            "text": "related to",
+            "key": "产生共鸣",
+            "chip": "pink"
+          },
+          {
+            "text": "necessarily",
+            "key": "必然、一定",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Summer Vlog",
+        "start": 119.53,
+        "end": 127.14,
+        "en": "I feel like when I first experienced having representation or relatability in a book because like a character was like me or was like going",
+        "zh": "我觉得当我第一次在书里感受到“群体代表性”或强烈共鸣时——比如有个角色跟我很像，或者正经历着",
+        "highlights": [
+          {
+            "text": "representation",
+            "key": "群体代表性",
+            "chip": "gold"
+          },
+          {
+            "text": "relatability",
+            "key": "共鸣感",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Summer Vlog",
+        "start": 127.13,
+        "end": 131.57,
+        "en": "through the same thing as me, I didn't know that I was missing that until I had it.",
+        "zh": "跟我一样的事情——我才发现，原来拥有它之前我一直缺失了这种体验。",
+        "highlights": [
+          {
+            "text": "missing that",
+            "key": "缺失了那种体验",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Summer Vlog",
+        "start": 131.57,
+        "end": 134.01,
+        "en": "So, for a long time, it felt very aspirational.",
+        "zh": "所以在很长一段时间里，阅读带给我的是一种遥不可及的憧憬感。",
+        "highlights": [
+          {
+            "text": "aspirational",
+            "key": "充满憧憬的、令人向往的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Summer Vlog",
+        "start": 134.01,
+        "end": 140.29,
+        "en": "I was stepping into someone else's shoes and just experiencing otherworldly things, especially like in fantasy novels.",
+        "zh": "我仿佛穿上了别人的鞋子，去体验超凡脱俗的世界，尤其是在奇幻小说里。",
+        "highlights": [
+          {
+            "text": "stepping into someone else's shoes",
+            "key": "站在别人的角度/代入他人",
+            "chip": "pink"
+          },
+          {
+            "text": "otherworldly",
+            "key": "超凡脱俗的、异世界的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Summer Vlog",
+        "start": 140.29,
+        "end": 142.97,
+        "en": "And then once I got to college, I still read.",
+        "zh": "后来上了大学，我依然在看书。",
+        "highlights": [
+          {
+            "text": "once",
+            "key": "一旦、当……时",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Summer Vlog",
+        "start": 142.97,
+        "end": 150.57,
+        "en": "I read more adult fiction, but of course I was reading to become more academic, bigger words, to know the right phrases, participate in the discussions.",
+        "zh": "我读了更多成人小说，但那时候看书自然是为了显得更学术、多学点高级词汇、掌握地道表达，好在课堂讨论中插得上话。",
+        "highlights": [
+          {
+            "text": "adult fiction",
+            "key": "成人小说",
+            "chip": "pink"
+          },
+          {
+            "text": "participate in",
+            "key": "参与",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-summer-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-5am-c4",
+    "number": "EP 162",
+    "title": "戒掉午后咖啡与远程办公的下班边界",
+    "speaker": "Routine Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 88,
+    "durationLabel": "01:28",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-5am-c4.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-5am-c4.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-5am-c4.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Routine Vlog",
+        "start": 0.65,
+        "end": 7.48,
+        "en": "Yay. The next few habits I'm trying to unlearn from college, but for now, I am not drinking any coffee after lunch.",
+        "zh": "耶。接下来几个是我正在努力改掉的大学习惯，不过眼下，我午饭后就不喝任何咖啡了。",
+        "highlights": [
+          {
+            "text": "unlearn",
+            "key": "改掉（旧习）、忘掉",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Routine Vlog",
+        "start": 7.49,
+        "end": 13.09,
+        "en": "Only tea, only matcha, just so I'm not taking in more caffeine than I need and then I can't sleep at night.",
+        "zh": "只喝茶或者抹茶，这样就不会摄入过量咖啡因，免得晚上睡不着。",
+        "highlights": [
+          {
+            "text": "taking in",
+            "key": "摄入",
+            "chip": "pink"
+          },
+          {
+            "text": "caffeine",
+            "key": "咖啡因",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Routine Vlog",
+        "start": 13.09,
+        "end": 15.49,
+        "en": "And you might be thinking, Lynn, you work remote.",
+        "zh": "你可能会想，琳恩，你是远程办公的，",
+        "highlights": [
+          {
+            "text": "work remote",
+            "key": "远程办公",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Routine Vlog",
+        "start": 15.49,
+        "end": 17.16,
+        "en": "You work from home most days.",
+        "zh": "大多数时候都在家上班，",
+        "highlights": [
+          {
+            "text": "work from home",
+            "key": "居家办公",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Routine Vlog",
+        "start": 17.25,
+        "end": 19.01,
+        "en": "You must work all the time.",
+        "zh": "那你肯定一天到晚都在工作吧。",
+        "highlights": [
+          {
+            "text": "all the time",
+            "key": "一直、总是",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Routine Vlog",
+        "start": 19.01,
+        "end": 21.17,
+        "en": "And I actually got that habit from college.",
+        "zh": "其实我这个毛病就是大学时期落下的。",
+        "highlights": [
+          {
+            "text": "got that habit",
+            "key": "养成那个习惯",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Routine Vlog",
+        "start": 21.17,
+        "end": 23.24,
+        "en": "I feel like in college, you're always on.",
+        "zh": "我觉得在大学里，你仿佛永远处于待命状态，",
+        "highlights": [
+          {
+            "text": "always on",
+            "key": "时刻在线、连轴转",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Routine Vlog",
+        "start": 23.25,
+        "end": 24.68,
+        "en": "There's always something for you to do.",
+        "zh": "总有干不完的事情。",
+        "highlights": [
+          {
+            "text": "something for you to do",
+            "key": "有事要做",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Routine Vlog",
+        "start": 24.69,
+        "end": 31.73,
+        "en": "So knowing when to clock out and stop my work for the day, so I can unwind and do activities for myself.",
+        "zh": "所以学会什么时候该“打卡下班”、结束一天的工作，好让自己放松下来去做点喜欢的事——",
+        "highlights": [
+          {
+            "text": "clock out",
+            "key": "打卡下班",
+            "chip": "gold"
+          },
+          {
+            "text": "unwind",
+            "key": "放松、减压",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Routine Vlog",
+        "start": 31.73,
+        "end": 33.41,
+        "en": "That is so hard to unlearn.",
+        "zh": "那个习惯真的太难改掉了。",
+        "highlights": [
+          {
+            "text": "hard to unlearn",
+            "key": "很难改掉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Routine Vlog",
+        "start": 33.41,
+        "end": 34.53,
+        "en": "I'm a workaholic.",
+        "zh": "我是个工作狂。",
+        "highlights": [
+          {
+            "text": "workaholic",
+            "key": "工作狂",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Routine Vlog",
+        "start": 34.53,
+        "end": 38.37,
+        "en": "Something that's helping is I have TV shows I watch on certain nights.",
+        "zh": "有个很有用的办法，就是我在固定的夜晚会有必追的剧集。",
+        "highlights": [
+          {
+            "text": "TV shows",
+            "key": "电视节目/剧集",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Routine Vlog",
+        "start": 38.37,
+        "end": 40.96,
+        "en": "For instance, Thursday nights are Abbott Elementary.",
+        "zh": "比如，每周四晚上就是看《小学风云》。",
+        "highlights": [
+          {
+            "text": "For instance",
+            "key": "例如",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Routine Vlog",
+        "start": 41.49,
+        "end": 44.85,
+        "en": "And then I've also been watching When Life Gives You Tangerines on Netflix.",
+        "zh": "另外我最近也在 Netflix 上追《苦尽柑来遇见你》。",
+        "highlights": [
+          {
+            "text": "been watching",
+            "key": "一直在追看",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Routine Vlog",
+        "start": 44.85,
+        "end": 46.93,
+        "en": "I also like to watch TV while I'm exercising.",
+        "zh": "我也喜欢一边运动一边看剧。",
+        "highlights": [
+          {
+            "text": "exercising",
+            "key": "运动锻炼",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Routine Vlog",
+        "start": 46.93,
+        "end": 51.09,
+        "en": "So if I didn't work out in the morning, I would exercise at this time.",
+        "zh": "所以如果早上没锻炼，我就会在这个时间段动一动。",
+        "highlights": [
+          {
+            "text": "work out",
+            "key": "锻炼、健身",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Routine Vlog",
+        "start": 51.09,
+        "end": 57.25,
+        "en": "I just realized I don't think I own an ice cream scoop.",
+        "zh": "我刚意识到，我家好像根本没有挖冰淇淋的勺子。",
+        "highlights": [
+          {
+            "text": "realized",
+            "key": "意识到",
+            "chip": "gold"
+          },
+          {
+            "text": "ice cream scoop",
+            "key": "冰淇淋挖勺",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Routine Vlog",
+        "start": 57.25,
+        "end": 59.65,
+        "en": "It's going to be difficult.",
+        "zh": "这下有点难搞了。",
+        "highlights": [
+          {
+            "text": "difficult",
+            "key": "困难的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Routine Vlog",
+        "start": 59.65,
+        "end": 60.53,
+        "en": "I'm so excited.",
+        "zh": "我好期待啊。",
+        "highlights": [
+          {
+            "text": "excited",
+            "key": "兴奋的、期待的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Routine Vlog",
+        "start": 60.53,
+        "end": 66.04,
+        "en": "Ever since I made the compote, I've been dreaming about how well it would pair with vanilla ice cream.",
+        "zh": "自从做好这罐果酱后，我就一直梦想着它配香草冰淇淋会多绝。",
+        "highlights": [
+          {
+            "text": "compote",
+            "key": "果酱/糖煮水果",
+            "chip": "pink"
+          },
+          {
+            "text": "pair with",
+            "key": "与……搭配",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Routine Vlog",
+        "start": 71.89,
+        "end": 72.85,
+        "en": "Let's give it a try.",
+        "zh": "来尝一口吧。",
+        "highlights": [
+          {
+            "text": "give it a try",
+            "key": "试一试",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Routine Vlog",
+        "start": 72.85,
+        "end": 73.88,
+        "en": "Got to get a",
+        "zh": "得舀上一颗",
+        "highlights": [
+          {
+            "text": "Got to",
+            "key": "必须、得……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Routine Vlog",
+        "start": 76.33,
+        "end": 79.41,
+        "en": "blueberry. Of course it's amazing.",
+        "zh": "蓝莓。果然绝了。",
+        "highlights": [
+          {
+            "text": "amazing",
+            "key": "太棒了、惊艳",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Routine Vlog",
+        "start": 79.41,
+        "end": 80.13,
+        "en": "Of course it is.",
+        "zh": "那是当然的。",
+        "highlights": [
+          {
+            "text": "Of course",
+            "key": "当然",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Routine Vlog",
+        "start": 80.13,
+        "end": 81.49,
+        "en": "It's everything I dreamed of.",
+        "zh": "完全就是我梦想中的味道。",
+        "highlights": [
+          {
+            "text": "dreamed of",
+            "key": "梦寐以求的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Routine Vlog",
+        "start": 81.49,
+        "end": 85.09,
+        "en": "Oh, the finer things in life.",
+        "zh": "啊，这就是生活中的精致小确幸啊。",
+        "highlights": [
+          {
+            "text": "finer things in life",
+            "key": "生活中的美好事物",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Routine Vlog",
+        "start": 85.09,
+        "end": 86.85,
+        "en": "I'm going to go back to my K-drama.",
+        "zh": "我要回去继续看韩剧啦。",
+        "highlights": [
+          {
+            "text": "K-drama",
+            "key": "韩剧",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Routine Vlog",
+        "start": 86.85,
+        "end": 87.4,
+        "en": "Bye-bye.",
+        "zh": "拜拜。",
+        "highlights": [
+          {
+            "text": "Bye-bye",
+            "key": "拜拜",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-5am-c4/master.m3u8"
+  },
+  {
+    "id": "new-vlog-5am-c3",
+    "number": "EP 161",
+    "title": "假期后的复工日常与纽约时报插画合作",
+    "speaker": "Routine Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 108,
+    "durationLabel": "01:48",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-5am-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-5am-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-5am-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Routine Vlog",
+        "start": 0.65,
+        "end": 3.57,
+        "en": "It's never too late to learn a language, y'all.",
+        "zh": "各位，学一门语言永远都不嫌晚。",
+        "highlights": [
+          {
+            "text": "never too late",
+            "key": "永远不嫌晚",
+            "chip": "pink"
+          },
+          {
+            "text": "y'all",
+            "key": "大家、各位（美南口语）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Routine Vlog",
+        "start": 3.61,
+        "end": 8.57,
+        "en": "And especially if you are a heritage speaker like me, now is the time to start.",
+        "zh": "尤其是如果你和我一样是母语传承语者，现在就是最好的开始时机。",
+        "highlights": [
+          {
+            "text": "heritage speaker",
+            "key": "传承语者",
+            "chip": "gold"
+          },
+          {
+            "text": "now is the time",
+            "key": "现在正是时候",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Routine Vlog",
+        "start": 8.57,
+        "end": 15.61,
+        "en": "So, if you'd like, Rosetta Stone is offering a lifetime subscription for 60% off that includes all 25 languages for life.",
+        "zh": "如果你感兴趣的话，Rosetta Stone 目前提供终身会员四折优惠，可终身学习全部二十五种语言。",
+        "highlights": [
+          {
+            "text": "lifetime subscription",
+            "key": "终身订阅",
+            "chip": "teal"
+          },
+          {
+            "text": "60% off",
+            "key": "立减60%（四折）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Routine Vlog",
+        "start": 15.61,
+        "end": 18.65,
+        "en": "You can access it with the link in the description box.",
+        "zh": "点击简介栏里的链接就能获取。",
+        "highlights": [
+          {
+            "text": "description box",
+            "key": "视频简介栏",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Routine Vlog",
+        "start": 18.65,
+        "end": 21.21,
+        "en": "Thank you to Rosetta Stone for partnering with me on this video.",
+        "zh": "感谢 Rosetta Stone 对本期视频的合作赞助。",
+        "highlights": [
+          {
+            "text": "partnering with",
+            "key": "与……合作",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Routine Vlog",
+        "start": 21.21,
+        "end": 22.17,
+        "en": "Y'all are the best.",
+        "zh": "你们最棒了。",
+        "highlights": [
+          {
+            "text": "the best",
+            "key": "最棒的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Routine Vlog",
+        "start": 22.17,
+        "end": 24.09,
+        "en": "All right, I just finished my lessons for today.",
+        "zh": "好了，今天的课程我刚刚学完。",
+        "highlights": [
+          {
+            "text": "finished",
+            "key": "完成",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Routine Vlog",
+        "start": 24.09,
+        "end": 27.69,
+        "en": "In terms of work, I have a lot of editing to do today.",
+        "zh": "工作方面，今天我有很多剪辑任务要处理。",
+        "highlights": [
+          {
+            "text": "In terms of",
+            "key": "就……而言",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Routine Vlog",
+        "start": 27.69,
+        "end": 33.05,
+        "en": "I have a meeting with my manager later in the afternoon, and I also have a post going live.",
+        "zh": "下午晚些时候我要和经纪人开会，还有一条内容要上线发布。",
+        "highlights": [
+          {
+            "text": "going live",
+            "key": "上线、发布",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Routine Vlog",
+        "start": 33.05,
+        "end": 35.45,
+        "en": "I need to make a thumbnail for that and all that jazz.",
+        "zh": "我得为那条内容做个封面图之类的杂事。",
+        "highlights": [
+          {
+            "text": "thumbnail",
+            "key": "封面缩略图",
+            "chip": "pink"
+          },
+          {
+            "text": "all that jazz",
+            "key": "诸如此类的事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Routine Vlog",
+        "start": 35.45,
+        "end": 39.45,
+        "en": "Yesterday was tax day, so I paid all my taxes.",
+        "zh": "昨天是报税截止日，所以我把税都交齐了。",
+        "highlights": [
+          {
+            "text": "tax day",
+            "key": "报税日",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Routine Vlog",
+        "start": 39.45,
+        "end": 42.89,
+        "en": "And that also signifies that it's Q2 now.",
+        "zh": "这也意味着现在正式进入第二季度了。",
+        "highlights": [
+          {
+            "text": "signifies",
+            "key": "标志着、意味着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Routine Vlog",
+        "start": 42.89,
+        "end": 46.09,
+        "en": "I think for the first time in a long time.",
+        "zh": "我想这是好长一段时间以来的第一次。",
+        "highlights": [
+          {
+            "text": "for the first time",
+            "key": "第一次",
+            "chip": "teal"
+          },
+          {
+            "text": "in a long time",
+            "key": "好长一段时间以来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Routine Vlog",
+        "start": 46.09,
+        "end": 50.33,
+        "en": "When I was in South Korea and Vietnam, I did little to no work.",
+        "zh": "我在韩国和越南度假期间，几乎完全没有工作。",
+        "highlights": [
+          {
+            "text": "little to no",
+            "key": "几乎没有",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Routine Vlog",
+        "start": 50.33,
+        "end": 51.77,
+        "en": "I'm not kidding.",
+        "zh": "我没开玩笑。",
+        "highlights": [
+          {
+            "text": "kidding",
+            "key": "开玩笑",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Routine Vlog",
+        "start": 51.77,
+        "end": 59.37,
+        "en": "I'm kind of behind now, but it was so good to be on an actual vacation and not be checking my phone or editing",
+        "zh": "虽然现在工作进度有点落后了，但能真真正正去度个假，不用时刻盯着手机或忙着剪辑",
+        "highlights": [
+          {
+            "text": "kind of behind",
+            "key": "有点落后",
+            "chip": "gold"
+          },
+          {
+            "text": "actual vacation",
+            "key": "真正的假期",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Routine Vlog",
+        "start": 59.37,
+        "end": 62.01,
+        "en": "something and spending hours behind a computer.",
+        "zh": "以及一连几个小时坐在电脑前，真的太爽了。",
+        "highlights": [
+          {
+            "text": "spending hours",
+            "key": "花上好几个小时",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Routine Vlog",
+        "start": 62.01,
+        "end": 64.4,
+        "en": "I just got to hang out with my friends and be very present.",
+        "zh": "我就只是和朋友们一起玩，全身心沉浸在当下。",
+        "highlights": [
+          {
+            "text": "hang out",
+            "key": "一起玩、闲逛",
+            "chip": "gold"
+          },
+          {
+            "text": "be very present",
+            "key": "专注于当下",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Routine Vlog",
+        "start": 64.65,
+        "end": 66.57,
+        "en": "But now it's time to grind.",
+        "zh": "不过现在得收心拼命工作了。",
+        "highlights": [
+          {
+            "text": "time to grind",
+            "key": "该埋头苦干了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Routine Vlog",
+        "start": 66.57,
+        "end": 70.09,
+        "en": "But I've really enjoyed a lot of the work I'm currently doing.",
+        "zh": "不过我最近做的很多工作自己都特别喜欢。",
+        "highlights": [
+          {
+            "text": "currently",
+            "key": "目前、当前",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Routine Vlog",
+        "start": 70.09,
+        "end": 76.93,
+        "en": "I recently illustrated my own starter pack, which is inspired by the AI trend, which I abhor.",
+        "zh": "我最近手绘了自己的“入门套装”插画，灵感来自那个我其实很讨厌的 AI 梗风潮。",
+        "highlights": [
+          {
+            "text": "illustrated",
+            "key": "绘制插画",
+            "chip": "pink"
+          },
+          {
+            "text": "abhor",
+            "key": "痛恨、厌恶",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Routine Vlog",
+        "start": 76.93,
+        "end": 82.89,
+        "en": "And I got featured in the New York Times style column, which is so cool.",
+        "zh": "而且我还登上了《纽约时报》的时尚专栏，真的超酷。",
+        "highlights": [
+          {
+            "text": "got featured in",
+            "key": "登上……版面/获专题报道",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Routine Vlog",
+        "start": 82.89,
+        "end": 90.73,
+        "en": "And I also got to work with Jasmine and took her New York Fashion Week outfits, which I shot for her in her home, and",
+        "zh": "我还和 Jasmine 合作了，把我在她家里为她拍摄的纽约时装周造型拿来",
+        "highlights": [
+          {
+            "text": "work with",
+            "key": "与……合作",
+            "chip": "pink"
+          },
+          {
+            "text": "outfits",
+            "key": "穿搭造型",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Routine Vlog",
+        "start": 90.73,
+        "end": 92.89,
+        "en": "create starter packs from those.",
+        "zh": "做成了专属的“入门套装”插画。",
+        "highlights": [
+          {
+            "text": "create",
+            "key": "创作、制作",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Routine Vlog",
+        "start": 92.89,
+        "end": 97.2,
+        "en": "It's so fun to work with friends and people I look up to.",
+        "zh": "和朋友以及我仰慕的人一起工作真是太开心了。",
+        "highlights": [
+          {
+            "text": "look up to",
+            "key": "仰慕、敬佩",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Routine Vlog",
+        "start": 97.21,
+        "end": 101.12,
+        "en": "And it reminds me that I like making stuff with community, with other people.",
+        "zh": "这也提醒了我，我喜欢在社群氛围里、和大家一起创作。",
+        "highlights": [
+          {
+            "text": "community",
+            "key": "社群、圈子",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Routine Vlog",
+        "start": 101.13,
+        "end": 102.17,
+        "en": "That gives me life.",
+        "zh": "这让我充满能量。",
+        "highlights": [
+          {
+            "text": "gives me life",
+            "key": "让我活力满满",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Routine Vlog",
+        "start": 102.17,
+        "end": 107.04,
+        "en": "So yeah, cue the time-lapses of me sitting behind my laptop right now.",
+        "zh": "好啦，现在有请我坐在笔记本电脑前苦干的延时摄影上线。",
+        "highlights": [
+          {
+            "text": "cue",
+            "key": "给信号、切入",
+            "chip": "pink"
+          },
+          {
+            "text": "time-lapses",
+            "key": "延时摄影",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-5am-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-5am-c2",
+    "number": "EP 160",
+    "title": "晨间手账与上班前的越南语打卡",
+    "speaker": "Routine Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 91,
+    "durationLabel": "01:31",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-5am-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-5am-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-5am-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Routine Vlog",
+        "start": 0.65,
+        "end": 3.73,
+        "en": "And after putting on my fit and doing my makeup, I like to journal.",
+        "zh": "换好穿搭、化完妆之后，我喜欢写写日记。",
+        "highlights": [
+          {
+            "text": "putting on",
+            "key": "穿上",
+            "chip": "gold"
+          },
+          {
+            "text": "doing my makeup",
+            "key": "化妆",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Routine Vlog",
+        "start": 3.77,
+        "end": 4.97,
+        "en": "It's very therapeutic.",
+        "zh": "这非常治愈。",
+        "highlights": [
+          {
+            "text": "therapeutic",
+            "key": "有治愈感的、减压的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Routine Vlog",
+        "start": 4.97,
+        "end": 7.29,
+        "en": "And sometimes I write one paragraph.",
+        "zh": "有时候我只写一段话。",
+        "highlights": [
+          {
+            "text": "paragraph",
+            "key": "段落",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Routine Vlog",
+        "start": 7.29,
+        "end": 9.69,
+        "en": "Other days I write multiple pages, which was today.",
+        "zh": "而有些日子一写就是好几页，比如今天就是。",
+        "highlights": [
+          {
+            "text": "multiple",
+            "key": "多份的、好几……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Routine Vlog",
+        "start": 9.69,
+        "end": 14.09,
+        "en": "I had a lot on my mind, a lot of things I had read and I wanted to process.",
+        "zh": "我心里装了很多事，最近读了不少东西，需要好好梳理消化一下。",
+        "highlights": [
+          {
+            "text": "on my mind",
+            "key": "挂在心上",
+            "chip": "teal"
+          },
+          {
+            "text": "process",
+            "key": "梳理、消化",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Routine Vlog",
+        "start": 14.09,
+        "end": 17.05,
+        "en": "And then I make a late morning snack and get ready to work.",
+        "zh": "接着我会弄点上午茶小点心，准备开始工作。",
+        "highlights": [
+          {
+            "text": "late morning snack",
+            "key": "上午小点心",
+            "chip": "pink"
+          },
+          {
+            "text": "get ready to",
+            "key": "准备好去……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Routine Vlog",
+        "start": 17.05,
+        "end": 24.89,
+        "en": "Usually I'm in my office by 8:30, but by nature of filming everything, it is now 9:20 and before",
+        "zh": "平时我八点半就会进办公室了，但因为要拍摄全过程，现在已经九点二十了，而在",
+        "highlights": [
+          {
+            "text": "by nature of",
+            "key": "由于……的缘故",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Routine Vlog",
+        "start": 24.89,
+        "end": 31.29,
+        "en": "I start looking at my emails and actually responding to them, I like to do a Vietnamese lesson on Rosetta Stone.",
+        "zh": "我开始看邮件并正式回复之前，我喜欢先在 Rosetta Stone 上学一节越南语课。",
+        "highlights": [
+          {
+            "text": "responding to",
+            "key": "回复",
+            "chip": "pink"
+          },
+          {
+            "text": "lesson",
+            "key": "课程",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Routine Vlog",
+        "start": 31.29,
+        "end": 32.81,
+        "en": "It's part of my everyday routine.",
+        "zh": "这是我每天日常的一部分。",
+        "highlights": [
+          {
+            "text": "everyday routine",
+            "key": "每日例行安排",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Routine Vlog",
+        "start": 32.81,
+        "end": 38.25,
+        "en": "I just got back from Vietnam, and I'm so glad that I did my lessons before going because I went to Hanoi.",
+        "zh": "我刚从越南回来，特别庆幸出发前学了这些课程，因为我这次去的是河内。",
+        "highlights": [
+          {
+            "text": "got back from",
+            "key": "从……回来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Routine Vlog",
+        "start": 38.25,
+        "end": 44.97,
+        "en": "I don't know as much of the northern slang and dialect and vocab, but I picked up on a lot of that because of Rosetta Stone.",
+        "zh": "我原本不太熟悉北越的俚语、方言和词汇，但多亏了 Rosetta Stone，我学到了不少。",
+        "highlights": [
+          {
+            "text": "slang",
+            "key": "俚语",
+            "chip": "teal"
+          },
+          {
+            "text": "picked up on",
+            "key": "学到、领会到",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Routine Vlog",
+        "start": 44.97,
+        "end": 52.72,
+        "en": "A good example is that growing up, in my family, to say yes we said yeah, or like correct, but in the north, to",
+        "zh": "举个很好的例子：我从小在家里表示“好的”都说 dạ（音似 yeah），或者说“对”，但在北方，为了",
+        "highlights": [
+          {
+            "text": "growing up",
+            "key": "在成长过程中",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Routine Vlog",
+        "start": 52.73,
+        "end": 58.41,
+        "en": "be polite, you say vâng, and I did not know vâng existed until I started taking Rosetta Stone lessons.",
+        "zh": "表达礼貌会说 vâng，我直到开始学 Rosetta Stone 的课程才知道有 vâng 这个词。",
+        "highlights": [
+          {
+            "text": "polite",
+            "key": "礼貌的",
+            "chip": "teal"
+          },
+          {
+            "text": "existed",
+            "key": "存在",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Routine Vlog",
+        "start": 58.41,
+        "end": 62.57,
+        "en": "I like that Rosetta Stone has given me the structure, but also it's very flexible.",
+        "zh": "我很喜欢 Rosetta Stone 既能给我系统框架，又非常灵活。",
+        "highlights": [
+          {
+            "text": "structure",
+            "key": "框架、体系",
+            "chip": "pink"
+          },
+          {
+            "text": "flexible",
+            "key": "灵活的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Routine Vlog",
+        "start": 62.57,
+        "end": 66.57,
+        "en": "I have a lot of freedom of where and when I do my lesson plans.",
+        "zh": "我可以非常自由地决定何时何地完成学习计划。",
+        "highlights": [
+          {
+            "text": "freedom",
+            "key": "自由度",
+            "chip": "gold"
+          },
+          {
+            "text": "lesson plans",
+            "key": "课程计划",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Routine Vlog",
+        "start": 66.57,
+        "end": 74.25,
+        "en": "And in case you don't know, Rosetta Stone is an immersive language learning app that uses pictures, audio, and native pronunciation tools to focus on context-based learning.",
+        "zh": "如果你还不了解，Rosetta Stone 是一款沉浸式语言学习应用，它通过图片、音频和母语发音工具，专注于语境化学习。",
+        "highlights": [
+          {
+            "text": "in case",
+            "key": "以防、如果你不知道",
+            "chip": "teal"
+          },
+          {
+            "text": "immersive",
+            "key": "沉浸式的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Routine Vlog",
+        "start": 74.25,
+        "end": 79.85,
+        "en": "They combine multiple learning styles to create dynamic immersion in their lesson plans, which is the most intuitive way to learn.",
+        "zh": "他们将多种学习方式结合，在课程中打造动态沉浸体验，这是最符合直觉的学习方式。",
+        "highlights": [
+          {
+            "text": "learning styles",
+            "key": "学习方式",
+            "chip": "pink"
+          },
+          {
+            "text": "intuitive",
+            "key": "直观的、凭直觉的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Routine Vlog",
+        "start": 79.85,
+        "end": 84.01,
+        "en": "And still, one of my favorite language learning features is the TruAccent voice recognition.",
+        "zh": "不过，我最喜欢的语言学习功能之一依然是它的 TruAccent 语音识别。",
+        "highlights": [
+          {
+            "text": "features",
+            "key": "功能特色",
+            "chip": "gold"
+          },
+          {
+            "text": "voice recognition",
+            "key": "语音识别",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Routine Vlog",
+        "start": 84.01,
+        "end": 90.32,
+        "en": "It compares what I say to real native speakers, and it gives me real-time feedback so I can improve and learn.",
+        "zh": "它会把我说的话和真实母语者进行对比，给我实时反馈，帮助我不断改进和学习。",
+        "highlights": [
+          {
+            "text": "native speakers",
+            "key": "母语者",
+            "chip": "teal"
+          },
+          {
+            "text": "real-time feedback",
+            "key": "实时反馈",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-5am-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-5am-c1",
+    "number": "EP 159",
+    "title": "从夜猫子变早起星人的晨间仪式",
+    "speaker": "Routine Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 91,
+    "durationLabel": "01:31",
+    "date": "2027/01/01",
+    "tags": [
+      "成长习惯"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-5am-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-5am-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-5am-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "成长习惯",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Routine Vlog",
+        "start": 0.65,
+        "end": 2.13,
+        "en": "Hey everyone, it's Lynn again.",
+        "zh": "嗨大家好，又是我琳恩。",
+        "highlights": [
+          {
+            "text": "Hey everyone",
+            "key": "嗨大家好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Routine Vlog",
+        "start": 2.17,
+        "end": 5.61,
+        "en": "And by some miracle, I have become a morning person.",
+        "zh": "说来也神奇，我竟然变成了早起型人。",
+        "highlights": [
+          {
+            "text": "by some miracle",
+            "key": "说来也神奇",
+            "chip": "teal"
+          },
+          {
+            "text": "morning person",
+            "key": "早起型人",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Routine Vlog",
+        "start": 5.61,
+        "end": 7.05,
+        "en": "I did not just get up at 5:00 a.m.",
+        "zh": "我可不只是为了这支视频",
+        "highlights": [
+          {
+            "text": "get up",
+            "key": "起床",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Routine Vlog",
+        "start": 7.05,
+        "end": 7.77,
+        "en": "for this video.",
+        "zh": "才凌晨五点爬起来的。",
+        "highlights": [
+          {
+            "text": "for this video",
+            "key": "为了这支视频",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Routine Vlog",
+        "start": 7.77,
+        "end": 10.97,
+        "en": "I've been getting up between the hours of 5 and 7 pretty much every day.",
+        "zh": "我几乎每天都在五点到七点之间起床。",
+        "highlights": [
+          {
+            "text": "pretty much",
+            "key": "几乎、差不多",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Routine Vlog",
+        "start": 10.97,
+        "end": 18.81,
+        "en": "And I think it's because I've been craving routine, specifically routines that center things that I want to do and not just productivity and consistency.",
+        "zh": "我想是因为我一直很渴望规律的作息，特别是以我真正想做的事为核心的日常，而不只是为了追求效率和打卡坚持。",
+        "highlights": [
+          {
+            "text": "craving",
+            "key": "渴望、向往",
+            "chip": "pink"
+          },
+          {
+            "text": "productivity",
+            "key": "效率、生产力",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Routine Vlog",
+        "start": 18.81,
+        "end": 26.57,
+        "en": "The truth is my week and life is filled with highs and lows, and getting up at a set time every day doesn't make me a happier, healthier person,",
+        "zh": "说实话，我这一周乃至生活都充满了起起落落，每天在固定时间起床并不会让我变得更快乐、更健康，",
+        "highlights": [
+          {
+            "text": "highs and lows",
+            "key": "起起落落",
+            "chip": "gold"
+          },
+          {
+            "text": "at a set time",
+            "key": "在固定时间",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Routine Vlog",
+        "start": 26.57,
+        "end": 34.18,
+        "en": "but rather with the longer days and the warmer weather, I've been motivated to get up early so I can practice the habits that bring me a lot",
+        "zh": "相反，随着白昼变长、天气转暖，我更有动力早起，去践行那些能带给我很多",
+        "highlights": [
+          {
+            "text": "motivated",
+            "key": "有动力的",
+            "chip": "teal"
+          },
+          {
+            "text": "get up early",
+            "key": "早起",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Routine Vlog",
+        "start": 34.09,
+        "end": 37.05,
+        "en": "of joy. It's the best time to do it in the morning before I start work.",
+        "zh": "快乐的习惯。趁着早上开始工作前做这些事是最惬意的。",
+        "highlights": [
+          {
+            "text": "before I start work",
+            "key": "开始工作前",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Routine Vlog",
+        "start": 37.05,
+        "end": 40.17,
+        "en": "Plus, I have a cat who purrs at me until I get out of bed.",
+        "zh": "而且我家有只猫会一直对着我呼噜叫，直到我下床为止。",
+        "highlights": [
+          {
+            "text": "purrs at me",
+            "key": "对着我呼噜叫",
+            "chip": "teal"
+          },
+          {
+            "text": "get out of bed",
+            "key": "下床、起床",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Routine Vlog",
+        "start": 40.17,
+        "end": 47.13,
+        "en": "I definitely like having the first few hours of the day to myself, and set habits like making my bed and journaling all really help.",
+        "zh": "我真的很喜欢把一天开始的几个小时完全留给自己，而整理床铺、写日记这类固定习惯都非常有帮助。",
+        "highlights": [
+          {
+            "text": "to myself",
+            "key": "留给自己、独享",
+            "chip": "pink"
+          },
+          {
+            "text": "making my bed",
+            "key": "整理床铺",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Routine Vlog",
+        "start": 47.13,
+        "end": 52.09,
+        "en": "So, here are some of the things that I do throughout the day and the week that keep me a morning person.",
+        "zh": "所以，接下来分享一些我每天和每周都会做的事，让我能一直保持早起习惯。",
+        "highlights": [
+          {
+            "text": "throughout the day",
+            "key": "一整天里",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Routine Vlog",
+        "start": 52.09,
+        "end": 55.3,
+        "en": "First off, I'd like to address a tweet that a viewer sent me.",
+        "zh": "首先，我想回应一条观众发给我的推文。",
+        "highlights": [
+          {
+            "text": "First off",
+            "key": "首先",
+            "chip": "pink"
+          },
+          {
+            "text": "address",
+            "key": "回应、谈及",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Routine Vlog",
+        "start": 55.29,
+        "end": 61.85,
+        "en": "I'm not on Twitter, but apparently someone tweeted this about me listening to Super Tuna in college to get up in the mornings.",
+        "zh": "我不用推特，但听说有人发推文说我大学时早上靠听《超级金枪鱼》起床。",
+        "highlights": [
+          {
+            "text": "apparently",
+            "key": "听说、似乎",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Routine Vlog",
+        "start": 61.85,
+        "end": 66.0,
+        "en": "I don't really do that anymore, but music can always be part of you starting your day.",
+        "zh": "我现在不太这么做了，不过音乐永远可以成为你开启一天的一部分。",
+        "highlights": [
+          {
+            "text": "anymore",
+            "key": "不再",
+            "chip": "pink"
+          },
+          {
+            "text": "starting your day",
+            "key": "开启新的一天",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Routine Vlog",
+        "start": 67.25,
+        "end": 71.76,
+        "en": "Um, anyway, I consider breakfast one of the more important meals of the day.",
+        "zh": "嗯，不管怎样，我觉得早餐是一天中相当重要的一顿，",
+        "highlights": [
+          {
+            "text": "anyway",
+            "key": "不管怎样",
+            "chip": "gold"
+          },
+          {
+            "text": "consider",
+            "key": "认为、把……看作",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Routine Vlog",
+        "start": 71.77,
+        "end": 74.01,
+        "en": "Both the food and my first cup of coffee.",
+        "zh": "包括食物和早上的第一杯咖啡。",
+        "highlights": [
+          {
+            "text": "first cup of coffee",
+            "key": "第一杯咖啡",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Routine Vlog",
+        "start": 74.01,
+        "end": 77.93,
+        "en": "And the best way to make sure that you get your breakfast is to prepare it in advance.",
+        "zh": "而确保自己能吃上早餐的最好方法，就是提前准备好。",
+        "highlights": [
+          {
+            "text": "make sure",
+            "key": "确保",
+            "chip": "gold"
+          },
+          {
+            "text": "in advance",
+            "key": "提前、预先",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Routine Vlog",
+        "start": 77.93,
+        "end": 81.68,
+        "en": "The easiest thing for me is to bake a bunch of sweet potatoes and keep them in the fridge.",
+        "zh": "对我来说最省事的办法就是烤一堆红薯放进冰箱里。",
+        "highlights": [
+          {
+            "text": "a bunch of",
+            "key": "一堆、许多",
+            "chip": "teal"
+          },
+          {
+            "text": "keep them in the fridge",
+            "key": "放冰箱保存",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Routine Vlog",
+        "start": 81.69,
+        "end": 83.36,
+        "en": "And plus, you can get your fiber",
+        "zh": "而且这样还能补充膳食纤维",
+        "highlights": [
+          {
+            "text": "fiber",
+            "key": "膳食纤维",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Routine Vlog",
+        "start": 88.45,
+        "end": 90.64,
+        "en": "intake. Look at me.",
+        "zh": "的摄入。看看我呀。",
+        "highlights": [
+          {
+            "text": "intake",
+            "key": "摄入量",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-5am-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-paris-c4",
+    "number": "EP 158",
+    "title": "巴黎白马庄园入住体验：奢华套房开箱与居家卷发心得",
+    "speaker": "Paris Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 82,
+    "durationLabel": "01:22",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-paris-c4.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-paris-c4.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-paris-c4.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Paris Vlog",
+        "start": 0.65,
+        "end": 1.29,
+        "en": "I think this is good.",
+        "zh": "我觉得这身不错。",
+        "highlights": [
+          {
+            "text": "I think this is good",
+            "key": "我觉得这套挺好",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Paris Vlog",
+        "start": 1.33,
+        "end": 4.01,
+        "en": "This is classy and wintry.",
+        "zh": "既优雅得体又有冬日氛围。",
+        "highlights": [
+          {
+            "text": "classy",
+            "key": "优雅高级的",
+            "chip": "gold"
+          },
+          {
+            "text": "wintry",
+            "key": "冬日气息的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Paris Vlog",
+        "start": 4.01,
+        "end": 4.56,
+        "en": "Comfortable.",
+        "zh": "穿起来也舒服。",
+        "highlights": [
+          {
+            "text": "Comfortable",
+            "key": "舒适的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Paris Vlog",
+        "start": 7.77,
+        "end": 11.88,
+        "en": "I really like it, but I think it's a little too big.",
+        "zh": "我其实挺喜欢的，但感觉版型稍微有点太大了。",
+        "highlights": [
+          {
+            "text": "a little too big",
+            "key": "稍微有点太大",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Paris Vlog",
+        "start": 12.77,
+        "end": 13.32,
+        "en": "What?",
+        "zh": "什么？",
+        "highlights": [
+          {
+            "text": "What",
+            "key": "什么",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Paris Vlog",
+        "start": 14.53,
+        "end": 15.08,
+        "en": "Okay.",
+        "zh": "好吧。",
+        "highlights": [
+          {
+            "text": "Okay",
+            "key": "好吧",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Paris Vlog",
+        "start": 20.97,
+        "end": 23.29,
+        "en": "I just checked in to the room.",
+        "zh": "我刚办完入住进到房间。",
+        "highlights": [
+          {
+            "text": "checked in",
+            "key": "办理入住",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Paris Vlog",
+        "start": 23.29,
+        "end": 24.76,
+        "en": "The room, the apartment.",
+        "zh": "说房间太谦虚了，这简直是套豪华公寓。",
+        "highlights": [
+          {
+            "text": "apartment",
+            "key": "公寓；大套房",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Paris Vlog",
+        "start": 25.89,
+        "end": 27.61,
+        "en": "Oh my gosh.",
+        "zh": "我的天哪。",
+        "highlights": [
+          {
+            "text": "Oh my gosh",
+            "key": "天哪",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Paris Vlog",
+        "start": 27.61,
+        "end": 28.16,
+        "en": "Wow.",
+        "zh": "哇塞。",
+        "highlights": [
+          {
+            "text": "Wow",
+            "key": "哇",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Paris Vlog",
+        "start": 29.45,
+        "end": 33.31,
+        "en": "Bathroom, huge bath that overlooks the bedroom.",
+        "zh": "这是浴室，好大一个浴缸，而且正对着卧室。",
+        "highlights": [
+          {
+            "text": "overlooks",
+            "key": "俯瞰；正对着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Paris Vlog",
+        "start": 33.31,
+        "end": 35.49,
+        "en": "I think there's actually a curtain up there.",
+        "zh": "我记得上面其实还有一道帘子可以拉下来。",
+        "highlights": [
+          {
+            "text": "curtain",
+            "key": "窗帘；隔断帘",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Paris Vlog",
+        "start": 35.49,
+        "end": 36.89,
+        "en": "That is crazy.",
+        "zh": "这也太夸张了吧。",
+        "highlights": [
+          {
+            "text": "crazy",
+            "key": "太夸张了；不可思议",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Paris Vlog",
+        "start": 36.89,
+        "end": 38.61,
+        "en": "It's so gloomy out.",
+        "zh": "外面天色阴沉沉的。",
+        "highlights": [
+          {
+            "text": "gloomy",
+            "key": "阴沉的；阴郁的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Paris Vlog",
+        "start": 38.61,
+        "end": 40.53,
+        "en": "It's so pretty.",
+        "zh": "但这景色还是美呆了。",
+        "highlights": [
+          {
+            "text": "so pretty",
+            "key": "好漂亮",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Paris Vlog",
+        "start": 40.53,
+        "end": 42.4,
+        "en": "Um, we have some snacks.",
+        "zh": "嗯，桌上还准备了些点心。",
+        "highlights": [
+          {
+            "text": "snacks",
+            "key": "小点心；零食",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Paris Vlog",
+        "start": 43.41,
+        "end": 44.81,
+        "en": "Maybe I'll eat those later.",
+        "zh": "也许等会儿我再吃。",
+        "highlights": [
+          {
+            "text": "later",
+            "key": "待会儿；晚些时候",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Paris Vlog",
+        "start": 44.81,
+        "end": 46.68,
+        "en": "Gingerbread, macarons.",
+        "zh": "有姜饼，还有马卡龙。",
+        "highlights": [
+          {
+            "text": "macarons",
+            "key": "马卡龙",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Paris Vlog",
+        "start": 48.37,
+        "end": 48.92,
+        "en": "Wow.",
+        "zh": "哇哦。",
+        "highlights": [
+          {
+            "text": "Wow",
+            "key": "哇",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Paris Vlog",
+        "start": 54.49,
+        "end": 55.77,
+        "en": "Not a wow.",
+        "zh": "倒也没那么惊艳啦。",
+        "highlights": [
+          {
+            "text": "Not a wow",
+            "key": "算不上惊艳",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Paris Vlog",
+        "start": 55.77,
+        "end": 58.25,
+        "en": "The lighting is really nice in here.",
+        "zh": "这间房里的采光和灯光真的超棒。",
+        "highlights": [
+          {
+            "text": "lighting",
+            "key": "光线；灯光",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Paris Vlog",
+        "start": 58.25,
+        "end": 61.73,
+        "en": "Um, new discovery from the past couple months.",
+        "zh": "嗯，跟你们分享个我这几个月的新发现。",
+        "highlights": [
+          {
+            "text": "new discovery",
+            "key": "新发现",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Paris Vlog",
+        "start": 61.73,
+        "end": 64.69,
+        "en": "I've learned that doing my hair is amazing.",
+        "zh": "我最近才领悟到，自己学会打理头发简直太香了。",
+        "highlights": [
+          {
+            "text": "doing my hair",
+            "key": "打理头发；做造型",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Paris Vlog",
+        "start": 64.69,
+        "end": 71.69,
+        "en": "I thought people just woke up with naturally fantastic blow dries or they were going to the salon all the time.",
+        "zh": "我以前还以为别人都是天生一醒来头发就自带完美的吹风蓬松感，要么就是天天跑理发店。",
+        "highlights": [
+          {
+            "text": "blow dries",
+            "key": "吹风造型",
+            "chip": "teal"
+          },
+          {
+            "text": "salon",
+            "key": "美发沙龙；理发店",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Paris Vlog",
+        "start": 71.69,
+        "end": 72.65,
+        "en": "I get it now.",
+        "zh": "我现在终于懂了。",
+        "highlights": [
+          {
+            "text": "I get it now",
+            "key": "我现在懂了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Paris Vlog",
+        "start": 72.65,
+        "end": 75.61,
+        "en": "This is... I actually don't know what the brand is.",
+        "zh": "这个嘛……我其实不太确定具体是什么牌子。",
+        "highlights": [
+          {
+            "text": "brand",
+            "key": "品牌",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Paris Vlog",
+        "start": 75.61,
+        "end": 76.85,
+        "en": "It's a T3.",
+        "zh": "噢，是 T3 的。",
+        "highlights": [
+          {
+            "text": "It's a T3",
+            "key": "这是 T3 牌的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Paris Vlog",
+        "start": 76.85,
+        "end": 78.96,
+        "en": "It's very easy to use.",
+        "zh": "用起来特别顺手简单。",
+        "highlights": [
+          {
+            "text": "easy to use",
+            "key": "易于使用",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Paris Vlog",
+        "start": 79.49,
+        "end": 81.2,
+        "en": "Switch out the barrel for each side.",
+        "zh": "左右两边还能直接换不同的卷发棒头来卷。",
+        "highlights": [
+          {
+            "text": "Switch out",
+            "key": "更换；调换",
+            "chip": "teal"
+          },
+          {
+            "text": "barrel",
+            "key": "卷发棒滚筒",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-paris-c4/master.m3u8"
+  },
+  {
+    "id": "new-vlog-paris-c3",
+    "number": "EP 157",
+    "title": "巴黎圣诞季备忘：私藏书单、晚宴穿搭与返乡打包计划",
+    "speaker": "Paris Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 118,
+    "durationLabel": "01:58",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-paris-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-paris-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-paris-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Paris Vlog",
+        "start": 0.65,
+        "end": 1.44,
+        "en": "We got some tteokbokki.",
+        "zh": "我们点了一份辣炒年糕。",
+        "highlights": [
+          {
+            "text": "tteokbokki",
+            "key": "韩式辣炒年糕",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Paris Vlog",
+        "start": 2.85,
+        "end": 5.41,
+        "en": "This is a John Dory.",
+        "zh": "这道菜是海鲂鱼。",
+        "highlights": [
+          {
+            "text": "John Dory",
+            "key": "海鲂鱼（多利鱼）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Paris Vlog",
+        "start": 5.41,
+        "end": 8.81,
+        "en": "And this is a present from Isu.",
+        "zh": "还有这个，是 Isu 送我的礼物。",
+        "highlights": [
+          {
+            "text": "a present from",
+            "key": "来自……的礼物",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Paris Vlog",
+        "start": 8.81,
+        "end": 10.44,
+        "en": "Oh my. Oh.",
+        "zh": "天哪，哇哦。",
+        "highlights": [
+          {
+            "text": "Oh my",
+            "key": "天啊",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Paris Vlog",
+        "start": 17.53,
+        "end": 22.81,
+        "en": "Guys, I finished Kuka Cross last night and I don't know how to feel.",
+        "zh": "姐妹们，我昨晚看完了《Kuka Cross》，一时真不知道该怎么形容这种心情。",
+        "highlights": [
+          {
+            "text": "don't know how to feel",
+            "key": "百感交集；不知作何感想",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Paris Vlog",
+        "start": 22.81,
+        "end": 26.12,
+        "en": "I mean, this is going to sit with me for a very long time.",
+        "zh": "我是说，这本书的后劲肯定会在我心里停留很久很久。",
+        "highlights": [
+          {
+            "text": "sit with me",
+            "key": "留在我心头；让我回味很久",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Paris Vlog",
+        "start": 27.37,
+        "end": 35.13,
+        "en": "I'm going to probably talk about it in a later video because I need a few days to get my thoughts together, but I would highly,",
+        "zh": "我过几天可能会专门拍一期视频聊聊它，因为我需要几天时间整理一下思绪，但我真的强烈、",
+        "highlights": [
+          {
+            "text": "get my thoughts together",
+            "key": "理清思绪",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Paris Vlog",
+        "start": 35.13,
+        "end": 37.21,
+        "en": "highly recommend reading this.",
+        "zh": "强烈推荐大家去读读看。",
+        "highlights": [
+          {
+            "text": "highly recommend",
+            "key": "强烈推荐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Paris Vlog",
+        "start": 37.21,
+        "end": 43.44,
+        "en": "I was influenced by a lot of girls reading this online and I'm so happy that I picked it up.",
+        "zh": "我也是被网上好多女生读这本书给种草的，特别庆幸自己翻开了它。",
+        "highlights": [
+          {
+            "text": "influenced by",
+            "key": "被……种草/影响",
+            "chip": "gold"
+          },
+          {
+            "text": "picked it up",
+            "key": "拿起来读；入手",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Paris Vlog",
+        "start": 45.01,
+        "end": 47.01,
+        "en": "Should be essential reading.",
+        "zh": "它绝对该列为必读书目。",
+        "highlights": [
+          {
+            "text": "essential reading",
+            "key": "必读书目",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Paris Vlog",
+        "start": 47.01,
+        "end": 48.76,
+        "en": "Um, okay.",
+        "zh": "嗯，好啦。",
+        "highlights": [
+          {
+            "text": "okay",
+            "key": "好了；行吧",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Paris Vlog",
+        "start": 49.59,
+        "end": 57.51,
+        "en": "I need to make myself a little bit more presentable for this afternoon because I'm going to Cheval Blanc, a very,",
+        "zh": "今天下午我得把自己收拾得体面一点，因为我要去巴黎白马庄园酒店，那是一家非常、",
+        "highlights": [
+          {
+            "text": "presentable",
+            "key": "体面的；拿得出手的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Paris Vlog",
+        "start": 57.51,
+        "end": 60.55,
+        "en": "very nice hotel in the center of Paris.",
+        "zh": "非常高级的酒店，就在巴黎市中心。",
+        "highlights": [
+          {
+            "text": "in the center of",
+            "key": "在……市中心",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Paris Vlog",
+        "start": 60.55,
+        "end": 63.95,
+        "en": "Dior Beauty are doing their Christmas dinner there.",
+        "zh": "迪奥美妆今晚要在那里举办圣诞晚宴。",
+        "highlights": [
+          {
+            "text": "Christmas dinner",
+            "key": "圣诞晚宴",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Paris Vlog",
+        "start": 63.95,
+        "end": 66.22,
+        "en": "And I think we're going to do like gingerbread...",
+        "zh": "而且好像在晚宴前我们还要做姜饼……",
+        "highlights": [
+          {
+            "text": "gingerbread",
+            "key": "姜饼",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Paris Vlog",
+        "start": 67.27,
+        "end": 71.19,
+        "en": "decorating, gingerbread house decorating before.",
+        "zh": "……装饰，先一起装饰姜饼屋。",
+        "highlights": [
+          {
+            "text": "decorating",
+            "key": "装饰；点缀",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Paris Vlog",
+        "start": 71.19,
+        "end": 74.39,
+        "en": "Um, and they're very kindly letting us stay the night.",
+        "zh": "而且他们还特别贴心地安排我们在酒店住一晚。",
+        "highlights": [
+          {
+            "text": "stay the night",
+            "key": "过夜；留宿",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Paris Vlog",
+        "start": 74.39,
+        "end": 78.15,
+        "en": "So a little staycation for the festive season.",
+        "zh": "算是节日季里的一次城市微度假啦。",
+        "highlights": [
+          {
+            "text": "staycation",
+            "key": "宅度假；本地微度假",
+            "chip": "pink"
+          },
+          {
+            "text": "festive season",
+            "key": "节日季",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Paris Vlog",
+        "start": 78.15,
+        "end": 85.81,
+        "en": "Um, I need to figure out what I'm wearing because I want to be comfortable, but I also know",
+        "zh": "嗯，我得琢磨一下穿什么，因为我既想穿得舒服，又知道",
+        "highlights": [
+          {
+            "text": "figure out",
+            "key": "想清楚；琢磨出",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Paris Vlog",
+        "start": 85.81,
+        "end": 89.13,
+        "en": "that everyone's going to be kind of dressed up.",
+        "zh": "大家肯定都会打扮得挺隆重精致。",
+        "highlights": [
+          {
+            "text": "dressed up",
+            "key": "盛装打扮",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Paris Vlog",
+        "start": 89.13,
+        "end": 92.88,
+        "en": "So, I'm going to go through my wardrobe, um pack a little bag.",
+        "zh": "所以我打算翻翻衣柜，收拾一个小包带过去。",
+        "highlights": [
+          {
+            "text": "go through my wardrobe",
+            "key": "翻找衣柜",
+            "chip": "teal"
+          },
+          {
+            "text": "pack a little bag",
+            "key": "收拾一个小行囊",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Paris Vlog",
+        "start": 93.77,
+        "end": 101.21,
+        "en": "Also need to start thinking about packing for home cuz I'm going home for the holidays for like 3 weeks just about.",
+        "zh": "还得开始盘算回老家的行李了，因为我这次回家过节大概要待三个星期左右。",
+        "highlights": [
+          {
+            "text": "for the holidays",
+            "key": "回家过节",
+            "chip": "pink"
+          },
+          {
+            "text": "just about",
+            "key": "差不多；大约",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Paris Vlog",
+        "start": 101.21,
+        "end": 106.57,
+        "en": "I'm so, so, so, so excited to see my family and spend more time in Ireland.",
+        "zh": "我真的超级超级期待见到家人，在爱尔兰多待一阵子。",
+        "highlights": [
+          {
+            "text": "spend more time",
+            "key": "多待些时间",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Paris Vlog",
+        "start": 106.57,
+        "end": 109.16,
+        "en": "I'm actually doing a road trip after Christmas.",
+        "zh": "其实圣诞节过后我还要去自驾游呢。",
+        "highlights": [
+          {
+            "text": "road trip",
+            "key": "公路自驾游",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Paris Vlog",
+        "start": 110.85,
+        "end": 111.73,
+        "en": "And I can't wait.",
+        "zh": "我都等不及了。",
+        "highlights": [
+          {
+            "text": "can't wait",
+            "key": "迫不及待",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Paris Vlog",
+        "start": 111.73,
+        "end": 113.37,
+        "en": "I really, really can't wait.",
+        "zh": "我真的真的迫不及待啦。",
+        "highlights": [
+          {
+            "text": "really can't wait",
+            "key": "实在太期待了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Paris Vlog",
+        "start": 113.37,
+        "end": 117.6,
+        "en": "Um, but yeah, let's see what we can muster up.",
+        "zh": "好了，言归正传，看看我能凑出一套什么穿搭吧。",
+        "highlights": [
+          {
+            "text": "muster up",
+            "key": "凑出；鼓捣出",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-paris-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-paris-c2",
+    "number": "EP 156",
+    "title": "巴黎冬日独行记：氛围感妆容与汉斯·季默烛光音乐会",
+    "speaker": "Paris Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 119,
+    "durationLabel": "01:59",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-paris-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-paris-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-paris-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Paris Vlog",
+        "start": 0.65,
+        "end": 5.01,
+        "en": "The one I've been using so much has been the Rhode mini one.",
+        "zh": "我最近用得最多的是 Rhode 的这款迷你腮红。",
+        "highlights": [
+          {
+            "text": "using so much",
+            "key": "用得特别多",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Paris Vlog",
+        "start": 5.05,
+        "end": 7.77,
+        "en": "This is from Alexandra's collab with them.",
+        "zh": "这是 Alexandra 跟他们出的联名款。",
+        "highlights": [
+          {
+            "text": "collab",
+            "key": "联名合作",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Paris Vlog",
+        "start": 7.77,
+        "end": 9.49,
+        "en": "It's in Monaco.",
+        "zh": "色号是 Monaco。",
+        "highlights": [
+          {
+            "text": "in Monaco",
+            "key": "Monaco 这个色号",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Paris Vlog",
+        "start": 9.49,
+        "end": 14.72,
+        "en": "It's very like sunkissed, and that's my favorite type of blushes because I miss the sun.",
+        "zh": "颜色特别有那种阳光亲吻过的暖调感，这也是我最喜欢的腮红风格，因为我实在太想念阳光了。",
+        "highlights": [
+          {
+            "text": "sunkissed",
+            "key": "日晒感的；像被阳光吻过的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Paris Vlog",
+        "start": 17.25,
+        "end": 20.8,
+        "en": "There has been no sun recently in Paris.",
+        "zh": "巴黎最近根本见不到一点太阳。",
+        "highlights": [
+          {
+            "text": "recently",
+            "key": "最近",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Paris Vlog",
+        "start": 20.81,
+        "end": 22.97,
+        "en": "It's hiding. It's hiding behind the clouds.",
+        "zh": "太阳躲起来了，就躲在厚厚的云层后面。",
+        "highlights": [
+          {
+            "text": "hiding behind the clouds",
+            "key": "躲在云层后面",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Paris Vlog",
+        "start": 22.97,
+        "end": 24.37,
+        "en": "It just needs to come out.",
+        "zh": "它真的该露露面了。",
+        "highlights": [
+          {
+            "text": "come out",
+            "key": "出来；露面",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Paris Vlog",
+        "start": 24.37,
+        "end": 29.76,
+        "en": "I got sent this very luxurious lip mask by Hermès.",
+        "zh": "品牌方还寄给了我这罐超级奢华的爱马仕唇膜。",
+        "highlights": [
+          {
+            "text": "got sent",
+            "key": "收到品牌寄送的",
+            "chip": "gold"
+          },
+          {
+            "text": "lip mask",
+            "key": "唇膜",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Paris Vlog",
+        "start": 31.01,
+        "end": 38.53,
+        "en": "And it has genuinely been one of my favorite things for this winter season because it's so",
+        "zh": "它真心成了我这个冬天最爱的单品之一，因为它真的非常……",
+        "highlights": [
+          {
+            "text": "genuinely",
+            "key": "真诚地；真心地",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Paris Vlog",
+        "start": 38.53,
+        "end": 39.08,
+        "en": "nourishing.",
+        "zh": "……滋润。",
+        "highlights": [
+          {
+            "text": "nourishing",
+            "key": "滋养润泽的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Paris Vlog",
+        "start": 40.21,
+        "end": 43.16,
+        "en": "And I'm a sucker for nice packaging.",
+        "zh": "而且我本来就对好看的包装毫无抵抗力。",
+        "highlights": [
+          {
+            "text": "a sucker for",
+            "key": "对……毫无抵抗力；超级喜欢",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Paris Vlog",
+        "start": 43.95,
+        "end": 46.87,
+        "en": "It came with this little spoon.",
+        "zh": "它里面还配了这么一把小勺子。",
+        "highlights": [
+          {
+            "text": "came with",
+            "key": "附带；配有",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Paris Vlog",
+        "start": 46.87,
+        "end": 49.58,
+        "en": "I get such dry lips",
+        "zh": "我平时嘴唇就很容易干，",
+        "highlights": [
+          {
+            "text": "dry lips",
+            "key": "嘴唇干燥",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Paris Vlog",
+        "start": 50.75,
+        "end": 54.66,
+        "en": "generally, but obviously more so in the winter.",
+        "zh": "一年四季都这样，但冬天显然更严重。",
+        "highlights": [
+          {
+            "text": "more so",
+            "key": "更是如此",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Paris Vlog",
+        "start": 54.91,
+        "end": 56.95,
+        "en": "So I've been carrying that around with me.",
+        "zh": "所以我最近一直随身带着它。",
+        "highlights": [
+          {
+            "text": "carrying that around",
+            "key": "随身带着那个",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Paris Vlog",
+        "start": 56.95,
+        "end": 59.55,
+        "en": "I actually should have put on my lip liner before that.",
+        "zh": "其实我刚才应该先涂唇线笔的。",
+        "highlights": [
+          {
+            "text": "put on",
+            "key": "涂抹；画上",
+            "chip": "gold"
+          },
+          {
+            "text": "lip liner",
+            "key": "唇线笔",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Paris Vlog",
+        "start": 59.55,
+        "end": 62.82,
+        "en": "You guys know my favorite, Saie Flirt.",
+        "zh": "你们都知道我的最爱，Saie 的 Flirt 色号。",
+        "highlights": [
+          {
+            "text": "my favorite",
+            "key": "我的最爱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Paris Vlog",
+        "start": 64.23,
+        "end": 65.82,
+        "en": "I adore this color.",
+        "zh": "我太爱这个颜色了。",
+        "highlights": [
+          {
+            "text": "adore",
+            "key": "超级喜爱",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Paris Vlog",
+        "start": 67.07,
+        "end": 74.43,
+        "en": "Getting all dressed up to go to therapy this afternoon, but I am going to a concert this evening by myself.",
+        "zh": "今天下午精心打扮一番是先去做心理咨询，不过晚上我要一个人去听音乐会啦。",
+        "highlights": [
+          {
+            "text": "dressed up",
+            "key": "精心打扮",
+            "chip": "pink"
+          },
+          {
+            "text": "by myself",
+            "key": "独自一人",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Paris Vlog",
+        "start": 74.43,
+        "end": 75.55,
+        "en": "Alone, solo date.",
+        "zh": "一个人的独处约会。",
+        "highlights": [
+          {
+            "text": "solo date",
+            "key": "单人约会",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Paris Vlog",
+        "start": 75.55,
+        "end": 81.31,
+        "en": "Going to a concert by Candlelight, which is something that I've seen all over my social media.",
+        "zh": "要去听一场 Candlelight 烛光音乐会，我在社交媒体上到处都能刷到它。",
+        "highlights": [
+          {
+            "text": "social media",
+            "key": "社交媒体",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Paris Vlog",
+        "start": 81.31,
+        "end": 88.22,
+        "en": "Um, I feel like I always get their targeted ads just because I like classical music and it looks like such a beautiful experience.",
+        "zh": "嗯，可能因为我平时喜欢古典乐，系统老给我推送他们的精准广告，而且现场看着确实特别美妙。",
+        "highlights": [
+          {
+            "text": "targeted ads",
+            "key": "精准定向广告",
+            "chip": "teal"
+          },
+          {
+            "text": "classical music",
+            "key": "古典音乐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Paris Vlog",
+        "start": 88.95,
+        "end": 95.51,
+        "en": "Um, but basically they do these classical concerts all lit by candles in so many cities.",
+        "zh": "说白了，他们就是在很多城市举办这种全场点满蜡烛的古典音乐会。",
+        "highlights": [
+          {
+            "text": "lit by candles",
+            "key": "由蜡烛点亮的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Paris Vlog",
+        "start": 95.51,
+        "end": 96.59,
+        "en": "I'll leave the link below.",
+        "zh": "我把链接放在下面简介栏里。",
+        "highlights": [
+          {
+            "text": "leave the link below",
+            "key": "把链接放在下方",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Paris Vlog",
+        "start": 96.59,
+        "end": 101.14,
+        "en": "But they invited me to one in Paris and I picked a homage to Hans Zimmer.",
+        "zh": "他们邀请我参加巴黎场，我选的是向汉斯·季默致敬的专场。",
+        "highlights": [
+          {
+            "text": "homage to",
+            "key": "向……致敬",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Paris Vlog",
+        "start": 101.99,
+        "end": 103.71,
+        "en": "I adore Hans Zimmer.",
+        "zh": "我超爱汉斯·季默。",
+        "highlights": [
+          {
+            "text": "adore",
+            "key": "非常崇拜/喜爱",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Paris Vlog",
+        "start": 103.71,
+        "end": 104.75,
+        "en": "Oh my gosh.",
+        "zh": "我的天哪。",
+        "highlights": [
+          {
+            "text": "Oh my gosh",
+            "key": "天哪",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Paris Vlog",
+        "start": 104.75,
+        "end": 112.47,
+        "en": "If he's doing the soundtrack to a movie, I just know that I'm going to get emotional 'cause he is singular.",
+        "zh": "只要是哪部电影由他配乐，我就知道我肯定会看到感动落泪，因为他的音乐真是独一无二。",
+        "highlights": [
+          {
+            "text": "soundtrack",
+            "key": "电影原声配乐",
+            "chip": "gold"
+          },
+          {
+            "text": "get emotional",
+            "key": "情绪激动；感动落泪",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Paris Vlog",
+        "start": 112.47,
+        "end": 117.07,
+        "en": "I mean, Dune, Interstellar, Pirates of the Caribbean, Inception.",
+        "zh": "比如《沙丘》《星际穿越》《加勒比海盗》还有《盗梦空间》。",
+        "highlights": [
+          {
+            "text": "Interstellar",
+            "key": "《星际穿越》",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Paris Vlog",
+        "start": 117.07,
+        "end": 118.78,
+        "en": "Yeah, I'm really looking forward to that.",
+        "zh": "是啊，我真的超级期待今晚。",
+        "highlights": [
+          {
+            "text": "looking forward to",
+            "key": "期待",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-paris-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-paris-c1",
+    "number": "EP 155",
+    "title": "巴黎冬日护肤求助与爱用彩妆：遮瑕、修容与水光肌秘诀",
+    "speaker": "Paris Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-paris-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-paris-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-paris-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Paris Vlog",
+        "start": 0.65,
+        "end": 2.88,
+        "en": "Guys, I need your advice or help",
+        "zh": "姐妹们，我急需大家的建议或帮助，",
+        "highlights": [
+          {
+            "text": "advice or help",
+            "key": "建议或帮助",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Paris Vlog",
+        "start": 4.97,
+        "end": 12.57,
+        "en": "because I've been getting these perpetual spots on this side of my face for the past couple of months, and also around",
+        "zh": "因为过去这几个月，我脸上这一侧老是反复长痘，而且还有这附近也是，",
+        "highlights": [
+          {
+            "text": "perpetual",
+            "key": "反复不断的；持续的",
+            "chip": "pink"
+          },
+          {
+            "text": "the past couple of months",
+            "key": "过去这几个月",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Paris Vlog",
+        "start": 12.57,
+        "end": 13.12,
+        "en": "here.",
+        "zh": "就是这里。",
+        "highlights": [
+          {
+            "text": "here",
+            "key": "这里",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Paris Vlog",
+        "start": 14.47,
+        "end": 22.91,
+        "en": "Naturally, I am a side sleeper, and I sleep on this side of my face, so that could be the most obvious explanation, but I've always been a side sleeper",
+        "zh": "我本来就是习惯侧睡的人，而且就是压着这一侧脸睡，按理说这应该是最明显的诱因了，但我一直都是朝这边侧睡的，",
+        "highlights": [
+          {
+            "text": "side sleeper",
+            "key": "侧睡的人",
+            "chip": "pink"
+          },
+          {
+            "text": "obvious explanation",
+            "key": "明显的解释",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Paris Vlog",
+        "start": 22.91,
+        "end": 26.18,
+        "en": "on this side, and I've never gotten spots here before.",
+        "zh": "以前也从来没在这边长过痘啊。",
+        "highlights": [
+          {
+            "text": "gotten spots",
+            "key": "长痘；起痘",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Paris Vlog",
+        "start": 26.91,
+        "end": 31.79,
+        "en": "And I do wash my pillowcases like every week, max every 10 days.",
+        "zh": "而且我每周都会洗枕套，最多也就十天洗一次。",
+        "highlights": [
+          {
+            "text": "pillowcases",
+            "key": "枕套",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Paris Vlog",
+        "start": 31.79,
+        "end": 35.18,
+        "en": "So, I don't necessarily think it's because of that.",
+        "zh": "所以我倒不一定觉得是枕套的问题。",
+        "highlights": [
+          {
+            "text": "don't necessarily think",
+            "key": "不一定认为",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Paris Vlog",
+        "start": 35.21,
+        "end": 36.46,
+        "en": "I'm trying to let it breathe,",
+        "zh": "我现在尽量让皮肤透透气，",
+        "highlights": [
+          {
+            "text": "let it breathe",
+            "key": "让皮肤透透气",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Paris Vlog",
+        "start": 37.47,
+        "end": 45.19,
+        "en": "but I do, of course, want to put makeup on if I'm going out,",
+        "zh": "不过出门的话，我当然还是想化点妆，",
+        "highlights": [
+          {
+            "text": "put makeup on",
+            "key": "化妆",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Paris Vlog",
+        "start": 45.19,
+        "end": 52.87,
+        "en": "which I know isn't the best thing to do, but if you have any advice for getting rid of them... This almost feels",
+        "zh": "我也知道长痘化妆不太好，但如果你们有什么祛痘好办法请告诉我……这摸起来简直",
+        "highlights": [
+          {
+            "text": "getting rid of",
+            "key": "摆脱；消除",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Paris Vlog",
+        "start": 52.87,
+        "end": 59.39,
+        "en": "like not like scars, but sometimes they go away and then they will come back, and it's usually in the same place.",
+        "zh": "倒不像痘印疤痕，但有时候消下去了又会冒出来，而且通常就长在同一个位置。",
+        "highlights": [
+          {
+            "text": "go away",
+            "key": "消退；消失",
+            "chip": "gold"
+          },
+          {
+            "text": "come back",
+            "key": "复发；卷土重来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Paris Vlog",
+        "start": 59.39,
+        "end": 62.3,
+        "en": "In the evenings, I use this.",
+        "zh": "晚上护肤的时候我会用这个。",
+        "highlights": [
+          {
+            "text": "In the evenings",
+            "key": "在晚上",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Paris Vlog",
+        "start": 62.43,
+        "end": 67.15,
+        "en": "It's the La Roche-Posay Effaclar Duo (+) M.",
+        "zh": "是理肤泉清痘净肤双重调理乳（Effaclar Duo+M）。",
+        "highlights": [
+          {
+            "text": "La Roche-Posay",
+            "key": "理肤泉",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Paris Vlog",
+        "start": 67.15,
+        "end": 74.28,
+        "en": "In the past, if I've ever gotten a little spot, I would use this almost as like a spot treatment, and it would work really well.",
+        "zh": "以前我要是偶尔冒颗小痘，就会拿它当局部点涂精华来用，效果特别好。",
+        "highlights": [
+          {
+            "text": "In the past",
+            "key": "在过去；以前",
+            "chip": "pink"
+          },
+          {
+            "text": "spot treatment",
+            "key": "局部点涂祛痘产品",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Paris Vlog",
+        "start": 74.28,
+        "end": 79.47,
+        "en": "But now I feel like it's more... it's not just like particular spots.",
+        "zh": "但现在我觉得它更像是……不止是单独某几颗痘的问题了。",
+        "highlights": [
+          {
+            "text": "particular",
+            "key": "特定的；个别的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Paris Vlog",
+        "start": 80.2,
+        "end": 82.35,
+        "en": "I'm not really seeing any difference.",
+        "zh": "涂了之后也没看出什么明显变化。",
+        "highlights": [
+          {
+            "text": "seeing any difference",
+            "key": "看到任何改善/变化",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Paris Vlog",
+        "start": 82.36,
+        "end": 87.15,
+        "en": "Just going through some of the products I have been consistently using all year.",
+        "zh": "顺便带大家看看几款我这一整年一直在坚持回购使用的产品。",
+        "highlights": [
+          {
+            "text": "going through",
+            "key": "逐一盘点；过一遍",
+            "chip": "teal"
+          },
+          {
+            "text": "consistently",
+            "key": "持续地；一贯地",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Paris Vlog",
+        "start": 87.88,
+        "end": 88.96,
+        "en": "Glossier Boy Brow.",
+        "zh": "Glossier 的 Boy Brow 塑眉膏。",
+        "highlights": [
+          {
+            "text": "Boy Brow",
+            "key": "塑眉膏（产品名）",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Paris Vlog",
+        "start": 88.96,
+        "end": 92.24,
+        "en": "I don't know how many tubes of that I've gone through.",
+        "zh": "我都记不清自己用空多少支这个了。",
+        "highlights": [
+          {
+            "text": "tubes",
+            "key": "管；支（膏管）",
+            "chip": "teal"
+          },
+          {
+            "text": "gone through",
+            "key": "用完；用空",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Paris Vlog",
+        "start": 92.24,
+        "end": 97.36,
+        "en": "For my face, I either use the Rare Beauty concealer—the name has rubbed off, but this is like a mini version.",
+        "zh": "底妆方面，我有时会用 Rare Beauty 的遮瑕液——瓶身字都磨掉了，但这个是便携迷你装。",
+        "highlights": [
+          {
+            "text": "concealer",
+            "key": "遮瑕膏/液",
+            "chip": "pink"
+          },
+          {
+            "text": "rubbed off",
+            "key": "磨损脱落",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Paris Vlog",
+        "start": 97.36,
+        "end": 101.24,
+        "en": "These are really useful for travel in shade 11 or 12.",
+        "zh": "带出去旅行特别方便，我用的是11号或12号色。",
+        "highlights": [
+          {
+            "text": "useful for travel",
+            "key": "适合旅行携带",
+            "chip": "gold"
+          },
+          {
+            "text": "shade",
+            "key": "色号",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Paris Vlog",
+        "start": 101.24,
+        "end": 103.55,
+        "en": "This 12 is like a little bit pinkier.",
+        "zh": "这个12号色会稍微偏粉调一点。",
+        "highlights": [
+          {
+            "text": "a little bit pinkier",
+            "key": "稍微偏粉一点",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Paris Vlog",
+        "start": 104.38,
+        "end": 108.54,
+        "en": "Um, and I also love the Merit all-over complexion.",
+        "zh": "嗯，我还超爱 Merit 这支全脸底妆棒。",
+        "highlights": [
+          {
+            "text": "complexion",
+            "key": "肤色；底妆",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Paris Vlog",
+        "start": 108.54,
+        "end": 109.38,
+        "en": "Is this what it's called?",
+        "zh": "它是叫这个名字吗？",
+        "highlights": [
+          {
+            "text": "what it's called",
+            "key": "它叫什么名字",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Paris Vlog",
+        "start": 109.38,
+        "end": 113.53,
+        "en": "Oh, the Minimalist Perfecting Complexion Stick in Suede.",
+        "zh": "噢，全名是 Minimalist Perfecting Complexion Stick，色号是 Suede。",
+        "highlights": [
+          {
+            "text": "Complexion Stick",
+            "key": "底妆棒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Paris Vlog",
+        "start": 114.54,
+        "end": 120.7,
+        "en": "Sometimes if my skin is really dry, I will layer this with a bit of Rhode Glazing Milk.",
+        "zh": "有时候如果皮肤特别干，我会先涂一点 Rhode 的水光精华乳再叠涂它。",
+        "highlights": [
+          {
+            "text": "layer this with",
+            "key": "将它与……叠涂",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Paris Vlog",
+        "start": 120.7,
+        "end": 126.02,
+        "en": "But I like that it's super light and you can almost use it to spot correct.",
+        "zh": "不过我喜欢它上脸超级轻薄，而且几乎可以直接拿来局部遮瑕提亮。",
+        "highlights": [
+          {
+            "text": "super light",
+            "key": "超级轻薄",
+            "chip": "pink"
+          },
+          {
+            "text": "spot correct",
+            "key": "局部遮瑕修饰",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Paris Vlog",
+        "start": 126.02,
+        "end": 132.01,
+        "en": "This is one of my all-time favorite products, the Victoria Beckham Contour Stylus in Sandstone.",
+        "zh": "这支是我心头挚爱榜首之一，Victoria Beckham 修容笔，色号 Sandstone。",
+        "highlights": [
+          {
+            "text": "all-time favorite",
+            "key": "一直以来的最爱",
+            "chip": "gold"
+          },
+          {
+            "text": "Contour Stylus",
+            "key": "修容笔",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Paris Vlog",
+        "start": 133.2,
+        "end": 135.1,
+        "en": "I also just love her packaging.",
+        "zh": "我也特别喜欢她家的包装设计。",
+        "highlights": [
+          {
+            "text": "packaging",
+            "key": "包装",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Paris Vlog",
+        "start": 135.1,
+        "end": 136.94,
+        "en": "I think it's very elegant.",
+        "zh": "我觉得非常有高级感、很优雅。",
+        "highlights": [
+          {
+            "text": "elegant",
+            "key": "优雅精致的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Paris Vlog",
+        "start": 136.94,
+        "end": 140.38,
+        "en": "They would make a very nice Christmas present.",
+        "zh": "拿来当圣诞礼物送人也特别体面。",
+        "highlights": [
+          {
+            "text": "Christmas present",
+            "key": "圣诞礼物",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Paris Vlog",
+        "start": 140.38,
+        "end": 142.89,
+        "en": "For this, I just contour my nose a bit.",
+        "zh": "用这支的话，我一般就稍微修一下鼻影。",
+        "highlights": [
+          {
+            "text": "contour my nose",
+            "key": "修容鼻梁/打鼻影",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Paris Vlog",
+        "start": 145.28,
+        "end": 147.64,
+        "en": "Add a bit of a lip blush.",
+        "zh": "再涂一点唇颊两用腮红。",
+        "highlights": [
+          {
+            "text": "lip blush",
+            "key": "唇泥；唇颊霜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Paris Vlog",
+        "start": 147.64,
+        "end": 150.08,
+        "en": "I feel like it makes everything better.",
+        "zh": "我觉得这样一搭整个人气色瞬间都变好了。",
+        "highlights": [
+          {
+            "text": "makes everything better",
+            "key": "让一切都变好",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-paris-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-zurich-c3",
+    "number": "EP 154",
+    "title": "苏黎世独处时光：美术馆大师真迹、圣诞市集与歌剧之夜",
+    "speaker": "Zurich Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 71,
+    "durationLabel": "01:11",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-zurich-c3.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-zurich-c3.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-zurich-c3.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Zurich Vlog",
+        "start": 0.65,
+        "end": 1.92,
+        "en": "Good morning.",
+        "zh": "早安。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Zurich Vlog",
+        "start": 3.79,
+        "end": 4.6,
+        "en": "Good morning.",
+        "zh": "早安呀。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Zurich Vlog",
+        "start": 7.65,
+        "end": 8.89,
+        "en": "Good morning, guys.",
+        "zh": "大家早安！",
+        "highlights": [
+          {
+            "text": "Good morning, guys",
+            "key": "大家早上好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Zurich Vlog",
+        "start": 8.89,
+        "end": 12.05,
+        "en": "I slept so, so well last night.",
+        "zh": "昨晚我睡得超级超级香。",
+        "highlights": [
+          {
+            "text": "slept so, so well",
+            "key": "睡得特别好",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Zurich Vlog",
+        "start": 12.05,
+        "end": 13.45,
+        "en": "A straight eight hours.",
+        "zh": "一口气足足睡了八个小时。",
+        "highlights": [
+          {
+            "text": "straight eight hours",
+            "key": "连续八小时",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Zurich Vlog",
+        "start": 13.45,
+        "end": 15.69,
+        "en": "Feel great. The coffee here is very good.",
+        "zh": "精神好极了，这边的咖啡也很好喝。",
+        "highlights": [
+          {
+            "text": "Feel great",
+            "key": "感觉棒极了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Zurich Vlog",
+        "start": 15.69,
+        "end": 17.04,
+        "en": "I just had a double espresso.",
+        "zh": "我刚喝了一杯双份意式浓缩。",
+        "highlights": [
+          {
+            "text": "double espresso",
+            "key": "双份意式浓缩咖啡",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Zurich Vlog",
+        "start": 18.13,
+        "end": 25.88,
+        "en": "And I'm about to go get the tram to the Kunsthaus, which is the major art museum here in Zurich.",
+        "zh": "现在我准备去坐有轨电车前往苏黎世美术馆，这是苏黎世最主要的美术馆。",
+        "highlights": [
+          {
+            "text": "about to",
+            "key": "正准备",
+            "chip": "gold"
+          },
+          {
+            "text": "major art museum",
+            "key": "主要的美术馆",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Zurich Vlog",
+        "start": 26.39,
+        "end": 28.65,
+        "en": "And it looks beautiful.",
+        "zh": "它看起来特别宏伟漂亮。",
+        "highlights": [
+          {
+            "text": "looks beautiful",
+            "key": "看起来很美",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Zurich Vlog",
+        "start": 28.65,
+        "end": 32.53,
+        "en": "The exteriors, the interiors, also the collection.",
+        "zh": "无论是建筑外观、室内空间，还是馆藏作品都非常出色。",
+        "highlights": [
+          {
+            "text": "exteriors",
+            "key": "建筑外观",
+            "chip": "gold"
+          },
+          {
+            "text": "collection",
+            "key": "馆藏；藏品",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Zurich Vlog",
+        "start": 32.53,
+        "end": 34.37,
+        "en": "They have really amazing works by Monet.",
+        "zh": "里面有莫奈非常惊艳的画作。",
+        "highlights": [
+          {
+            "text": "amazing works",
+            "key": "惊艳的作品",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Zurich Vlog",
+        "start": 34.37,
+        "end": 36.77,
+        "en": "They have a huge Water Lilies.",
+        "zh": "他们还有一幅巨幅的《睡莲》。",
+        "highlights": [
+          {
+            "text": "huge",
+            "key": "巨大的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Zurich Vlog",
+        "start": 36.77,
+        "end": 39.52,
+        "en": "A lot of work by Swiss artists, especially Giacometti,",
+        "zh": "还有许多瑞士本土艺术家的作品，尤其是贾科梅蒂，",
+        "highlights": [
+          {
+            "text": "especially",
+            "key": "尤其是",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Zurich Vlog",
+        "start": 40.53,
+        "end": 44.06,
+        "en": "and Van Goghs and Picassos.",
+        "zh": "以及梵高和毕加索的真迹。",
+        "highlights": [
+          {
+            "text": "Van Goghs",
+            "key": "梵高的画作",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Zurich Vlog",
+        "start": 45.11,
+        "end": 46.99,
+        "en": "A very, very substantial collection.",
+        "zh": "馆藏规模真的非常非常丰富扎实。",
+        "highlights": [
+          {
+            "text": "substantial collection",
+            "key": "丰富厚实的馆藏",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Zurich Vlog",
+        "start": 46.99,
+        "end": 50.07,
+        "en": "So, I plan to spend a lot of my morning there.",
+        "zh": "所以我打算把上午的大半时间都泡在那里。",
+        "highlights": [
+          {
+            "text": "plan to spend",
+            "key": "计划度过",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Zurich Vlog",
+        "start": 50.07,
+        "end": 50.79,
+        "en": "What else am I doing?",
+        "zh": "除此之外我还要做什么呢？",
+        "highlights": [
+          {
+            "text": "What else",
+            "key": "还有什么",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Zurich Vlog",
+        "start": 50.79,
+        "end": 52.26,
+        "en": "Oh, I'm going to the opera tonight.",
+        "zh": "噢，我今晚要去看歌剧！",
+        "highlights": [
+          {
+            "text": "going to the opera",
+            "key": "去看歌剧",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Zurich Vlog",
+        "start": 52.63,
+        "end": 54.35,
+        "en": "A perfect solo date.",
+        "zh": "简直是一场完美的单人约会。",
+        "highlights": [
+          {
+            "text": "solo date",
+            "key": "单人约会；独处约会",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Zurich Vlog",
+        "start": 54.35,
+        "end": 57.15,
+        "en": "They have on Elektra by Richard Strauss.",
+        "zh": "今晚演的是理查德·施特劳斯的《厄勒克特拉》。",
+        "highlights": [
+          {
+            "text": "have on",
+            "key": "正在上演",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Zurich Vlog",
+        "start": 57.15,
+        "end": 59.75,
+        "en": "It's going to be in German, but I'm pretty sure there's going to be English subtitles.",
+        "zh": "歌剧是德语演唱的，不过我挺确定现场会有英文字幕。",
+        "highlights": [
+          {
+            "text": "pretty sure",
+            "key": "相当确定",
+            "chip": "gold"
+          },
+          {
+            "text": "English subtitles",
+            "key": "英文字幕",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Zurich Vlog",
+        "start": 59.75,
+        "end": 62.46,
+        "en": "And the opera house looks beautiful.",
+        "zh": "而且那座歌剧院看上去美极了。",
+        "highlights": [
+          {
+            "text": "opera house",
+            "key": "歌剧院",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Zurich Vlog",
+        "start": 63.19,
+        "end": 65.03,
+        "en": "And there's a couple of Christmas markets nearby.",
+        "zh": "附近还有好几个圣诞市集。",
+        "highlights": [
+          {
+            "text": "Christmas markets",
+            "key": "圣诞市集",
+            "chip": "gold"
+          },
+          {
+            "text": "nearby",
+            "key": "在附近",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Zurich Vlog",
+        "start": 65.03,
+        "end": 70.7,
+        "en": "So, I'm going to this evening do some Christmas market scouting and then go to the opera.",
+        "zh": "所以我打算傍晚先去逛逛几个圣诞市集探探路，然后再去看歌剧。",
+        "highlights": [
+          {
+            "text": "scouting",
+            "key": "探路；踩点逛逛",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-zurich-c3/master.m3u8"
+  },
+  {
+    "id": "new-vlog-zurich-c2",
+    "number": "EP 153",
+    "title": "苏黎世老城漫游：城市通票攻略与传奇艺术餐厅探店",
+    "speaker": "Zurich Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 151,
+    "durationLabel": "02:31",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-zurich-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-zurich-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-zurich-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Zurich Vlog",
+        "start": 0.65,
+        "end": 2.33,
+        "en": "I'm back in my hotel.",
+        "zh": "我回到酒店啦。",
+        "highlights": [
+          {
+            "text": "back in my hotel",
+            "key": "回到酒店",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Zurich Vlog",
+        "start": 2.37,
+        "end": 4.25,
+        "en": "The snow turned to rain.",
+        "zh": "雪已经转成雨了。",
+        "highlights": [
+          {
+            "text": "turned to rain",
+            "key": "转成下雨",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Zurich Vlog",
+        "start": 4.25,
+        "end": 6.69,
+        "en": "It's very cozy outside.",
+        "zh": "外面的氛围特别惬意温暖。",
+        "highlights": [
+          {
+            "text": "cozy",
+            "key": "温馨惬意的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Zurich Vlog",
+        "start": 6.69,
+        "end": 9.09,
+        "en": "And it's about 5:00 p.m.",
+        "zh": "现在大概是下午五点钟。",
+        "highlights": [
+          {
+            "text": "about 5:00 p.m.",
+            "key": "大约下午五点",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Zurich Vlog",
+        "start": 9.09,
+        "end": 10.81,
+        "en": "I have a reservation for dinner.",
+        "zh": "我订了今晚的餐厅位子。",
+        "highlights": [
+          {
+            "text": "have a reservation",
+            "key": "有预订",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Zurich Vlog",
+        "start": 10.81,
+        "end": 14.53,
+        "en": "I made a reservation at this bistro called etc.",
+        "zh": "我订了这家叫 etc. 的小酒馆。",
+        "highlights": [
+          {
+            "text": "bistro",
+            "key": "小餐馆；小酒馆",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Zurich Vlog",
+        "start": 14.53,
+        "end": 18.57,
+        "en": "And it's about a 20-minute walk from here, but I might get the tram.",
+        "zh": "从这里走过去大概二十分钟，不过我可能会坐有轨电车去。",
+        "highlights": [
+          {
+            "text": "a 20-minute walk",
+            "key": "步行二十分钟",
+            "chip": "teal"
+          },
+          {
+            "text": "get the tram",
+            "key": "坐有轨电车",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Zurich Vlog",
+        "start": 18.57,
+        "end": 20.71,
+        "en": "And I've just been using the Zurich Card.",
+        "zh": "我一直在用苏黎世城市卡。",
+        "highlights": [
+          {
+            "text": "Zurich Card",
+            "key": "苏黎世城市卡",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Zurich Vlog",
+        "start": 20.71,
+        "end": 21.6,
+        "en": "It's very useful.",
+        "zh": "它真的超级好用。",
+        "highlights": [
+          {
+            "text": "very useful",
+            "key": "非常实用",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Zurich Vlog",
+        "start": 21.85,
+        "end": 23.53,
+        "en": "It has everything on it.",
+        "zh": "各种交通和景点权益全都包含在里面了。",
+        "highlights": [
+          {
+            "text": "has everything on it",
+            "key": "包含了一切权益",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Zurich Vlog",
+        "start": 23.53,
+        "end": 27.93,
+        "en": "You can use it for trams, all the transport.",
+        "zh": "电车还有各类公共交通都能直接刷。",
+        "highlights": [
+          {
+            "text": "transport",
+            "key": "公共交通",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Zurich Vlog",
+        "start": 27.93,
+        "end": 32.57,
+        "en": "And you can also use the card to get free entry or discounted entry into activities.",
+        "zh": "而且用这张卡还能免票或打折参加各种体验活动和参观景点。",
+        "highlights": [
+          {
+            "text": "discounted entry",
+            "key": "门票折扣",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Zurich Vlog",
+        "start": 32.57,
+        "end": 34.64,
+        "en": "So for example, I went to...",
+        "zh": "比如我今天去了……",
+        "highlights": [
+          {
+            "text": "for example",
+            "key": "例如",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Zurich Vlog",
+        "start": 36.29,
+        "end": 37.92,
+        "en": "Oh, what was the church called?",
+        "zh": "噢，那个教堂叫什么来着？",
+        "highlights": [
+          {
+            "text": "what was the church called",
+            "key": "那个教堂叫什么来着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Zurich Vlog",
+        "start": 38.69,
+        "end": 45.6,
+        "en": "Fraumünster. Oh, I went to the Fraumünster church, which has the stained glass windows by Chagall.",
+        "zh": "圣母大教堂。噢对，我去了圣母大教堂，里面有夏加尔创作的彩绘玻璃窗。",
+        "highlights": [
+          {
+            "text": "stained glass windows",
+            "key": "彩绘玻璃窗",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Zurich Vlog",
+        "start": 46.71,
+        "end": 47.95,
+        "en": "And I got free entry.",
+        "zh": "而且我是凭卡免票进去的。",
+        "highlights": [
+          {
+            "text": "free entry",
+            "key": "免票入场",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Zurich Vlog",
+        "start": 47.95,
+        "end": 49.7,
+        "en": "And tomorrow whenever I go to the Kunsthalle,",
+        "zh": "明天我去 Kunsthalle——",
+        "highlights": [
+          {
+            "text": "whenever",
+            "key": "每当；到时候",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Zurich Vlog",
+        "start": 50.75,
+        "end": 53.87,
+        "en": "Kunsthaus, the art museum, it will also be free.",
+        "zh": "啊不对，是苏黎世美术馆（Kunsthaus），也是直接免票的。",
+        "highlights": [
+          {
+            "text": "art museum",
+            "key": "艺术博物馆；美术馆",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Zurich Vlog",
+        "start": 53.87,
+        "end": 57.19,
+        "en": "So, that's actually a great tip for the city.",
+        "zh": "所以这真的是逛苏黎世一个很省心的实用贴士。",
+        "highlights": [
+          {
+            "text": "great tip",
+            "key": "实用贴士；好建议",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Zurich Vlog",
+        "start": 57.19,
+        "end": 59.07,
+        "en": "And I had such a wonderful day.",
+        "zh": "今天过得真是太棒了。",
+        "highlights": [
+          {
+            "text": "wonderful day",
+            "key": "美好的一天",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Zurich Vlog",
+        "start": 59.07,
+        "end": 66.86,
+        "en": "I love being on my own sometimes, cuz my schedule and my plan just changed throughout depending on how I was feeling.",
+        "zh": "我有时特别享受独行，因为行程和计划可以随时跟着当下的心情灵活调整。",
+        "highlights": [
+          {
+            "text": "being on my own",
+            "key": "独自一人",
+            "chip": "teal"
+          },
+          {
+            "text": "depending on",
+            "key": "取决于；视……而定",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Zurich Vlog",
+        "start": 67.51,
+        "end": 70.51,
+        "en": "I really wanted to go to the Corbusier Pavilion.",
+        "zh": "我原本特别想去勒·柯布西耶展馆。",
+        "highlights": [
+          {
+            "text": "really wanted to",
+            "key": "原本特别想去",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Zurich Vlog",
+        "start": 70.51,
+        "end": 74.39,
+        "en": "It looks beautiful and it said it was open on Google.",
+        "zh": "它看起来超美，而且谷歌地图上也显示营业中。",
+        "highlights": [
+          {
+            "text": "open on Google",
+            "key": "谷歌上显示营业",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Zurich Vlog",
+        "start": 74.39,
+        "end": 80.71,
+        "en": "On the website, however, it says it's closed for the winter season, but I'm happy that I didn't go all the way there and then find that out.",
+        "zh": "但官网上写着冬季闭馆了，还好我没大老远跑过去才发现白跑一趟。",
+        "highlights": [
+          {
+            "text": "closed for the winter season",
+            "key": "冬季闭馆",
+            "chip": "gold"
+          },
+          {
+            "text": "go all the way there",
+            "key": "大老远跑过去",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Zurich Vlog",
+        "start": 80.71,
+        "end": 83.07,
+        "en": "But I loved walking around the old town.",
+        "zh": "不过我超喜欢在老城区里闲逛。",
+        "highlights": [
+          {
+            "text": "old town",
+            "key": "老城区",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Zurich Vlog",
+        "start": 83.07,
+        "end": 84.31,
+        "en": "It's so pretty.",
+        "zh": "真的太美了。",
+        "highlights": [
+          {
+            "text": "so pretty",
+            "key": "非常美",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Zurich Vlog",
+        "start": 84.31,
+        "end": 91.95,
+        "en": "I think sometimes whenever you're a tourist in a city and you're trying to go from place to place and you're on your phone looking at Google Maps,",
+        "zh": "我觉得有时候当你在城市里旅游赶景点，一直低头看手机上的谷歌地图导航时，",
+        "highlights": [
+          {
+            "text": "from place to place",
+            "key": "从一个地方赶往另一个地方",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Zurich Vlog",
+        "start": 91.95,
+        "end": 93.82,
+        "en": "you forget to just look up.",
+        "zh": "往往会忘了抬头看看周围的风景。",
+        "highlights": [
+          {
+            "text": "look up",
+            "key": "抬头看",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Zurich Vlog",
+        "start": 93.91,
+        "end": 101.89,
+        "en": "And so I enjoyed getting a little bit lost and being able to appreciate the buildings around me, the bridges, the river.",
+        "zh": "所以我反而很享受稍微迷点路，能好好欣赏身边的建筑、桥梁还有河流。",
+        "highlights": [
+          {
+            "text": "getting a little bit lost",
+            "key": "稍微迷点路",
+            "chip": "gold"
+          },
+          {
+            "text": "appreciate",
+            "key": "欣赏；品味",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Zurich Vlog",
+        "start": 101.89,
+        "end": 105.04,
+        "en": "My last stop before coming back though was to go to the...",
+        "zh": "不过回酒店前的最后一站，我去了……",
+        "highlights": [
+          {
+            "text": "last stop",
+            "key": "最后一站",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Zurich Vlog",
+        "start": 106.69,
+        "end": 110.25,
+        "en": "Kronenhalle restaurant.",
+        "zh": "皇冠大厅餐厅（Kronenhalle）。",
+        "highlights": [
+          {
+            "text": "restaurant",
+            "key": "餐厅",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Zurich Vlog",
+        "start": 110.25,
+        "end": 115.33,
+        "en": "I would have loved to dine there, but it was all booked up for December.",
+        "zh": "我本来特别想在那儿吃顿饭，但十二月的位置全都订满了。",
+        "highlights": [
+          {
+            "text": "would have loved to",
+            "key": "原本很想",
+            "chip": "pink"
+          },
+          {
+            "text": "all booked up",
+            "key": "全部订满",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Zurich Vlog",
+        "start": 115.33,
+        "end": 121.01,
+        "en": "It is the spot to eat in Zurich and it's very beautiful.",
+        "zh": "它可是苏黎世最具代表性的必去餐厅，环境也特别美。",
+        "highlights": [
+          {
+            "text": "the spot to eat",
+            "key": "最值得一去的用餐地标",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Zurich Vlog",
+        "start": 121.01,
+        "end": 126.4,
+        "en": "And they have all these original paintings by Miró, Picasso, Chagall.",
+        "zh": "而且餐厅里挂满了米罗、毕加索和夏加尔的原作真迹。",
+        "highlights": [
+          {
+            "text": "original paintings",
+            "key": "原作画作",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Zurich Vlog",
+        "start": 127.25,
+        "end": 131.49,
+        "en": "Um, it reminds me a lot of Colombe d'Or in the south of France.",
+        "zh": "嗯，这让我特别想起法国南部的金鸽酒店餐厅（Colombe d'Or）。",
+        "highlights": [
+          {
+            "text": "reminds me a lot of",
+            "key": "让我非常想起……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Zurich Vlog",
+        "start": 131.49,
+        "end": 132.72,
+        "en": "It has that same...",
+        "zh": "它有那种同样的……",
+        "highlights": [
+          {
+            "text": "same",
+            "key": "同样的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Zurich Vlog",
+        "start": 134.29,
+        "end": 141.89,
+        "en": "You're dining with the greats, but I feel Colombe d'Or isn't as... I looked through the window at the restaurant and people are",
+        "zh": "……跟艺术大师名作共进晚餐的氛围，不过我觉得金鸽没那么……我往这家餐厅窗里看了一眼，里面的人都穿得",
+        "highlights": [
+          {
+            "text": "dining with the greats",
+            "key": "与大师名作共进晚餐",
+            "chip": "pink"
+          },
+          {
+            "text": "looked through the window",
+            "key": "透过窗户往里看",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Zurich Vlog",
+        "start": 141.89,
+        "end": 143.44,
+        "en": "very well dressed.",
+        "zh": "非常讲究体面。",
+        "highlights": [
+          {
+            "text": "well dressed",
+            "key": "衣着体面讲究的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Zurich Vlog",
+        "start": 144.09,
+        "end": 149.89,
+        "en": "Um, but I went to the bar that's part of the restaurant and you don't need a reservation.",
+        "zh": "不过我去了餐厅附设的酒吧区，那边是不需要提前预订的。",
+        "highlights": [
+          {
+            "text": "don't need a reservation",
+            "key": "不需要预订",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-zurich-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-zurich-c1",
+    "number": "EP 152",
+    "title": "苏黎世独行日记：雨雪天里的街角咖啡与美术馆漫步",
+    "speaker": "Zurich Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 77,
+    "durationLabel": "01:17",
+    "date": "2027/01/01",
+    "tags": [
+      "旅行漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DCE7F2 0%, #5F82A6 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-zurich-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-zurich-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-zurich-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "旅行漫游",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Zurich Vlog",
+        "start": 0.65,
+        "end": 1.92,
+        "en": "Got coffee to go.",
+        "zh": "买了一杯外带咖啡。",
+        "highlights": [
+          {
+            "text": "to go",
+            "key": "外带；打包带走",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Zurich Vlog",
+        "start": 3.21,
+        "end": 5.65,
+        "en": "Good morning, guys, from Zurich.",
+        "zh": "大家早安，我现在在苏黎世啦。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Zurich Vlog",
+        "start": 5.65,
+        "end": 8.17,
+        "en": "I am so excited to be here.",
+        "zh": "能来到这里我真的太兴奋了。",
+        "highlights": [
+          {
+            "text": "excited to be here",
+            "key": "很兴奋来到这里",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Zurich Vlog",
+        "start": 8.17,
+        "end": 14.49,
+        "en": "I'm here on my own for the next 48 hours, and if you know anything about me, you know that I love a solo trip.",
+        "zh": "接下来的48小时我都将独自在这里度过，如果你们了解我的话，就知道我超爱独自旅行。",
+        "highlights": [
+          {
+            "text": "on my own",
+            "key": "独自一人",
+            "chip": "gold"
+          },
+          {
+            "text": "solo trip",
+            "key": "独自旅行",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Zurich Vlog",
+        "start": 14.49,
+        "end": 16.0,
+        "en": "I got the train from Paris.",
+        "zh": "我是从巴黎坐火车过来的。",
+        "highlights": [
+          {
+            "text": "got the train",
+            "key": "坐火车",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Zurich Vlog",
+        "start": 16.01,
+        "end": 17.49,
+        "en": "It was about 4 hours.",
+        "zh": "车程大概四个小时。",
+        "highlights": [
+          {
+            "text": "about 4 hours",
+            "key": "大约四小时",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Zurich Vlog",
+        "start": 17.49,
+        "end": 18.69,
+        "en": "It was so seamless.",
+        "zh": "整趟旅程特别顺畅丝滑。",
+        "highlights": [
+          {
+            "text": "seamless",
+            "key": "无缝顺畅的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Zurich Vlog",
+        "start": 18.69,
+        "end": 25.44,
+        "en": "And when I arrived, it was already dark, but I decided to walk from the station to the hotel to kind of get a little bit of my bearings.",
+        "zh": "我到的时候天已经黑了，不过我还是决定从车站步行去酒店，好稍微熟悉一下周边方位。",
+        "highlights": [
+          {
+            "text": "get a little bit of my bearings",
+            "key": "熟悉一下方向和环境",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Zurich Vlog",
+        "start": 26.51,
+        "end": 31.09,
+        "en": "It can be a bit discombobulating, you know, whenever you arrive into a city that you've never been to before.",
+        "zh": "你知道的，每当你来到一座从未去过的城市，难免会有点迷茫、摸不着头脑。",
+        "highlights": [
+          {
+            "text": "discombobulating",
+            "key": "让人晕头转向的；摸不着头脑的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Zurich Vlog",
+        "start": 31.09,
+        "end": 32.85,
+        "en": "Um, so that sort of helped.",
+        "zh": "嗯，所以走一走还挺管用的。",
+        "highlights": [
+          {
+            "text": "sort of helped",
+            "key": "多少有点帮助",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Zurich Vlog",
+        "start": 32.85,
+        "end": 40.31,
+        "en": "But now we're waking up ready to discover the city, and Zurich kindly invited me to come explore.",
+        "zh": "不过现在醒来，我已经准备好去探索这座城市了，而且这次也是苏黎世旅游局盛情邀请我来体验的。",
+        "highlights": [
+          {
+            "text": "discover the city",
+            "key": "探索城市",
+            "chip": "teal"
+          },
+          {
+            "text": "kindly invited me",
+            "key": "盛情邀请我",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Zurich Vlog",
+        "start": 40.31,
+        "end": 48.47,
+        "en": "I love getting to travel to new places and take you guys along, so I'm very excited for the next 48 hours.",
+        "zh": "我超喜欢去新地方旅行，还能顺便带你们云游，所以对这接下来的48小时充满期待。",
+        "highlights": [
+          {
+            "text": "take you guys along",
+            "key": "带你们一起体验",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Zurich Vlog",
+        "start": 48.47,
+        "end": 53.01,
+        "en": "Um, the only one thing is that I checked the weather forecast.",
+        "zh": "嗯，唯一需要注意的就是我查了天气预报。",
+        "highlights": [
+          {
+            "text": "weather forecast",
+            "key": "天气预报",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Zurich Vlog",
+        "start": 53.01,
+        "end": 57.22,
+        "en": "Right now it's okay, but apparently it's like a 100% chance of snow or rain",
+        "zh": "现在天气还行，但看预报好像今天百分之百会下雪或者下雨，",
+        "highlights": [
+          {
+            "text": "chance of",
+            "key": "……的概率/可能性",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Zurich Vlog",
+        "start": 58.19,
+        "end": 65.9,
+        "en": "today, and tomorrow it's going to be raining all day, which honestly just calls for art galleries, bookstores,",
+        "zh": "明天还会下一整天雨，老实说，这种天气最适合去逛美术馆、书店、",
+        "highlights": [
+          {
+            "text": "calls for",
+            "key": "正适合；正需要",
+            "chip": "pink"
+          },
+          {
+            "text": "art galleries",
+            "key": "美术馆；画廊",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Zurich Vlog",
+        "start": 66.67,
+        "end": 70.55,
+        "en": "coffee shops, which are my three favorite things to do on my own.",
+        "zh": "还有咖啡馆——这刚好是我独处时最爱做的三件事。",
+        "highlights": [
+          {
+            "text": "on my own",
+            "key": "独自一人",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Zurich Vlog",
+        "start": 70.55,
+        "end": 71.87,
+        "en": "But yeah, we're going to get out.",
+        "zh": "总之，我们准备出门啦。",
+        "highlights": [
+          {
+            "text": "get out",
+            "key": "出门",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Zurich Vlog",
+        "start": 71.87,
+        "end": 73.51,
+        "en": "We're going to go get a coffee.",
+        "zh": "先去买杯咖啡。",
+        "highlights": [
+          {
+            "text": "get a coffee",
+            "key": "买杯咖啡",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Zurich Vlog",
+        "start": 73.51,
+        "end": 75.03,
+        "en": "I saved so many coffee shops.",
+        "zh": "我收藏了好多家咖啡馆。",
+        "highlights": [
+          {
+            "text": "saved",
+            "key": "收藏",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Zurich Vlog",
+        "start": 75.03,
+        "end": 76.78,
+        "en": "The coffee here looks really, really good.",
+        "zh": "这边的咖啡看着真的非常非常诱人。",
+        "highlights": [
+          {
+            "text": "looks really, really good",
+            "key": "看起来非常棒",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-zurich-c1/master.m3u8"
+  },
+  {
+    "id": "new-vlog-ny6am-c2",
+    "number": "EP 151",
+    "title": "冬日宅家送礼指南：双人游戏、Vlog神器与聚会桌游",
+    "speaker": "NYC Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 130,
+    "durationLabel": "02:10",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-ny6am-c2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-ny6am-c2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-ny6am-c2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "NYC Vlog",
+        "start": 0.65,
+        "end": 8.2,
+        "en": "I think it would be such a good gift to like print out photos of whoever you're gifting and then also gift them",
+        "zh": "我觉得把收礼人的照片打印出来，再把打印机一并送给他们，真的是个超棒的礼物，",
+        "highlights": [
+          {
+            "text": "whoever",
+            "key": "无论谁；收礼的那个人",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "NYC Vlog",
+        "start": 8.24,
+        "end": 13.74,
+        "en": "the printer so that they can continue to make more memories and add on to their album.",
+        "zh": "这样他们就能继续记录更多回忆，不断往相册里添新照片。",
+        "highlights": [
+          {
+            "text": "make more memories",
+            "key": "创造更多回忆",
+            "chip": "pink"
+          },
+          {
+            "text": "add on to",
+            "key": "继续增添到……里",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "NYC Vlog",
+        "start": 13.74,
+        "end": 14.54,
+        "en": "Isn't that such a good idea?",
+        "zh": "这主意是不是特别棒？",
+        "highlights": [
+          {
+            "text": "such a good idea",
+            "key": "这么好的主意",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "NYC Vlog",
+        "start": 14.55,
+        "end": 15.35,
+        "en": "Yeah, it really is.",
+        "zh": "是啊，真的很棒。",
+        "highlights": [
+          {
+            "text": "it really is",
+            "key": "确实如此",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "NYC Vlog",
+        "start": 15.35,
+        "end": 16.74,
+        "en": "I think it's one of the best gifts you can get.",
+        "zh": "我觉得这是你能送出的最棒的礼物之一了。",
+        "highlights": [
+          {
+            "text": "one of the best",
+            "key": "最好的……之一",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "NYC Vlog",
+        "start": 16.74,
+        "end": 20.7,
+        "en": "Yeah. I feel like there aren't that many gift guides who thought of this idea.",
+        "zh": "对啊，我觉得好像没多少送礼指南想到过这个点子。",
+        "highlights": [
+          {
+            "text": "thought of",
+            "key": "想到",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "NYC Vlog",
+        "start": 22.44,
+        "end": 23.55,
+        "en": "Like this is different.",
+        "zh": "这个真的挺与众不同的。",
+        "highlights": [
+          {
+            "text": "this is different",
+            "key": "这个很不一样",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "NYC Vlog",
+        "start": 23.55,
+        "end": 27.55,
+        "en": "Next is gifts for the homebody, which is us.",
+        "zh": "下一类是送给宅家一族的礼物，说的就是我们俩。",
+        "highlights": [
+          {
+            "text": "homebody",
+            "key": "宅男/宅女；爱宅家的人",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "NYC Vlog",
+        "start": 27.55,
+        "end": 28.6,
+        "en": "You want to share yours?",
+        "zh": "你要不要分享一下你选的？",
+        "highlights": [
+          {
+            "text": "share yours",
+            "key": "分享你的推荐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "NYC Vlog",
+        "start": 28.65,
+        "end": 36.44,
+        "en": "Yeah, so the next gift we have is the Nintendo Switch 2, especially during the winter time and holidays when we have friends over or we're just spending time together,",
+        "zh": "好呀，下一个礼物是 Nintendo Switch 2，尤其是冬天和假期朋友来家里做客，或者我们俩待在一起的时候，",
+        "highlights": [
+          {
+            "text": "have friends over",
+            "key": "请朋友来家里做客",
+            "chip": "pink"
+          },
+          {
+            "text": "spending time together",
+            "key": "一起共度时光",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "NYC Vlog",
+        "start": 36.44,
+        "end": 38.63,
+        "en": "we get to play games and just have a good time.",
+        "zh": "就可以一起打打游戏，开心放松一下。",
+        "highlights": [
+          {
+            "text": "have a good time",
+            "key": "玩得开心",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "NYC Vlog",
+        "start": 38.65,
+        "end": 40.9,
+        "en": "We actually played that one game, It Takes Two.",
+        "zh": "我们还玩过那款叫《双人成行》的游戏。",
+        "highlights": [
+          {
+            "text": "played that one game",
+            "key": "玩过那款游戏",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "NYC Vlog",
+        "start": 40.74,
+        "end": 45.64,
+        "en": "It Takes Two, and that's like a really fun game that, you know, it's like a co-op game that you collaborate with.",
+        "zh": "就是《双人成行》，真的超级好玩，是一个需要两个人配合闯关的合作游戏。",
+        "highlights": [
+          {
+            "text": "co-op game",
+            "key": "合作类游戏",
+            "chip": "teal"
+          },
+          {
+            "text": "collaborate",
+            "key": "协作；配合",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "NYC Vlog",
+        "start": 45.65,
+        "end": 49.15,
+        "en": "Okay. Next we have gifts for content creators.",
+        "zh": "好，接下来是送给内容创作者的礼物。",
+        "highlights": [
+          {
+            "text": "content creators",
+            "key": "内容创作者",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "NYC Vlog",
+        "start": 49.15,
+        "end": 55.1,
+        "en": "I think it's a really meaningful gift when someone in your life is thinking about you and wants you to succeed,",
+        "zh": "我觉得如果身边有人记挂着你，真心希望你取得成功，这真的是份很有心意的礼物，",
+        "highlights": [
+          {
+            "text": "thinking about you",
+            "key": "记挂着你；为你着想",
+            "chip": "teal"
+          },
+          {
+            "text": "succeed",
+            "key": "成功",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "NYC Vlog",
+        "start": 55.15,
+        "end": 58.95,
+        "en": "succeed and just like support your dreams and your passion.",
+        "zh": "希望你成功，并且支持你的梦想和热爱。",
+        "highlights": [
+          {
+            "text": "support your dreams",
+            "key": "支持你的梦想",
+            "chip": "pink"
+          },
+          {
+            "text": "passion",
+            "key": "热爱；热情",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "NYC Vlog",
+        "start": 58.95,
+        "end": 64.85,
+        "en": "This is the DJI Osmo Pocket and this is the Insta360 Luna Ultra.",
+        "zh": "这款是大疆 Osmo Pocket，这边这款是影石 Insta360 Luna Ultra。",
+        "highlights": [
+          {
+            "text": "Pocket",
+            "key": "口袋相机",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "NYC Vlog",
+        "start": 64.85,
+        "end": 67.35,
+        "en": "These are very similar types of vlogging cameras.",
+        "zh": "这两款都是非常相似的 Vlog 相机。",
+        "highlights": [
+          {
+            "text": "vlogging cameras",
+            "key": "Vlog 相机",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "NYC Vlog",
+        "start": 67.35,
+        "end": 68.85,
+        "en": "They're like gimbals.",
+        "zh": "它们就像自带云台一样。",
+        "highlights": [
+          {
+            "text": "gimbals",
+            "key": "稳定器；云台",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "NYC Vlog",
+        "start": 68.85,
+        "end": 72.35,
+        "en": "So you get really clean, smooth footage.",
+        "zh": "所以拍出来的画面会非常清晰、流畅稳定。",
+        "highlights": [
+          {
+            "text": "smooth footage",
+            "key": "流畅稳定的画面",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "NYC Vlog",
+        "start": 72.35,
+        "end": 75.55,
+        "en": "Next up we have gifts for anyone.",
+        "zh": "接下来这一类是送谁都合适的万能礼物。",
+        "highlights": [
+          {
+            "text": "Next up",
+            "key": "接下来",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "NYC Vlog",
+        "start": 75.55,
+        "end": 80.4,
+        "en": "I sometimes struggle with finding gifts for like White Elephant or Secret Santa.",
+        "zh": "我有时候会很纠结“白象交换礼物”或者“神秘圣诞老人”活动该送什么。",
+        "highlights": [
+          {
+            "text": "struggle with",
+            "key": "为……发愁；觉得吃力",
+            "chip": "teal"
+          },
+          {
+            "text": "Secret Santa",
+            "key": "神秘圣诞老人（匿名交换礼物）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "NYC Vlog",
+        "start": 80.45,
+        "end": 83.25,
+        "en": "Yeah, so my selection is the LEGO Bonsai Tree.",
+        "zh": "没错，所以我挑的是乐高盆景树。",
+        "highlights": [
+          {
+            "text": "selection",
+            "key": "挑选；选品",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "NYC Vlog",
+        "start": 83.25,
+        "end": 86.3,
+        "en": "You know, after you build it you can use it as like home decor. Oh, that's pretty smart.",
+        "zh": "拼好之后还能当成家居摆件。噢，这个主意挺聪明的。",
+        "highlights": [
+          {
+            "text": "home decor",
+            "key": "家居装饰",
+            "chip": "teal"
+          },
+          {
+            "text": "pretty smart",
+            "key": "挺聪明的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "NYC Vlog",
+        "start": 86.25,
+        "end": 87.94,
+        "en": "Put it on like your dresser or shelf.",
+        "zh": "摆在梳妆台或者置物架上都很好看。",
+        "highlights": [
+          {
+            "text": "dresser",
+            "key": "梳妆台；五斗柜",
+            "chip": "pink"
+          },
+          {
+            "text": "shelf",
+            "key": "架子；置物架",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "NYC Vlog",
+        "start": 87.95,
+        "end": 91.34,
+        "en": "It's always nice to build things and it's very nostalgic of like your childhood, you know.",
+        "zh": "动手拼搭东西总是很惬意，而且特别让人怀念童年时光，懂吧。",
+        "highlights": [
+          {
+            "text": "nostalgic",
+            "key": "怀旧的",
+            "chip": "gold"
+          },
+          {
+            "text": "childhood",
+            "key": "童年",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "NYC Vlog",
+        "start": 91.35,
+        "end": 96.55,
+        "en": "So this is my choice, which is Wavelength, which is one of my favorite party games.",
+        "zh": "那这就是我选的礼物，叫《心灵波长》，是我最喜欢的派对桌游之一。",
+        "highlights": [
+          {
+            "text": "party games",
+            "key": "派对游戏",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "NYC Vlog",
+        "start": 96.55,
+        "end": 99.9,
+        "en": "I also played it on my bachelorette trip, which was a huge highlight.",
+        "zh": "我在单身告别旅行时也玩过，简直是整趟旅行的一大高光时刻。",
+        "highlights": [
+          {
+            "text": "huge highlight",
+            "key": "一大亮点；高光时刻",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "NYC Vlog",
+        "start": 100.05,
+        "end": 105.44,
+        "en": "And the whole point of the game essentially is that you have a scale, such as never on time or always on time.",
+        "zh": "这游戏的核心玩法其实就是给你一个刻度条，比如一端是“从不准时”，另一端是“永远准时”。",
+        "highlights": [
+          {
+            "text": "the whole point",
+            "key": "核心；关键所在",
+            "chip": "pink"
+          },
+          {
+            "text": "on time",
+            "key": "准时",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "NYC Vlog",
+        "start": 105.45,
+        "end": 110.64,
+        "en": "And the clue giver wants to give a clue that's going to make their team guess where it is on the spectrum.",
+        "zh": "出题人要想一个提示词，让队友猜出答案大概在这个区间的哪个位置。",
+        "highlights": [
+          {
+            "text": "clue giver",
+            "key": "出题人；给提示的人",
+            "chip": "gold"
+          },
+          {
+            "text": "spectrum",
+            "key": "区间；光谱范围",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "NYC Vlog",
+        "start": 110.65,
+        "end": 112.15,
+        "en": "The spot is on the spectrum.",
+        "zh": "也就是猜出具体在这个区间上的哪个点。",
+        "highlights": [
+          {
+            "text": "spot",
+            "key": "位置；点",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "NYC Vlog",
+        "start": 112.15,
+        "end": 114.2,
+        "en": "Fun and I think people really get into it.",
+        "zh": "特别好玩，而且我觉得大家玩起来都会非常投入。",
+        "highlights": [
+          {
+            "text": "get into it",
+            "key": "沉浸其中；玩得投入",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "NYC Vlog",
+        "start": 114.15,
+        "end": 116.95,
+        "en": "Yeah. And yeah, that pretty much completes my holiday gift guide.",
+        "zh": "嗯，差不多这就是我全部的假日送礼指南啦。",
+        "highlights": [
+          {
+            "text": "pretty much",
+            "key": "差不多；基本上",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "NYC Vlog",
+        "start": 116.95,
+        "end": 120.9,
+        "en": "And again, everything I mentioned will be on my Walmart Creator storefront.",
+        "zh": "再提醒一次，我刚才提到的所有好物都会放在我的沃尔玛创作者店铺里。",
+        "highlights": [
+          {
+            "text": "everything I mentioned",
+            "key": "我提到的所有东西",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "NYC Vlog",
+        "start": 121.05,
+        "end": 121.7,
+        "en": "Happy holidays.",
+        "zh": "祝大家节日快乐！",
+        "highlights": [
+          {
+            "text": "Happy holidays",
+            "key": "节日快乐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "NYC Vlog",
+        "start": 124.35,
+        "end": 126.2,
+        "en": "It is finally December.",
+        "zh": "终于到十二月了。",
+        "highlights": [
+          {
+            "text": "finally",
+            "key": "终于",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "NYC Vlog",
+        "start": 127.55,
+        "end": 129.6,
+        "en": "I can't believe we made it to the end of the year.",
+        "zh": "真不敢相信我们这就走到年末了。",
+        "highlights": [
+          {
+            "text": "made it to",
+            "key": "熬到了；顺利走到了",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-ny6am-c2/master.m3u8"
+  },
+  {
+    "id": "new-vlog-ny6am-c1",
+    "number": "EP 150",
+    "title": "纽约新婚生活：厨具好物与实用假日礼物清单",
+    "speaker": "NYC Vlog",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 144,
+    "durationLabel": "02:24",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-vlog-ny6am-c1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-vlog-ny6am-c1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-vlog-ny6am-c1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "NYC Vlog",
+        "start": 0.65,
+        "end": 2.81,
+        "en": "That was a super satisfying meal.",
+        "zh": "这一顿吃得也太满足了。",
+        "highlights": [
+          {
+            "text": "super satisfying",
+            "key": "超级满足的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "NYC Vlog",
+        "start": 2.85,
+        "end": 6.75,
+        "en": "Even though it's spicy, it's like really good spicy and I love mala.",
+        "zh": "虽然很辣，但是那种特别香的辣，我超爱麻辣味。",
+        "highlights": [
+          {
+            "text": "Even though",
+            "key": "虽然；尽管",
+            "chip": "teal"
+          },
+          {
+            "text": "mala",
+            "key": "麻辣",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "NYC Vlog",
+        "start": 6.75,
+        "end": 10.7,
+        "en": "I was feeling so sleepy and tired earlier, but this just woke me up.",
+        "zh": "我刚才还困得不行、特别累，结果吃完这顿瞬间清醒了。",
+        "highlights": [
+          {
+            "text": "sleepy and tired",
+            "key": "又困又累",
+            "chip": "pink"
+          },
+          {
+            "text": "woke me up",
+            "key": "让我瞬间清醒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "NYC Vlog",
+        "start": 10.95,
+        "end": 18.55,
+        "en": "So now for our official holiday gift guide, I'm joined by my beautiful husband who also made some really great gift selections.",
+        "zh": "现在进入我们正式的假日送礼指南，我帅气的先生也一起加入，他还挑了不少超棒的礼物呢。",
+        "highlights": [
+          {
+            "text": "holiday gift guide",
+            "key": "假日送礼指南",
+            "chip": "gold"
+          },
+          {
+            "text": "gift selections",
+            "key": "精选礼物",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "NYC Vlog",
+        "start": 18.55,
+        "end": 22.75,
+        "en": "And as a reminder, you can find everything on my Walmart Creator storefront.",
+        "zh": "提醒大家一下，今天提到的所有好物都能在我的沃尔玛创作者店铺里找到。",
+        "highlights": [
+          {
+            "text": "as a reminder",
+            "key": "提醒一下",
+            "chip": "teal"
+          },
+          {
+            "text": "storefront",
+            "key": "线上店铺页面",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "NYC Vlog",
+        "start": 22.75,
+        "end": 26.85,
+        "en": "So first category is gifts for foodies and people who love to cook.",
+        "zh": "第一类是送给美食爱好者和喜欢下厨的人的礼物。",
+        "highlights": [
+          {
+            "text": "foodies",
+            "key": "吃货；美食爱好者",
+            "chip": "pink"
+          },
+          {
+            "text": "love to cook",
+            "key": "热爱烹饪",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "NYC Vlog",
+        "start": 26.85,
+        "end": 30.15,
+        "en": "I chose the Caraway pan.",
+        "zh": "我选了 Caraway 的不粘锅。",
+        "highlights": [
+          {
+            "text": "chose",
+            "key": "选择了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "NYC Vlog",
+        "start": 30.15,
+        "end": 32.65,
+        "en": "I've been using Caraway cookware for so many years.",
+        "zh": "我已经用 Caraway 的锅具很多年了。",
+        "highlights": [
+          {
+            "text": "cookware",
+            "key": "炊具；锅具",
+            "chip": "pink"
+          },
+          {
+            "text": "for so many years",
+            "key": "这么多年来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "NYC Vlog",
+        "start": 32.65,
+        "end": 35.05,
+        "en": "I just think they look so beautiful.",
+        "zh": "我就是觉得它们颜值太高了。",
+        "highlights": [
+          {
+            "text": "look so beautiful",
+            "key": "看起来真好看",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "NYC Vlog",
+        "start": 35.05,
+        "end": 37.8,
+        "en": "It's non-toxic. I mean, it's just so pretty.",
+        "zh": "而且材质无毒安全，重点是真的太好看了。",
+        "highlights": [
+          {
+            "text": "non-toxic",
+            "key": "无毒的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "NYC Vlog",
+        "start": 37.85,
+        "end": 42.75,
+        "en": "All right, the next item on our list that we have is the KitchenAid.",
+        "zh": "好，我们清单上的下一件是 KitchenAid 厨师机。",
+        "highlights": [
+          {
+            "text": "next item on our list",
+            "key": "清单上的下一件",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "NYC Vlog",
+        "start": 42.75,
+        "end": 47.75,
+        "en": "So Michelle got me this gift last year and it's one of my favorite gifts, especially because I love baking.",
+        "zh": "这是 Michelle 去年送我的礼物，是我最喜欢的礼物之一，尤其是因为我特别喜欢烘焙。",
+        "highlights": [
+          {
+            "text": "got me this gift",
+            "key": "送了我这件礼物",
+            "chip": "gold"
+          },
+          {
+            "text": "love baking",
+            "key": "喜欢烘焙",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "NYC Vlog",
+        "start": 47.75,
+        "end": 55.25,
+        "en": "I love sweets and desserts and bread and so this is such a beautiful and really nice mixer that we use whenever I want",
+        "zh": "我超爱甜食、甜点和面包，所以这台既好看又好用的搅拌机，我每次想……",
+        "highlights": [
+          {
+            "text": "mixer",
+            "key": "搅拌机；厨师机",
+            "chip": "teal"
+          },
+          {
+            "text": "whenever",
+            "key": "每当……的时候",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "NYC Vlog",
+        "start": 55.25,
+        "end": 55.95,
+        "en": "to bake things.",
+        "zh": "……烤东西的时候都会用上它。",
+        "highlights": [
+          {
+            "text": "bake things",
+            "key": "烘焙做点心",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "NYC Vlog",
+        "start": 55.95,
+        "end": 61.04,
+        "en": "So I think it's really elevated and upgraded the baking experience and I'm really grateful for this gift.",
+        "zh": "我觉得它真的大大提升了烘焙体验，我特别感谢这份礼物。",
+        "highlights": [
+          {
+            "text": "elevated and upgraded",
+            "key": "大幅提升并升级",
+            "chip": "teal"
+          },
+          {
+            "text": "grateful for",
+            "key": "感激；感恩",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "NYC Vlog",
+        "start": 61.05,
+        "end": 64.15,
+        "en": "Okay, next is gifts for practical people.",
+        "zh": "好，接下来是送给注重实用的人的礼物。",
+        "highlights": [
+          {
+            "text": "practical people",
+            "key": "务实派；注重实用的人",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "NYC Vlog",
+        "start": 64.15,
+        "end": 66.71,
+        "en": "I think I fall into this category.",
+        "zh": "我觉得我自己就属于这一类。",
+        "highlights": [
+          {
+            "text": "fall into this category",
+            "key": "属于这一类",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "NYC Vlog",
+        "start": 67.35,
+        "end": 69.16,
+        "en": "Do you? Yeah, I definitely agree.",
+        "zh": "是吗？对，我完全同意。",
+        "highlights": [
+          {
+            "text": "definitely agree",
+            "key": "完全同意",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "NYC Vlog",
+        "start": 69.16,
+        "end": 70.71,
+        "en": "You're a pretty practical person.",
+        "zh": "你确实是个挺务实的人。",
+        "highlights": [
+          {
+            "text": "pretty practical",
+            "key": "相当务实",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "NYC Vlog",
+        "start": 70.85,
+        "end": 78.55,
+        "en": "I would say my most used item here is the Oura Ring 5, but it actually does help me be more mindful of like",
+        "zh": "要说我平时用得最多的就是这枚 Oura 智能戒指了，它确实能帮我更留意自己的……",
+        "highlights": [
+          {
+            "text": "most used item",
+            "key": "最常用的物品",
+            "chip": "teal"
+          },
+          {
+            "text": "be more mindful of",
+            "key": "更留心；更关注",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "NYC Vlog",
+        "start": 78.55,
+        "end": 81.85,
+        "en": "my sleep, my stress, my activity.",
+        "zh": "……睡眠、压力还有日常活动量。",
+        "highlights": [
+          {
+            "text": "activity",
+            "key": "活动量；运动情况",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "NYC Vlog",
+        "start": 81.85,
+        "end": 87.35,
+        "en": "I did gift this to a friend who stresses a lot and overworks and she's also obsessed with it as well.",
+        "zh": "我还把它送给了一位压力很大、经常加班的朋友，她现在也爱不释手。",
+        "highlights": [
+          {
+            "text": "overworks",
+            "key": "过度劳累；加班过多",
+            "chip": "teal"
+          },
+          {
+            "text": "obsessed with",
+            "key": "着迷；爱不释手",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "NYC Vlog",
+        "start": 87.35,
+        "end": 91.46,
+        "en": "So for the next item, I have the Miele vacuum.",
+        "zh": "下一件礼物，我推荐的是 Miele 吸尘器。",
+        "highlights": [
+          {
+            "text": "vacuum",
+            "key": "吸尘器",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "NYC Vlog",
+        "start": 91.46,
+        "end": 97.66,
+        "en": "I feel like you need to know the person you're gifting cuz personally I would love something like this, okay?",
+        "zh": "我觉得送这个得看你对收礼人有多了解，因为就我个人而言，我会超爱这种礼物的，好吗？",
+        "highlights": [
+          {
+            "text": "personally",
+            "key": "就个人而言",
+            "chip": "teal"
+          },
+          {
+            "text": "something like this",
+            "key": "像这样的东西",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "NYC Vlog",
+        "start": 97.66,
+        "end": 102.35,
+        "en": "And as someone who has pets, I've gone through so many vacuum cleaners that break down so fast.",
+        "zh": "而且作为养宠人士，我以前用坏过太多吸尘器了，坏得特别快。",
+        "highlights": [
+          {
+            "text": "gone through",
+            "key": "用坏；用完",
+            "chip": "pink"
+          },
+          {
+            "text": "break down",
+            "key": "出故障；坏掉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "NYC Vlog",
+        "start": 102.35,
+        "end": 106.55,
+        "en": "So I've just gone back to the old school corded vacuum cleaners.",
+        "zh": "所以我干脆用回了传统老式的有线吸尘器。",
+        "highlights": [
+          {
+            "text": "old school",
+            "key": "老式的；传统的",
+            "chip": "gold"
+          },
+          {
+            "text": "corded",
+            "key": "有线的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "NYC Vlog",
+        "start": 106.55,
+        "end": 113.66,
+        "en": "Next category is gifts for sentimental people and I think this is where Salsa Hubby falls into.",
+        "zh": "下一类是送给重感情、爱怀旧的人的礼物，我觉得我家那位就属于这一类。",
+        "highlights": [
+          {
+            "text": "sentimental",
+            "key": "重感情的；感性的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "NYC Vlog",
+        "start": 113.66,
+        "end": 116.96,
+        "en": "He is someone who just loves like memories.",
+        "zh": "他就是一个特别珍视回忆的人。",
+        "highlights": [
+          {
+            "text": "memories",
+            "key": "回忆",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "NYC Vlog",
+        "start": 116.96,
+        "end": 118.76,
+        "en": "He takes photos of everything.",
+        "zh": "他什么都要拍照留念。",
+        "highlights": [
+          {
+            "text": "takes photos of",
+            "key": "给……拍照",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "NYC Vlog",
+        "start": 118.76,
+        "end": 126.46,
+        "en": "One of the best sentimental gifts that I received was a photo album that my friends made me for my bachelorette trip and",
+        "zh": "我收到过最走心的礼物之一，就是朋友们在我单身告别旅行时给我做的相册，而且……",
+        "highlights": [
+          {
+            "text": "photo album",
+            "key": "相册",
+            "chip": "teal"
+          },
+          {
+            "text": "bachelorette trip",
+            "key": "婚前单身派对旅行",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "NYC Vlog",
+        "start": 126.46,
+        "end": 132.35,
+        "en": "I cried so much when I received this. Like, when Blair, Salsa Hubby, saw it, he also loved it.",
+        "zh": "……我当时收到的时候哭得稀里哗啦的。Blair 看到之后也特别喜欢。",
+        "highlights": [
+          {
+            "text": "cried so much",
+            "key": "哭得很厉害",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "NYC Vlog",
+        "start": 132.35,
+        "end": 138.05,
+        "en": "You know, we're like in such a digital era now like just having something like this was so meaningful.",
+        "zh": "你知道的，现在大家都处在数字时代，拥有一本这样的实体相册真的特别有意义。",
+        "highlights": [
+          {
+            "text": "digital era",
+            "key": "数字时代",
+            "chip": "teal"
+          },
+          {
+            "text": "meaningful",
+            "key": "有意义的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "NYC Vlog",
+        "start": 138.05,
+        "end": 143.76,
+        "en": "So this is actually the exact printer that our photographer friend James used to print out all these photos.",
+        "zh": "这台其实就是我们的摄影师朋友 James 用来打印所有这些照片的同款打印机。",
+        "highlights": [
+          {
+            "text": "exact printer",
+            "key": "同款打印机",
+            "chip": "pink"
+          },
+          {
+            "text": "print out",
+            "key": "打印出来",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-vlog-ny6am-c1/master.m3u8"
+  },
+  {
+    "id": "new-weekvlog-p3-alone",
+    "number": "EP 149",
+    "title": "早起聊聊独居生活：如何找到居家办公与独处的平衡感",
+    "speaker": "Vlog Girl",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 114,
+    "durationLabel": "01:54",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-weekvlog-p3-alone.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-weekvlog-p3-alone.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-weekvlog-p3-alone.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Vlog Girl",
+        "start": 0.65,
+        "end": 3.33,
+        "en": "Good morning.",
+        "zh": "早上好。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Vlog Girl",
+        "start": 3.37,
+        "end": 4.41,
+        "en": "I just woke up.",
+        "zh": "我刚睡醒。",
+        "highlights": [
+          {
+            "text": "woke up",
+            "key": "醒来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Vlog Girl",
+        "start": 4.41,
+        "end": 5.61,
+        "en": "Why would I even say that?",
+        "zh": "我干嘛还要说这句啊？",
+        "highlights": [
+          {
+            "text": "Why would I even",
+            "key": "我干嘛竟然会……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Vlog Girl",
+        "start": 5.61,
+        "end": 7.21,
+        "en": "Like, I clearly just woke up.",
+        "zh": "就是，我明显就是刚睡醒嘛。",
+        "highlights": [
+          {
+            "text": "clearly",
+            "key": "明显地",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Vlog Girl",
+        "start": 7.21,
+        "end": 8.73,
+        "en": "Like, I don't need to say that.",
+        "zh": "根本用不着专门说出来。",
+        "highlights": [
+          {
+            "text": "don't need to",
+            "key": "没必要",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Vlog Girl",
+        "start": 8.73,
+        "end": 9.61,
+        "en": "You guys can tell.",
+        "zh": "你们一看就看出来了。",
+        "highlights": [
+          {
+            "text": "can tell",
+            "key": "能看出来，能分辨",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Vlog Girl",
+        "start": 9.61,
+        "end": 10.94,
+        "en": "I have to post a video.",
+        "zh": "我今天得发一条视频。",
+        "highlights": [
+          {
+            "text": "post a video",
+            "key": "发布视频",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Vlog Girl",
+        "start": 11.05,
+        "end": 17.21,
+        "en": "Which posts two videos, and then I have to submit a third video to a brand, and I'm pretty behind on my editing.",
+        "zh": "不对，是发两条视频，然后还得交第三条视频给品牌方审核，而我的剪辑进度已经拖了不少了。",
+        "highlights": [
+          {
+            "text": "submit",
+            "key": "提交",
+            "chip": "teal"
+          },
+          {
+            "text": "behind on",
+            "key": "在……上落后/拖延",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Vlog Girl",
+        "start": 17.21,
+        "end": 20.73,
+        "en": "So, I'm basically just going to be at my computer all day long.",
+        "zh": "所以我今天基本上一整天都要守在电脑前了。",
+        "highlights": [
+          {
+            "text": "basically",
+            "key": "基本上",
+            "chip": "pink"
+          },
+          {
+            "text": "all day long",
+            "key": "一整天",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Vlog Girl",
+        "start": 20.73,
+        "end": 27.77,
+        "en": "Big thing for me though on days like this when I'm just going to be on my computer for so much of it is that I just need to get out of my apartment.",
+        "zh": "不过像这样要长时间面对电脑的日子，对我来说最重要的一点就是必须离开公寓出去待着。",
+        "highlights": [
+          {
+            "text": "Big thing for me",
+            "key": "对我而言很关键的一点",
+            "chip": "gold"
+          },
+          {
+            "text": "on my computer",
+            "key": "用电脑工作",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Vlog Girl",
+        "start": 27.77,
+        "end": 34.89,
+        "en": "It's like the social stimulation even if I'm not speaking to people though, 'cause obviously I'm working majority of the time on my laptop.",
+        "zh": "这算是一种社交氛围的刺激吧，哪怕我并不和人说话——因为很明显我大部分时间都在用笔记本电脑工作。",
+        "highlights": [
+          {
+            "text": "social stimulation",
+            "key": "社交刺激/氛围感",
+            "chip": "teal"
+          },
+          {
+            "text": "majority of the time",
+            "key": "大部分时间",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Vlog Girl",
+        "start": 34.89,
+        "end": 40.25,
+        "en": "But just like being around people for me like mentally is so important.",
+        "zh": "但只是周围有人在，对我心理状态来说就特别重要。",
+        "highlights": [
+          {
+            "text": "being around people",
+            "key": "待在人群周围",
+            "chip": "pink"
+          },
+          {
+            "text": "mentally",
+            "key": "心理上，精神上",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Vlog Girl",
+        "start": 40.25,
+        "end": 42.65,
+        "en": "And I've been like this since I was like 17.",
+        "zh": "我从大概 17 岁起就是这样了。",
+        "highlights": [
+          {
+            "text": "been like this",
+            "key": "一直是这样",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Vlog Girl",
+        "start": 42.65,
+        "end": 45.93,
+        "en": "I remember editing videos or just doing schoolwork and homework.",
+        "zh": "我记得以前剪视频，或者只是写作业和做功课的时候。",
+        "highlights": [
+          {
+            "text": "schoolwork",
+            "key": "学业，功课",
+            "chip": "pink"
+          },
+          {
+            "text": "homework",
+            "key": "家庭作业",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Vlog Girl",
+        "start": 45.93,
+        "end": 49.77,
+        "en": "And I'd always prefer to like leave my house and do it somewhere else.",
+        "zh": "我也总是更喜欢离开家，去别的地方做。",
+        "highlights": [
+          {
+            "text": "prefer to",
+            "key": "更喜欢",
+            "chip": "gold"
+          },
+          {
+            "text": "somewhere else",
+            "key": "别的地方",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Vlog Girl",
+        "start": 49.77,
+        "end": 53.05,
+        "en": "Obviously not all the time, but especially on long days like this.",
+        "zh": "当然不是每次都这样，但尤其是像今天这种漫长的工作日。",
+        "highlights": [
+          {
+            "text": "all the time",
+            "key": "一直，总是",
+            "chip": "teal"
+          },
+          {
+            "text": "long days",
+            "key": "漫长的日子",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Vlog Girl",
+        "start": 53.05,
+        "end": 54.97,
+        "en": "It just helps to like break up my day.",
+        "zh": "这有助于把我一整天的时间切分开来，没那么单调。",
+        "highlights": [
+          {
+            "text": "break up my day",
+            "key": "打破一天的单调，分段调节",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Vlog Girl",
+        "start": 54.97,
+        "end": 61.77,
+        "en": "Being around people like makes me feel less alone, I guess, especially because I live alone and I like work alone.",
+        "zh": "待在人群里大概会让我觉得没那么孤单吧，尤其是因为我一个人住，又是一个人工作。",
+        "highlights": [
+          {
+            "text": "feel less alone",
+            "key": "感觉没那么孤单",
+            "chip": "teal"
+          },
+          {
+            "text": "live alone",
+            "key": "独居",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Vlog Girl",
+        "start": 61.77,
+        "end": 69.29,
+        "en": "As much as I love to be alone and we talk about that on here a lot, I do think it's important for me to just get out and socialize and just like",
+        "zh": "虽然我很享受独处，我们也经常在这里聊这个话题，但我确实觉得出门走走、接触人群、稍微",
+        "highlights": [
+          {
+            "text": "As much as",
+            "key": "尽管，虽然",
+            "chip": "pink"
+          },
+          {
+            "text": "socialize",
+            "key": "社交，与人交往",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Vlog Girl",
+        "start": 69.29,
+        "end": 72.57,
+        "en": "be around people and like coexist with other people.",
+        "zh": "待在大家身边、跟其他人共处同一个空间是很重要的。",
+        "highlights": [
+          {
+            "text": "coexist with",
+            "key": "与……共处",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Vlog Girl",
+        "start": 72.57,
+        "end": 73.77,
+        "en": "So, let's get ready.",
+        "zh": "好啦，咱们准备出门吧。",
+        "highlights": [
+          {
+            "text": "get ready",
+            "key": "做好准备，打扮好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Vlog Girl",
+        "start": 73.77,
+        "end": 76.06,
+        "en": "And it's 7:00 a.m., so we're getting an early start.",
+        "zh": "现在才早上七点，所以今天算起得挺早的。",
+        "highlights": [
+          {
+            "text": "getting an early start",
+            "key": "早早开始",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Vlog Girl",
+        "start": 86.25,
+        "end": 90.33,
+        "en": "I just realized I never made my overnight oats.",
+        "zh": "我刚意识到我压根没做我的隔夜燕麦。",
+        "highlights": [
+          {
+            "text": "just realized",
+            "key": "刚刚意识到",
+            "chip": "gold"
+          },
+          {
+            "text": "overnight oats",
+            "key": "隔夜燕麦",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Vlog Girl",
+        "start": 90.33,
+        "end": 91.93,
+        "en": "I actually forgot about them.",
+        "zh": "我居然给忘了。",
+        "highlights": [
+          {
+            "text": "forgot about",
+            "key": "忘记了……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Vlog Girl",
+        "start": 91.93,
+        "end": 92.81,
+        "en": "I have no words.",
+        "zh": "我都无语了。",
+        "highlights": [
+          {
+            "text": "I have no words",
+            "key": "我无话可说/无语了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Vlog Girl",
+        "start": 92.81,
+        "end": 94.33,
+        "en": "Like, I can't believe I did that.",
+        "zh": "真的不敢相信我居然干出这种事。",
+        "highlights": [
+          {
+            "text": "can't believe",
+            "key": "不敢相信",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Vlog Girl",
+        "start": 94.33,
+        "end": 95.9,
+        "en": "I was hyping them up for you",
+        "zh": "我之前还一直跟你们",
+        "highlights": [
+          {
+            "text": "hyping them up",
+            "key": "大肆吹捧，极力安利",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Vlog Girl",
+        "start": 96.85,
+        "end": 100.57,
+        "en": "guys. I do make the best avocado toast, though.",
+        "zh": "极力安利呢。不过我做的牛油果吐司确实一绝。",
+        "highlights": [
+          {
+            "text": "avocado toast",
+            "key": "牛油果吐司",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Vlog Girl",
+        "start": 100.57,
+        "end": 102.62,
+        "en": "My friends would say the same.",
+        "zh": "我的朋友们也会这么说。",
+        "highlights": [
+          {
+            "text": "say the same",
+            "key": "也会这么说",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Vlog Girl",
+        "start": 102.73,
+        "end": 106.65,
+        "en": "I've made avocado toast for two of my friends, and they loved it.",
+        "zh": "我给两个朋友做过牛油果吐司，他们都超爱吃。",
+        "highlights": [
+          {
+            "text": "loved it",
+            "key": "超喜欢它",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Vlog Girl",
+        "start": 106.65,
+        "end": 108.33,
+        "en": "I've really perfected my recipe.",
+        "zh": "我已经把我的食谱练得炉火纯青了。",
+        "highlights": [
+          {
+            "text": "perfected",
+            "key": "使……臻于完美",
+            "chip": "gold"
+          },
+          {
+            "text": "recipe",
+            "key": "食谱，配方",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Vlog Girl",
+        "start": 108.33,
+        "end": 111.04,
+        "en": "It's obviously not that hard, but I'm very proud of it.",
+        "zh": "显然这也没那么难，但我就是很引以为傲。",
+        "highlights": [
+          {
+            "text": "not that hard",
+            "key": "没那么难",
+            "chip": "teal"
+          },
+          {
+            "text": "proud of it",
+            "key": "为此感到自豪",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Vlog Girl",
+        "start": 111.05,
+        "end": 112.86,
+        "en": "It's like the one thing I can make.",
+        "zh": "这大概是唯一一道我拿得出手的菜了。",
+        "highlights": [
+          {
+            "text": "the one thing",
+            "key": "唯一的那件事/一样东西",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-weekvlog-p3-alone/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-weekvlog-p2-outfit",
+    "number": "EP 148",
+    "title": "阴雨天的情绪调节：居家放松与出门穿搭挑选日常",
+    "speaker": "Vlog Girl",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 134,
+    "durationLabel": "02:14",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-weekvlog-p2-outfit.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-weekvlog-p2-outfit.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-weekvlog-p2-outfit.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Vlog Girl",
+        "start": 0.65,
+        "end": 2.93,
+        "en": "Honestly, my perfect night.",
+        "zh": "老实说，这就是我完美的夜晚。",
+        "highlights": [
+          {
+            "text": "Honestly",
+            "key": "老实说，说实话",
+            "chip": "gold"
+          },
+          {
+            "text": "perfect night",
+            "key": "完美的夜晚",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Vlog Girl",
+        "start": 2.97,
+        "end": 3.76,
+        "en": "Good morning, guys.",
+        "zh": "大家早上好。",
+        "highlights": [
+          {
+            "text": "Good morning",
+            "key": "早上好",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Vlog Girl",
+        "start": 3.77,
+        "end": 4.81,
+        "en": "It's the next day.",
+        "zh": "已经是第二天啦。",
+        "highlights": [
+          {
+            "text": "the next day",
+            "key": "第二天",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Vlog Girl",
+        "start": 4.81,
+        "end": 6.17,
+        "en": "I'm kind of in like a sad mood.",
+        "zh": "我今天心情有点低落。",
+        "highlights": [
+          {
+            "text": "in like a sad mood",
+            "key": "处于有点难过的情绪中",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Vlog Girl",
+        "start": 6.17,
+        "end": 8.97,
+        "en": "I'm one of those people who the weather really affects my mood.",
+        "zh": "我就是那种心情很容易受天气影响的人。",
+        "highlights": [
+          {
+            "text": "affects my mood",
+            "key": "影响我的心情",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Vlog Girl",
+        "start": 8.97,
+        "end": 13.05,
+        "en": "And today is extremely gloomy and rainy, especially on days like this.",
+        "zh": "而今天阴沉沉的又下着雨，尤其是像这样的日子。",
+        "highlights": [
+          {
+            "text": "gloomy and rainy",
+            "key": "阴沉多雨的",
+            "chip": "gold"
+          },
+          {
+            "text": "days like this",
+            "key": "像这样的日子",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Vlog Girl",
+        "start": 13.05,
+        "end": 19.13,
+        "en": "I need to get out of my apartment and like force myself out because it just like makes me mentally feel a little better.",
+        "zh": "我得走出公寓，强迫自己出去走走，因为这样至少能让我的精神状态稍微好受一点。",
+        "highlights": [
+          {
+            "text": "get out of",
+            "key": "走出，离开",
+            "chip": "teal"
+          },
+          {
+            "text": "force myself",
+            "key": "强迫自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Vlog Girl",
+        "start": 19.13,
+        "end": 24.01,
+        "en": "I was going to go to Central Park today with some friends, but that is obviously not happening anymore.",
+        "zh": "本来今天打算和几个朋友去中央公园的，但显然现在是去不成了。",
+        "highlights": [
+          {
+            "text": "was going to",
+            "key": "原本打算",
+            "chip": "pink"
+          },
+          {
+            "text": "not happening anymore",
+            "key": "没戏了，泡汤了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Vlog Girl",
+        "start": 24.01,
+        "end": 28.25,
+        "en": "So, instead, I'm going to go to a cute coffee shop, which I know I always go to.",
+        "zh": "所以作为替代，我打算去一家很可爱的咖啡店，我知道我老去那儿。",
+        "highlights": [
+          {
+            "text": "instead",
+            "key": "取而代之，改为",
+            "chip": "gold"
+          },
+          {
+            "text": "coffee shop",
+            "key": "咖啡店",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Vlog Girl",
+        "start": 28.25,
+        "end": 31.13,
+        "en": "I feel like that's just appropriate for a rainy day, is to go to a coffee shop.",
+        "zh": "我觉得下雨天去咖啡店再合适不过了。",
+        "highlights": [
+          {
+            "text": "appropriate for",
+            "key": "适合……的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Vlog Girl",
+        "start": 31.13,
+        "end": 35.13,
+        "en": "Also, to make me feel better, I want to get dressed and ready and put on a cute little outfit.",
+        "zh": "另外，为了让自己开心点，我想好好打扮一下，穿上一套漂亮的小穿搭。",
+        "highlights": [
+          {
+            "text": "get dressed and ready",
+            "key": "穿衣打扮妥当",
+            "chip": "gold"
+          },
+          {
+            "text": "outfit",
+            "key": "一整套穿搭",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Vlog Girl",
+        "start": 35.13,
+        "end": 37.1,
+        "en": "I have a few options of things.",
+        "zh": "我有几套备选的衣服。",
+        "highlights": [
+          {
+            "text": "a few options",
+            "key": "几个选择/备选",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Vlog Girl",
+        "start": 37.13,
+        "end": 43.37,
+        "en": "The one thing I know for certain is I'm going to be wearing this bag and I'm going to kind of revolve my outfit around this because I love it and I just got it.",
+        "zh": "我唯一确定的是今天要背这个包，而且我的整套穿搭都会围绕它来搭配，因为我超爱它，刚刚才入手。",
+        "highlights": [
+          {
+            "text": "know for certain",
+            "key": "确信无疑",
+            "chip": "gold"
+          },
+          {
+            "text": "revolve my outfit around",
+            "key": "围绕……来搭配衣服",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Vlog Girl",
+        "start": 43.37,
+        "end": 45.69,
+        "en": "And Coach is actually sponsoring this video.",
+        "zh": "而且 Coach 其实是本期视频的赞助商。",
+        "highlights": [
+          {
+            "text": "sponsoring",
+            "key": "赞助",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Vlog Girl",
+        "start": 45.69,
+        "end": 46.89,
+        "en": "So, thank you so much to them.",
+        "zh": "所以真的非常感谢他们。",
+        "highlights": [
+          {
+            "text": "thank you so much",
+            "key": "非常感谢",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Vlog Girl",
+        "start": 46.89,
+        "end": 48.65,
+        "en": "That is actually a dream for me.",
+        "zh": "这对我来说简直是梦想成真。",
+        "highlights": [
+          {
+            "text": "a dream for me",
+            "key": "对我而言的梦想",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Vlog Girl",
+        "start": 48.65,
+        "end": 50.41,
+        "en": "I have them on my vision board, guys.",
+        "zh": "家人们，我之前就把他们贴在我的愿景板上了。",
+        "highlights": [
+          {
+            "text": "vision board",
+            "key": "愿景板，梦想板",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Vlog Girl",
+        "start": 50.41,
+        "end": 53.45,
+        "en": "I put them on there as a goal of a brand to work with.",
+        "zh": "我把他们放上去，作为我想合作的品牌目标。",
+        "highlights": [
+          {
+            "text": "work with",
+            "key": "与……合作",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Vlog Girl",
+        "start": 53.45,
+        "end": 54.97,
+        "en": "It came true, guys.",
+        "zh": "结果真的实现了，家人们。",
+        "highlights": [
+          {
+            "text": "came true",
+            "key": "梦想成真",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Vlog Girl",
+        "start": 54.97,
+        "end": 57.69,
+        "en": "This is your sign to really make your vision board.",
+        "zh": "这就是在提醒你，一定要认真做自己的愿景板。",
+        "highlights": [
+          {
+            "text": "This is your sign to",
+            "key": "这就是提醒你去……的信号",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Vlog Girl",
+        "start": 57.69,
+        "end": 58.41,
+        "en": "Let me show you.",
+        "zh": "我给你们看看。",
+        "highlights": [
+          {
+            "text": "Let me show you",
+            "key": "让我给你看看",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Vlog Girl",
+        "start": 58.41,
+        "end": 59.69,
+        "en": "This is my vision board.",
+        "zh": "这就是我的愿景板。",
+        "highlights": [
+          {
+            "text": "vision board",
+            "key": "愿景板",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Vlog Girl",
+        "start": 59.69,
+        "end": 60.97,
+        "en": "And there is Coach.",
+        "zh": "那上面就有 Coach。",
+        "highlights": [
+          {
+            "text": "there is",
+            "key": "那里有",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Vlog Girl",
+        "start": 60.97,
+        "end": 62.89,
+        "en": "You guys already know I love Coach.",
+        "zh": "你们早就知道我有多爱 Coach 了。",
+        "highlights": [
+          {
+            "text": "already know",
+            "key": "早就知道",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Vlog Girl",
+        "start": 62.89,
+        "end": 64.49,
+        "en": "This is the Coach Terry bag.",
+        "zh": "这就是 Coach 的 Terry 包。",
+        "highlights": [
+          {
+            "text": "bag",
+            "key": "包包",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Vlog Girl",
+        "start": 64.49,
+        "end": 69.05,
+        "en": "And this is such a beautiful bag because I like how the Coach logo is so subtle.",
+        "zh": "这个包真的超级好看，因为我很喜欢它上面 Coach 标识那种很低调的感觉。",
+        "highlights": [
+          {
+            "text": "logo",
+            "key": "标识，标志",
+            "chip": "teal"
+          },
+          {
+            "text": "subtle",
+            "key": "低调的，不张扬的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Vlog Girl",
+        "start": 69.05,
+        "end": 70.81,
+        "en": "And I also really like the silver hardware.",
+        "zh": "而且我也非常喜欢它的银色五金件。",
+        "highlights": [
+          {
+            "text": "silver hardware",
+            "key": "银色五金配件",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Vlog Girl",
+        "start": 70.81,
+        "end": 72.41,
+        "en": "I've been really into silver recently.",
+        "zh": "我最近真的超迷银色饰品。",
+        "highlights": [
+          {
+            "text": "really into",
+            "key": "非常迷恋/喜欢",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Vlog Girl",
+        "start": 72.41,
+        "end": 75.77,
+        "en": "And I also like this one specifically because it is so neutral.",
+        "zh": "我也特别喜欢这一款，因为它的色调非常百搭中性。",
+        "highlights": [
+          {
+            "text": "specifically",
+            "key": "特别地，具体地",
+            "chip": "gold"
+          },
+          {
+            "text": "neutral",
+            "key": "中性色调的，百搭的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Vlog Girl",
+        "start": 75.77,
+        "end": 77.61,
+        "en": "It just like would go with any outfit.",
+        "zh": "它基本上搭什么衣服都好看。",
+        "highlights": [
+          {
+            "text": "go with",
+            "key": "与……相配，百搭",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Vlog Girl",
+        "start": 77.61,
+        "end": 79.9,
+        "en": "Let me try them on and see what we",
+        "zh": "让我来试穿一下，看看效果",
+        "highlights": [
+          {
+            "text": "try them on",
+            "key": "试穿它们",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Vlog Girl",
+        "start": 84.21,
+        "end": 86.89,
+        "en": "like. For pants, I'm thinking these low-waisted flared black pants.",
+        "zh": "怎么样。裤子的话，我在考虑这条低腰黑色微喇裤。",
+        "highlights": [
+          {
+            "text": "low-waisted",
+            "key": "低腰的",
+            "chip": "pink"
+          },
+          {
+            "text": "flared",
+            "key": "喇叭裤型的，微喇的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Vlog Girl",
+        "start": 86.89,
+        "end": 88.89,
+        "en": "Okay, here is the look so far.",
+        "zh": "好啦，目前的整体造型就是这样。",
+        "highlights": [
+          {
+            "text": "the look",
+            "key": "造型，穿搭",
+            "chip": "gold"
+          },
+          {
+            "text": "so far",
+            "key": "到目前为止",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Vlog Girl",
+        "start": 88.89,
+        "end": 90.25,
+        "en": "I don't know what I think about this.",
+        "zh": "我不太确定这套怎么样。",
+        "highlights": [
+          {
+            "text": "think about",
+            "key": "对……的看法",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Vlog Girl",
+        "start": 90.25,
+        "end": 91.13,
+        "en": "I like it.",
+        "zh": "我挺喜欢的。",
+        "highlights": [
+          {
+            "text": "like it",
+            "key": "喜欢它",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Vlog Girl",
+        "start": 91.13,
+        "end": 93.18,
+        "en": "I want to try this coat and see what we",
+        "zh": "我想试试这件外套，看看感觉",
+        "highlights": [
+          {
+            "text": "try this coat",
+            "key": "试试这件外套",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Vlog Girl",
+        "start": 94.29,
+        "end": 96.78,
+        "en": "think. Okay, this is the second option.",
+        "zh": "如何。好，这是第二个选择。",
+        "highlights": [
+          {
+            "text": "second option",
+            "key": "第二个选择",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Vlog Girl",
+        "start": 96.89,
+        "end": 100.62,
+        "en": "I don't know what I think, but I feel like I can do a little",
+        "zh": "我也说不上来怎么样，但总觉得还能搭得",
+        "highlights": [
+          {
+            "text": "feel like",
+            "key": "感觉，觉得",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Vlog Girl",
+        "start": 105.25,
+        "end": 106.89,
+        "en": "better. All right, guys.",
+        "zh": "更好一点。好啦，家人们。",
+        "highlights": [
+          {
+            "text": "All right",
+            "key": "好吧，行了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Vlog Girl",
+        "start": 106.89,
+        "end": 108.33,
+        "en": "Outfit is complete.",
+        "zh": "整套穿搭搞定！",
+        "highlights": [
+          {
+            "text": "Outfit is complete",
+            "key": "穿搭完成",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Vlog Girl",
+        "start": 108.33,
+        "end": 111.45,
+        "en": "I ended up sticking with mixing black and brown.",
+        "zh": "我最后还是决定坚持黑棕撞色搭配。",
+        "highlights": [
+          {
+            "text": "sticking with",
+            "key": "坚持选择",
+            "chip": "gold"
+          },
+          {
+            "text": "mixing",
+            "key": "混搭",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Vlog Girl",
+        "start": 111.45,
+        "end": 113.61,
+        "en": "I added some silver jewelry today.",
+        "zh": "今天我还戴了些银饰。",
+        "highlights": [
+          {
+            "text": "silver jewelry",
+            "key": "银饰",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Vlog Girl",
+        "start": 113.61,
+        "end": 117.61,
+        "en": "Also, I wanted to keep it consistent with my bag that has silver hardware.",
+        "zh": "另外，我也想和包上的银色五金件保持整体一致。",
+        "highlights": [
+          {
+            "text": "keep it consistent with",
+            "key": "与……保持一致",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Vlog Girl",
+        "start": 117.61,
+        "end": 120.81,
+        "en": "You guys know my favorite boots of all time are these.",
+        "zh": "你们知道我史上最爱的一双靴子就是这双。",
+        "highlights": [
+          {
+            "text": "of all time",
+            "key": "有史以来，向来最……的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Vlog Girl",
+        "start": 120.81,
+        "end": 122.57,
+        "en": "I love how this look came together.",
+        "zh": "我超爱这套造型最后搭出来的效果。",
+        "highlights": [
+          {
+            "text": "came together",
+            "key": "协调地搭配到一起，成型",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Vlog Girl",
+        "start": 122.57,
+        "end": 125.05,
+        "en": "And my Coach bag goes so perfectly with it.",
+        "zh": "而且我的 Coach 包包跟这一身简直绝配。",
+        "highlights": [
+          {
+            "text": "goes so perfectly with",
+            "key": "与……完美搭配",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Vlog Girl",
+        "start": 125.05,
+        "end": 128.94,
+        "en": "I do like with Coach that I can either dress up my outfit or dress it down with the",
+        "zh": "我很喜欢 Coach 的一点是，无论想穿得精致还是休闲，都能用这个",
+        "highlights": [
+          {
+            "text": "dress up",
+            "key": "穿得正式精致",
+            "chip": "pink"
+          },
+          {
+            "text": "dress it down",
+            "key": "穿得休闲随性",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "speaker": "Vlog Girl",
+        "start": 131.57,
+        "end": 133.02,
+        "en": "bag.",
+        "zh": "包包来搭配。",
+        "highlights": [
+          {
+            "text": "bag",
+            "key": "包包",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-weekvlog-p2-outfit/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-weekvlog-p1-grocery",
+    "number": "EP 147",
+    "title": "独居生活超市采购开箱：分享最爱的日常健康零食",
+    "speaker": "Vlog Girl",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 148,
+    "durationLabel": "02:28",
+    "date": "2027/01/01",
+    "tags": [
+      "生活日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F2E9DF 0%, #B58C63 100%)",
+    "coverImage": "./content/episodes/trimmed/new-weekvlog-p1-grocery.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-weekvlog-p1-grocery.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-weekvlog-p1-grocery.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "生活日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Vlog Girl",
+        "start": 0.65,
+        "end": 2.73,
+        "en": "Hi pookies, I'm back.",
+        "zh": "嗨宝贝们，我回来啦。",
+        "highlights": [
+          {
+            "text": "pookies",
+            "key": "宝贝们（网络爱称）",
+            "chip": "gold"
+          },
+          {
+            "text": "I'm back",
+            "key": "我回来了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Vlog Girl",
+        "start": 3.29,
+        "end": 4.49,
+        "en": "Wow. Should I start calling you guys that?",
+        "zh": "哇，我是不是该开始这样叫你们了？",
+        "highlights": [
+          {
+            "text": "you guys",
+            "key": "你们大家",
+            "chip": "teal"
+          },
+          {
+            "text": "calling",
+            "key": "称呼",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Vlog Girl",
+        "start": 4.49,
+        "end": 8.33,
+        "en": "I went and I got the prints for my Oilia drop on Sunday.",
+        "zh": "我去拿了周日 Oilia 上新要用的印制卡片。",
+        "highlights": [
+          {
+            "text": "prints",
+            "key": "印刷品，印制卡片",
+            "chip": "pink"
+          },
+          {
+            "text": "drop",
+            "key": "新品发布，上新",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Vlog Girl",
+        "start": 8.33,
+        "end": 9.93,
+        "en": "On Sunday? It's on Thursday.",
+        "zh": "周日吗？不对，是周四才对。",
+        "highlights": [
+          {
+            "text": "It's on",
+            "key": "是在（某天）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Vlog Girl",
+        "start": 9.93,
+        "end": 12.22,
+        "en": "I got at least the tester prints for now.",
+        "zh": "目前我至少拿到了打样测试卡。",
+        "highlights": [
+          {
+            "text": "at least",
+            "key": "至少",
+            "chip": "pink"
+          },
+          {
+            "text": "for now",
+            "key": "目前，暂时",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Vlog Girl",
+        "start": 12.25,
+        "end": 19.85,
+        "en": "Wanted to get specific cards for our summer collection, because I just thought it'd be really fun to switch it up since these are our summer pieces, and I want to put one",
+        "zh": "我想专门为我们的夏季系列定制一批卡片，因为我觉得既然都是夏装单品，换个花样会很有意思，而且我想放一张",
+        "highlights": [
+          {
+            "text": "summer collection",
+            "key": "夏季系列",
+            "chip": "gold"
+          },
+          {
+            "text": "switch it up",
+            "key": "换个花样，改变一下",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Vlog Girl",
+        "start": 19.85,
+        "end": 20.89,
+        "en": "of these in every order.",
+        "zh": "在每一份订单里。",
+        "highlights": [
+          {
+            "text": "every order",
+            "key": "每一笔订单",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Vlog Girl",
+        "start": 20.89,
+        "end": 22.33,
+        "en": "So, this is how they came out.",
+        "zh": "喏，印出来的效果就是这样。",
+        "highlights": [
+          {
+            "text": "came out",
+            "key": "呈现出的效果，印出来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Vlog Girl",
+        "start": 22.33,
+        "end": 25.42,
+        "en": "We took this photo and I took this on my iPhone.",
+        "zh": "我们拍了这张照片，我是用我的 iPhone 拍的。",
+        "highlights": [
+          {
+            "text": "took this photo",
+            "key": "拍了这张照片",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Vlog Girl",
+        "start": 25.53,
+        "end": 26.81,
+        "en": "Actually, I loved it.",
+        "zh": "说真的，我超级喜欢。",
+        "highlights": [
+          {
+            "text": "Actually",
+            "key": "说实在的，其实",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Vlog Girl",
+        "start": 26.81,
+        "end": 32.81,
+        "en": "The second I took this photo at the beach, I knew that this was going to be the photo of all of the ones we took in our shoot.",
+        "zh": "在海滩拍下这张照片的那一秒，我就知道在我们这次拍摄的所有照片里，就选它了。",
+        "highlights": [
+          {
+            "text": "The second",
+            "key": "一……就（那一瞬间）",
+            "chip": "gold"
+          },
+          {
+            "text": "shoot",
+            "key": "（专业）拍摄",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Vlog Girl",
+        "start": 32.81,
+        "end": 34.49,
+        "en": "So, I ended up getting a few for now.",
+        "zh": "所以我最后先印了几张。",
+        "highlights": [
+          {
+            "text": "ended up",
+            "key": "最终，最后",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Vlog Girl",
+        "start": 34.49,
+        "end": 39.85,
+        "en": "On the back, it has a little note with a discount code that I'm not going to show because it's if you order.",
+        "zh": "背面有一段小寄语和一个折扣码，我就不展示了，因为那是给下单的宝宝准备的。",
+        "highlights": [
+          {
+            "text": "On the back",
+            "key": "在背面",
+            "chip": "gold"
+          },
+          {
+            "text": "discount code",
+            "key": "折扣码",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Vlog Girl",
+        "start": 39.85,
+        "end": 41.05,
+        "en": "Sorry, I'm gatekeeping.",
+        "zh": "抱歉，我要先保密咯。",
+        "highlights": [
+          {
+            "text": "gatekeeping",
+            "key": "藏私保密，不外传（流行俚语）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Vlog Girl",
+        "start": 41.05,
+        "end": 41.77,
+        "en": "I did that.",
+        "zh": "我就是这么干的。",
+        "highlights": [
+          {
+            "text": "did that",
+            "key": "做了那件事",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Vlog Girl",
+        "start": 41.77,
+        "end": 45.92,
+        "en": "And then on my way back, I decided to stop at the grocery store because I have no food.",
+        "zh": "然后回来的路上，我决定去一趟超市，因为家里完全没吃的了。",
+        "highlights": [
+          {
+            "text": "on my way back",
+            "key": "在我回来的路上",
+            "chip": "pink"
+          },
+          {
+            "text": "grocery store",
+            "key": "食品杂货店，超市",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Vlog Girl",
+        "start": 45.93,
+        "end": 47.29,
+        "en": "Like, I'm not even being dramatic.",
+        "zh": "真的，我一点都没有夸张。",
+        "highlights": [
+          {
+            "text": "being dramatic",
+            "key": "夸张，小题大做",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Vlog Girl",
+        "start": 47.29,
+        "end": 48.8,
+        "en": "I think I have a bag of chocolate chips.",
+        "zh": "我记得家里大概就剩一袋巧克力碎了。",
+        "highlights": [
+          {
+            "text": "a bag of",
+            "key": "一袋……",
+            "chip": "pink"
+          },
+          {
+            "text": "chocolate chips",
+            "key": "巧克力碎",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Vlog Girl",
+        "start": 48.81,
+        "end": 49.45,
+        "en": "That's about it.",
+        "zh": "差不多就这些了。",
+        "highlights": [
+          {
+            "text": "That's about it",
+            "key": "大概就这样了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Vlog Girl",
+        "start": 49.45,
+        "end": 54.73,
+        "en": "I'm going to do a little haul of what I got because I love grocery hauls because I like just getting inspo for meals.",
+        "zh": "我要来做一个小小的采购开箱，因为我超爱看超市采购分享，能从中找点做饭的灵感。",
+        "highlights": [
+          {
+            "text": "haul",
+            "key": "采购战利品分享",
+            "chip": "pink"
+          },
+          {
+            "text": "inspo",
+            "key": "灵感（inspiration 缩写）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Vlog Girl",
+        "start": 54.73,
+        "end": 57.85,
+        "en": "You guys know it's kind of hard for me sometimes to think of meal ideas.",
+        "zh": "你们也知道，我有时候挺难想出每天吃什么的。",
+        "highlights": [
+          {
+            "text": "kind of",
+            "key": "有点儿",
+            "chip": "gold"
+          },
+          {
+            "text": "think of",
+            "key": "想出",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Vlog Girl",
+        "start": 57.85,
+        "end": 60.33,
+        "en": "So, I'm just going to show you a few of the things that I got.",
+        "zh": "所以我就给你们看看我买的一些东西。",
+        "highlights": [
+          {
+            "text": "a few of",
+            "key": "其中的几样",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Vlog Girl",
+        "start": 60.33,
+        "end": 61.98,
+        "en": "First things first, my priorities.",
+        "zh": "首先是最重要的，我的心头好。",
+        "highlights": [
+          {
+            "text": "First things first",
+            "key": "首先，第一件事",
+            "chip": "gold"
+          },
+          {
+            "text": "priorities",
+            "key": "最优先的事物",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Vlog Girl",
+        "start": 62.41,
+        "end": 64.7,
+        "en": "Strawberry lemonade. This is so good.",
+        "zh": "草莓柠檬水，这个超好喝。",
+        "highlights": [
+          {
+            "text": "Strawberry lemonade",
+            "key": "草莓柠檬水",
+            "chip": "teal"
+          },
+          {
+            "text": "so good",
+            "key": "超好吃/超好喝",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Vlog Girl",
+        "start": 64.89,
+        "end": 68.09,
+        "en": "And banana chips, which I already started eating.",
+        "zh": "还有香蕉脆片，我已经开始吃上了。",
+        "highlights": [
+          {
+            "text": "banana chips",
+            "key": "香蕉脆片",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Vlog Girl",
+        "start": 68.09,
+        "end": 70.33,
+        "en": "I want to make chicken stir fry tonight.",
+        "zh": "今晚我想做个炒鸡肉。",
+        "highlights": [
+          {
+            "text": "stir fry",
+            "key": "爆炒，炒菜",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Vlog Girl",
+        "start": 70.33,
+        "end": 72.25,
+        "en": "So, I got some bell peppers for that.",
+        "zh": "所以我为此买了些甜椒。",
+        "highlights": [
+          {
+            "text": "bell peppers",
+            "key": "甜椒，灯笼椒",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Vlog Girl",
+        "start": 72.25,
+        "end": 73.77,
+        "en": "Obviously, I got chicken.",
+        "zh": "当然了，我还买了鸡肉。",
+        "highlights": [
+          {
+            "text": "Obviously",
+            "key": "显而易见地，当然",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Vlog Girl",
+        "start": 73.77,
+        "end": 75.77,
+        "en": "I also got some broccoli for that.",
+        "zh": "我还配着买了些西兰花。",
+        "highlights": [
+          {
+            "text": "broccoli",
+            "key": "西兰花",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Vlog Girl",
+        "start": 75.77,
+        "end": 79.85,
+        "en": "Other things include bread, oats, because I want to make overnight oats.",
+        "zh": "其他东西还有面包、燕麦，因为我想做隔夜燕麦。",
+        "highlights": [
+          {
+            "text": "overnight oats",
+            "key": "隔夜燕麦",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Vlog Girl",
+        "start": 79.85,
+        "end": 87.61,
+        "en": "I was literally in Trader Joe's looking up breakfast ideas because when I find a breakfast I like, I will eat that every day for",
+        "zh": "我当时真的在缺德舅超市里查早餐灵感，因为只要我找到一款喜欢的早餐，我就会连续每天吃它",
+        "highlights": [
+          {
+            "text": "literally",
+            "key": "真的，简直",
+            "chip": "pink"
+          },
+          {
+            "text": "looking up",
+            "key": "查阅，搜索",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Vlog Girl",
+        "start": 87.61,
+        "end": 91.77,
+        "en": "probably about three months until I'm sick of it, and then I move on and I discard it.",
+        "zh": "大概吃上三个月直到吃腻为止，然后我就换别的，把它彻底淘汰掉。",
+        "highlights": [
+          {
+            "text": "sick of it",
+            "key": "对它吃腻/厌倦了",
+            "chip": "gold"
+          },
+          {
+            "text": "move on",
+            "key": "翻篇，继续向前",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Vlog Girl",
+        "start": 91.77,
+        "end": 95.92,
+        "en": "The current breakfast has been yogurt with berries, which is good.",
+        "zh": "最近一直在吃的早餐是酸奶配浆果，味道确实不错。",
+        "highlights": [
+          {
+            "text": "current",
+            "key": "当前的",
+            "chip": "teal"
+          },
+          {
+            "text": "yogurt with berries",
+            "key": "酸奶配浆果",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Vlog Girl",
+        "start": 95.93,
+        "end": 97.21,
+        "en": "It's been too long.",
+        "zh": "但吃得太久了。",
+        "highlights": [
+          {
+            "text": "too long",
+            "key": "太久了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Vlog Girl",
+        "start": 97.21,
+        "end": 98.97,
+        "en": "You know, this is a cyclical thing.",
+        "zh": "你们懂的，这就是个周期循环。",
+        "highlights": [
+          {
+            "text": "cyclical",
+            "key": "周期性的，循环的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Vlog Girl",
+        "start": 98.97,
+        "end": 100.89,
+        "en": "The cycle is done with my yogurt.",
+        "zh": "我的酸奶周期已经结束了。",
+        "highlights": [
+          {
+            "text": "is done with",
+            "key": "结束了，不再对……感兴趣",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Vlog Girl",
+        "start": 100.89,
+        "end": 104.33,
+        "en": "I've developed an aversion to it now because I've had it so much.",
+        "zh": "因为吃得太多，我现在对它已经产生反感了。",
+        "highlights": [
+          {
+            "text": "developed an aversion to",
+            "key": "对……产生厌恶/反感",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Vlog Girl",
+        "start": 104.33,
+        "end": 106.65,
+        "en": "And I need to find my next breakfast.",
+        "zh": "我得找到我的下一款早餐了。",
+        "highlights": [
+          {
+            "text": "find my next",
+            "key": "寻找我的下一个",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Vlog Girl",
+        "start": 106.65,
+        "end": 107.93,
+        "en": "I hope that I like this.",
+        "zh": "希望我会喜欢这个。",
+        "highlights": [
+          {
+            "text": "I hope that",
+            "key": "我希望……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Vlog Girl",
+        "start": 107.93,
+        "end": 108.49,
+        "en": "I'm sure I will.",
+        "zh": "我肯定会喜欢的。",
+        "highlights": [
+          {
+            "text": "I'm sure",
+            "key": "我确信",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Vlog Girl",
+        "start": 108.49,
+        "end": 109.69,
+        "en": "I used to eat these often.",
+        "zh": "我以前经常吃这个。",
+        "highlights": [
+          {
+            "text": "used to",
+            "key": "过去常常",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Vlog Girl",
+        "start": 109.69,
+        "end": 113.29,
+        "en": "Overnight oats with some berries and nuts.",
+        "zh": "隔夜燕麦加上一些浆果和坚果。",
+        "highlights": [
+          {
+            "text": "berries and nuts",
+            "key": "浆果和坚果",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Vlog Girl",
+        "start": 113.29,
+        "end": 115.77,
+        "en": "I got chia seeds for that, too.",
+        "zh": "我还特意买了奇亚籽来搭配。",
+        "highlights": [
+          {
+            "text": "chia seeds",
+            "key": "奇亚籽",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Vlog Girl",
+        "start": 115.77,
+        "end": 119.29,
+        "en": "And some granola, because I thought maybe I'd put granola on top.",
+        "zh": "还有一点格兰诺拉麦片，因为我觉得也许可以在最上面撒一层。",
+        "highlights": [
+          {
+            "text": "granola",
+            "key": "格兰诺拉麦片",
+            "chip": "teal"
+          },
+          {
+            "text": "on top",
+            "key": "在最上面",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Vlog Girl",
+        "start": 119.29,
+        "end": 122.33,
+        "en": "I also got these sunflower seed butter cups.",
+        "zh": "我还买了这个葵花籽酱巧克力杯。",
+        "highlights": [
+          {
+            "text": "sunflower seed",
+            "key": "葵花籽",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Vlog Girl",
+        "start": 122.33,
+        "end": 123.66,
+        "en": "They're really good.",
+        "zh": "味道真的很好。",
+        "highlights": [
+          {
+            "text": "really good",
+            "key": "真的很棒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Vlog Girl",
+        "start": 123.77,
+        "end": 124.86,
+        "en": "Probably going to have one",
+        "zh": "我现在大概就要吃一个了，",
+        "highlights": [
+          {
+            "text": "have one",
+            "key": "吃/来一个",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "speaker": "Vlog Girl",
+        "start": 129.13,
+        "end": 130.17,
+        "en": "now. I actually like the peanut butter ones better.",
+        "zh": "不过其实我还是更喜欢花生酱口味的那款。",
+        "highlights": [
+          {
+            "text": "peanut butter",
+            "key": "花生酱",
+            "chip": "pink"
+          },
+          {
+            "text": "better",
+            "key": "更喜欢",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "speaker": "Vlog Girl",
+        "start": 130.17,
+        "end": 131.13,
+        "en": "Don't get these.",
+        "zh": "别买这款了。",
+        "highlights": [
+          {
+            "text": "Don't get these",
+            "key": "别买这些",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "speaker": "Vlog Girl",
+        "start": 131.13,
+        "end": 132.57,
+        "en": "Okay, well, fail.",
+        "zh": "好吧，那算踩雷了。",
+        "highlights": [
+          {
+            "text": "fail",
+            "key": "失败，踩雷",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "speaker": "Vlog Girl",
+        "start": 132.57,
+        "end": 134.65,
+        "en": "I got more peanut butter 'cause I ran out.",
+        "zh": "我又买了些花生酱，因为家里用完了。",
+        "highlights": [
+          {
+            "text": "ran out",
+            "key": "用完了，耗尽",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "speaker": "Vlog Girl",
+        "start": 134.65,
+        "end": 136.09,
+        "en": "And some fries.",
+        "zh": "还有一包薯条。",
+        "highlights": [
+          {
+            "text": "fries",
+            "key": "薯条",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "speaker": "Vlog Girl",
+        "start": 136.09,
+        "end": 140.17,
+        "en": "And lastly, stir fry sauce for my stir fry that I'm going to make for dinner tonight.",
+        "zh": "最后还有炒菜酱，用来做我今晚晚饭的炒菜。",
+        "highlights": [
+          {
+            "text": "lastly",
+            "key": "最后",
+            "chip": "pink"
+          },
+          {
+            "text": "for dinner tonight",
+            "key": "作为今晚的晚餐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "speaker": "Vlog Girl",
+        "start": 140.17,
+        "end": 141.26,
+        "en": "That's my little haul.",
+        "zh": "这就是我的小采购开箱啦。",
+        "highlights": [
+          {
+            "text": "little haul",
+            "key": "小采购分享",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "speaker": "Vlog Girl",
+        "start": 142.45,
+        "end": 145.57,
+        "en": "Um, I actually—I actually don't know what to do.",
+        "zh": "嗯，我其实……其实我也不知道该干嘛了。",
+        "highlights": [
+          {
+            "text": "don't know what to do",
+            "key": "不知道该做什么",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "speaker": "Vlog Girl",
+        "start": 145.57,
+        "end": 147.66,
+        "en": "Um, I'm going to call my mom.",
+        "zh": "嗯，我打算给我妈打个电话。",
+        "highlights": [
+          {
+            "text": "call my mom",
+            "key": "给我妈妈打电话",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-weekvlog-p1-grocery/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-ny2027-nyc",
+    "number": "EP 146",
+    "title": "纽约时代广场跨年：水晶球倒计时与新年计划 Resolution",
+    "speaker": "English Host",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "英国",
+    "difficulty": 2,
+    "durationSec": 120,
+    "durationLabel": "02:00",
+    "date": "2027/01/01",
+    "tags": [
+      "文化漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-ny2027-nyc.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-ny2027-nyc.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-ny2027-nyc.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "文化漫游",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "English Host",
+        "start": 0.64,
+        "end": 3.63,
+        "en": "Five hours later, most of London is asleep.",
+        "zh": "五个小时后，伦敦大多数人都已进入梦乡。",
+        "highlights": [
+          {
+            "text": "most of",
+            "key": "大多数的",
+            "chip": "gold"
+          },
+          {
+            "text": "asleep",
+            "key": "睡着的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "English Host",
+        "start": 4.41,
+        "end": 7.45,
+        "en": "But in New York, the party's just beginning.",
+        "zh": "但在纽约，派对才刚刚开始。",
+        "highlights": [
+          {
+            "text": "just beginning",
+            "key": "才刚刚开始",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "English Host",
+        "start": 12.2,
+        "end": 12.65,
+        "en": "This is Times Square.",
+        "zh": "这里是时代广场。",
+        "highlights": [
+          {
+            "text": "Times Square",
+            "key": "时代广场",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "English Host",
+        "start": 12.2,
+        "end": 17.08,
+        "en": "Tonight, a huge crowd will stand here in the cold.",
+        "zh": "今晚，一大群人将冒着严寒站在这里。",
+        "highlights": [
+          {
+            "text": "huge crowd",
+            "key": "庞大的人群",
+            "chip": "pink"
+          },
+          {
+            "text": "in the cold",
+            "key": "在严寒中",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "English Host",
+        "start": 17.08,
+        "end": 20.74,
+        "en": "A crowd is a lot of people all in one place.",
+        "zh": "crowd 指的就是聚集在同一个地方的很多人。",
+        "highlights": [
+          {
+            "text": "a lot of people",
+            "key": "很多人",
+            "chip": "gold"
+          },
+          {
+            "text": "all in one place",
+            "key": "聚集在同一个地方",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "English Host",
+        "start": 26.72,
+        "end": 27.84,
+        "en": "High above them, there's a big crystal ball.",
+        "zh": "在他们头顶的高处，有一个巨大的水晶球。",
+        "highlights": [
+          {
+            "text": "High above",
+            "key": "高悬在……上方",
+            "chip": "teal"
+          },
+          {
+            "text": "crystal ball",
+            "key": "水晶球",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "English Host",
+        "start": 27.84,
+        "end": 31.61,
+        "en": "At one minute to midnight, it starts to come down.",
+        "zh": "在距离午夜还有一分钟时，它开始缓缓降落。",
+        "highlights": [
+          {
+            "text": "one minute to midnight",
+            "key": "午夜前最后一分钟",
+            "chip": "pink"
+          },
+          {
+            "text": "come down",
+            "key": "降落，下来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "English Host",
+        "start": 31.61,
+        "end": 33.5,
+        "en": "The first one came down in 1907.",
+        "zh": "第一颗水晶球早在 1907 年就已经降落过。",
+        "highlights": [
+          {
+            "text": "first one",
+            "key": "第一个",
+            "chip": "gold"
+          },
+          {
+            "text": "came down",
+            "key": "降落",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "English Host",
+        "start": 40.69,
+        "end": 43.29,
+        "en": "When it gets to the bottom, the air is full of tiny pieces of paper.",
+        "zh": "当它落到底部时，空气中漫天飞舞着细小的纸片。",
+        "highlights": [
+          {
+            "text": "gets to the bottom",
+            "key": "到达底部",
+            "chip": "teal"
+          },
+          {
+            "text": "full of",
+            "key": "充满……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "English Host",
+        "start": 43.29,
+        "end": 44.06,
+        "en": "That's confetti.",
+        "zh": "那就是五彩纸屑。",
+        "highlights": [
+          {
+            "text": "confetti",
+            "key": "五彩纸屑",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "English Host",
+        "start": 48.99,
+        "end": 49.44,
+        "en": "And here's my favorite part.",
+        "zh": "接下来是我最喜欢的部分。",
+        "highlights": [
+          {
+            "text": "favorite part",
+            "key": "最喜欢的部分",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "English Host",
+        "start": 48.99,
+        "end": 54.18,
+        "en": "People write their wishes on the confetti, so the wishes really fall from the sky.",
+        "zh": "人们把心愿写在彩纸上，于是这些愿望就真的从天而降了。",
+        "highlights": [
+          {
+            "text": "write their wishes",
+            "key": "写下心愿",
+            "chip": "gold"
+          },
+          {
+            "text": "fall from the sky",
+            "key": "从天而降",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "English Host",
+        "start": 56.05,
+        "end": 58.78,
+        "en": "In the morning, many people write a list.",
+        "zh": "新年清晨，很多人会写下一份清单。",
+        "highlights": [
+          {
+            "text": "write a list",
+            "key": "写清单",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "English Host",
+        "start": 59.57,
+        "end": 63.5,
+        "en": "A promise to yourself for the New Year is called a resolution.",
+        "zh": "在新年给自己立下的承诺，就叫做“新年决心（resolution）”。",
+        "highlights": [
+          {
+            "text": "promise to yourself",
+            "key": "给自己的承诺",
+            "chip": "gold"
+          },
+          {
+            "text": "resolution",
+            "key": "新年决心，新年计划",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "English Host",
+        "start": 68.69,
+        "end": 69.14,
+        "en": "It doesn't have to be big.",
+        "zh": "它不需要有多宏大。",
+        "highlights": [
+          {
+            "text": "doesn't have to be",
+            "key": "不必是，不一定非要",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "English Host",
+        "start": 68.69,
+        "end": 72.86,
+        "en": "A new year is a fresh start, a chance to begin again.",
+        "zh": "新的一年是一个全新的开始，一个重新出发的机会。",
+        "highlights": [
+          {
+            "text": "fresh start",
+            "key": "全新的开始",
+            "chip": "gold"
+          },
+          {
+            "text": "begin again",
+            "key": "重新开始",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "English Host",
+        "start": 78.77,
+        "end": 79.07,
+        "en": "So let's make one together.",
+        "zh": "那我们一起来立一个吧。",
+        "highlights": [
+          {
+            "text": "make one",
+            "key": "制定一个（计划/决心）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "English Host",
+        "start": 78.77,
+        "end": 82.3,
+        "en": "It's easy: \"My resolution is to...\" and then a verb.",
+        "zh": "很简单：“My resolution is to...”后面再接一个动词。",
+        "highlights": [
+          {
+            "text": "My resolution is to",
+            "key": "我的新年计划是……",
+            "chip": "gold"
+          },
+          {
+            "text": "verb",
+            "key": "动词",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "English Host",
+        "start": 90.05,
+        "end": 90.5,
+        "en": "My resolution is to read more.",
+        "zh": "我的新年计划是多读书。",
+        "highlights": [
+          {
+            "text": "read more",
+            "key": "多阅读",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "English Host",
+        "start": 90.05,
+        "end": 93.06,
+        "en": "My resolution is to call my grandmother every week.",
+        "zh": "我的新年计划是每周给奶奶打一次电话。",
+        "highlights": [
+          {
+            "text": "every week",
+            "key": "每周",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "English Host",
+        "start": 94.37,
+        "end": 98.5,
+        "en": "Or more simply, \"This year, I'm going to...\"",
+        "zh": "或者更简单一点：“今年，我打算……”",
+        "highlights": [
+          {
+            "text": "more simply",
+            "key": "更简单地说",
+            "chip": "pink"
+          },
+          {
+            "text": "This year",
+            "key": "今年",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "English Host",
+        "start": 99.05,
+        "end": 102.65,
+        "en": "This year, I'm going to walk every morning.",
+        "zh": "今年，我打算每天早上散步。",
+        "highlights": [
+          {
+            "text": "every morning",
+            "key": "每天早上",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "English Host",
+        "start": 102.65,
+        "end": 104.93,
+        "en": "And you? Maybe...",
+        "zh": "那你呢？也许是……",
+        "highlights": [
+          {
+            "text": "And you?",
+            "key": "那你呢？",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "English Host",
+        "start": 104.93,
+        "end": 108.54,
+        "en": "This year, I'm going to listen to English every day.",
+        "zh": "今年，我打算每天听英语。",
+        "highlights": [
+          {
+            "text": "listen to English",
+            "key": "听英语",
+            "chip": "teal"
+          },
+          {
+            "text": "every day",
+            "key": "每天",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "English Host",
+        "start": 108.89,
+        "end": 110.49,
+        "en": "Write yours in the comments.",
+        "zh": "在评论区写下你的计划吧。",
+        "highlights": [
+          {
+            "text": "in the comments",
+            "key": "在评论区里",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "English Host",
+        "start": 110.49,
+        "end": 112.06,
+        "en": "I'd love to read it.",
+        "zh": "我很想看看大家的计划。",
+        "highlights": [
+          {
+            "text": "I'd love to",
+            "key": "我很乐意/很想",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "English Host",
+        "start": 113.77,
+        "end": 116.57,
+        "en": "Now, let's use our voices.",
+        "zh": "现在，让我们开口读出来吧。",
+        "highlights": [
+          {
+            "text": "use our voices",
+            "key": "开口发声",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "English Host",
+        "start": 116.57,
+        "end": 119.34,
+        "en": "Listen first and then say it with me.",
+        "zh": "先听一遍，然后跟我一起说。",
+        "highlights": [
+          {
+            "text": "Listen first",
+            "key": "先听",
+            "chip": "pink"
+          },
+          {
+            "text": "say it with me",
+            "key": "跟我一起说",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-ny2027-nyc/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-ny2027-london",
+    "number": "EP 145",
+    "title": "伦敦跨年之夜：碰杯庆祝、仙女棒与地道新年祝福",
+    "speaker": "English Host",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "英国",
+    "difficulty": 2,
+    "durationSec": 109,
+    "durationLabel": "01:49",
+    "date": "2027/01/01",
+    "tags": [
+      "文化漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-ny2027-london.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-ny2027-london.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-ny2027-london.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "文化漫游",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "English Host",
+        "start": 0.65,
+        "end": 5.09,
+        "en": "And one hour after Madrid, midnight comes to me.",
+        "zh": "马德里之后一小时，午夜就来到我这里了。",
+        "highlights": [
+          {
+            "text": "one hour after",
+            "key": "一小时后",
+            "chip": "gold"
+          },
+          {
+            "text": "comes to me",
+            "key": "来到我身边",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "English Host",
+        "start": 5.13,
+        "end": 6.02,
+        "en": "This is London.",
+        "zh": "这里是伦敦。",
+        "highlights": [
+          {
+            "text": "This is",
+            "key": "这里是",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "English Host",
+        "start": 7.21,
+        "end": 10.74,
+        "en": "The Christmas lights are still up and the streets are busy.",
+        "zh": "圣诞彩灯还挂着，街道上人来人往。",
+        "highlights": [
+          {
+            "text": "Christmas lights",
+            "key": "圣诞彩灯",
+            "chip": "gold"
+          },
+          {
+            "text": "still up",
+            "key": "还挂着/亮着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "English Host",
+        "start": 11.71,
+        "end": 14.38,
+        "en": "In Britain, tomorrow is a bank holiday.",
+        "zh": "在英国，明天是公共假日。",
+        "highlights": [
+          {
+            "text": "bank holiday",
+            "key": "（英国）公共假日",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "English Host",
+        "start": 15.33,
+        "end": 17.94,
+        "en": "That's a day when most people don't go to work.",
+        "zh": "也就是大多数人都不用去上班的日子。",
+        "highlights": [
+          {
+            "text": "most people",
+            "key": "大多数人",
+            "chip": "gold"
+          },
+          {
+            "text": "go to work",
+            "key": "去上班",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "English Host",
+        "start": 20.49,
+        "end": 21.62,
+        "en": "Happy New Year!",
+        "zh": "新年快乐！",
+        "highlights": [
+          {
+            "text": "Happy New Year",
+            "key": "新年快乐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "English Host",
+        "start": 22.21,
+        "end": 24.18,
+        "en": "Come in. It's cold.",
+        "zh": "快进来，外面好冷。",
+        "highlights": [
+          {
+            "text": "Come in",
+            "key": "进来",
+            "chip": "gold"
+          },
+          {
+            "text": "It's cold",
+            "key": "天气很冷",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "English Host",
+        "start": 24.97,
+        "end": 26.17,
+        "en": "Happy New Year!",
+        "zh": "新年快乐！",
+        "highlights": [
+          {
+            "text": "Happy New Year",
+            "key": "新年快乐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "English Host",
+        "start": 26.17,
+        "end": 27.5,
+        "en": "Thank you for having me.",
+        "zh": "谢谢你的盛情款待。",
+        "highlights": [
+          {
+            "text": "Thank you for having me",
+            "key": "谢谢你的招待（做客常用语）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "English Host",
+        "start": 28.53,
+        "end": 33.14,
+        "en": "We lift our glasses, touch them together, and say, \"Cheers!\"",
+        "zh": "我们举起酒杯，轻轻碰杯，说声“干杯！”",
+        "highlights": [
+          {
+            "text": "lift our glasses",
+            "key": "举起酒杯",
+            "chip": "pink"
+          },
+          {
+            "text": "Cheers",
+            "key": "干杯",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "English Host",
+        "start": 35.22,
+        "end": 37.18,
+        "en": "Then we do the countdown.",
+        "zh": "接着我们一起倒计时。",
+        "highlights": [
+          {
+            "text": "do the countdown",
+            "key": "倒计时",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "English Host",
+        "start": 37.18,
+        "end": 40.06,
+        "en": "We count backwards from 10 to 1.",
+        "zh": "我们从十倒数到一。",
+        "highlights": [
+          {
+            "text": "count backwards",
+            "key": "倒数",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "English Host",
+        "start": 40.06,
+        "end": 41.06,
+        "en": "Say it with me.",
+        "zh": "跟我一起念。",
+        "highlights": [
+          {
+            "text": "Say it with me",
+            "key": "跟我一起说",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "English Host",
+        "start": 41.89,
+        "end": 50.37,
+        "en": "10, 9, 8, 7, 6, 5, 4, 3...",
+        "zh": "10、9、8、7、6、5、4、3……",
+        "highlights": [
+          {
+            "text": "10, 9, 8",
+            "key": "倒计时数字",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "English Host",
+        "start": 50.37,
+        "end": 51.7,
+        "en": "2, 1.",
+        "zh": "2、1！",
+        "highlights": [
+          {
+            "text": "2, 1",
+            "key": "倒计时最后两秒",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "English Host",
+        "start": 65.22,
+        "end": 65.52,
+        "en": "Friends hug each other.",
+        "zh": "朋友们互相拥抱。",
+        "highlights": [
+          {
+            "text": "hug each other",
+            "key": "互相拥抱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "English Host",
+        "start": 65.22,
+        "end": 68.93,
+        "en": "We light sparklers and write our names in the air.",
+        "zh": "我们点燃仙女棒，在空中写下自己的名字。",
+        "highlights": [
+          {
+            "text": "sparklers",
+            "key": "仙女棒，手持烟花",
+            "chip": "gold"
+          },
+          {
+            "text": "in the air",
+            "key": "在空中",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "English Host",
+        "start": 68.93,
+        "end": 73.1,
+        "en": "And we sing an old Scottish song called Auld Lang Syne.",
+        "zh": "我们还会唱一首名叫《友谊地久天长》的古老苏格兰歌曲。",
+        "highlights": [
+          {
+            "text": "Scottish song",
+            "key": "苏格兰歌曲",
+            "chip": "teal"
+          },
+          {
+            "text": "Auld Lang Syne",
+            "key": "《友谊地久天长》",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "English Host",
+        "start": 73.8,
+        "end": 77.07,
+        "en": "We cross our arms and hold hands.",
+        "zh": "我们双臂交叉，手拉着手。",
+        "highlights": [
+          {
+            "text": "cross our arms",
+            "key": "交叉双臂",
+            "chip": "pink"
+          },
+          {
+            "text": "hold hands",
+            "key": "牵手，拉手",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "English Host",
+        "start": 77.07,
+        "end": 80.8,
+        "en": "The words mean \"days gone by.\"",
+        "zh": "这句歌词的意思是“逝去的岁月”。",
+        "highlights": [
+          {
+            "text": "days gone by",
+            "key": "逝去的往日",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "English Host",
+        "start": 80.8,
+        "end": 84.12,
+        "en": "Tonight, everyone will say, \"Happy New Year\" to you.",
+        "zh": "今晚，每个人都会对你说“新年快乐”。",
+        "highlights": [
+          {
+            "text": "everyone",
+            "key": "每个人",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "English Host",
+        "start": 84.62,
+        "end": 85.81,
+        "en": "So what do you say back?",
+        "zh": "那你该怎么回应呢？",
+        "highlights": [
+          {
+            "text": "say back",
+            "key": "回敬，回应",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "English Host",
+        "start": 94.04,
+        "end": 94.49,
+        "en": "The easy answer is, \"You too.\"",
+        "zh": "最简单的回答就是：“你也是。”",
+        "highlights": [
+          {
+            "text": "easy answer",
+            "key": "简单的回答",
+            "chip": "gold"
+          },
+          {
+            "text": "You too",
+            "key": "你也是",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "English Host",
+        "start": 94.04,
+        "end": 95.31,
+        "en": "Happy New Year!",
+        "zh": "新年快乐！",
+        "highlights": [
+          {
+            "text": "Happy New Year",
+            "key": "新年快乐",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "English Host",
+        "start": 95.31,
+        "end": 96.05,
+        "en": "You too.",
+        "zh": "你也是。",
+        "highlights": [
+          {
+            "text": "You too",
+            "key": "你也是",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "English Host",
+        "start": 97.36,
+        "end": 101.68,
+        "en": "Or you can say, \"Thank you, and the same to you.\"",
+        "zh": "或者你可以说：“谢谢，也祝你新年快乐。”",
+        "highlights": [
+          {
+            "text": "the same to you",
+            "key": "也同样祝愿你",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "English Host",
+        "start": 101.68,
+        "end": 106.42,
+        "en": "And if someone invites you to their home, say, \"Thank you for having me.\"",
+        "zh": "如果有人邀请你去他家做客，记得说：“谢谢你的招待。”",
+        "highlights": [
+          {
+            "text": "invites you",
+            "key": "邀请你",
+            "chip": "teal"
+          },
+          {
+            "text": "having me",
+            "key": "招待我",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "English Host",
+        "start": 106.42,
+        "end": 108.64,
+        "en": "It's warm and very polite.",
+        "zh": "这句话既温暖又非常有礼貌。",
+        "highlights": [
+          {
+            "text": "warm",
+            "key": "温暖亲切的",
+            "chip": "pink"
+          },
+          {
+            "text": "polite",
+            "key": "有礼貌的",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-ny2027-london/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-ny2027-dubai-madrid",
+    "number": "EP 144",
+    "title": "迪拜与马德里跨年习俗：哈利法塔灯光秀与 12 颗幸运葡萄",
+    "speaker": "English Host",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "英国",
+    "difficulty": 2,
+    "durationSec": 141,
+    "durationLabel": "02:21",
+    "date": "2027/01/01",
+    "tags": [
+      "文化漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-ny2027-dubai-madrid.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-ny2027-dubai-madrid.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-ny2027-dubai-madrid.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "文化漫游",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "English Host",
+        "start": 0.65,
+        "end": 3.4,
+        "en": "Five hours after Tokyo, we're in Dubai.",
+        "zh": "东京之后五个小时，我们来到了迪拜。",
+        "highlights": [
+          {
+            "text": "after",
+            "key": "在……之后",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "English Host",
+        "start": 4.01,
+        "end": 5.98,
+        "en": "Everyone is looking at one building.",
+        "zh": "所有人都在注视着同一座建筑。",
+        "highlights": [
+          {
+            "text": "looking at",
+            "key": "注视，看着",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "English Host",
+        "start": 11.29,
+        "end": 13.14,
+        "en": "It's called the Burj Khalifa, and it's the tallest building in the world.",
+        "zh": "它叫哈利法塔，是世界上最高的建筑。",
+        "highlights": [
+          {
+            "text": "tallest building",
+            "key": "最高的建筑",
+            "chip": "gold"
+          },
+          {
+            "text": "in the world",
+            "key": "在世界上",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "English Host",
+        "start": 13.69,
+        "end": 15.66,
+        "en": "A building this tall is a skyscraper.",
+        "zh": "这么高的建筑就是摩天大楼。",
+        "highlights": [
+          {
+            "text": "this tall",
+            "key": "这么高",
+            "chip": "teal"
+          },
+          {
+            "text": "skyscraper",
+            "key": "摩天大楼",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "English Host",
+        "start": 22.17,
+        "end": 23.22,
+        "en": "First, there's music and the fountain starts to dance.",
+        "zh": "首先，音乐响起，喷泉开始随之起舞。",
+        "highlights": [
+          {
+            "text": "fountain",
+            "key": "喷泉",
+            "chip": "pink"
+          },
+          {
+            "text": "starts to dance",
+            "key": "开始舞动",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "English Host",
+        "start": 31.73,
+        "end": 32.18,
+        "en": "And at midnight, the whole tower lights up.",
+        "zh": "到了午夜，整座高塔都会亮起来。",
+        "highlights": [
+          {
+            "text": "the whole",
+            "key": "整个的",
+            "chip": "gold"
+          },
+          {
+            "text": "lights up",
+            "key": "亮起来，点亮",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "English Host",
+        "start": 41.37,
+        "end": 41.67,
+        "en": "Red, gold, and white.",
+        "zh": "红色、金色和白色。",
+        "highlights": [
+          {
+            "text": "gold",
+            "key": "金色的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "English Host",
+        "start": 41.37,
+        "end": 43.13,
+        "en": "People cheer and clap their hands.",
+        "zh": "人们欢呼着鼓起掌来。",
+        "highlights": [
+          {
+            "text": "cheer",
+            "key": "欢呼",
+            "chip": "gold"
+          },
+          {
+            "text": "clap their hands",
+            "key": "鼓掌",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "English Host",
+        "start": 43.13,
+        "end": 46.06,
+        "en": "When we shout because we're happy, that's cheering.",
+        "zh": "当我们因为开心而大声喊叫时，那就是欢呼。",
+        "highlights": [
+          {
+            "text": "shout",
+            "key": "喊叫",
+            "chip": "teal"
+          },
+          {
+            "text": "cheering",
+            "key": "欢呼",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "English Host",
+        "start": 58.47,
+        "end": 58.92,
+        "en": "Now to Madrid in Spain.",
+        "zh": "现在我们来到西班牙的马德里。",
+        "highlights": [
+          {
+            "text": "Now to",
+            "key": "现在转向/来到",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "English Host",
+        "start": 58.47,
+        "end": 62.92,
+        "en": "The square is called Puerta del Sol, and it has a very famous clock.",
+        "zh": "这个广场叫太阳门广场，那里有一座非常著名的时钟。",
+        "highlights": [
+          {
+            "text": "square",
+            "key": "广场",
+            "chip": "teal"
+          },
+          {
+            "text": "famous",
+            "key": "著名的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "English Host",
+        "start": 69.55,
+        "end": 73.16,
+        "en": "On New Year's Eve, the square is full and everybody is holding something small and green.",
+        "zh": "在跨年夜，广场上挤满了人，每个人手里都拿着又小又绿的东西。",
+        "highlights": [
+          {
+            "text": "is full",
+            "key": "挤满人的",
+            "chip": "pink"
+          },
+          {
+            "text": "holding",
+            "key": "拿着，握着",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "English Host",
+        "start": 74.49,
+        "end": 79.28,
+        "en": "Grapes! Twelve of them, one for each month of the year.",
+        "zh": "葡萄！一共十二颗，一年中的每个月对应一颗。",
+        "highlights": [
+          {
+            "text": "Grapes",
+            "key": "葡萄",
+            "chip": "gold"
+          },
+          {
+            "text": "each month",
+            "key": "每个月",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "English Host",
+        "start": 84.79,
+        "end": 89.16,
+        "en": "At midnight, the clock strikes 12 times and each time you eat one grape.",
+        "zh": "午夜时分，时钟敲响十二下，每响一声你就吃一颗葡萄。",
+        "highlights": [
+          {
+            "text": "clock strikes",
+            "key": "时钟敲响",
+            "chip": "teal"
+          },
+          {
+            "text": "each time",
+            "key": "每一次",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "English Host",
+        "start": 90.09,
+        "end": 93.75,
+        "en": "They say it brings good luck, but you have to be quick.",
+        "zh": "据说这能带来好运，但你手脚得快才行。",
+        "highlights": [
+          {
+            "text": "They say",
+            "key": "据说，人们常说",
+            "chip": "pink"
+          },
+          {
+            "text": "brings good luck",
+            "key": "带来好运",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "English Host",
+        "start": 93.75,
+        "end": 96.91,
+        "en": "Twelve grapes, about half a minute.",
+        "zh": "十二颗葡萄，大概只有半分钟的时间。",
+        "highlights": [
+          {
+            "text": "half a minute",
+            "key": "半分钟",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "English Host",
+        "start": 96.91,
+        "end": 98.32,
+        "en": "Some green grapes, please.",
+        "zh": "请给我来点青葡萄。",
+        "highlights": [
+          {
+            "text": "green grapes",
+            "key": "青葡萄",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "English Host",
+        "start": 98.71,
+        "end": 99.52,
+        "en": "They're for tonight.",
+        "zh": "这是今晚要用的。",
+        "highlights": [
+          {
+            "text": "for tonight",
+            "key": "留给今晚用的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "English Host",
+        "start": 100.11,
+        "end": 103.88,
+        "en": "Lovely. Do you have any plans for New Year's Eve?",
+        "zh": "太好了。你跨年夜有什么安排吗？",
+        "highlights": [
+          {
+            "text": "Lovely",
+            "key": "太好了，真棒",
+            "chip": "gold"
+          },
+          {
+            "text": "Do you have any plans",
+            "key": "你有什么计划/安排吗",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "English Host",
+        "start": 104.19,
+        "end": 108.43,
+        "en": "Yes. Dinner with friends and then the fireworks.",
+        "zh": "有啊，和朋友一起吃晚饭，然后去看烟花。",
+        "highlights": [
+          {
+            "text": "Dinner with friends",
+            "key": "和朋友共进晚餐",
+            "chip": "teal"
+          },
+          {
+            "text": "fireworks",
+            "key": "烟花",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "English Host",
+        "start": 108.43,
+        "end": 115.68,
+        "en": "I wanted to try it at home, so I bought some grapes this morning, and she asked me a lovely question.",
+        "zh": "我想在家里试试这个习俗，所以今天早上买了些葡萄，而她问了我一个很亲切的问题。",
+        "highlights": [
+          {
+            "text": "try it",
+            "key": "试试看",
+            "chip": "pink"
+          },
+          {
+            "text": "lovely question",
+            "key": "亲切的问题",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "English Host",
+        "start": 123.55,
+        "end": 123.85,
+        "en": "Do you have any plans?",
+        "zh": "你有什么安排吗？",
+        "highlights": [
+          {
+            "text": "have any plans",
+            "key": "有任何计划/安排",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "English Host",
+        "start": 123.55,
+        "end": 124.52,
+        "en": "It means, \"What are you going to do?\"",
+        "zh": "它的意思是“你打算做什么？”",
+        "highlights": [
+          {
+            "text": "It means",
+            "key": "它的意思是",
+            "chip": "pink"
+          },
+          {
+            "text": "going to do",
+            "key": "打算做",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "English Host",
+        "start": 125.59,
+        "end": 127.64,
+        "en": "Listen: \"Do you have any...\"",
+        "zh": "听一下：“Do you have any...”",
+        "highlights": [
+          {
+            "text": "Listen",
+            "key": "听一听",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "English Host",
+        "start": 128.75,
+        "end": 131.64,
+        "en": "The words are short and close together.",
+        "zh": "这些词很短，连读得很紧密。",
+        "highlights": [
+          {
+            "text": "close together",
+            "key": "紧密挨在一起",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "English Host",
+        "start": 132.23,
+        "end": 133.32,
+        "en": "Do you have any plans?",
+        "zh": "你有什么计划吗？",
+        "highlights": [
+          {
+            "text": "plans",
+            "key": "计划，安排",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "English Host",
+        "start": 134.67,
+        "end": 136.59,
+        "en": "You can change the end.",
+        "zh": "你可以替换结尾的部分。",
+        "highlights": [
+          {
+            "text": "change the end",
+            "key": "改变结尾",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "English Host",
+        "start": 136.59,
+        "end": 138.79,
+        "en": "Do you have any plans for tonight?",
+        "zh": "你今晚有什么安排吗？",
+        "highlights": [
+          {
+            "text": "for tonight",
+            "key": "今晚的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "English Host",
+        "start": 138.79,
+        "end": 140.44,
+        "en": "Do you have any plans for the weekend?",
+        "zh": "你周末有什么安排吗？",
+        "highlights": [
+          {
+            "text": "for the weekend",
+            "key": "周末的",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-ny2027-dubai-madrid/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-ny2027-sydney-tokyo",
+    "number": "EP 143",
+    "title": "悉尼与东京跨年漫游：海港烟花与寺庙 108 声新年钟声",
+    "speaker": "English Host",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "英国",
+    "difficulty": 2,
+    "durationSec": 177,
+    "durationLabel": "02:57",
+    "date": "2027/01/01",
+    "tags": [
+      "文化漫游"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DFECE8 0%, #638F82 100%)",
+    "coverImage": "./content/episodes/trimmed/new-ny2027-sydney-tokyo.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-ny2027-sydney-tokyo.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-ny2027-sydney-tokyo.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "文化漫游",
+    "level": "初级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "English Host",
+        "start": 0.65,
+        "end": 3.17,
+        "en": "It's the last night of the year.",
+        "zh": "这是一年的最后一晚。",
+        "highlights": [
+          {
+            "text": "last night",
+            "key": "最后一晚",
+            "chip": "pink"
+          },
+          {
+            "text": "of the year",
+            "key": "一年中的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "English Host",
+        "start": 3.41,
+        "end": 6.06,
+        "en": "In every city, people are looking up.",
+        "zh": "在每座城市，人们都在仰望夜空。",
+        "highlights": [
+          {
+            "text": "looking up",
+            "key": "抬头仰望",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "English Host",
+        "start": 7.97,
+        "end": 10.98,
+        "en": "But midnight doesn't come to everyone at the same time.",
+        "zh": "但午夜并不是同时降临到每个人面前的。",
+        "highlights": [
+          {
+            "text": "midnight",
+            "key": "午夜，零点",
+            "chip": "pink"
+          },
+          {
+            "text": "at the same time",
+            "key": "同时",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "English Host",
+        "start": 11.85,
+        "end": 15.62,
+        "en": "It travels around the world, one city after another.",
+        "zh": "它环游世界，从一座城市到另一座城市。",
+        "highlights": [
+          {
+            "text": "around the world",
+            "key": "环游世界",
+            "chip": "gold"
+          },
+          {
+            "text": "one city after another",
+            "key": "一座接一座城市",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "English Host",
+        "start": 18.13,
+        "end": 19.69,
+        "en": "Hi, I'm Ellie.",
+        "zh": "嗨，我是艾莉。",
+        "highlights": [
+          {
+            "text": "I'm",
+            "key": "我是（口语缩写）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "English Host",
+        "start": 19.69,
+        "end": 21.54,
+        "en": "Tonight, we're going to follow midnight.",
+        "zh": "今晚，我们要追随零点的脚步。",
+        "highlights": [
+          {
+            "text": "going to",
+            "key": "打算，将要",
+            "chip": "gold"
+          },
+          {
+            "text": "follow",
+            "key": "跟随，追随",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "English Host",
+        "start": 22.17,
+        "end": 24.41,
+        "en": "Six cities, six New Years.",
+        "zh": "六座城市，六个新年。",
+        "highlights": [
+          {
+            "text": "New Years",
+            "key": "新年（复数）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "English Host",
+        "start": 24.41,
+        "end": 25.14,
+        "en": "Are you ready?",
+        "zh": "你准备好了吗？",
+        "highlights": [
+          {
+            "text": "Are you ready?",
+            "key": "你准备好了吗？",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "English Host",
+        "start": 27.53,
+        "end": 32.22,
+        "en": "We'll start in Sydney, then Tokyo, Dubai, and Madrid.",
+        "zh": "我们从悉尼出发，然后去东京、迪拜和马德里。",
+        "highlights": [
+          {
+            "text": "start in",
+            "key": "从……开始",
+            "chip": "pink"
+          },
+          {
+            "text": "then",
+            "key": "然后，接着",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "English Host",
+        "start": 32.97,
+        "end": 35.13,
+        "en": "After that, London.",
+        "zh": "之后是伦敦。",
+        "highlights": [
+          {
+            "text": "After that",
+            "key": "在那之后",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "English Host",
+        "start": 35.13,
+        "end": 37.22,
+        "en": "And last of all, New York.",
+        "zh": "最后是纽约。",
+        "highlights": [
+          {
+            "text": "last of all",
+            "key": "最后",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "English Host",
+        "start": 43.49,
+        "end": 43.94,
+        "en": "This is Sydney, in Australia.",
+        "zh": "这里是澳大利亚的悉尼。",
+        "highlights": [
+          {
+            "text": "This is",
+            "key": "这里是……（介绍地点）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "English Host",
+        "start": 43.49,
+        "end": 45.69,
+        "en": "And look, it's sunny.",
+        "zh": "看，这里阳光明媚。",
+        "highlights": [
+          {
+            "text": "sunny",
+            "key": "晴朗的，阳光充足的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "English Host",
+        "start": 45.69,
+        "end": 48.38,
+        "en": "In Australia, New Year comes in the summer.",
+        "zh": "在澳大利亚，新年是在夏天到来的。",
+        "highlights": [
+          {
+            "text": "in the summer",
+            "key": "在夏天",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "English Host",
+        "start": 53.45,
+        "end": 53.9,
+        "en": "The last day of the year has a special name.",
+        "zh": "一年的最后一天有一个特别的名字。",
+        "highlights": [
+          {
+            "text": "special name",
+            "key": "特别的名称",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "English Host",
+        "start": 54.21,
+        "end": 56.73,
+        "en": "We call it New Year's Eve.",
+        "zh": "我们称之为跨年夜（除夕）。",
+        "highlights": [
+          {
+            "text": "call it",
+            "key": "称之为",
+            "chip": "gold"
+          },
+          {
+            "text": "New Year's Eve",
+            "key": "跨年夜，新年前夕",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "English Host",
+        "start": 56.73,
+        "end": 58.7,
+        "en": "Eve means the day before.",
+        "zh": "Eve 指的是“前一天”。",
+        "highlights": [
+          {
+            "text": "means",
+            "key": "意思是",
+            "chip": "teal"
+          },
+          {
+            "text": "the day before",
+            "key": "前一天",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "English Host",
+        "start": 63.85,
+        "end": 64.66,
+        "en": "People come to the harbor early to find a good place.",
+        "zh": "人们早早来到海港，找一个好位置。",
+        "highlights": [
+          {
+            "text": "harbor",
+            "key": "海港，港口",
+            "chip": "pink"
+          },
+          {
+            "text": "a good place",
+            "key": "一个好位置",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "English Host",
+        "start": 65.21,
+        "end": 68.9,
+        "en": "They bring a blanket and a picnic, and they wait.",
+        "zh": "他们带上毯子和野餐食物，静静等待。",
+        "highlights": [
+          {
+            "text": "blanket",
+            "key": "毯子",
+            "chip": "gold"
+          },
+          {
+            "text": "picnic",
+            "key": "野餐",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "English Host",
+        "start": 74.41,
+        "end": 74.71,
+        "en": "Then the sun goes down.",
+        "zh": "接着太阳落山了。",
+        "highlights": [
+          {
+            "text": "goes down",
+            "key": "（太阳）落山，下沉",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "English Host",
+        "start": 74.41,
+        "end": 77.9,
+        "en": "The first show is at 9:00, so young children can see it too.",
+        "zh": "第一场烟花秀在九点，这样小孩子也能看到。",
+        "highlights": [
+          {
+            "text": "first show",
+            "key": "第一场表演",
+            "chip": "gold"
+          },
+          {
+            "text": "young children",
+            "key": "年幼的孩子",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "English Host",
+        "start": 84.29,
+        "end": 84.74,
+        "en": "But the big one is at midnight, 12:00 at night.",
+        "zh": "但重头戏是在午夜，也就是晚上十二点。",
+        "highlights": [
+          {
+            "text": "the big one",
+            "key": "重头戏，大型活动",
+            "chip": "teal"
+          },
+          {
+            "text": "at midnight",
+            "key": "在午夜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "English Host",
+        "start": 100.25,
+        "end": 102.93,
+        "en": "When it's midnight in Sydney, it's only 1:00 in the afternoon in London.",
+        "zh": "当悉尼到了午夜时，伦敦才只是下午一点。",
+        "highlights": [
+          {
+            "text": "in the afternoon",
+            "key": "在下午",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "English Host",
+        "start": 102.93,
+        "end": 104.18,
+        "en": "I'm still having lunch.",
+        "zh": "我还在吃午饭呢。",
+        "highlights": [
+          {
+            "text": "having lunch",
+            "key": "吃午饭",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "English Host",
+        "start": 116.25,
+        "end": 116.7,
+        "en": "Two hours later, it's midnight in Tokyo.",
+        "zh": "两个小时后，东京迎来了午夜。",
+        "highlights": [
+          {
+            "text": "Two hours later",
+            "key": "两小时后",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "English Host",
+        "start": 116.25,
+        "end": 119.87,
+        "en": "And here, for many, the night is quiet.",
+        "zh": "而在这里，对许多人来说，这个夜晚是安静的。",
+        "highlights": [
+          {
+            "text": "for many",
+            "key": "对许多人而言",
+            "chip": "pink"
+          },
+          {
+            "text": "quiet",
+            "key": "安静的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "English Host",
+        "start": 125.58,
+        "end": 127.71,
+        "en": "Before midnight, families eat a bowl of long noodles called soba.",
+        "zh": "午夜之前，家人们会吃一碗叫做荞麦面的长面条。",
+        "highlights": [
+          {
+            "text": "a bowl of",
+            "key": "一碗……",
+            "chip": "gold"
+          },
+          {
+            "text": "called",
+            "key": "被称为，叫做",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "English Host",
+        "start": 128.3,
+        "end": 131.75,
+        "en": "It's a tradition. That means people do it every year.",
+        "zh": "这是一个传统，意思是人们每年都会这么做。",
+        "highlights": [
+          {
+            "text": "tradition",
+            "key": "传统",
+            "chip": "teal"
+          },
+          {
+            "text": "every year",
+            "key": "每年",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "English Host",
+        "start": 136.7,
+        "end": 137.43,
+        "en": "Eating them is a way to let go of the old year.",
+        "zh": "吃荞麦面是一种告别旧年的方式。",
+        "highlights": [
+          {
+            "text": "a way to",
+            "key": "一种……的方式",
+            "chip": "pink"
+          },
+          {
+            "text": "let go of",
+            "key": "放下，告别",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "English Host",
+        "start": 145.38,
+        "end": 146.54,
+        "en": "Then, at the temples, a very big bell rings.",
+        "zh": "然后，寺庙里一口很大的钟会敲响。",
+        "highlights": [
+          {
+            "text": "temples",
+            "key": "寺庙",
+            "chip": "gold"
+          },
+          {
+            "text": "rings",
+            "key": "敲响，鸣响",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "English Host",
+        "start": 146.54,
+        "end": 146.99,
+        "en": "Listen.",
+        "zh": "听。",
+        "highlights": [
+          {
+            "text": "Listen",
+            "key": "听一听",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "English Host",
+        "start": 156.54,
+        "end": 158.23,
+        "en": "It rings 108 times, slowly, one by one, until the New Year is here.",
+        "zh": "钟声慢慢地响起 108 下，一声接着一声，直到新年到来。",
+        "highlights": [
+          {
+            "text": "one by one",
+            "key": "一个接一个地",
+            "chip": "gold"
+          },
+          {
+            "text": "until",
+            "key": "直到……为止",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "English Host",
+        "start": 163.02,
+        "end": 165.07,
+        "en": "In the first days of January, people visit a temple or a shrine.",
+        "zh": "在一月的头几天里，人们会去寺庙或神社参拜。",
+        "highlights": [
+          {
+            "text": "first days",
+            "key": "头几天",
+            "chip": "teal"
+          },
+          {
+            "text": "shrine",
+            "key": "神社，圣地",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "English Host",
+        "start": 166.14,
+        "end": 169.98,
+        "en": "They wear warm coats and they walk up together.",
+        "zh": "他们穿着暖和的外套，一起走上去。",
+        "highlights": [
+          {
+            "text": "warm coats",
+            "key": "保暖外套",
+            "chip": "pink"
+          },
+          {
+            "text": "walk up",
+            "key": "走上前去",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "English Host",
+        "start": 169.98,
+        "end": 172.87,
+        "en": "They close their eyes and make a wish.",
+        "zh": "他们闭上眼睛，许下心愿。",
+        "highlights": [
+          {
+            "text": "close their eyes",
+            "key": "闭上眼睛",
+            "chip": "gold"
+          },
+          {
+            "text": "make a wish",
+            "key": "许愿",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "English Host",
+        "start": 173.9,
+        "end": 176.51,
+        "en": "A wish is something you really want to happen.",
+        "zh": "愿望就是你非常希望发生的事情。",
+        "highlights": [
+          {
+            "text": "wish",
+            "key": "愿望，心愿",
+            "chip": "teal"
+          },
+          {
+            "text": "want to happen",
+            "key": "希望发生",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-ny2027-sydney-tokyo/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-jennie-csd-p2",
+    "number": "EP 142",
+    "title": "Jennie 畅聊美食与穿搭：最爱料理、室内戴墨镜与水豚趣谈",
+    "speaker": "Jennie",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "韩国",
+    "difficulty": 3,
+    "durationSec": 144,
+    "durationLabel": "02:24",
+    "date": "2027/01/01",
+    "tags": [
+      "访谈演讲"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
+    "coverImage": "./content/episodes/trimmed/new-jennie-csd-p2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-jennie-csd-p2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-jennie-csd-p2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "访谈演讲",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Jennie",
+        "start": 0.65,
+        "end": 9.13,
+        "en": "exhilarating. What's your favorite kind of food? Favorite kind of food is when somebody else picks the food, and I eat it, and it's good.",
+        "zh": "让人心潮澎湃的。你最喜欢吃哪种食物？最喜欢的美食就是别人点好，我直接吃，而且还很好吃。",
+        "highlights": [
+          {
+            "text": "exhilarating",
+            "key": "令人兴奋的；振奋人心的",
+            "chip": "pink"
+          },
+          {
+            "text": "picks the food",
+            "key": "挑好菜/点菜",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Jennie",
+        "start": 10.13,
+        "end": 18.61,
+        "en": "Oh, I really like that. I'm going to steal that answer. Do you like British food? What is British food? Good question,",
+        "zh": "哦，这回答我太喜欢了，我要偷师学起来。你喜欢英国菜吗？英国菜都有些啥？问得好，",
+        "highlights": [
+          {
+            "text": "steal that answer",
+            "key": "抄/借用那个回答",
+            "chip": "gold"
+          },
+          {
+            "text": "Good question",
+            "key": "问得好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Jennie",
+        "start": 18.61,
+        "end": 26.73,
+        "en": "that's a really good question. Sausage and mash. Sausage and mash? Yeah, potato... Toad in the hole.",
+        "zh": "这问题问得真好。香肠配土豆泥。香肠配土豆泥？对，土豆……还有“洞中蟾蜍”。",
+        "highlights": [
+          {
+            "text": "Sausage and mash",
+            "key": "香肠配土豆泥（经典英式菜）",
+            "chip": "teal"
+          },
+          {
+            "text": "Toad in the hole",
+            "key": "洞中蟾蜍（约克郡布丁烤香肠）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Jennie",
+        "start": 26.73,
+        "end": 34.25,
+        "en": "Oh, what's that one? I actually don't know. I think it has something to do with sausage again. I think a lot of British food has something to do...",
+        "zh": "哦，那是什么菜？其实我也不知道，好像又是跟香肠有关的吧。我觉得好多英国菜都跟……",
+        "highlights": [
+          {
+            "text": "has something to do with",
+            "key": "与……有关",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Jennie",
+        "start": 34.25,
+        "end": 40.62,
+        "en": "with sausages. Yes, it's true, actually. I do love a sausage. Do you? Just a medium-sized...",
+        "zh": "香肠脱不了关系。没错，还真是。我是挺爱吃香肠的。是吗？就中等大小的……",
+        "highlights": [
+          {
+            "text": "medium-sized",
+            "key": "中等大小的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Jennie",
+        "start": 49.37,
+        "end": 57.09,
+        "en": "one. Do you believe in love at first sight? That's been my life. You've actually fallen in love at first sight? Mhm. God, I know instantly...",
+        "zh": "一根。你相信一见钟情吗？我的人生一直如此。你真的一见钟情过？嗯哼。天哪，我瞬间就能知道……",
+        "highlights": [
+          {
+            "text": "love at first sight",
+            "key": "一见钟情",
+            "chip": "gold"
+          },
+          {
+            "text": "instantly",
+            "key": "瞬间；立刻",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Jennie",
+        "start": 57.09,
+        "end": 59.46,
+        "en": "whether it's going to work or not. When you know, you...",
+        "zh": "这段感情能不能成。感觉对了的时候，你自然就……",
+        "highlights": [
+          {
+            "text": "work or not",
+            "key": "行不行得通",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Jennie",
+        "start": 65.77,
+        "end": 73.33,
+        "en": "know. Sunglasses inside—yes or no? I can't say no, 'cause I do it sometimes, but I don't like to see other people with it, so... Okay, right,",
+        "zh": "懂了。室内戴墨镜——行还是不行？我不能说不行，因为我有时也戴，但我不太喜欢看别人戴，所以……好吧，懂了，",
+        "highlights": [
+          {
+            "text": "yes or no",
+            "key": "行还是不行；支持还是反对",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Jennie",
+        "start": 73.33,
+        "end": 74.42,
+        "en": "it's okay if it's...",
+        "zh": "如果是……戴就没关系，",
+        "highlights": [
+          {
+            "text": "it's okay if",
+            "key": "如果……就没关系",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Jennie",
+        "start": 82.17,
+        "end": 89.34,
+        "en": "you. I don't know how to flirt. I feel like you're very—you've got a very great energy. I feel like lots of people would come over to you and start chatting to you. Maybe you don't even have to talk to them. I...",
+        "zh": "如果是你就没关系。我不太会撩人。我觉得你很——你气场特别棒，感觉很多人会主动过来找你搭话，说不定你连话都不用主动说。我……",
+        "highlights": [
+          {
+            "text": "flirt",
+            "key": "调情；撩人",
+            "chip": "teal"
+          },
+          {
+            "text": "start chatting to",
+            "key": "开始找……搭话",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Jennie",
+        "start": 93.01,
+        "end": 97.5,
+        "en": "mean, kind of. You're like, 'Yeah.' I think I flirt with my...",
+        "zh": "嗯，差不多吧。你就是那种“嗯哼”的感觉。我觉得我是靠……来撩人的。",
+        "highlights": [
+          {
+            "text": "kind of",
+            "key": "有点儿；算是吧",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Jennie",
+        "start": 109.29,
+        "end": 110.5,
+        "en": "face. Would you rather spend the day with a puppy or a...",
+        "zh": "靠脸撩人。你更愿意花一天时间陪小狗还是陪……",
+        "highlights": [
+          {
+            "text": "Would you rather",
+            "key": "你更愿意……还是……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Jennie",
+        "start": 111.65,
+        "end": 119.21,
+        "en": "capybara? Capybara all day. Have you ever met one? No, I have not. Have you? Yes, and it was...",
+        "zh": "水豚？果断选水豚。你见过真水豚吗？没有，没见过。你见过吗？见过，简直太……",
+        "highlights": [
+          {
+            "text": "all day",
+            "key": "毫无疑问；整天（口语表强烈偏好）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Jennie",
+        "start": 119.21,
+        "end": 126.81,
+        "en": "magical. I want my date to be a capybara. Okay, I'm right here, I'm right here, and I'm offended by that. They'd rather a...",
+        "zh": "太神奇了。我希望我的约会对象就是一只水豚。喂，我就坐这儿呢好吗，被你冒犯到了。她宁愿让一只……",
+        "highlights": [
+          {
+            "text": "magical",
+            "key": "神奇的；美妙的",
+            "chip": "pink"
+          },
+          {
+            "text": "offended by",
+            "key": "被……冒犯到",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Jennie",
+        "start": 126.81,
+        "end": 134.49,
+        "en": "capybara sat here! No, that's not—trust me, they wouldn't be able to give this kind of conversation. I meant like inside of my date,",
+        "zh": "水豚坐在这儿！没有啦——信我，它们可聊不出咱们这样的天。我的意思是约会对象的内在，",
+        "highlights": [
+          {
+            "text": "trust me",
+            "key": "相信我",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Jennie",
+        "start": 134.49,
+        "end": 136.7,
+        "en": "and inside of your date, you would like a capybara,",
+        "zh": "你是说在约会对象心里，你想住着一只水豚，",
+        "highlights": [
+          {
+            "text": "would like",
+            "key": "想要",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Jennie",
+        "start": 138.41,
+        "end": 143.1,
+        "en": "like, you know what I mean. Oh yeah, energy. Oh, capybara energy.",
+        "zh": "就是那种气质，你懂我意思吧。哦对，那种能量。对对，水豚般的松弛感。",
+        "highlights": [
+          {
+            "text": "you know what I mean",
+            "key": "你懂我意思",
+            "chip": "teal"
+          },
+          {
+            "text": "capybara energy",
+            "key": "水豚般淡定松弛的气质",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-jennie-csd-p2/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-jennie-csd-p1",
+    "number": "EP 141",
+    "title": "Jennie 伦敦炸鸡店约会：初见寒暄、命运观与英式冷幽默",
+    "speaker": "Jennie",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "韩国",
+    "difficulty": 3,
+    "durationSec": 145,
+    "durationLabel": "02:25",
+    "date": "2027/01/01",
+    "tags": [
+      "访谈演讲"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
+    "coverImage": "./content/episodes/trimmed/new-jennie-csd-p1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-jennie-csd-p1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-jennie-csd-p1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "访谈演讲",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Jennie",
+        "start": 0.65,
+        "end": 8.57,
+        "en": "This is very intimate. Yes, because it's a date. I can feel it—the tension. Mhm, the sexual chemistry, it's there. Or maybe it's just the smell of chicken that's...",
+        "zh": "这氛围好亲密啊。是啊，因为我们在约会嘛。我感受到了——那种张力。嗯哼，暧昧的火花四溅。或者只是炸鸡的香味让你……",
+        "highlights": [
+          {
+            "text": "intimate",
+            "key": "亲密的",
+            "chip": "pink"
+          },
+          {
+            "text": "sexual chemistry",
+            "key": "暧昧火花；性张力",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Jennie",
+        "start": 8.69,
+        "end": 9.46,
+        "en": "throwing you...",
+        "zh": "有点分心……",
+        "highlights": [
+          {
+            "text": "throwing you",
+            "key": "让你措手不及/分心",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Jennie",
+        "start": 17.05,
+        "end": 24.66,
+        "en": "off. Are you a romantic person? I consider myself to be very romantic. In what way? I like to...",
+        "zh": "了。你是个浪漫的人吗？我觉得自己挺浪漫的。怎么个浪漫法？我喜欢……",
+        "highlights": [
+          {
+            "text": "romantic",
+            "key": "浪漫的",
+            "chip": "pink"
+          },
+          {
+            "text": "consider myself to be",
+            "key": "认为自己是",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Jennie",
+        "start": 25.93,
+        "end": 28.34,
+        "en": "surprise my date.",
+        "zh": "给约会对象制造惊喜。",
+        "highlights": [
+          {
+            "text": "surprise my date",
+            "key": "给约会对象制造惊喜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Jennie",
+        "start": 29.89,
+        "end": 34.14,
+        "en": "And so, this gets me every time. I just think it's so unnecessary that there's three...",
+        "zh": "每次看到这个我都觉得搞笑。我真的觉得完全没必要装三个……",
+        "highlights": [
+          {
+            "text": "gets me every time",
+            "key": "每次都戳中我/逗笑我",
+            "chip": "pink"
+          },
+          {
+            "text": "unnecessary",
+            "key": "没必要的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Jennie",
+        "start": 35.17,
+        "end": 38.22,
+        "en": "nozzles. It's creepy, isn't it? It really is.",
+        "zh": "挤酱嘴。看着怪渗人的，对吧？确实挺怪的。",
+        "highlights": [
+          {
+            "text": "nozzles",
+            "key": "喷嘴；挤酱口",
+            "chip": "gold"
+          },
+          {
+            "text": "creepy",
+            "key": "诡异的；令人发毛的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Jennie",
+        "start": 44.65,
+        "end": 52.36,
+        "en": "creepy. What do you think is the best compliment that you can give someone? That I like them. That's pretty good. I don't like anyone, so 'I like you.' Oh,",
+        "zh": "渗人。你觉得能给别人的最高赞美是什么？说我喜欢他们。这挺不错的。我谁都不喜欢，所以“我喜欢你”就很难得。哦，",
+        "highlights": [
+          {
+            "text": "compliment",
+            "key": "赞美；夸奖",
+            "chip": "teal"
+          },
+          {
+            "text": "pretty good",
+            "key": "相当不错",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Jennie",
+        "start": 52.37,
+        "end": 60.05,
+        "en": "thanks. Wow. I like you so much that I flew into London to see you. I think you're becoming obsessed with me.",
+        "zh": "谢谢。哇。我喜欢你到专门飞来伦敦见你。我觉得你开始迷上我了。",
+        "highlights": [
+          {
+            "text": "flew into",
+            "key": "飞抵某地",
+            "chip": "pink"
+          },
+          {
+            "text": "obsessed with",
+            "key": "对……着迷",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Jennie",
+        "start": 60.05,
+        "end": 68.13,
+        "en": "I am a little bit, and I think you need to relax. But this is my only chance, so I know you're never going to see me ever again. I'm like Gone with the Wind,",
+        "zh": "是有一点点啦，我觉得你得放松点。可这是我唯一的机会，我知道你以后再也不会见我了。我就像随风而逝，",
+        "highlights": [
+          {
+            "text": "need to relax",
+            "key": "得放轻松",
+            "chip": "gold"
+          },
+          {
+            "text": "only chance",
+            "key": "唯一的机会",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Jennie",
+        "start": 68.13,
+        "end": 74.1,
+        "en": "it'll be hard to catch you next time. No, I appreciate that. Thank you for flying in to see me. Most people...",
+        "zh": "下次就很难追上你了。没有啦，我很感激，谢谢你专程飞来看我。大多数人……",
+        "highlights": [
+          {
+            "text": "appreciate that",
+            "key": "很感激；领情",
+            "chip": "teal"
+          },
+          {
+            "text": "flying in",
+            "key": "乘飞机赶来",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Jennie",
+        "start": 83.13,
+        "end": 90.77,
+        "en": "do. So how often are you getting a 'Love Hangover'? Every weekend or is it every other weekend? Every other weekend. Okay, cool. Hangovers are the worst. I don't enjoy...",
+        "zh": "都会。那你多久会经历一次“爱情宿醉”？每个周末还是隔周一次？隔周一次。好吧，酷。宿醉最难受了，我一点也不喜欢……",
+        "highlights": [
+          {
+            "text": "every other weekend",
+            "key": "每隔一个周末",
+            "chip": "pink"
+          },
+          {
+            "text": "the worst",
+            "key": "最糟糕的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Jennie",
+        "start": 90.77,
+        "end": 98.29,
+        "en": "hangovers. No, but you still do it again. Yeah, knowing that the hangover is going to be there, 'cause it's kind...",
+        "zh": "宿醉。对，但你还是会再犯。是啊，明知道后面会宿醉还是会去，因为感觉……",
+        "highlights": [
+          {
+            "text": "do it again",
+            "key": "再来一次；重蹈覆辙",
+            "chip": "gold"
+          },
+          {
+            "text": "knowing that",
+            "key": "明知如此",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Jennie",
+        "start": 98.29,
+        "end": 105.82,
+        "en": "of like the high is worth the low. Mhm. But then I think it gets to a point where you decide that you're going to be...",
+        "zh": "那种上头的快乐抵得过低谷的难受。嗯哼。但到了一定程度，你就会下定决心要……",
+        "highlights": [
+          {
+            "text": "the high is worth the low",
+            "key": "高潮的快乐值回低谷的痛苦",
+            "chip": "teal"
+          },
+          {
+            "text": "gets to a point",
+            "key": "到了某个地步",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Jennie",
+        "start": 113.09,
+        "end": 121.05,
+        "en": "sober. Do you believe in fate? I do. It's less now, but I used to be a fate person, but fate has disappointed...",
+        "zh": "戒掉/保持清醒。你相信命运吗？我信。现在没那么信了，以前我很相信命运，但命运让我失望……",
+        "highlights": [
+          {
+            "text": "sober",
+            "key": "清醒的；戒酒的",
+            "chip": "pink"
+          },
+          {
+            "text": "believe in fate",
+            "key": "相信命运",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Jennie",
+        "start": 121.05,
+        "end": 128.65,
+        "en": "me, and I'm sorry to that, but now I'm back to 'I can decide my own fate,' so let me...",
+        "zh": "过，虽然很遗憾，不过现在我又回到“我命由我不由天”的状态了，所以让我……",
+        "highlights": [
+          {
+            "text": "decide my own fate",
+            "key": "决定自己的命运",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Jennie",
+        "start": 128.65,
+        "end": 136.17,
+        "en": "be friends with fate again. Also, maybe it's like, if whatever you wanted for yourself didn't happen for you, maybe that...",
+        "zh": "重新和命运做朋友吧。而且或许就像，如果原本想要的东西没能实现，也许那是……",
+        "highlights": [
+          {
+            "text": "be friends with",
+            "key": "与……和解/做朋友",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Jennie",
+        "start": 136.17,
+        "end": 143.81,
+        "en": "was—it wasn't meant for you. I've learned it over lessons. God, we're getting very philosophical today. I like someone where you can...",
+        "zh": "因为那本就不属于你。这是我吃一堑长一智学到的。天哪，咱们今天聊得好有哲学感。我喜欢那种能一起……的人。",
+        "highlights": [
+          {
+            "text": "wasn't meant for you",
+            "key": "注定不属于你",
+            "chip": "teal"
+          },
+          {
+            "text": "philosophical",
+            "key": "有哲理的；爱思考人生的",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-jennie-csd-p1/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-hailey-bag-p2",
+    "number": "EP 140",
+    "title": "Hailey Bieber 护肤分享：日常护肤秘诀、唇部护理与随身好物",
+    "speaker": "Hailey Bieber",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 121,
+    "durationLabel": "02:01",
+    "date": "2027/01/01",
+    "tags": [
+      "时尚日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F3E5EC 0%, #B87D9B 100%)",
+    "coverImage": "./content/episodes/trimmed/new-hailey-bag-p2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-hailey-bag-p2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-hailey-bag-p2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "时尚日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Hailey Bieber",
+        "start": 0.65,
+        "end": 5.01,
+        "en": "People ask me about my skincare routine all the time, and I'm very open about it.",
+        "zh": "大家老问我的护肤流程，我平时也从不藏着掖着。",
+        "highlights": [
+          {
+            "text": "skincare routine",
+            "key": "护肤流程",
+            "chip": "gold"
+          },
+          {
+            "text": "all the time",
+            "key": "一直；总是",
+            "chip": "pink"
+          },
+          {
+            "text": "very open about",
+            "key": "对……毫不隐瞒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Hailey Bieber",
+        "start": 5.05,
+        "end": 12.8,
+        "en": "I talk about all the things I use, all of the treatments I've tried, and I'm usually not a gatekeeper, but I have been gatekeeping this one because...",
+        "zh": "我用过啥、试过啥护理都会分享，我平时从不藏私，但这一款我一直捂着没说，因为……",
+        "highlights": [
+          {
+            "text": "gatekeeper",
+            "key": "藏私不分享的人",
+            "chip": "gold"
+          },
+          {
+            "text": "gatekeeping",
+            "key": "捂着不分享；藏私",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Hailey Bieber",
+        "start": 12.81,
+        "end": 15.93,
+        "en": "it's really, really special to me, but I'm going to share it today.",
+        "zh": "它对我来说实在太特别了，不过今天我决定公开。",
+        "highlights": [
+          {
+            "text": "special to me",
+            "key": "对我很特别",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Hailey Bieber",
+        "start": 15.93,
+        "end": 23.29,
+        "en": "Basically, this is a really rare and special face mask that you can only get if you get on a sailboat and sail to the Bermuda Triangle.",
+        "zh": "简单来说，这是一款极其稀有又特别的面膜，只有乘帆船航行到百慕大三角才弄得到。",
+        "highlights": [
+          {
+            "text": "Basically",
+            "key": "简单来说",
+            "chip": "gold"
+          },
+          {
+            "text": "face mask",
+            "key": "面膜",
+            "chip": "pink"
+          },
+          {
+            "text": "sailboat",
+            "key": "帆船",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Hailey Bieber",
+        "start": 23.29,
+        "end": 30.81,
+        "en": "Once you get there, you have to track down the incredibly rare sunfish and you have to harvest their eggs, but you can only...",
+        "zh": "到了那儿之后，你得追踪极其罕见的翻车鱼，采集它们的鱼卵，但每……",
+        "highlights": [
+          {
+            "text": "track down",
+            "key": "追踪；找到",
+            "chip": "gold"
+          },
+          {
+            "text": "harvest",
+            "key": "采集；收获",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Hailey Bieber",
+        "start": 30.81,
+        "end": 36.46,
+        "en": "harvest one in a thousand because those specific eggs have the correct DNA to make this mask.",
+        "zh": "一千颗里只能取一颗，因为只有那些特定的鱼卵才含有制作这款面膜的正确 DNA。",
+        "highlights": [
+          {
+            "text": "one in a thousand",
+            "key": "千分之一",
+            "chip": "teal"
+          },
+          {
+            "text": "specific",
+            "key": "特定的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Hailey Bieber",
+        "start": 37.01,
+        "end": 39.82,
+        "en": "So, it's very special to me, but does...",
+        "zh": "所以它对我而言特别珍贵，但对皮肤……",
+        "highlights": [
+          {
+            "text": "special",
+            "key": "特别的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Hailey Bieber",
+        "start": 40.85,
+        "end": 43.18,
+        "en": "wonders for the skin.",
+        "zh": "真的有奇效。",
+        "highlights": [
+          {
+            "text": "for the skin",
+            "key": "对皮肤",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Hailey Bieber",
+        "start": 52.33,
+        "end": 54.17,
+        "en": "Anyways, this is my scrunchie that obviously I keep with me at all times.",
+        "zh": "扯回来，这是我的大肠发圈，当然也是随时带着。",
+        "highlights": [
+          {
+            "text": "Anyways",
+            "key": "不管怎样；扯回正题",
+            "chip": "gold"
+          },
+          {
+            "text": "scrunchie",
+            "key": "大肠发圈；布艺发圈",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Hailey Bieber",
+        "start": 54.17,
+        "end": 55.7,
+        "en": "I like to put it on my wrist sometimes.",
+        "zh": "我有时候喜欢把它套在手腕上。",
+        "highlights": [
+          {
+            "text": "on my wrist",
+            "key": "戴在手腕上",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Hailey Bieber",
+        "start": 56.25,
+        "end": 59.3,
+        "en": "And oh, here's another lip treatment.",
+        "zh": "哦，这还有一支护唇膏。",
+        "highlights": [
+          {
+            "text": "lip treatment",
+            "key": "护唇膏",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Hailey Bieber",
+        "start": 59.85,
+        "end": 60.78,
+        "en": "Add it to the...",
+        "zh": "把它加进……",
+        "highlights": [
+          {
+            "text": "Add it to",
+            "key": "把它加到……里",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Hailey Bieber",
+        "start": 66.54,
+        "end": 66.99,
+        "en": "pile. What is this doing in...",
+        "zh": "那一堆吧。这东西怎么在……",
+        "highlights": [
+          {
+            "text": "pile",
+            "key": "一堆",
+            "chip": "teal"
+          },
+          {
+            "text": "What is this doing in",
+            "key": "这怎么会在这里面",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Hailey Bieber",
+        "start": 69.41,
+        "end": 73.61,
+        "en": "here? Delicious. This is my Hailey Bieber smoothie.",
+        "zh": "这里面？真好喝。这是我的 Hailey Bieber 同款果昔。",
+        "highlights": [
+          {
+            "text": "Delicious",
+            "key": "真好喝；美味",
+            "chip": "pink"
+          },
+          {
+            "text": "smoothie",
+            "key": "果昔；思慕雪",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Hailey Bieber",
+        "start": 73.61,
+        "end": 75.34,
+        "en": "I have one every single day.",
+        "zh": "我每天都要喝一杯。",
+        "highlights": [
+          {
+            "text": "every single day",
+            "key": "每一天",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Hailey Bieber",
+        "start": 76.17,
+        "end": 80.46,
+        "en": "I would say it's probably 90% of the reason why my skin looks the way it...",
+        "zh": "我觉得我皮肤状态能这么好，90% 的功劳都得归功于……",
+        "highlights": [
+          {
+            "text": "90% of the reason",
+            "key": "90%的原因",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Hailey Bieber",
+        "start": 97.25,
+        "end": 103.38,
+        "en": "does. I read online that videos with small animals get a lot more likes and comments.",
+        "zh": "它。我在网上看到说，有小动物出镜的视频点赞和评论会多很多。",
+        "highlights": [
+          {
+            "text": "likes and comments",
+            "key": "点赞和评论",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Hailey Bieber",
+        "start": 104.45,
+        "end": 107.53,
+        "en": "So, this is Bonnie.",
+        "zh": "所以，隆重介绍 Bonnie。",
+        "highlights": [
+          {
+            "text": "this is",
+            "key": "这位是……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Hailey Bieber",
+        "start": 107.53,
+        "end": 109.69,
+        "en": "Bonnie's going to be joining me today.",
+        "zh": "今天 Bonnie 会陪我一起出镜。",
+        "highlights": [
+          {
+            "text": "joining me",
+            "key": "陪我一起",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Hailey Bieber",
+        "start": 109.69,
+        "end": 115.13,
+        "en": "And I really do like to have just a little companion with me at all times, typically in my bag with me.",
+        "zh": "而且我真的很喜欢随时有个小伙伴陪在身边，通常就放在我包里。",
+        "highlights": [
+          {
+            "text": "companion",
+            "key": "伙伴；陪伴",
+            "chip": "teal"
+          },
+          {
+            "text": "typically",
+            "key": "通常；一般",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Hailey Bieber",
+        "start": 115.13,
+        "end": 120.62,
+        "en": "But in all seriousness, if you are looking to adopt, Pups Without Borders is a great place to check out.",
+        "zh": "不过说正经的，如果你打算领养狗狗，Pups Without Borders 是个很棒的机构，可以去了解一下。",
+        "highlights": [
+          {
+            "text": "in all seriousness",
+            "key": "说正经的",
+            "chip": "pink"
+          },
+          {
+            "text": "looking to adopt",
+            "key": "打算领养",
+            "chip": "teal"
+          },
+          {
+            "text": "check out",
+            "key": "去看看；了解一下",
+            "chip": "gold"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-hailey-bag-p2/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-hailey-bag-p1",
+    "number": "EP 139",
+    "title": "翻包 Hailey Bieber 圣罗兰手袋：护手霜、爱用香水与随身日记",
+    "speaker": "Hailey Bieber",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 3,
+    "durationSec": 152,
+    "durationLabel": "02:32",
+    "date": "2027/01/01",
+    "tags": [
+      "时尚日常"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F3E5EC 0%, #B87D9B 100%)",
+    "coverImage": "./content/episodes/trimmed/new-hailey-bag-p1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-hailey-bag-p1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-hailey-bag-p1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "时尚日常",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Hailey Bieber",
+        "start": 0.65,
+        "end": 10.29,
+        "en": "So, first things first, this is my hand cream that I have with me at all times, you know, just for when my hands are feeling a little bit dry.",
+        "zh": "首先第一样，这是我随身都会带的护手霜，就是手觉得有点干的时候涂一下。",
+        "highlights": [
+          {
+            "text": "first things first",
+            "key": "首先；第一件事",
+            "chip": "teal"
+          },
+          {
+            "text": "at all times",
+            "key": "随时；一直",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Hailey Bieber",
+        "start": 10.33,
+        "end": 11.93,
+        "en": "So, that's my hand cream.",
+        "zh": "这就是我的护手霜。",
+        "highlights": [
+          {
+            "text": "hand cream",
+            "key": "护手霜",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Hailey Bieber",
+        "start": 11.93,
+        "end": 16.94,
+        "en": "Next thing is, this is my sleeping mask that I wear when I'm...",
+        "zh": "下一件是我的睡眠眼罩，我……的时候会戴。",
+        "highlights": [
+          {
+            "text": "Next thing",
+            "key": "下一件",
+            "chip": "teal"
+          },
+          {
+            "text": "sleeping mask",
+            "key": "睡眠眼罩/睡眠面膜",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Hailey Bieber",
+        "start": 19.49,
+        "end": 20.94,
+        "en": "sleeping. You...",
+        "zh": "睡觉的时候戴。你……",
+        "highlights": [
+          {
+            "text": "sleeping",
+            "key": "睡觉",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Hailey Bieber",
+        "start": 29.89,
+        "end": 32.33,
+        "en": "know, this is my favorite perfume.",
+        "zh": "知道的，这是我最喜欢的香水。",
+        "highlights": [
+          {
+            "text": "favorite perfume",
+            "key": "最爱的香水",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Hailey Bieber",
+        "start": 32.33,
+        "end": 34.89,
+        "en": "I've basically been wearing this my entire life.",
+        "zh": "我基本上一辈子都在用这款香水。",
+        "highlights": [
+          {
+            "text": "basically",
+            "key": "基本上",
+            "chip": "gold"
+          },
+          {
+            "text": "my entire life",
+            "key": "我这辈子",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Hailey Bieber",
+        "start": 34.89,
+        "end": 36.01,
+        "en": "I'm obsessed with it.",
+        "zh": "我超迷这个味道。",
+        "highlights": [
+          {
+            "text": "obsessed with",
+            "key": "对……痴迷；超爱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Hailey Bieber",
+        "start": 36.01,
+        "end": 37.45,
+        "en": "It smells really vanilla.",
+        "zh": "它闻起来有浓浓的香草味。",
+        "highlights": [
+          {
+            "text": "smells really",
+            "key": "闻起来特别……",
+            "chip": "gold"
+          },
+          {
+            "text": "vanilla",
+            "key": "香草味",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Hailey Bieber",
+        "start": 37.45,
+        "end": 38.46,
+        "en": "It's really gorgeous.",
+        "zh": "真的特别好闻。",
+        "highlights": [
+          {
+            "text": "gorgeous",
+            "key": "极佳的；迷人的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Hailey Bieber",
+        "start": 39.65,
+        "end": 43.37,
+        "en": "It really does all the work for you without you having to do anything.",
+        "zh": "你啥也不用干，它就能帮你把氛围拉满。",
+        "highlights": [
+          {
+            "text": "does all the work",
+            "key": "包办一切；效果十足",
+            "chip": "gold"
+          },
+          {
+            "text": "without you having to",
+            "key": "不用你亲自……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Hailey Bieber",
+        "start": 43.37,
+        "end": 43.82,
+        "en": "Very...",
+        "zh": "特别……",
+        "highlights": []
+      },
+      {
+        "id": 12,
+        "speaker": "Hailey Bieber",
+        "start": 48.89,
+        "end": 50.09,
+        "en": "effortless. These are just a couple of books that I've been reading.",
+        "zh": "毫不费力。这几本是我最近在看的书。",
+        "highlights": [
+          {
+            "text": "effortless",
+            "key": "毫不费力的；松弛感的",
+            "chip": "teal"
+          },
+          {
+            "text": "a couple of",
+            "key": "几本；几个",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Hailey Bieber",
+        "start": 50.09,
+        "end": 51.81,
+        "en": "I love this one.",
+        "zh": "我超喜欢这本。",
+        "highlights": [
+          {
+            "text": "this one",
+            "key": "这一本",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Hailey Bieber",
+        "start": 51.81,
+        "end": 55.29,
+        "en": "Um, probably my fourth or fifth time reading it.",
+        "zh": "嗯，大概是我第四或第五遍读它了。",
+        "highlights": [
+          {
+            "text": "fourth or fifth time",
+            "key": "第四五遍",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Hailey Bieber",
+        "start": 55.29,
+        "end": 58.97,
+        "en": "So good. Another one that I've been loving recently.",
+        "zh": "太好看了。还有另一本我最近也很喜欢的。",
+        "highlights": [
+          {
+            "text": "So good",
+            "key": "太棒了",
+            "chip": "gold"
+          },
+          {
+            "text": "been loving",
+            "key": "一直很喜欢",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Hailey Bieber",
+        "start": 58.97,
+        "end": 61.37,
+        "en": "This is actually my second copy of it.",
+        "zh": "这其实是我买的同一本书的第二本了。",
+        "highlights": [
+          {
+            "text": "second copy",
+            "key": "第二本（复本）",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Hailey Bieber",
+        "start": 61.37,
+        "end": 64.14,
+        "en": "Yeah, been taking a lot of notes from this one.",
+        "zh": "对，我从这本书里记了好多笔记。",
+        "highlights": [
+          {
+            "text": "taking a lot of notes",
+            "key": "记了很多笔记",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Hailey Bieber",
+        "start": 66.57,
+        "end": 69.45,
+        "en": "This, of course, is my Rhode lip treatment.",
+        "zh": "这个当然就是我的 Rhode 护唇膏啦。",
+        "highlights": [
+          {
+            "text": "of course",
+            "key": "当然",
+            "chip": "pink"
+          },
+          {
+            "text": "lip treatment",
+            "key": "唇部护理膏",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Hailey Bieber",
+        "start": 69.45,
+        "end": 70.65,
+        "en": "Obsessed with this.",
+        "zh": "爱死这个了。",
+        "highlights": [
+          {
+            "text": "Obsessed with",
+            "key": "超迷；爱惨了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Hailey Bieber",
+        "start": 70.65,
+        "end": 72.33,
+        "en": "Take it with me everywhere.",
+        "zh": "去哪儿都带着它。",
+        "highlights": [
+          {
+            "text": "everywhere",
+            "key": "到处；去哪儿都",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Hailey Bieber",
+        "start": 72.33,
+        "end": 73.82,
+        "en": "I always keep a couple on...",
+        "zh": "我身上总会多备几支……",
+        "highlights": [
+          {
+            "text": "keep a couple",
+            "key": "备上几个",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Hailey Bieber",
+        "start": 93.09,
+        "end": 94.17,
+        "en": "me. Oh, one more.",
+        "zh": "带着。哦，这还有一支。",
+        "highlights": [
+          {
+            "text": "one more",
+            "key": "再来一个；还有一个",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Hailey Bieber",
+        "start": 94.17,
+        "end": 95.26,
+        "en": "Just keep those...",
+        "zh": "就把这些放在……",
+        "highlights": [
+          {
+            "text": "keep those",
+            "key": "把那些放着",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Hailey Bieber",
+        "start": 96.29,
+        "end": 98.33,
+        "en": "there. This is my journal.",
+        "zh": "那儿吧。这是我的日记本。",
+        "highlights": [
+          {
+            "text": "journal",
+            "key": "日记本；手账",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Hailey Bieber",
+        "start": 98.33,
+        "end": 102.41,
+        "en": "This is where I put all my thoughts.",
+        "zh": "我所有的想法都会写在这里面。",
+        "highlights": [
+          {
+            "text": "put all my thoughts",
+            "key": "记下我所有的想法",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Hailey Bieber",
+        "start": 102.41,
+        "end": 104.14,
+        "en": "All of my ideas go into...",
+        "zh": "我所有的点子都会写进……",
+        "highlights": [
+          {
+            "text": "ideas",
+            "key": "想法；点子",
+            "chip": "pink"
+          },
+          {
+            "text": "go into",
+            "key": "写进；放进",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Hailey Bieber",
+        "start": 105.25,
+        "end": 107.58,
+        "en": "this. I couldn't go anywhere without...",
+        "zh": "这里面。出门要是没带它，我哪儿都去不了。",
+        "highlights": [
+          {
+            "text": "go anywhere without",
+            "key": "没带……就哪儿也去不了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Hailey Bieber",
+        "start": 111.93,
+        "end": 112.38,
+        "en": "it. I feel like my whole life is in here.",
+        "zh": "我觉得我整个人生都在这里面了。",
+        "highlights": [
+          {
+            "text": "my whole life",
+            "key": "我整个人生",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Hailey Bieber",
+        "start": 112.77,
+        "end": 115.21,
+        "en": "It's precious to me.",
+        "zh": "它对我来说特别珍贵。",
+        "highlights": [
+          {
+            "text": "precious to me",
+            "key": "对我很珍贵",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Hailey Bieber",
+        "start": 115.21,
+        "end": 117.82,
+        "en": "This is a little bare keychain I've had since I was a teenager.",
+        "zh": "这是一个我从十几岁起就一直留着的小钥匙扣。",
+        "highlights": [
+          {
+            "text": "keychain",
+            "key": "钥匙扣",
+            "chip": "gold"
+          },
+          {
+            "text": "since I was a teenager",
+            "key": "从我十几岁起",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Hailey Bieber",
+        "start": 118.89,
+        "end": 126.09,
+        "en": "And this is a little pocket mirror that I keep with me for touch-ups and what have you.",
+        "zh": "这是一个小随身镜，我带着用来补妆之类的。",
+        "highlights": [
+          {
+            "text": "pocket mirror",
+            "key": "随身小镜子",
+            "chip": "teal"
+          },
+          {
+            "text": "touch-ups",
+            "key": "补妆",
+            "chip": "gold"
+          },
+          {
+            "text": "what have you",
+            "key": "诸如此类的东西",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Hailey Bieber",
+        "start": 126.09,
+        "end": 127.85,
+        "en": "This is my phone.",
+        "zh": "这是我的手机。",
+        "highlights": [
+          {
+            "text": "phone",
+            "key": "手机",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Hailey Bieber",
+        "start": 127.85,
+        "end": 128.54,
+        "en": "Very straightforward,",
+        "zh": "一目了然，",
+        "highlights": [
+          {
+            "text": "straightforward",
+            "key": "直截了当的；简单的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Hailey Bieber",
+        "start": 130.21,
+        "end": 133.77,
+        "en": "obviously. These are a couple more that I keep on me.",
+        "zh": "很明显嘛。这还有几部我随身带着的手机。",
+        "highlights": [
+          {
+            "text": "obviously",
+            "key": "显然；当然",
+            "chip": "pink"
+          },
+          {
+            "text": "keep on me",
+            "key": "随身带着",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Hailey Bieber",
+        "start": 133.77,
+        "end": 140.86,
+        "en": "And I really just use them for a lot of the simple stuff like surfing anonymously, commenting,",
+        "zh": "我主要就用它们干些简单的事，比如匿名冲浪、评论，",
+        "highlights": [
+          {
+            "text": "simple stuff",
+            "key": "简单的事",
+            "chip": "gold"
+          },
+          {
+            "text": "surfing anonymously",
+            "key": "匿名网上冲浪",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Hailey Bieber",
+        "start": 141.37,
+        "end": 145.26,
+        "en": "stalking, viewing girls' pages, making multiple...",
+        "zh": "视奸、偷看女生主页、建好几个……",
+        "highlights": [
+          {
+            "text": "stalking",
+            "key": "暗中关注/视奸（网络用语）",
+            "chip": "teal"
+          },
+          {
+            "text": "making multiple",
+            "key": "建好几个（账号）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Hailey Bieber",
+        "start": 146.45,
+        "end": 150.89,
+        "en": "accounts, you know, that kind of thing.",
+        "zh": "小号，你懂的，就干这些事。",
+        "highlights": [
+          {
+            "text": "accounts",
+            "key": "账号；小号",
+            "chip": "pink"
+          },
+          {
+            "text": "that kind of thing",
+            "key": "诸如此类的事",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-hailey-bag-p1/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-rose-19q-p2",
+    "number": "EP 138",
+    "title": "Rosé 聊作息与创作：早起鸟还是夜猫子及 MV 幕后趣事",
+    "speaker": "Rosé",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "新西兰",
+    "difficulty": 3,
+    "durationSec": 140,
+    "durationLabel": "02:20",
+    "date": "2027/01/01",
+    "tags": [
+      "访谈演讲"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
+    "coverImage": "./content/episodes/trimmed/new-rose-19q-p2.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-rose-19q-p2.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-rose-19q-p2.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "访谈演讲",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Rosé",
+        "start": 0.65,
+        "end": 2.93,
+        "en": "Of course. Can I ask you some questions?",
+        "zh": "当然。我能问你几个问题吗？",
+        "highlights": [
+          {
+            "text": "Of course",
+            "key": "当然可以",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Rosé",
+        "start": 2.97,
+        "end": 3.74,
+        "en": "Yeah, of course.",
+        "zh": "好啊，没问题。",
+        "highlights": [
+          {
+            "text": "of course",
+            "key": "当然",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Rosé",
+        "start": 3.93,
+        "end": 5.42,
+        "en": "When was the last time you cried?",
+        "zh": "你上一次哭是什么时候？",
+        "highlights": [
+          {
+            "text": "the last time",
+            "key": "上一次",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Rosé",
+        "start": 6.73,
+        "end": 8.17,
+        "en": "This morning or maybe last night?",
+        "zh": "今天早上，或者昨晚吧？",
+        "highlights": [
+          {
+            "text": "maybe",
+            "key": "也许；大概",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Rosé",
+        "start": 8.17,
+        "end": 9.02,
+        "en": "I don't remember.",
+        "zh": "我不记得了。",
+        "highlights": [
+          {
+            "text": "I don't remember",
+            "key": "我不记得了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Rosé",
+        "start": 9.05,
+        "end": 13.13,
+        "en": "Oh gosh. What piece of advice would you give to your 18-year-old self?",
+        "zh": "天哪。你会给 18 岁的自己什么建议？",
+        "highlights": [
+          {
+            "text": "piece of advice",
+            "key": "一条建议",
+            "chip": "teal"
+          },
+          {
+            "text": "18-year-old self",
+            "key": "18岁的自己",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Rosé",
+        "start": 13.13,
+        "end": 15.37,
+        "en": "To my 18-year-old self?",
+        "zh": "给 18 岁的自己吗？",
+        "highlights": [
+          {
+            "text": "To my",
+            "key": "给我的……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Rosé",
+        "start": 15.37,
+        "end": 15.82,
+        "en": "Um...",
+        "zh": "嗯……",
+        "highlights": []
+      },
+      {
+        "id": 9,
+        "speaker": "Rosé",
+        "start": 17.05,
+        "end": 19.29,
+        "en": "I was pretty badass when I was 18.",
+        "zh": "我 18 岁的时候可酷了。",
+        "highlights": [
+          {
+            "text": "pretty badass",
+            "key": "超级酷；很飒",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Rosé",
+        "start": 19.29,
+        "end": 23.12,
+        "en": "I kind of still aspire to be her.",
+        "zh": "我现在还有点想成为那样的她呢。",
+        "highlights": [
+          {
+            "text": "aspire to be",
+            "key": "渴望成为",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Rosé",
+        "start": 23.13,
+        "end": 26.89,
+        "en": "So, I would just say keep doing your thing.",
+        "zh": "所以，我只想说，继续按自己的方式走下去吧。",
+        "highlights": [
+          {
+            "text": "keep doing your thing",
+            "key": "继续做自己；坚持自己的步调",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Rosé",
+        "start": 26.89,
+        "end": 28.06,
+        "en": "It's going to get you places.",
+        "zh": "这会带你走得很远。",
+        "highlights": [
+          {
+            "text": "get you places",
+            "key": "带你取得成就；助你走得更远",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Rosé",
+        "start": 28.81,
+        "end": 29.77,
+        "en": "Cheers to that.",
+        "zh": "为这句话干杯。",
+        "highlights": [
+          {
+            "text": "Cheers to that",
+            "key": "为此干杯；说得好",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Rosé",
+        "start": 29.77,
+        "end": 30.65,
+        "en": "Cheers to that.",
+        "zh": "干杯！",
+        "highlights": [
+          {
+            "text": "Cheers to that",
+            "key": "为此干杯",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Rosé",
+        "start": 30.65,
+        "end": 31.66,
+        "en": "Thank you so much.",
+        "zh": "太谢谢你了。",
+        "highlights": [
+          {
+            "text": "Thank you so much",
+            "key": "非常感谢",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Rosé",
+        "start": 34.09,
+        "end": 34.54,
+        "en": "Welcome.",
+        "zh": "不客气。",
+        "highlights": [
+          {
+            "text": "Welcome",
+            "key": "不客气",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Rosé",
+        "start": 34.89,
+        "end": 35.58,
+        "en": "Thank you.",
+        "zh": "谢谢。",
+        "highlights": [
+          {
+            "text": "Thank you",
+            "key": "谢谢",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Rosé",
+        "start": 36.57,
+        "end": 37.52,
+        "en": "Wait, are you kidding me?",
+        "zh": "等等，开玩笑吧？",
+        "highlights": [
+          {
+            "text": "are you kidding me?",
+            "key": "你在逗我吗？",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Rosé",
+        "start": 37.53,
+        "end": 38.16,
+        "en": "What does it say?",
+        "zh": "上面写着什么？",
+        "highlights": [
+          {
+            "text": "What does it say?",
+            "key": "上面写了什么？",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Rosé",
+        "start": 38.17,
+        "end": 39.26,
+        "en": "These are all questions.",
+        "zh": "这上面全都是问题啊。",
+        "highlights": [
+          {
+            "text": "all questions",
+            "key": "全都是问题",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Rosé",
+        "start": 44.57,
+        "end": 45.02,
+        "en": "Do you have a favorite city?",
+        "zh": "你有最喜欢的城市吗？",
+        "highlights": [
+          {
+            "text": "favorite city",
+            "key": "最喜欢的城市",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Rosé",
+        "start": 44.57,
+        "end": 47.85,
+        "en": "Well, I think it's pretty criminal not to say New York while I'm in New York.",
+        "zh": "嗯，身在纽约要是不说纽约，那也太不给面子了吧。",
+        "highlights": [
+          {
+            "text": "pretty criminal",
+            "key": "太说不过去了；太“犯罪”了",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Rosé",
+        "start": 47.85,
+        "end": 48.97,
+        "en": "I do like it.",
+        "zh": "我是真喜欢这里。",
+        "highlights": [
+          {
+            "text": "I do like it",
+            "key": "我确实喜欢",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Rosé",
+        "start": 48.97,
+        "end": 50.41,
+        "en": "Yeah. Next question.",
+        "zh": "是呀。下一个问题。",
+        "highlights": [
+          {
+            "text": "Next question",
+            "key": "下一个问题",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Rosé",
+        "start": 50.41,
+        "end": 54.01,
+        "en": "What is the one thing you can't live without?",
+        "zh": "有哪样东西是你离开它就活不了的？",
+        "highlights": [
+          {
+            "text": "can't live without",
+            "key": "离不开；没有它不行",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Rosé",
+        "start": 54.01,
+        "end": 58.01,
+        "en": "I cannot live without my family, my dog.",
+        "zh": "我离不开我的家人，还有我的狗狗。",
+        "highlights": [
+          {
+            "text": "live without",
+            "key": "没有……而生活",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Rosé",
+        "start": 58.01,
+        "end": 61.45,
+        "en": "Are you an early bird or a night owl?",
+        "zh": "你是早起鸟还是夜猫子？",
+        "highlights": [
+          {
+            "text": "early bird",
+            "key": "早起的人",
+            "chip": "teal"
+          },
+          {
+            "text": "night owl",
+            "key": "夜猫子",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Rosé",
+        "start": 61.45,
+        "end": 67.82,
+        "en": "I used to be an incredible night owl, but lately I've been working hard on being an early bird.",
+        "zh": "我以前是个超级大夜猫子，但最近一直在努力养成早起的习惯。",
+        "highlights": [
+          {
+            "text": "used to be",
+            "key": "曾经是",
+            "chip": "pink"
+          },
+          {
+            "text": "working hard on",
+            "key": "努力做到",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Rosé",
+        "start": 68.57,
+        "end": 69.45,
+        "en": "How fancy is that?",
+        "zh": "这有多讲究呀？",
+        "highlights": [
+          {
+            "text": "How fancy",
+            "key": "多么精致/讲究",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Rosé",
+        "start": 69.45,
+        "end": 71.42,
+        "en": "Ooh, not as fancy as this.",
+        "zh": "哇，还没这盘讲究呢。",
+        "highlights": [
+          {
+            "text": "not as fancy as",
+            "key": "不如……那么精致",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Rosé",
+        "start": 71.93,
+        "end": 73.82,
+        "en": "Caviar. Thank you.",
+        "zh": "鱼子酱呀，谢谢。",
+        "highlights": [
+          {
+            "text": "Caviar",
+            "key": "鱼子酱",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Rosé",
+        "start": 73.85,
+        "end": 75.98,
+        "en": "All right. You remember your dreams?",
+        "zh": "好，那你还记得自己做过的梦吗？",
+        "highlights": [
+          {
+            "text": "remember your dreams",
+            "key": "记得自己的梦",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Rosé",
+        "start": 76.25,
+        "end": 76.94,
+        "en": "My dreams.",
+        "zh": "我的梦想吗？",
+        "highlights": [
+          {
+            "text": "dreams",
+            "key": "梦想；梦境",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Rosé",
+        "start": 77.37,
+        "end": 81.93,
+        "en": "I used to want to be a primary school art teacher—was my dream.",
+        "zh": "我以前想当一名小学美术老师——那就是我当时的梦想。",
+        "highlights": [
+          {
+            "text": "primary school",
+            "key": "小学",
+            "chip": "teal"
+          },
+          {
+            "text": "art teacher",
+            "key": "美术老师",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Rosé",
+        "start": 81.93,
+        "end": 83.45,
+        "en": "Sorry, it was a boring answer.",
+        "zh": "不好意思，这答案有点无聊。",
+        "highlights": [
+          {
+            "text": "boring answer",
+            "key": "无聊的回答",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "speaker": "Rosé",
+        "start": 83.45,
+        "end": 84.17,
+        "en": "All right, Vogue.",
+        "zh": "好啦，Vogue。",
+        "highlights": [
+          {
+            "text": "All right",
+            "key": "好了；行了",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Rosé",
+        "start": 84.17,
+        "end": 85.29,
+        "en": "I'm so hungry.",
+        "zh": "我好饿啊。",
+        "highlights": [
+          {
+            "text": "so hungry",
+            "key": "好饿",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Rosé",
+        "start": 85.29,
+        "end": 86.33,
+        "en": "I need to eat.",
+        "zh": "我得吃东西了。",
+        "highlights": [
+          {
+            "text": "need to eat",
+            "key": "得吃饭了",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Rosé",
+        "start": 86.33,
+        "end": 88.46,
+        "en": "Wait, one last question before we leave.",
+        "zh": "等等，走之前最后一个问题。",
+        "highlights": [
+          {
+            "text": "one last question",
+            "key": "最后一个问题",
+            "chip": "teal"
+          },
+          {
+            "text": "before we leave",
+            "key": "在我们离开前",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Rosé",
+        "start": 88.49,
+        "end": 89.85,
+        "en": "One last question.",
+        "zh": "就最后一个问题。",
+        "highlights": [
+          {
+            "text": "One last",
+            "key": "最后一个",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Rosé",
+        "start": 89.85,
+        "end": 91.6,
+        "en": "You have to promise me it's the last one.",
+        "zh": "你得向我保证真是最后一个哦。",
+        "highlights": [
+          {
+            "text": "promise me",
+            "key": "向我保证",
+            "chip": "teal"
+          },
+          {
+            "text": "the last one",
+            "key": "最后一个",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Rosé",
+        "start": 91.61,
+        "end": 92.3,
+        "en": "I promise.",
+        "zh": "我保证。",
+        "highlights": [
+          {
+            "text": "I promise",
+            "key": "我保证",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Rosé",
+        "start": 92.65,
+        "end": 95.5,
+        "en": "All right. What's the question that we should have asked you?",
+        "zh": "好吧。有什么问题是我们本该问你却没问的？",
+        "highlights": [
+          {
+            "text": "should have asked",
+            "key": "本应该问的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Rosé",
+        "start": 96.89,
+        "end": 99.42,
+        "en": "Um, well, you haven't asked me about APT.",
+        "zh": "呃，其实你们还没问我关于《APT.》的事呢。",
+        "highlights": [
+          {
+            "text": "haven't asked me about",
+            "key": "还没问我关于……",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Rosé",
+        "start": 100.41,
+        "end": 104.86,
+        "en": "Okay. Can you tell us a story about you and Bruno that no one else knows?",
+        "zh": "好呀。能讲一个你和 Bruno 之间别人不知道的小故事吗？",
+        "highlights": [
+          {
+            "text": "no one else knows",
+            "key": "别人都不知道的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Rosé",
+        "start": 105.61,
+        "end": 107.21,
+        "en": "Me and Bruno?",
+        "zh": "我和 Bruno 吗？",
+        "highlights": [
+          {
+            "text": "Me and",
+            "key": "我和……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Rosé",
+        "start": 107.21,
+        "end": 108.33,
+        "en": "Oh my gosh.",
+        "zh": "天呐。",
+        "highlights": [
+          {
+            "text": "Oh my gosh",
+            "key": "天呐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "speaker": "Rosé",
+        "start": 108.33,
+        "end": 110.14,
+        "en": "I don't know if I'm allowed to say it, it's bad.",
+        "zh": "我都不知道能不能说出来，有点糗呢。",
+        "highlights": [
+          {
+            "text": "allowed to",
+            "key": "被允许做……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "speaker": "Rosé",
+        "start": 111.85,
+        "end": 116.73,
+        "en": "I had the biggest fight with Bruno right before the music video shoot.",
+        "zh": "拍 MV 之前，我跟 Bruno 大吵了一架。",
+        "highlights": [
+          {
+            "text": "the biggest fight",
+            "key": "吵得最凶的一架",
+            "chip": "teal"
+          },
+          {
+            "text": "right before",
+            "key": "就在……之前",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "speaker": "Rosé",
+        "start": 116.73,
+        "end": 118.78,
+        "en": "But we made up on set, so it was all right.",
+        "zh": "不过我们在片场就和好了，所以后来没事啦。",
+        "highlights": [
+          {
+            "text": "made up",
+            "key": "和好；重归于好",
+            "chip": "pink"
+          },
+          {
+            "text": "on set",
+            "key": "在片场",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "speaker": "Rosé",
+        "start": 120.65,
+        "end": 122.73,
+        "en": "My god, he's going to kill me.",
+        "zh": "天呐，他非杀了我不可。",
+        "highlights": [
+          {
+            "text": "going to kill me",
+            "key": "要杀了我了（夸张说法）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "speaker": "Rosé",
+        "start": 122.73,
+        "end": 123.74,
+        "en": "Let's not fight.",
+        "zh": "咱俩可别吵架啊。",
+        "highlights": [
+          {
+            "text": "Let's not",
+            "key": "咱们别……",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "speaker": "Rosé",
+        "start": 124.89,
+        "end": 125.82,
+        "en": "Let's be friends.",
+        "zh": "咱们做好朋友吧。",
+        "highlights": [
+          {
+            "text": "Let's be friends",
+            "key": "做朋友吧",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "speaker": "Rosé",
+        "start": 127.77,
+        "end": 129.98,
+        "en": "Bye, Vogue. Please get out of my face now.",
+        "zh": "拜拜啦 Vogue，现在请离我的脸远一点。",
+        "highlights": [
+          {
+            "text": "get out of my face",
+            "key": "别怼着我拍了；离我远点",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "speaker": "Rosé",
+        "start": 138.82,
+        "end": 139.27,
+        "en": "Is there a normal menu now?",
+        "zh": "现在能看正常的菜单了吗？",
+        "highlights": [
+          {
+            "text": "normal menu",
+            "key": "正常菜单",
+            "chip": "pink"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-rose-19q-p2/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-rose-19q-p1",
+    "number": "EP 137",
+    "title": "Rosé 餐厅快问快答：爱犬 Hank、气味偏好与点单日常",
+    "speaker": "Rosé",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "新西兰",
+    "difficulty": 3,
+    "durationSec": 115,
+    "durationLabel": "01:55",
+    "date": "2027/01/01",
+    "tags": [
+      "访谈演讲"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
+    "coverImage": "./content/episodes/trimmed/new-rose-19q-p1.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-rose-19q-p1.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-rose-19q-p1.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "访谈演讲",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Rosé",
+        "start": 0.65,
+        "end": 2.24,
+        "en": "Hi, welcome to Little Ned.",
+        "zh": "你好，欢迎光临 Little Ned。",
+        "highlights": [
+          {
+            "text": "welcome to",
+            "key": "欢迎来到",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Rosé",
+        "start": 2.33,
+        "end": 4.54,
+        "en": "Hi, I have a reservation under Rosie.",
+        "zh": "你好，我订了位，名字留的是 Rosie。",
+        "highlights": [
+          {
+            "text": "have a reservation under",
+            "key": "以……的名字订位",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Rosé",
+        "start": 4.65,
+        "end": 6.0,
+        "en": "And what brings you to New York?",
+        "zh": "你这次来纽约是因为什么呀？",
+        "highlights": [
+          {
+            "text": "what brings you to",
+            "key": "是什么风把你吹来……",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Rosé",
+        "start": 6.01,
+        "end": 7.74,
+        "en": "Work. And where's home?",
+        "zh": "工作。那你家在哪儿呢？",
+        "highlights": [
+          {
+            "text": "where's home",
+            "key": "家在哪里",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Rosé",
+        "start": 8.01,
+        "end": 9.66,
+        "en": "I would say the plane lately.",
+        "zh": "最近的话，我觉得飞机就是我家。",
+        "highlights": [
+          {
+            "text": "I would say",
+            "key": "我觉得可以说",
+            "chip": "pink"
+          },
+          {
+            "text": "lately",
+            "key": "最近",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Rosé",
+        "start": 9.85,
+        "end": 11.28,
+        "en": "What was the last song you listened to?",
+        "zh": "你最近听的最后一首歌是什么？",
+        "highlights": [
+          {
+            "text": "the last song",
+            "key": "最后一首歌",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Rosé",
+        "start": 11.29,
+        "end": 13.34,
+        "en": "Wow, so many questions at the door.",
+        "zh": "哇，刚进门问题就这么多呀。",
+        "highlights": [
+          {
+            "text": "at the door",
+            "key": "在门口",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Rosé",
+        "start": 19.21,
+        "end": 19.66,
+        "en": "Do you know what you'd like to drink?",
+        "zh": "你想好喝点什么了吗？",
+        "highlights": [
+          {
+            "text": "you'd like to drink",
+            "key": "你想喝点什么",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Rosé",
+        "start": 19.21,
+        "end": 23.5,
+        "en": "Can I please start with a chilled vodka shot with lime?",
+        "zh": "可以先给我来一杯冰镇伏特加加青柠吗？",
+        "highlights": [
+          {
+            "text": "start with",
+            "key": "先来点……",
+            "chip": "gold"
+          },
+          {
+            "text": "chilled",
+            "key": "冰镇的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Rosé",
+        "start": 23.61,
+        "end": 25.5,
+        "en": "What's the craziest rumor you've heard about yourself?",
+        "zh": "你听过关于自己最离谱的谣言是什么？",
+        "highlights": [
+          {
+            "text": "craziest rumor",
+            "key": "最离谱的谣言",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Rosé",
+        "start": 25.77,
+        "end": 29.13,
+        "en": "That I might have had black hair at one point in my life.",
+        "zh": "说我这辈子好像曾经留过黑发。",
+        "highlights": [
+          {
+            "text": "at one point",
+            "key": "曾经一度",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Rosé",
+        "start": 29.13,
+        "end": 31.02,
+        "en": "How crazy. What's your favorite smell?",
+        "zh": "太离谱了。你最喜欢什么味道？",
+        "highlights": [
+          {
+            "text": "How crazy",
+            "key": "真够离谱的",
+            "chip": "pink"
+          },
+          {
+            "text": "favorite smell",
+            "key": "最喜欢的气味",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Rosé",
+        "start": 31.45,
+        "end": 33.34,
+        "en": "My dog Hank and his feet.",
+        "zh": "我家狗狗 Hank 还有它的爪子味。",
+        "highlights": [
+          {
+            "text": "his feet",
+            "key": "它的爪子/脚",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Rosé",
+        "start": 33.53,
+        "end": 34.62,
+        "en": "Can you tell me a secret?",
+        "zh": "能告诉我一个小秘密吗？",
+        "highlights": [
+          {
+            "text": "tell me a secret",
+            "key": "告诉我一个秘密",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Rosé",
+        "start": 34.97,
+        "end": 37.77,
+        "en": "A secret? Um, no.",
+        "zh": "秘密吗？呃，不行。",
+        "highlights": [
+          {
+            "text": "A secret",
+            "key": "一个秘密",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Rosé",
+        "start": 37.77,
+        "end": 39.37,
+        "en": "'Cause it's a secret.",
+        "zh": "因为那可是秘密啊。",
+        "highlights": [
+          {
+            "text": "'Cause",
+            "key": "因为（because 缩写）",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Rosé",
+        "start": 39.37,
+        "end": 39.82,
+        "en": "Oh.",
+        "zh": "哦。",
+        "highlights": []
+      },
+      {
+        "id": 18,
+        "speaker": "Rosé",
+        "start": 42.09,
+        "end": 42.54,
+        "en": "Ooh.",
+        "zh": "哇哦。",
+        "highlights": []
+      },
+      {
+        "id": 19,
+        "speaker": "Rosé",
+        "start": 43.05,
+        "end": 44.73,
+        "en": "Hey, Rosie. It's Paris.",
+        "zh": "嗨，Rosie，我是 Paris。",
+        "highlights": [
+          {
+            "text": "It's",
+            "key": "我是……（语音中自报家门）",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Rosé",
+        "start": 44.73,
+        "end": 52.33,
+        "en": "I hope that you're having an incredible time at your Vogue shoot, and just want to say that it was so much fun presenting Song of the Year to you at the VMAs.",
+        "zh": "希望你在 Vogue 拍摄玩得开心，我只是想说在 VMA 上给你颁“年度歌曲”奖真的太有趣了。",
+        "highlights": [
+          {
+            "text": "an incredible time",
+            "key": "超棒的时光",
+            "chip": "teal"
+          },
+          {
+            "text": "presenting",
+            "key": "颁发；呈现",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Rosé",
+        "start": 52.33,
+        "end": 55.42,
+        "en": "You looked so stunning in your Oscar de la Renta dress.",
+        "zh": "你穿那件 Oscar de la Renta 礼服简直美翻了。",
+        "highlights": [
+          {
+            "text": "stunning",
+            "key": "惊艳的；绝美的",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Rosé",
+        "start": 55.85,
+        "end": 56.86,
+        "en": "Did you have fun?",
+        "zh": "你玩得开心吗？",
+        "highlights": [
+          {
+            "text": "have fun",
+            "key": "玩得开心",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Rosé",
+        "start": 57.05,
+        "end": 58.33,
+        "en": "Oh my gosh.",
+        "zh": "天呐。",
+        "highlights": [
+          {
+            "text": "Oh my gosh",
+            "key": "天呐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Rosé",
+        "start": 58.33,
+        "end": 63.21,
+        "en": "It kind of didn't really settle in till I think I arrived in Korea.",
+        "zh": "感觉直到我回到韩国，才真正消化完那件事。",
+        "highlights": [
+          {
+            "text": "kind of",
+            "key": "有点儿",
+            "chip": "pink"
+          },
+          {
+            "text": "settle in",
+            "key": "沉淀下来；真正反应过来",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Rosé",
+        "start": 63.21,
+        "end": 70.81,
+        "en": "So, it was really all just like—it felt like a whole dream, and you were so kind enough to hand me that award, and I love",
+        "zh": "当时真的就像做梦一样，你还那么贴心地把奖杯递给我，我真的超爱",
+        "highlights": [
+          {
+            "text": "felt like a whole dream",
+            "key": "感觉像一场梦",
+            "chip": "gold"
+          },
+          {
+            "text": "kind enough to",
+            "key": "如此贴心地",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Rosé",
+        "start": 70.81,
+        "end": 71.93,
+        "en": "you for that.",
+        "zh": "你这一点。",
+        "highlights": [
+          {
+            "text": "for that",
+            "key": "因为那件事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Rosé",
+        "start": 71.93,
+        "end": 72.62,
+        "en": "Thank you.",
+        "zh": "谢谢你。",
+        "highlights": [
+          {
+            "text": "Thank you",
+            "key": "谢谢你",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Rosé",
+        "start": 74.33,
+        "end": 75.93,
+        "en": "All right, let's do this.",
+        "zh": "好啦，我们开始吧。",
+        "highlights": [
+          {
+            "text": "let's do this",
+            "key": "我们开始吧",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Rosé",
+        "start": 75.93,
+        "end": 77.21,
+        "en": "I can't do this whole thing.",
+        "zh": "我可干不完这一整杯。",
+        "highlights": [
+          {
+            "text": "this whole thing",
+            "key": "这整杯/这整件事",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "speaker": "Rosé",
+        "start": 77.21,
+        "end": 77.92,
+        "en": "This is huge.",
+        "zh": "这也太大杯了。",
+        "highlights": [
+          {
+            "text": "huge",
+            "key": "巨大的；分量超足的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "speaker": "Rosé",
+        "start": 77.93,
+        "end": 78.62,
+        "en": "No pressure.",
+        "zh": "放轻松，没压力。",
+        "highlights": [
+          {
+            "text": "No pressure",
+            "key": "没压力；不用勉强",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "speaker": "Rosé",
+        "start": 86.33,
+        "end": 86.78,
+        "en": "Mmm, it literally tastes like water.",
+        "zh": "嗯，喝起来简直跟水一样。",
+        "highlights": [
+          {
+            "text": "literally",
+            "key": "简直；毫不夸张地",
+            "chip": "teal"
+          },
+          {
+            "text": "tastes like",
+            "key": "尝起来像",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "speaker": "Rosé",
+        "start": 86.33,
+        "end": 88.49,
+        "en": "Wait, is that... It does.",
+        "zh": "等等，那是……还真是。",
+        "highlights": [
+          {
+            "text": "It does",
+            "key": "确实是这样",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "speaker": "Rosé",
+        "start": 88.49,
+        "end": 89.58,
+        "en": "Why is that good?",
+        "zh": "怎么还挺好喝的？",
+        "highlights": [
+          {
+            "text": "Why is that good?",
+            "key": "怎么这么好喝？",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "speaker": "Rosé",
+        "start": 90.81,
+        "end": 91.26,
+        "en": "Rosie?",
+        "zh": "Rosie？",
+        "highlights": []
+      },
+      {
+        "id": 36,
+        "speaker": "Rosé",
+        "start": 91.61,
+        "end": 92.81,
+        "en": "Oh my gosh.",
+        "zh": "我的天呐。",
+        "highlights": [
+          {
+            "text": "Oh my gosh",
+            "key": "天呐",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "speaker": "Rosé",
+        "start": 92.81,
+        "end": 93.85,
+        "en": "Oh, so good to see you.",
+        "zh": "天哪，见到你太高兴了。",
+        "highlights": [
+          {
+            "text": "so good to see you",
+            "key": "见到你真好",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "speaker": "Rosé",
+        "start": 93.85,
+        "end": 95.1,
+        "en": "It's so good to see you.",
+        "zh": "见到你真的太开心了。",
+        "highlights": [
+          {
+            "text": "good to see you",
+            "key": "很高兴见到你",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "speaker": "Rosé",
+        "start": 95.21,
+        "end": 96.7,
+        "en": "What is your favorite curse word?",
+        "zh": "你最常说的脏话是哪个词？",
+        "highlights": [
+          {
+            "text": "curse word",
+            "key": "脏话；粗口",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "speaker": "Rosé",
+        "start": 97.29,
+        "end": 98.06,
+        "en": "Oh, well...",
+        "zh": "哦，这个嘛……",
+        "highlights": [
+          {
+            "text": "Oh, well",
+            "key": "这个嘛；好吧",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "speaker": "Rosé",
+        "start": 99.77,
+        "end": 101.6,
+        "en": "Someone would like to buy you a drink at the end of the bar.",
+        "zh": "吧台那头有位客人想请你喝一杯。",
+        "highlights": [
+          {
+            "text": "buy you a drink",
+            "key": "请你喝一杯",
+            "chip": "teal"
+          },
+          {
+            "text": "at the end of the bar",
+            "key": "在吧台尽头",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "speaker": "Rosé",
+        "start": 101.61,
+        "end": 103.37,
+        "en": "Wait, what? Oh, look.",
+        "zh": "等等，什么？哦，你看。",
+        "highlights": [
+          {
+            "text": "Wait, what?",
+            "key": "等下，什么情况？",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "speaker": "Rosé",
+        "start": 103.37,
+        "end": 104.73,
+        "en": "There's a question.",
+        "zh": "这上面还有个问题呢。",
+        "highlights": [
+          {
+            "text": "There's a question",
+            "key": "有个问题",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "speaker": "Rosé",
+        "start": 104.73,
+        "end": 107.18,
+        "en": "Where do you find inspiration to write songs?",
+        "zh": "你写歌的灵感都是从哪儿找的？",
+        "highlights": [
+          {
+            "text": "find inspiration",
+            "key": "寻找灵感",
+            "chip": "gold"
+          },
+          {
+            "text": "write songs",
+            "key": "写歌",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "speaker": "Rosé",
+        "start": 108.09,
+        "end": 110.22,
+        "en": "Boys. Mean boys.",
+        "zh": "男生啊，坏男生。",
+        "highlights": [
+          {
+            "text": "Mean boys",
+            "key": "坏男生；渣男",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "speaker": "Rosé",
+        "start": 111.61,
+        "end": 112.54,
+        "en": "Did you send this?",
+        "zh": "这是你送过来的吗？",
+        "highlights": [
+          {
+            "text": "send this",
+            "key": "送来这个",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "speaker": "Rosé",
+        "start": 112.57,
+        "end": 114.17,
+        "en": "I did. Thank you so much.",
+        "zh": "是我送的。太感谢啦。",
+        "highlights": [
+          {
+            "text": "I did",
+            "key": "是我",
+            "chip": "pink"
+          },
+          {
+            "text": "Thank you so much",
+            "key": "非常感谢",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-rose-19q-p1/master.m3u8?v=20270101c"
+  },
+  {
+    "id": "new-jw-sauna",
+    "number": "EP 136",
+    "title": "王嘉尔趣聊尴尬往事：上海桑拿房奇遇与生活小烦恼",
+    "speaker": "Jackson Wang",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "中国香港",
+    "difficulty": 3,
+    "durationSec": 62,
+    "durationLabel": "01:02",
+    "date": "2027/01/01",
+    "tags": [
+      "访谈演讲"
+    ],
+    "coverGradient": "linear-gradient(135deg, #DDE4F0 0%, #6B82A8 100%)",
+    "coverImage": "./content/episodes/trimmed/new-jw-sauna.jpg",
+    "mediaUrl": "./content/episodes/trimmed/new-jw-sauna.mp4",
+    "audioUrl": "./content/episodes/trimmed/new-jw-sauna.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "访谈演讲",
+    "level": "中级",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "speaker": "Jackson Wang",
+        "start": 0.65,
+        "end": 2.77,
+        "en": "What is one embarrassing memory you can't shake?",
+        "zh": "有什么糗事是你一直忘不掉的？",
+        "highlights": [
+          {
+            "text": "embarrassing memory",
+            "key": "尴尬的回忆",
+            "chip": "teal"
+          },
+          {
+            "text": "can't shake",
+            "key": "挥之不去；忘不掉",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "speaker": "Jackson Wang",
+        "start": 2.81,
+        "end": 5.53,
+        "en": "If you don't want to stand like that, I can move the mic.",
+        "zh": "你要是不想那样站着，我可以把麦挪过去。",
+        "highlights": [
+          {
+            "text": "stand like that",
+            "key": "那样站着",
+            "chip": "pink"
+          },
+          {
+            "text": "move the mic",
+            "key": "挪动麦克风",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "speaker": "Jackson Wang",
+        "start": 5.53,
+        "end": 7.45,
+        "en": "Okay. I think it was in Shanghai.",
+        "zh": "好。我记得那次是在上海。",
+        "highlights": [
+          {
+            "text": "I think it was",
+            "key": "我记得是在",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "speaker": "Jackson Wang",
+        "start": 7.45,
+        "end": 8.49,
+        "en": "I was in a sauna.",
+        "zh": "当时我在蒸桑拿。",
+        "highlights": [
+          {
+            "text": "in a sauna",
+            "key": "在桑拿房里",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "speaker": "Jackson Wang",
+        "start": 8.49,
+        "end": 15.1,
+        "en": "Probably the first time I rejected someone who wanted to take a photo with me, and I said no because we're both butt naked.",
+        "zh": "大概是我第一次拒绝别人合影吧，我说不行，因为咱俩当时都光着身子呢。",
+        "highlights": [
+          {
+            "text": "rejected",
+            "key": "拒绝",
+            "chip": "teal"
+          },
+          {
+            "text": "butt naked",
+            "key": "光着身子；一丝不挂",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "speaker": "Jackson Wang",
+        "start": 15.13,
+        "end": 17.9,
+        "en": "So no photo then, which would make sense because that would be...",
+        "zh": "所以当时肯定不能拍啊，这很合理，不然也太……",
+        "highlights": [
+          {
+            "text": "make sense",
+            "key": "合情合理；说得通",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "speaker": "Jackson Wang",
+        "start": 19.05,
+        "end": 21.44,
+        "en": "I don't want to scare the world, if you know what I mean.",
+        "zh": "我可不想吓到全世界，你懂我意思吧。",
+        "highlights": [
+          {
+            "text": "scare the world",
+            "key": "吓到大家",
+            "chip": "teal"
+          },
+          {
+            "text": "if you know what I mean",
+            "key": "你懂我意思",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "speaker": "Jackson Wang",
+        "start": 21.45,
+        "end": 23.26,
+        "en": "Do you have a life motto?",
+        "zh": "你有什么人生信条吗？",
+        "highlights": [
+          {
+            "text": "life motto",
+            "key": "人生信条；座右铭",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "speaker": "Jackson Wang",
+        "start": 23.37,
+        "end": 24.73,
+        "en": "I feel like life is so great.",
+        "zh": "我觉得生活真的很美好。",
+        "highlights": [
+          {
+            "text": "I feel like",
+            "key": "我觉得",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "speaker": "Jackson Wang",
+        "start": 24.73,
+        "end": 26.64,
+        "en": "What a beautiful world that we're living in.",
+        "zh": "我们生活的这个世界多美啊。",
+        "highlights": [
+          {
+            "text": "What a beautiful world",
+            "key": "多美好的世界",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "speaker": "Jackson Wang",
+        "start": 26.65,
+        "end": 31.69,
+        "en": "But at the same time, sometimes you just got to protect your own will, protect your own boundary.",
+        "zh": "但与此同时，有时候你还是得守住自己的原则和底线。",
+        "highlights": [
+          {
+            "text": "at the same time",
+            "key": "与此同时",
+            "chip": "pink"
+          },
+          {
+            "text": "protect your own boundary",
+            "key": "守住自己的边界",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "speaker": "Jackson Wang",
+        "start": 31.69,
+        "end": 32.73,
+        "en": "Some people are crazy.",
+        "zh": "有些人真的挺离谱的。",
+        "highlights": [
+          {
+            "text": "crazy",
+            "key": "疯狂的；离谱的",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "speaker": "Jackson Wang",
+        "start": 32.73,
+        "end": 33.29,
+        "en": "You get me?",
+        "zh": "懂我意思吗？",
+        "highlights": [
+          {
+            "text": "You get me?",
+            "key": "你懂我意思吗？",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "speaker": "Jackson Wang",
+        "start": 33.29,
+        "end": 35.44,
+        "en": "So, don't let them step over the line.",
+        "zh": "所以，别让他们越界。",
+        "highlights": [
+          {
+            "text": "step over the line",
+            "key": "越界；过线",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "speaker": "Jackson Wang",
+        "start": 35.45,
+        "end": 36.33,
+        "en": "Protect your peace.",
+        "zh": "守护好内心的平静。",
+        "highlights": [
+          {
+            "text": "Protect your peace",
+            "key": "守护内心平静",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "speaker": "Jackson Wang",
+        "start": 36.33,
+        "end": 37.84,
+        "en": "What's something that grinds your gears?",
+        "zh": "有什么事情会让你特别抓狂？",
+        "highlights": [
+          {
+            "text": "grinds your gears",
+            "key": "让人烦躁；惹恼某人",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "speaker": "Jackson Wang",
+        "start": 37.85,
+        "end": 44.0,
+        "en": "When you're using high-quality and professional words like this question—you're saying 'grinds your gears' or like high-quality words.",
+        "zh": "你用这么高级又专业的词来问问题——说什么“grinds your gears”，尽挑高级词汇。",
+        "highlights": [
+          {
+            "text": "high-quality",
+            "key": "高水准的；高级的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "speaker": "Jackson Wang",
+        "start": 44.01,
+        "end": 45.12,
+        "en": "Ask me just, 'What pisses you off?'",
+        "zh": "直接问我“什么事最让你火大”不就完了。",
+        "highlights": [
+          {
+            "text": "pisses you off",
+            "key": "让你火大；惹毛你",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "speaker": "Jackson Wang",
+        "start": 45.13,
+        "end": 46.16,
+        "en": "Yeah, but I had to be fun.",
+        "zh": "是啦，但我总得讲得有趣点嘛。",
+        "highlights": [
+          {
+            "text": "had to be fun",
+            "key": "得有趣点",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "speaker": "Jackson Wang",
+        "start": 46.17,
+        "end": 47.28,
+        "en": "Situations like this.",
+        "zh": "就像现在这样。",
+        "highlights": [
+          {
+            "text": "Situations like this",
+            "key": "像这样的情况",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "speaker": "Jackson Wang",
+        "start": 47.29,
+        "end": 49.68,
+        "en": "Okay. What's a minor inconvenience to you?",
+        "zh": "好吧。那对你来说有什么小烦恼？",
+        "highlights": [
+          {
+            "text": "minor inconvenience",
+            "key": "小麻烦；小不便",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "speaker": "Jackson Wang",
+        "start": 49.69,
+        "end": 51.05,
+        "en": "I wish I'm a little taller.",
+        "zh": "我希望能再长高一点。",
+        "highlights": [
+          {
+            "text": "a little taller",
+            "key": "再高一点",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "speaker": "Jackson Wang",
+        "start": 51.05,
+        "end": 52.54,
+        "en": "I think it's genetic, man.",
+        "zh": "兄弟，我觉得这是基因决定的。",
+        "highlights": [
+          {
+            "text": "genetic",
+            "key": "遗传的；基因的",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "speaker": "Jackson Wang",
+        "start": 52.57,
+        "end": 53.28,
+        "en": "How tall are you?",
+        "zh": "你有多高？",
+        "highlights": [
+          {
+            "text": "How tall are you?",
+            "key": "你有多高？",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "speaker": "Jackson Wang",
+        "start": 53.29,
+        "end": 55.77,
+        "en": "I'm 174. Do you know what that is in feet?",
+        "zh": "我 174 厘米，你知道换算成英尺是多少吗？",
+        "highlights": [
+          {
+            "text": "in feet",
+            "key": "用英尺表示",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "speaker": "Jackson Wang",
+        "start": 55.77,
+        "end": 57.04,
+        "en": "5'10\". That's good.",
+        "zh": "五英尺十英寸，很不错啊。",
+        "highlights": [
+          {
+            "text": "That's good",
+            "key": "很不错",
+            "chip": "teal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "speaker": "Jackson Wang",
+        "start": 57.05,
+        "end": 58.49,
+        "en": "That's good. That's a good height.",
+        "zh": "挺好的，这身高很不错。",
+        "highlights": [
+          {
+            "text": "a good height",
+            "key": "不错的身高",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "speaker": "Jackson Wang",
+        "start": 58.49,
+        "end": 59.66,
+        "en": "My verdict is in.",
+        "zh": "我的最终结论出来了。",
+        "highlights": [
+          {
+            "text": "verdict is in",
+            "key": "结论已定；结果出炉",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "speaker": "Jackson Wang",
+        "start": 59.93,
+        "end": 61.34,
+        "en": "And you're not okay.",
+        "zh": "而你可不算达标哦。",
+        "highlights": [
+          {
+            "text": "not okay",
+            "key": "不行；不够格",
+            "chip": "teal"
+          }
+        ]
+      }
+    ],
+    "hlsUrl": "./content/hls/new-jw-sauna/master.m3u8?v=20270101c"
+  },
+  {
     "id": "local-90-jennie-wired-autocomplete-p1",
     "number": "EP 135",
     "title": "Jennie 自答热搜：出道、纽西兰口音与 Marmite",
