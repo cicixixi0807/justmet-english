@@ -3,7 +3,7 @@
  * - 一次性小红书兑换码激活 (/api/auth/redeem)
  * - 老用户登录 (/api/auth/login)
  * - 30 天（1 个月）免登录持久会话 (/api/auth/me) + 滑动续期
- * - 最多 2 台设备同时在线（第 3 台登录自动踢掉最早的在线设备，防多人拼单共享）
+ * - 最多 3 台设备同时在线（1 台手机 + 2 台电脑/iPad；超额登录自动踢掉同类最早设备，防多人拼单共享）
  */
 
 const USER_AVATARS = [
@@ -111,7 +111,7 @@ function makeCookieHeader(token, maxAgeSec, isSecure = true) {
 
 /**
  * Classify device into 'phone' vs 'desktop_tablet' from User-Agent / deviceLabel.
- * Policy: max 1 Phone + max 1 Desktop/iPad concurrently (prevents 2 friends sharing on 2 phones!).
+ * Policy: max 1 Phone + max 2 Desktop/iPad concurrently (prevents 2 friends sharing on 2 phones!).
  */
 function classifyDeviceType(labelOrUa) {
   const s = String(labelOrUa || '');
@@ -136,16 +136,17 @@ function parseDeviceTypeFromStored(storedLabel) {
 /**
  * Create a new 30-day session for (userId, deviceId) and enforce per-type device slots:
  * - Strictly AT MOST 1 'phone' online at a time (a 2nd phone immediately kicks the 1st phone!)
- * - Strictly AT MOST 1 'desktop_tablet' online at a time (a 2nd PC/iPad kicks the 1st PC/iPad!)
- * - Total max concurrent devices <= maxDevices (2: 1 Phone + 1 Desktop/iPad)
+ * - Strictly AT MOST 2 'desktop_tablet' online at a time (a 3rd PC/iPad kicks the oldest PC/iPad!)
+ * - Total max concurrent devices <= maxDevices (3: 1 Phone + 2 Desktop/iPad)
  */
-async function createManagedSession(env, user, deviceId, deviceLabel, uaHeader = '') {
+export async function createManagedSession(env, user, deviceId, deviceLabel, uaHeader = '') {
   const now = Date.now();
   const sessionDays = Number(env.SESSION_DAYS || 30);
-  const maxDevices = Number(user.max_devices || env.MAX_CONCURRENT_DEVICES || 2);
+  const maxDevices = Number(user.max_devices || env.MAX_CONCURRENT_DEVICES || 3);
   const sessionExpiresAt = Math.min(now + sessionDays * 86400 * 1000, user.expires_at);
   const deviceType = classifyDeviceType(`${deviceLabel || ''} ${uaHeader || ''}`);
   const taggedLabel = encodeDeviceLabel(deviceType, deviceLabel || uaHeader);
+  const typeSlotLimit = deviceType === 'phone' ? 1 : 2;
 
   // 1. Clean up expired sessions for this user
   await env.DB.prepare('DELETE FROM sessions WHERE user_id = ? AND expires_at <= ?')
@@ -157,7 +158,7 @@ async function createManagedSession(env, user, deviceId, deviceLabel, uaHeader =
     .bind(user.id, deviceId)
     .run();
 
-  // 3. Enforce per-device-type slot (max 1 phone, max 1 desktop/iPad) + total cap
+  // 3. Enforce per-device-type slots (max 1 phone, max 2 desktop/iPad) + total cap
   const active = await env.DB.prepare(
     'SELECT token_hash, device_label FROM sessions WHERE user_id = ? ORDER BY last_seen_at DESC'
   ).bind(user.id).all();
@@ -165,11 +166,20 @@ async function createManagedSession(env, user, deviceId, deviceLabel, uaHeader =
   const existing = active.results || [];
   let kickedCount = 0;
   const kept = [];
+  let keptSameType = 0;
   for (const row of existing) {
     const rowType = parseDeviceTypeFromStored(row.device_label);
     if (rowType === deviceType) {
-      await env.DB.prepare('DELETE FROM sessions WHERE token_hash = ?').bind(row.token_hash).run();
-      kickedCount += 1;
+      // Keep at most (slotLimit - 1) existing sessions of this type so after insert
+      // there are at most slotLimit concurrent sessions of this type.
+      // existing is ordered last_seen_at DESC, so later rows are the oldest.
+      if (keptSameType < typeSlotLimit - 1) {
+        kept.push(row);
+        keptSameType += 1;
+      } else {
+        await env.DB.prepare('DELETE FROM sessions WHERE token_hash = ?').bind(row.token_hash).run();
+        kickedCount += 1;
+      }
     } else {
       kept.push(row);
     }
@@ -239,7 +249,7 @@ export default {
         const pwHash = await hashPassword(password, salt);
         const avatar = pickAvatar(nickname);
         const expiresAt = now + Number(codeRow.plan_days || 365) * 86400 * 1000;
-        const maxDevices = Number(env.MAX_CONCURRENT_DEVICES || 2);
+        const maxDevices = Number(env.MAX_CONCURRENT_DEVICES || 3);
 
         // Atomic redemption check
         const claim = await env.DB.prepare(
@@ -272,7 +282,7 @@ export default {
         );
       }
 
-      // 2. POST /api/auth/login — 已激活用户登录（超出 2 台同时在线自动踢出最早设备）
+      // 2. POST /api/auth/login — 已激活用户登录（超出 1 台手机 + 2 台电脑/iPad 同时在线自动踢出同类最早设备）
       if (path === '/api/auth/login' && request.method === 'POST') {
         const body = await request.json().catch(() => ({}));
         const account = String(body.account || '').trim().toLowerCase();
@@ -330,7 +340,7 @@ export default {
 
         if (!row) {
           return jsonRes(
-            { ok: false, code: 'SESSION_KICKED', error: '当前账号已在另一台同类设备登录（仅支持 1 台手机 + 1 台电脑/iPad 同时在线），当前设备已下线，请重新登录' },
+            { ok: false, code: 'SESSION_KICKED', error: '当前账号已在另一台同类设备登录（仅支持 1 台手机 + 2 台电脑/iPad 同时在线），当前设备已下线，请重新登录' },
             401,
             request,
             env

@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS users (
   password_salt TEXT NOT NULL,
   avatar TEXT NOT NULL,
   expires_at INTEGER NOT NULL, -- epoch ms
-  max_devices INTEGER NOT NULL DEFAULT 2,
+  max_devices INTEGER NOT NULL DEFAULT 3,
   created_at INTEGER NOT NULL
 );
 
