@@ -99,6 +99,13 @@
     return kind === 'back' ? PRIMARY_LABEL_BACK : PRIMARY_LABEL_NEW;
   }
 
+  function setPrimaryLabel(btn, text) {
+    if (!btn) return;
+    const label = btn.querySelector('.ds-primary-label');
+    if (label) label.textContent = text;
+    else btn.textContent = text;
+  }
+
   function clearSwipeTimers() {
     swipeTimers.forEach((id) => clearTimeout(id));
     swipeTimers = [];
@@ -110,9 +117,9 @@
     ['new', 'back'].forEach((kind) => {
       const btn = primaryBtn(kind);
       if (!btn) return;
-      btn.classList.remove('swiping');
+      btn.classList.remove('swiping', 'swiped');
       btn.disabled = false;
-      btn.textContent = originalPrimaryLabel(kind);
+      setPrimaryLabel(btn, originalPrimaryLabel(kind));
     });
   }
 
@@ -129,17 +136,24 @@
   function startSwipeAndJump(kind, url) {
     const btn = primaryBtn(kind);
     submitLock = true;
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (btn) {
       btn.disabled = true;
+      btn.classList.remove('swiped');
       btn.classList.add('swiping');
-      btn.textContent = SWIPE_LABEL_START;
+      setPrimaryLabel(btn, SWIPE_LABEL_START);
     }
+    const unlockAt = reduceMotion ? 80 : 420;
+    const jumpAt = reduceMotion ? 280 : 880;
     swipeTimers.push(setTimeout(() => {
-      if (btn) btn.textContent = SWIPE_LABEL_DONE;
-    }, 260));
+      if (!btn) return;
+      btn.classList.remove('swiping');
+      btn.classList.add('swiped');
+      setPrimaryLabel(btn, SWIPE_LABEL_DONE);
+    }, unlockAt));
     swipeTimers.push(setTimeout(() => {
       window.location.href = url;
-    }, 520));
+    }, jumpAt));
   }
 
   function validateAndJump(kind) {
