@@ -3,8 +3,8 @@
   const MODAL_ID = 'dateShowModal';
   const CODE_RE = /^(JR|JM)-[A-Z0-9]{4}-[A-Z0-9]{4}$/;
   const JUMP_ORIGIN = 'https://cn.justmetquiz.com/';
-  const PRIMARY_LABEL_NEW = '刷卡入住';
-  const PRIMARY_LABEL_BACK = '刷卡入住';
+  const PRIMARY_LABEL = '刷卡入住';
+  const CHECKIN_KEY = 'justmet-dateshow-checked-in-v1';
   const SWIPE_MS = 560;
   let lastFocus = null;
   let submitLock = false;
@@ -22,6 +22,41 @@
 
   function currentTheme() {
     return document.body.getAttribute('data-theme') === 'night' ? 'night' : 'day';
+  }
+
+  function queryFlag(name) {
+    try {
+      return new URLSearchParams(window.location.search).get(name) === '1';
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function readCheckin() {
+    try {
+      const raw = localStorage.getItem(CHECKIN_KEY);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      return data && data.checkedIn === true ? data : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function rememberCheckin(code) {
+    try {
+      const normalized = formatRoomCode(code).replace(/-/g, '');
+      localStorage.setItem(CHECKIN_KEY, JSON.stringify({
+        checkedIn: true,
+        at: Date.now(),
+        last4: normalized.slice(-4),
+        theme: currentTheme(),
+      }));
+    } catch (e) {}
+  }
+
+  function clearCheckin() {
+    try { localStorage.removeItem(CHECKIN_KEY); } catch (e) {}
   }
 
   function liftThemePill() {
@@ -60,46 +95,26 @@
     return [a.slice(0, 2), a.slice(2, 6), a.slice(6, 10)].filter(Boolean).join('-');
   }
 
-  function setTab(tab) {
-    const modal = modalEl();
-    if (!modal) return;
-    const isBack = tab === 'back';
-    modal.querySelectorAll('.ds-tab').forEach((btn) => {
-      const active = btn.getAttribute('data-tab') === tab;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-selected', String(active));
-    });
-    document.getElementById('dateShowFormNew').hidden = isBack;
-    document.getElementById('dateShowFormBack').hidden = !isBack;
-    clearErrors();
-  }
-
   function clearErrors() {
-    ['dateShowErrNew', 'dateShowErrBack'].forEach((id) => {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.textContent = '';
-      el.classList.remove('show');
-    });
+    const el = document.getElementById('dateShowErrNew');
+    if (!el) return;
+    el.textContent = '';
+    el.classList.remove('show');
   }
 
-  function showError(id, message) {
-    const el = document.getElementById(id);
+  function showError(message) {
+    const el = document.getElementById('dateShowErrNew');
     if (!el) return;
     el.textContent = message;
     el.classList.add('show');
   }
 
-  function primaryBtn(kind) {
-    return document.querySelector(kind === 'back' ? '#dateShowFormBack .ds-primary' : '#dateShowFormNew .ds-primary');
+  function primaryBtn() {
+    return document.querySelector('#dateShowFormNew .ds-primary');
   }
 
-  function originalPrimaryLabel(kind) {
-    return kind === 'back' ? PRIMARY_LABEL_BACK : PRIMARY_LABEL_NEW;
-  }
-
-  function codeWrap(kind) {
-    const input = document.getElementById(kind === 'back' ? 'dateShowCodeBack' : 'dateShowCodeNew');
+  function codeWrap() {
+    const input = document.getElementById('dateShowCodeNew');
     return input ? input.closest('.ds-inputwrap') : null;
   }
 
@@ -111,74 +126,69 @@
   function restorePrimaryButtons() {
     clearSwipeTimers();
     submitLock = false;
-    ['new', 'back'].forEach((kind) => {
-      const btn = primaryBtn(kind);
-      if (btn) {
-        btn.disabled = false;
-        const label = btn.querySelector('span');
-        if (label) label.textContent = originalPrimaryLabel(kind);
-        else btn.textContent = originalPrimaryLabel(kind);
-      }
-      const wrap = codeWrap(kind);
-      if (wrap) wrap.classList.remove('is-swiping');
-    });
+    const btn = primaryBtn();
+    if (btn) {
+      btn.disabled = false;
+      const label = btn.querySelector('span');
+      if (label) label.textContent = PRIMARY_LABEL;
+      else btn.textContent = PRIMARY_LABEL;
+    }
+    const wrap = codeWrap();
+    if (wrap) wrap.classList.remove('is-swiping');
   }
 
-  function buildJumpUrl(code, name, tab) {
+  function buildJumpUrl(code, name) {
+    const tab = name ? 'first' : 'return';
     const params = new URLSearchParams();
     params.set('code', code);
-    if (tab === 'first' && name) params.set('name', name);
+    if (name) params.set('name', name);
     params.set('autostart', '1');
     params.set('theme', currentTheme());
     params.set('tab', tab);
     return JUMP_ORIGIN + '?' + params.toString();
   }
 
-  function startSwipeAndJump(kind, url) {
-    const btn = primaryBtn(kind);
+  function startSwipeAndJump(code, url) {
+    const btn = primaryBtn();
     submitLock = true;
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (btn) btn.disabled = true;
-    const wrap = codeWrap(kind);
+    const wrap = codeWrap();
     if (wrap) {
       wrap.classList.remove('is-swiping');
       void wrap.offsetWidth;
       wrap.classList.add('is-swiping');
     }
     swipeTimers.push(setTimeout(() => {
+      rememberCheckin(code);
       window.location.href = url;
     }, reduceMotion ? 60 : SWIPE_MS));
   }
 
-  function validateAndJump(kind) {
+  function validateAndJump() {
     if (submitLock) return;
-    const isBack = kind === 'back';
-    const codeInput = document.getElementById(isBack ? 'dateShowCodeBack' : 'dateShowCodeNew');
-    const errId = isBack ? 'dateShowErrBack' : 'dateShowErrNew';
+    const codeInput = document.getElementById('dateShowCodeNew');
+    const nick = document.getElementById('dateShowNick');
     const code = formatRoomCode(codeInput.value);
     codeInput.value = code;
     if (!code) {
-      showError(errId, '先把房卡号填上哦');
+      showError('先把房卡号填上哦');
       codeInput.focus();
       return;
     }
     if (!CODE_RE.test(code)) {
-      showError(errId, '这张房卡没能打开门，再检查一下～');
+      showError('这张房卡没能打开门，再检查一下～');
       codeInput.focus();
       return;
     }
-    let name = '';
-    if (!isBack) {
-      const nick = document.getElementById('dateShowNick');
-      name = (nick.value || '').trim();
-      if (!name) {
-        showError(errId, '先写下你的名字');
-        nick.focus();
-        return;
-      }
+    const name = ((nick && nick.value) || '').trim();
+    if (name.length > 12) {
+      showError('名字最多 12 个字');
+      nick.focus();
+      return;
     }
     clearErrors();
-    startSwipeAndJump(isBack ? 'back' : 'new', buildJumpUrl(code, name, isBack ? 'return' : 'first'));
+    startSwipeAndJump(code, buildJumpUrl(code, name));
   }
 
   function focusables() {
@@ -188,7 +198,12 @@
       .filter((el) => !el.disabled && !el.closest('[hidden]') && el.offsetParent !== null);
   }
 
-  function openDateShowCheckin() {
+  function openDateShowCheckin(opts) {
+    const force = !!(opts && opts.force) || queryFlag('forceDateshowModal');
+    if (!force && readCheckin()) {
+      window.location.href = JUMP_ORIGIN + '?theme=' + encodeURIComponent(currentTheme());
+      return;
+    }
     const mask = maskEl();
     const modal = modalEl();
     if (!mask || !modal) return;
@@ -203,7 +218,6 @@
     liftThemePill();
     const mld = document.getElementById('mobileLookDossier');
     if (mld) mld.classList.remove('show');
-    setTab('new');
     setTimeout(() => {
       const first = document.getElementById('dateShowCodeNew');
       const body = modal.querySelector('.ds-modal-body');
@@ -238,6 +252,9 @@
 
   window.openDateShowCheckin = openDateShowCheckin;
   window.closeDateShowCheckin = closeDateShowCheckin;
+  window.__openDateShowModal = function (opts) {
+    openDateShowCheckin(opts || { force: true });
+  };
 
   function bind() {
     const mask = maskEl();
@@ -254,10 +271,6 @@
     modal.addEventListener('click', (e) => e.stopPropagation());
     document.getElementById('dateShowClose').addEventListener('click', closeDateShowCheckin);
 
-    modal.querySelectorAll('.ds-tab').forEach((btn) => {
-      btn.addEventListener('click', () => setTab(btn.getAttribute('data-tab')));
-    });
-
     modal.querySelectorAll('.ds-code').forEach((inp) => {
       inp.addEventListener('input', () => {
         const start = inp.selectionStart;
@@ -273,11 +286,7 @@
 
     document.getElementById('dateShowFormNew').addEventListener('submit', (e) => {
       e.preventDefault();
-      validateAndJump('new');
-    });
-    document.getElementById('dateShowFormBack').addEventListener('submit', (e) => {
-      e.preventDefault();
-      validateAndJump('back');
+      validateAndJump();
     });
 
     window.addEventListener('pageshow', () => {
@@ -304,6 +313,11 @@
         first.focus();
       }
     });
+
+    if (queryFlag('dateshow_reset')) {
+      clearCheckin();
+      openDateShowCheckin({ force: true });
+    }
   }
 
   if (document.readyState === 'loading') {

@@ -282,44 +282,7 @@ body[data-theme="night"] .ds-modal .ds-close {
   color: #F7F1EB;
 }
 
-.ds-modal .ds-tabs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  padding: 4px;
-  background: rgba(200, 67, 109, 0.075);
-  border: 1px solid rgba(200, 67, 109, 0.13);
-  border-radius: 12px;
-  margin-top: 21px;
-  margin-bottom: 18px;
-  gap: 4px;
-}
-body[data-theme="night"] .ds-modal .ds-tabs {
-  background: rgba(5, 11, 23, 0.42);
-  border-color: rgba(242, 184, 102, 0.18);
-}
-.ds-modal .ds-tab {
-  border: 0;
-  background: transparent;
-  border-radius: 9px;
-  height: 34px;
-  color: #80566A;
-  font-size: 13px;
-  cursor: pointer;
-  font-family: inherit;
-}
-.ds-modal .ds-tab.active {
-  background: #FFFDFD;
-  color: #B83763;
-  font-weight: 700;
-  box-shadow: 0 1px 5px rgba(130, 50, 76, 0.13);
-}
-body[data-theme="night"] .ds-modal .ds-tab { color: #C6CDD8; }
-body[data-theme="night"] .ds-modal .ds-tab.active {
-  background: linear-gradient(rgba(247, 241, 235, 0.10), rgba(247, 241, 235, 0.10)), #263A59;
-  color: #F7F1EB;
-  box-shadow: inset 0 0 0 1px rgba(242, 184, 102, 0.25);
-}
-
+.ds-modal .ds-form { margin-top: 16px; }
 .ds-modal .ds-field { display: block; margin-bottom: 13px; }
 .ds-modal .ds-field > span {
   display: block;
@@ -557,13 +520,6 @@ body[data-theme="night"] .ds-modal .ds-buy {
   margin-top: 13px;
 }
 body[data-theme="night"] .ds-modal .ds-foot { color: #BBC4D2; }
-.ds-modal .backcopy {
-  font-size: 12px;
-  line-height: 1.7;
-  color: #79485B;
-  margin-bottom: 15px;
-}
-body[data-theme="night"] .ds-modal .backcopy { color: #D9DDE5; }
 .ds-modal [hidden] { display: none !important; }
 
 .ds-modal .snow-overlay {
@@ -635,12 +591,7 @@ body[data-theme="night"] .ds-modal .snow-overlay { display: block; }
     margin-top: 6px;
     gap: 7px;
   }
-  .ds-modal .ds-tabs {
-    margin-top: 12px;
-    margin-bottom: 11px;
-    padding: 3px;
-  }
-  .ds-modal .ds-tab { height: 32px; font-size: 12.5px; }
+  .ds-modal .ds-form { margin-top: 12px; }
   .ds-modal .ds-field { margin-bottom: 9px; }
   .ds-modal .ds-field > span { margin-bottom: 4px; font-size: 11.5px; }
   .ds-modal .ds-inputwrap { height: 40px; }
@@ -659,7 +610,6 @@ body[data-theme="night"] .ds-modal .snow-overlay { display: block; }
     font-size: 10px;
     line-height: 1.4;
   }
-  .ds-modal .backcopy { margin-bottom: 10px; line-height: 1.55; font-size: 11.5px; text-wrap: pretty; }
 }
 @media (max-height: 680px) {
   .ds-mask {
@@ -679,8 +629,7 @@ body[data-theme="night"] .ds-modal .snow-overlay { display: block; }
   .ds-modal .v4-titles h1 { font-size: 25px; }
   .ds-modal .v4-titles .v4-secondary { font-size: 14px; margin-top: 3px; }
   .ds-modal .v4-titles .v4-tagline { font-size: 11px; margin-top: 5px; }
-  .ds-modal .ds-tabs { margin-top: 10px; margin-bottom: 9px; }
-  .ds-modal .ds-tab { height: 30px; }
+  .ds-modal .ds-form { margin-top: 10px; }
   .ds-modal .ds-field { margin-bottom: 8px; }
   .ds-modal .ds-inputwrap { height: 38px; }
   .ds-modal .ds-card-slot { height: 42px; }
