@@ -2,7 +2,7 @@
 export const LOCAL_EPISODES = [
   {
     "id": "new-vlog-peptalk-c2",
-    "number": "EP 176",
+    "number": "EP 177",
     "title": "聚焦当下的力量：用每日坚持积攒人生底气",
     "speaker": "Pep Talk",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -227,9 +227,9 @@ export const LOCAL_EPISODES = [
         "id": 13,
         "speaker": "Pep Talk",
         "start": 55.05,
-        "end": 62.61,
-        "en": "I just have to focus on my power in the now, to just show up, to",
-        "zh": "我只需要专注于当下的力量，只管行动起来，去",
+        "end": 68.48,
+        "en": "I just have to focus on my power in the now, to just show up, to add that one, that one session, that one streak to my day.",
+        "zh": "我只需要专注于当下的力量，只管行动起来，去为我的一天加上这一个‘1’，加上这一次练习、这一天的连续打卡。",
         "highlights": [
           {
             "text": "focus on",
@@ -240,31 +240,16 @@ export const LOCAL_EPISODES = [
             "text": "power in the now",
             "key": "当下的力量",
             "chip": "gold"
+          },
+          {
+            "text": "session",
+            "key": "一次练习/时段",
+            "chip": "pink"
           }
         ]
       },
       {
         "id": 14,
-        "speaker": "Pep Talk",
-        "start": 62.61,
-        "end": 68.48,
-        "en": "add that one, that one session, that one streak to my day.",
-        "zh": "为我的一天加上这一个‘1’，加上这一次练习、这一天的连续打卡。",
-        "highlights": [
-          {
-            "text": "session",
-            "key": "一次练习/时段",
-            "chip": "pink"
-          },
-          {
-            "text": "streak",
-            "key": "连续打卡记录",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 15,
         "speaker": "Pep Talk",
         "start": 69.21,
         "end": 77.12,
@@ -279,7 +264,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Pep Talk",
         "start": 78.89,
         "end": 81.8,
@@ -294,7 +279,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Pep Talk",
         "start": 82.29,
         "end": 85.88,
@@ -309,7 +294,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Pep Talk",
         "start": 87.05,
         "end": 95.2,
@@ -329,7 +314,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Pep Talk",
         "start": 96.17,
         "end": 97.97,
@@ -344,7 +329,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Pep Talk",
         "start": 97.97,
         "end": 99.4,
@@ -359,7 +344,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 20,
         "speaker": "Pep Talk",
         "start": 100.61,
         "end": 102.77,
@@ -374,7 +359,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 21,
         "speaker": "Pep Talk",
         "start": 102.77,
         "end": 105.12,
@@ -389,7 +374,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "speaker": "Pep Talk",
         "start": 106.85,
         "end": 108.73,
@@ -404,7 +389,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 23,
         "speaker": "Pep Talk",
         "start": 108.73,
         "end": 110.89,
@@ -419,7 +404,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 24,
         "speaker": "Pep Talk",
         "start": 110.89,
         "end": 113.13,
@@ -434,7 +419,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 25,
         "speaker": "Pep Talk",
         "start": 113.13,
         "end": 115.73,
@@ -449,7 +434,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 26,
         "speaker": "Pep Talk",
         "start": 115.73,
         "end": 118.32,
@@ -468,7 +453,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-peptalk-c1",
-    "number": "EP 175",
+    "number": "EP 176",
     "title": "没动力时听一听：迈出第一步的复利力量",
     "speaker": "Pep Talk",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -543,9 +528,9 @@ export const LOCAL_EPISODES = [
         "id": 4,
         "speaker": "Pep Talk",
         "start": 10.53,
-        "end": 18.21,
-        "en": "Show up regardless, no matter the circumstances, no matter how you're feeling, no matter how",
-        "zh": "无论如何都要去行动，不管环境如何，不管你今天心情怎样，也不管",
+        "end": 25.92,
+        "en": "Show up regardless, no matter the circumstances, no matter how you're feeling, no matter how easy or how difficult it may be today to carve out that space and make that time to show up.",
+        "zh": "无论如何都要去行动，不管环境如何，不管你今天心情怎样，也不管今天腾出空间、挤出时间去开始行动这件事，对你来说是容易还是艰难。",
         "highlights": [
           {
             "text": "regardless",
@@ -556,31 +541,16 @@ export const LOCAL_EPISODES = [
             "text": "no matter the circumstances",
             "key": "无论处境如何",
             "chip": "gold"
+          },
+          {
+            "text": "carve out that space",
+            "key": "挤出那块空间/余地",
+            "chip": "pink"
           }
         ]
       },
       {
         "id": 5,
-        "speaker": "Pep Talk",
-        "start": 18.21,
-        "end": 25.92,
-        "en": "easy or how difficult it may be today to carve out that space and make that time to show up.",
-        "zh": "今天腾出空间、挤出时间去开始行动这件事，对你来说是容易还是艰难。",
-        "highlights": [
-          {
-            "text": "carve out that space",
-            "key": "挤出那块空间/余地",
-            "chip": "pink"
-          },
-          {
-            "text": "make that time",
-            "key": "腾出时间",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 6,
         "speaker": "Pep Talk",
         "start": 26.67,
         "end": 28.91,
@@ -595,7 +565,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "speaker": "Pep Talk",
         "start": 28.91,
         "end": 35.02,
@@ -615,12 +585,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "Pep Talk",
         "start": 36.35,
-        "end": 44.15,
-        "en": "Every small action that you take, every choice that you make to show up, to move even just one step",
-        "zh": "你采取的每一个微小行动，你做出的每一次开始行动的选择，哪怕只是朝着目标迈出哪怕一步",
+        "end": 48.18,
+        "en": "Every small action that you take, every choice that you make to show up, to move even just one step towards your desired direction is infinitely powerful.",
+        "zh": "你采取的每一个微小行动，你做出的每一次开始行动的选择，哪怕只是朝着目标迈出哪怕一步走向你向往的方向，都蕴含着无限的力量。",
         "highlights": [
           {
             "text": "small action",
@@ -631,31 +601,16 @@ export const LOCAL_EPISODES = [
             "text": "one step",
             "key": "一小步",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "speaker": "Pep Talk",
-        "start": 44.15,
-        "end": 48.18,
-        "en": "towards your desired direction is infinitely powerful.",
-        "zh": "走向你向往的方向，都蕴含着无限的力量。",
-        "highlights": [
+          },
           {
             "text": "desired direction",
             "key": "心之所向的方向",
             "chip": "teal"
-          },
-          {
-            "text": "infinitely powerful",
-            "key": "拥有无限力量",
-            "chip": "gold"
           }
         ]
       },
       {
-        "id": 10,
+        "id": 8,
         "speaker": "Pep Talk",
         "start": 49.19,
         "end": 52.79,
@@ -670,7 +625,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 9,
         "speaker": "Pep Talk",
         "start": 52.79,
         "end": 60.22,
@@ -690,12 +645,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "speaker": "Pep Talk",
         "start": 60.77,
-        "end": 68.46,
-        "en": "The potential of that number, if you continue consistently adding one step after one step after one step,",
-        "zh": "只要你持续不断地迈出一步、再一步、又一步，这个数字背后的潜力",
+        "end": 73.3,
+        "en": "The potential of that number, if you continue consistently adding one step after one step after one step, is infinite. Now, consider adding up zeros.",
+        "zh": "只要你持续不断地迈出一步、再一步、又一步，这个数字背后的潜力是无穷无尽的。现在，试着想想把零加在一起会怎样。",
         "highlights": [
           {
             "text": "potential",
@@ -706,17 +661,7 @@ export const LOCAL_EPISODES = [
             "text": "one step after one step",
             "key": "一步接一步地",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "speaker": "Pep Talk",
-        "start": 69.03,
-        "end": 73.3,
-        "en": "is infinite. Now, consider adding up zeros.",
-        "zh": "是无穷无尽的。现在，试着想想把零加在一起会怎样。",
-        "highlights": [
+          },
           {
             "text": "infinite",
             "key": "无限的/无穷的",
@@ -725,7 +670,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 11,
         "speaker": "Pep Talk",
         "start": 74.13,
         "end": 82.37,
@@ -745,7 +690,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 12,
         "speaker": "Pep Talk",
         "start": 82.37,
         "end": 87.64,
@@ -765,7 +710,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 13,
         "speaker": "Pep Talk",
         "start": 88.33,
         "end": 91.97,
@@ -780,7 +725,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 14,
         "speaker": "Pep Talk",
         "start": 91.97,
         "end": 94.61,
@@ -795,7 +740,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 15,
         "speaker": "Pep Talk",
         "start": 94.61,
         "end": 97.6,
@@ -810,12 +755,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 16,
         "speaker": "Pep Talk",
         "start": 98.29,
-        "end": 106.33,
-        "en": "It's a choice, a simple shift in your mind, a simple decision in the moment,",
-        "zh": "这只是一种选择，是你思维里一次简单的切换，是你在当下做出的一个小决定，",
+        "end": 110.69,
+        "en": "It's a choice, a simple shift in your mind, a simple decision in the moment, telling yourself, 'I'm showing up.' I'm doing this today.",
+        "zh": "这只是一种选择，是你思维里一次简单的切换，是你在当下做出的一个小决定，告诉自己：‘我要开始行动了。’我今天就要做这件事。",
         "highlights": [
           {
             "text": "shift in your mind",
@@ -826,17 +771,7 @@ export const LOCAL_EPISODES = [
             "text": "in the moment",
             "key": "在当下这一刻",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "speaker": "Pep Talk",
-        "start": 106.33,
-        "end": 109.09,
-        "en": "telling yourself, 'I'm showing up.'",
-        "zh": "告诉自己：‘我要开始行动了。’",
-        "highlights": [
+          },
           {
             "text": "telling yourself",
             "key": "告诉自己",
@@ -845,22 +780,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
-        "speaker": "Pep Talk",
-        "start": 109.09,
-        "end": 110.69,
-        "en": "I'm doing this today.",
-        "zh": "我今天就要做这件事。",
-        "highlights": [
-          {
-            "text": "doing this today",
-            "key": "今天就做这件事",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 22,
+        "id": 17,
         "speaker": "Pep Talk",
         "start": 110.69,
         "end": 112.93,
@@ -875,7 +795,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 18,
         "speaker": "Pep Talk",
         "start": 112.93,
         "end": 118.98,
@@ -895,7 +815,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 19,
         "speaker": "Pep Talk",
         "start": 118.98,
         "end": 121.65,
@@ -915,7 +835,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 20,
         "speaker": "Pep Talk",
         "start": 122.9,
         "end": 123.45,
@@ -930,7 +850,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 21,
         "speaker": "Pep Talk",
         "start": 124.38,
         "end": 129.66,
@@ -945,7 +865,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 22,
         "speaker": "Pep Talk",
         "start": 129.66,
         "end": 135.89,
@@ -960,7 +880,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 23,
         "speaker": "Pep Talk",
         "start": 136.58,
         "end": 144.34,
@@ -984,7 +904,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-home-c4",
-    "number": "EP 174",
+    "number": "EP 175",
     "title": "关掉镜头慢慢布置：家居改造与生活沉淀的反思",
     "speaker": "Home Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -1024,25 +944,15 @@ export const LOCAL_EPISODES = [
         "id": 2,
         "speaker": "Home Vlog",
         "start": 6.97,
-        "end": 15.13,
-        "en": "And I finally learned probably the most important lesson I learned while decorating this house, which was",
-        "zh": "我也终于领悟到了装修布置这栋房子期间学到的最重要一课，那就是",
+        "end": 22.32,
+        "en": "And I finally learned probably the most important lesson I learned while decorating this house, which was basically that I needed to turn off the camera sometimes in order to best problem-solve a space.",
+        "zh": "我也终于领悟到了装修布置这栋房子期间学到的最重要一课，那就是其实有时候我必须关掉相机，才能用最好的状态去解决一个空间的设计难题。",
         "highlights": [
           {
             "text": "important lesson",
             "key": "重要的一课",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "speaker": "Home Vlog",
-        "start": 15.13,
-        "end": 22.32,
-        "en": "basically that I needed to turn off the camera sometimes in order to best problem-solve a space.",
-        "zh": "其实有时候我必须关掉相机，才能用最好的状态去解决一个空间的设计难题。",
-        "highlights": [
+          },
           {
             "text": "turn off the camera",
             "key": "关掉镜头",
@@ -1056,28 +966,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "speaker": "Home Vlog",
         "start": 22.33,
-        "end": 30.33,
-        "en": "There are so many things in a home that really can only be properly problem-solved by, like, living in them and",
-        "zh": "家里有很多细节，真的只有通过实际住进去生活、",
+        "end": 40.17,
+        "en": "There are so many things in a home that really can only be properly problem-solved by, like, living in them and trial and error and thinking about it and sitting on it and roasting on it and tinkering with things and not needing it to be a final result.",
+        "zh": "家里有很多细节，真的只有通过实际住进去生活、不断试错、反复思考、搁置沉淀、反复琢磨、一点点微调，而且不强求它立刻变成一个最终定稿的效果。",
         "highlights": [
           {
             "text": "living in them",
             "key": "在其中实际生活",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "speaker": "Home Vlog",
-        "start": 30.33,
-        "end": 38.49,
-        "en": "trial and error and thinking about it and sitting on it and roasting on it and tinkering with things and not needing it to be",
-        "zh": "不断试错、反复思考、搁置沉淀、反复琢磨、一点点微调，而且不强求它立刻变成",
-        "highlights": [
+          },
           {
             "text": "trial and error",
             "key": "反复试错",
@@ -1091,22 +991,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
-        "speaker": "Home Vlog",
-        "start": 38.49,
-        "end": 40.17,
-        "en": "a final result.",
-        "zh": "一个最终定稿的效果。",
-        "highlights": [
-          {
-            "text": "final result",
-            "key": "最终结果",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 7,
+        "id": 4,
         "speaker": "Home Vlog",
         "start": 40.17,
         "end": 44.48,
@@ -1121,7 +1006,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 5,
         "speaker": "Home Vlog",
         "start": 44.81,
         "end": 48.97,
@@ -1141,12 +1026,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 6,
         "speaker": "Home Vlog",
         "start": 48.97,
-        "end": 57.21,
-        "en": "And I was finally so pleased with the end result, but I really needed to just, like, shut myself away for a while and just stew",
-        "zh": "最终呈现出来的效果让我非常满意，但我当时真的需要暂时把自己关起来，好好酝酿、",
+        "end": 59.05,
+        "en": "And I was finally so pleased with the end result, but I really needed to just, like, shut myself away for a while and just stew and stew on it.",
+        "zh": "最终呈现出来的效果让我非常满意，但我当时真的需要暂时把自己关起来，好好酝酿、反复琢磨一阵子。",
         "highlights": [
           {
             "text": "pleased with",
@@ -1157,17 +1042,7 @@ export const LOCAL_EPISODES = [
             "text": "shut myself away",
             "key": "暂时把自己隔绝起来",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "speaker": "Home Vlog",
-        "start": 57.21,
-        "end": 59.05,
-        "en": "and stew on it.",
-        "zh": "反复琢磨一阵子。",
-        "highlights": [
+          },
           {
             "text": "stew on it",
             "key": "反复琢磨/纠结思考",
@@ -1176,28 +1051,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 7,
         "speaker": "Home Vlog",
         "start": 59.05,
-        "end": 67.13,
-        "en": "This has been one of my biggest feelings recently is just how limited a design",
-        "zh": "这也是我最近最深的感受之一，就是当你以‘大改造’的形式去拍视频时，设计",
+        "end": 70.57,
+        "en": "This has been one of my biggest feelings recently is just how limited a design is when you're doing it in the format of a makeover.",
+        "zh": "这也是我最近最深的感受之一，就是当你以‘大改造’的形式去拍视频时，设计本身会受到多大的局限。",
         "highlights": [
           {
             "text": "biggest feelings",
             "key": "最深的感受",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "speaker": "Home Vlog",
-        "start": 67.13,
-        "end": 70.57,
-        "en": "is when you're doing it in the format of a makeover.",
-        "zh": "本身会受到多大的局限。",
-        "highlights": [
+          },
           {
             "text": "in the format of",
             "key": "以……的形式",
@@ -1211,7 +1076,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 8,
         "speaker": "Home Vlog",
         "start": 70.57,
         "end": 75.37,
@@ -1226,28 +1091,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 9,
         "speaker": "Home Vlog",
         "start": 75.37,
-        "end": 76.48,
-        "en": "And this is how",
-        "zh": "而这正是",
+        "end": 79.68,
+        "en": "And this is how YouTube video makeovers have to work.",
+        "zh": "而这正是YouTube 家居改造视频不得不遵循的模式。",
         "highlights": [
           {
             "text": "this is how",
             "key": "这就是……的方式",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "speaker": "Home Vlog",
-        "start": 77.53,
-        "end": 79.68,
-        "en": "YouTube video makeovers have to work.",
-        "zh": "YouTube 家居改造视频不得不遵循的模式。",
-        "highlights": [
+          },
           {
             "text": "have to work",
             "key": "不得不这样运作",
@@ -1256,7 +1111,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 10,
         "speaker": "Home Vlog",
         "start": 79.69,
         "end": 81.85,
@@ -1276,28 +1131,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 11,
         "speaker": "Home Vlog",
         "start": 81.85,
-        "end": 89.53,
-        "en": "It's how even, you know, professional interior designers work because they can't just be in your home for years adjusting one picture",
-        "zh": "其实哪怕是专业的室内设计师也是这么工作的，因为他们不可能一连好几年待在你家里，就为了调整一个相框",
+        "end": 93.37,
+        "en": "It's how even, you know, professional interior designers work because they can't just be in your home for years adjusting one picture frame and putting up a new nail and looking at the... It's like you kind of have to get in and out.",
+        "zh": "其实哪怕是专业的室内设计师也是这么工作的，因为他们不可能一连好几年待在你家里，就为了调整一个相框或者多钉一颗钉子、再端详半天……某种程度上你就是得快进快出、按期交付。",
         "highlights": [
           {
             "text": "interior designers",
             "key": "室内设计师",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "speaker": "Home Vlog",
-        "start": 89.53,
-        "end": 93.37,
-        "en": "frame and putting up a new nail and looking at the... It's like you kind of have to get in and out.",
-        "zh": "或者多钉一颗钉子、再端详半天……某种程度上你就是得快进快出、按期交付。",
-        "highlights": [
+          },
           {
             "text": "get in and out",
             "key": "快进快出/迅速完成撤场",
@@ -1306,7 +1151,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 12,
         "speaker": "Home Vlog",
         "start": 93.37,
         "end": 96.16,
@@ -1321,7 +1166,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 13,
         "speaker": "Home Vlog",
         "start": 96.17,
         "end": 98.81,
@@ -1336,7 +1181,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 14,
         "speaker": "Home Vlog",
         "start": 98.81,
         "end": 101.6,
@@ -1351,12 +1196,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 15,
         "speaker": "Home Vlog",
         "start": 101.93,
-        "end": 109.45,
-        "en": "And I feel that it falls so short of the ideal of living in your home, layering over time, adding one",
-        "zh": "但我总觉得它离理想状态还差很远——理想的家应该是住进去之后随着时间慢慢叠加质感，今天添",
+        "end": 115.29,
+        "en": "And I feel that it falls so short of the ideal of living in your home, layering over time, adding one thing, subtracting one thing, trying one thing, finding it doesn't work, replacing it with something different next year.",
+        "zh": "但我总觉得它离理想状态还差很远——理想的家应该是住进去之后随着时间慢慢叠加质感，今天添一件东西，明天减掉一件东西，试试这个摆法，发现不合适就明年再换成别样的。",
         "highlights": [
           {
             "text": "falls so short of",
@@ -1367,31 +1212,16 @@ export const LOCAL_EPISODES = [
             "text": "layering over time",
             "key": "随时间推移层层叠加",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "speaker": "Home Vlog",
-        "start": 109.45,
-        "end": 115.29,
-        "en": "thing, subtracting one thing, trying one thing, finding it doesn't work, replacing it with something different next year.",
-        "zh": "一件东西，明天减掉一件东西，试试这个摆法，发现不合适就明年再换成别样的。",
-        "highlights": [
+          },
           {
             "text": "subtracting",
             "key": "减去/拿掉",
             "chip": "gold"
-          },
-          {
-            "text": "replacing it with",
-            "key": "把它替换成……",
-            "chip": "pink"
           }
         ]
       },
       {
-        "id": 24,
+        "id": 16,
         "speaker": "Home Vlog",
         "start": 115.29,
         "end": 118.81,
@@ -1406,7 +1236,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 17,
         "speaker": "Home Vlog",
         "start": 118.81,
         "end": 122.41,
@@ -1421,12 +1251,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 18,
         "speaker": "Home Vlog",
         "start": 122.41,
-        "end": 130.33,
-        "en": "So, I experimented with a whole new video format actually, um, in decorating this home where I tried to not film makeovers,",
-        "zh": "所以在布置这个家的过程中，我其实尝试了一种全新的视频形式——尽量不去拍那种一次性大改造，",
+        "end": 132.73,
+        "en": "So, I experimented with a whole new video format actually, um, in decorating this home where I tried to not film makeovers, but film just a bit at a time.",
+        "zh": "所以在布置这个家的过程中，我其实尝试了一种全新的视频形式——尽量不去拍那种一次性大改造，而是每次只记录一小点进展。",
         "highlights": [
           {
             "text": "experimented with",
@@ -1437,17 +1267,7 @@ export const LOCAL_EPISODES = [
             "text": "video format",
             "key": "视频形式",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "speaker": "Home Vlog",
-        "start": 130.33,
-        "end": 132.73,
-        "en": "but film just a bit at a time.",
-        "zh": "而是每次只记录一小点进展。",
-        "highlights": [
+          },
           {
             "text": "a bit at a time",
             "key": "每次一点点",
@@ -1456,7 +1276,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 19,
         "speaker": "Home Vlog",
         "start": 132.73,
         "end": 136.32,
@@ -1471,7 +1291,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 20,
         "speaker": "Home Vlog",
         "start": 136.33,
         "end": 139.85,
@@ -1486,7 +1306,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 21,
         "speaker": "Home Vlog",
         "start": 139.85,
         "end": 141.05,
@@ -1501,7 +1321,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 22,
         "speaker": "Home Vlog",
         "start": 141.05,
         "end": 144.25,
@@ -1516,7 +1336,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 23,
         "speaker": "Home Vlog",
         "start": 144.25,
         "end": 145.36,
@@ -1529,28 +1349,13 @@ export const LOCAL_EPISODES = [
             "chip": "teal"
           }
         ]
-      },
-      {
-        "id": 33,
-        "speaker": "Home Vlog",
-        "start": 145.45,
-        "end": 146.8,
-        "en": "And I'm kind of continually",
-        "zh": "而我也一直在持续",
-        "highlights": [
-          {
-            "text": "continually",
-            "key": "持续不断地",
-            "chip": "gold"
-          }
-        ]
       }
     ],
     "hlsUrl": "./content/hls/new-vlog-home-c4/master.m3u8"
   },
   {
     "id": "new-vlog-home-c3",
-    "number": "EP 173",
+    "number": "EP 174",
     "title": "极简底妆与法式光泽：日常爱用护肤彩妆分享",
     "speaker": "Home Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -1730,9 +1535,9 @@ export const LOCAL_EPISODES = [
         "id": 11,
         "speaker": "Home Vlog",
         "start": 38.89,
-        "end": 46.72,
-        "en": "Hack. I think anybody who has less than perfect skin knows the vicious cycle of caking on makeup or foundation and powders",
-        "zh": "实用小技巧！我想皮肤不够完美的人都懂那种恶性循环：拼命往脸上厚涂粉底液和散粉",
+        "end": 52.41,
+        "en": "Hack. I think anybody who has less than perfect skin knows the vicious cycle of caking on makeup or foundation and powders which irritates your skin and then you feel more like you have to wear makeup every day.",
+        "zh": "实用小技巧！我想皮肤不够完美的人都懂那种恶性循环：拼命往脸上厚涂粉底液和散粉结果反而刺激了皮肤，然后你又觉得自己每天更得靠化妆遮盖。",
         "highlights": [
           {
             "text": "vicious cycle",
@@ -1743,17 +1548,7 @@ export const LOCAL_EPISODES = [
             "text": "caking on",
             "key": "厚重涂抹/糊上厚厚一层",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "speaker": "Home Vlog",
-        "start": 46.73,
-        "end": 52.41,
-        "en": "which irritates your skin and then you feel more like you have to wear makeup every day.",
-        "zh": "结果反而刺激了皮肤，然后你又觉得自己每天更得靠化妆遮盖。",
-        "highlights": [
+          },
           {
             "text": "irritates your skin",
             "key": "刺激皮肤",
@@ -1762,7 +1557,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Home Vlog",
         "start": 52.41,
         "end": 56.01,
@@ -1777,7 +1572,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Home Vlog",
         "start": 56.01,
         "end": 59.61,
@@ -1792,7 +1587,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Home Vlog",
         "start": 59.61,
         "end": 61.13,
@@ -1807,7 +1602,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Home Vlog",
         "start": 61.13,
         "end": 62.89,
@@ -1822,7 +1617,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Home Vlog",
         "start": 62.89,
         "end": 65.53,
@@ -1837,12 +1632,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Home Vlog",
         "start": 65.53,
-        "end": 73.13,
-        "en": "I could tell you about how this has vitamin C and aloe vera and blah blah blah, but honestly, I just love the way it makes my skin",
-        "zh": "我大可以跟你们念叨它里面含维生素 C、芦荟之类的成分，但老实说，我单纯就是爱它让我皮肤透出",
+        "end": 83.29,
+        "en": "I could tell you about how this has vitamin C and aloe vera and blah blah blah, but honestly, I just love the way it makes my skin glow. Feeling effortless, preppy, French-chic, air-breeze queen that I want to be in my dreams, and um, and it's good for my",
+        "zh": "我大可以跟你们念叨它里面含维生素 C、芦荟之类的成分，但老实说，我单纯就是爱它让我皮肤透出光泽的样子。整个人感觉毫不费力、学院风又带点法式优雅，像我梦寐以求的那种自带清风感的女王，而且对我的",
         "highlights": [
           {
             "text": "aloe vera",
@@ -1853,17 +1648,7 @@ export const LOCAL_EPISODES = [
             "text": "the way it makes",
             "key": "它带来的那种感觉",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "speaker": "Home Vlog",
-        "start": 73.13,
-        "end": 74.64,
-        "en": "glow. Feeling effortless,",
-        "zh": "光泽的样子。整个人感觉毫不费力、",
-        "highlights": [
+          },
           {
             "text": "effortless",
             "key": "松弛毫不费力的",
@@ -1872,22 +1657,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
-        "speaker": "Home Vlog",
-        "start": 75.77,
-        "end": 83.29,
-        "en": "preppy, French-chic, air-breeze queen that I want to be in my dreams, and um, and it's good for my",
-        "zh": "学院风又带点法式优雅，像我梦寐以求的那种自带清风感的女王，而且对我的",
-        "highlights": [
-          {
-            "text": "French-chic",
-            "key": "法式时髦/法式优雅",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 21,
+        "id": 18,
         "speaker": "Home Vlog",
         "start": 83.29,
         "end": 86.81,
@@ -1902,7 +1672,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 19,
         "speaker": "Home Vlog",
         "start": 86.81,
         "end": 89.2,
@@ -1917,7 +1687,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 20,
         "speaker": "Home Vlog",
         "start": 89.21,
         "end": 92.97,
@@ -1937,12 +1707,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 21,
         "speaker": "Home Vlog",
         "start": 92.97,
-        "end": 100.57,
-        "en": "I don't have a very defined lip line, so I find that I really like to add that lip definition",
-        "zh": "我的唇线本身不太清晰，所以我发现自己特别喜欢把唇形轮廓勾勒得更立体一点",
+        "end": 110.65,
+        "en": "I don't have a very defined lip line, so I find that I really like to add that lip definition and then I go in with the powder pink and it just... I just feel light and glowy and then I get to walk around like this.",
+        "zh": "我的唇线本身不太清晰，所以我发现自己特别喜欢把唇形轮廓勾勒得更立体一点然后再叠加这支浅粉色的唇油，涂完就感觉整个人特别轻盈、水润有光泽，然后就能美美地这样出门逛街了。",
         "highlights": [
           {
             "text": "defined lip line",
@@ -1953,17 +1723,7 @@ export const LOCAL_EPISODES = [
             "text": "lip definition",
             "key": "唇部轮廓立体感",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 25,
-        "speaker": "Home Vlog",
-        "start": 100.57,
-        "end": 108.17,
-        "en": "and then I go in with the powder pink and it just... I just feel light and",
-        "zh": "然后再叠加这支浅粉色的唇油，涂完就感觉整个人特别轻盈、",
-        "highlights": [
+          },
           {
             "text": "powder pink",
             "key": "浅粉色/粉调",
@@ -1972,27 +1732,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
-        "speaker": "Home Vlog",
-        "start": 108.17,
-        "end": 110.65,
-        "en": "glowy and then I get to walk around like this.",
-        "zh": "水润有光泽，然后就能美美地这样出门逛街了。",
-        "highlights": [
-          {
-            "text": "glowy",
-            "key": "水润发光的",
-            "chip": "gold"
-          },
-          {
-            "text": "walk around",
-            "key": "四处走动",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 27,
+        "id": 22,
         "speaker": "Home Vlog",
         "start": 110.65,
         "end": 114.01,
@@ -2012,7 +1752,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 23,
         "speaker": "Home Vlog",
         "start": 114.01,
         "end": 117.45,
@@ -2027,7 +1767,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 24,
         "speaker": "Home Vlog",
         "start": 117.45,
         "end": 118.17,
@@ -2042,7 +1782,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 25,
         "speaker": "Home Vlog",
         "start": 118.17,
         "end": 122.81,
@@ -2062,7 +1802,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 26,
         "speaker": "Home Vlog",
         "start": 122.81,
         "end": 125.93,
@@ -2077,7 +1817,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 27,
         "speaker": "Home Vlog",
         "start": 125.93,
         "end": 133.05,
@@ -2097,7 +1837,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 28,
         "speaker": "Home Vlog",
         "start": 133.05,
         "end": 134.42,
@@ -2112,7 +1852,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 29,
         "speaker": "Home Vlog",
         "start": 134.41,
         "end": 138.32,
@@ -2131,7 +1871,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-home-c2",
-    "number": "EP 172",
+    "number": "EP 173",
     "title": "复古厨房改造大获成功：锅具挂架、瓷砖与新猫成员",
     "speaker": "Home Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -2306,9 +2046,9 @@ export const LOCAL_EPISODES = [
         "id": 11,
         "speaker": "Home Vlog",
         "start": 33.37,
-        "end": 41.77,
-        "en": "So, in the kitchen, finally, I hung up this, like, pot rack that was actually, uh, double-rod",
-        "zh": "于是在厨房里，我终于挂上了这个锅具挂架，它其实就是用双杆",
+        "end": 47.77,
+        "en": "So, in the kitchen, finally, I hung up this, like, pot rack that was actually, uh, double-rod curtain rods. And um, this has worked so incredibly for our storage and functionality.",
+        "zh": "于是在厨房里，我终于挂上了这个锅具挂架，它其实就是用双杆窗帘杆改的。而且呃，这对提升我们的收纳和实用性简直太管用了。",
         "highlights": [
           {
             "text": "hung up",
@@ -2319,31 +2059,16 @@ export const LOCAL_EPISODES = [
             "text": "pot rack",
             "key": "锅具挂架",
             "chip": "teal"
+          },
+          {
+            "text": "curtain rods",
+            "key": "窗帘杆",
+            "chip": "gold"
           }
         ]
       },
       {
         "id": 12,
-        "speaker": "Home Vlog",
-        "start": 41.77,
-        "end": 47.77,
-        "en": "curtain rods. And um, this has worked so incredibly for our storage and functionality.",
-        "zh": "窗帘杆改的。而且呃，这对提升我们的收纳和实用性简直太管用了。",
-        "highlights": [
-          {
-            "text": "curtain rods",
-            "key": "窗帘杆",
-            "chip": "gold"
-          },
-          {
-            "text": "storage and functionality",
-            "key": "收纳与实用性",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 13,
         "speaker": "Home Vlog",
         "start": 47.77,
         "end": 50.09,
@@ -2363,7 +2088,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Home Vlog",
         "start": 50.09,
         "end": 56.73,
@@ -2378,7 +2103,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Home Vlog",
         "start": 56.73,
         "end": 58.09,
@@ -2393,7 +2118,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Home Vlog",
         "start": 58.09,
         "end": 63.61,
@@ -2413,7 +2138,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Home Vlog",
         "start": 63.61,
         "end": 64.41,
@@ -2428,7 +2153,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Home Vlog",
         "start": 64.41,
         "end": 65.13,
@@ -2443,7 +2168,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Home Vlog",
         "start": 65.13,
         "end": 67.2,
@@ -2458,12 +2183,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Home Vlog",
         "start": 67.77,
-        "end": 75.45,
-        "en": "And I did get this, like, custom color peel-and-stick zellige tile designed for the",
-        "zh": "而且我还定制了这种自粘式的摩洛哥手工釉面砖贴纸，专门贴在",
+        "end": 76.0,
+        "en": "And I did get this, like, custom color peel-and-stick zellige tile designed for the backsplash.",
+        "zh": "而且我还定制了这种自粘式的摩洛哥手工釉面砖贴纸，专门贴在灶台防溅墙上。",
         "highlights": [
           {
             "text": "peel-and-stick",
@@ -2474,17 +2199,7 @@ export const LOCAL_EPISODES = [
             "text": "zellige tile",
             "key": "摩洛哥釉面瓷砖",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 21,
-        "speaker": "Home Vlog",
-        "start": 75.45,
-        "end": 76.0,
-        "en": "backsplash.",
-        "zh": "灶台防溅墙上。",
-        "highlights": [
+          },
           {
             "text": "backsplash",
             "key": "灶台防溅挡板/墙面",
@@ -2493,28 +2208,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Home Vlog",
         "start": 77.53,
-        "end": 78.56,
-        "en": "Finally had",
-        "zh": "总算有了",
+        "end": 83.37,
+        "en": "Finally had the inspiration to go with this, like, purply color.",
+        "zh": "总算有了灵感，决定大胆选这种偏紫调的颜色。",
         "highlights": [
           {
             "text": "Finally",
             "key": "终于",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "speaker": "Home Vlog",
-        "start": 79.93,
-        "end": 83.37,
-        "en": "the inspiration to go with this, like, purply color.",
-        "zh": "灵感，决定大胆选这种偏紫调的颜色。",
-        "highlights": [
+          },
           {
             "text": "go with",
             "key": "选择/搭配",
@@ -2523,7 +2228,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 21,
         "speaker": "Home Vlog",
         "start": 83.37,
         "end": 85.37,
@@ -2538,28 +2243,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 22,
         "speaker": "Home Vlog",
         "start": 85.37,
-        "end": 92.89,
-        "en": "I don't know what was going on with me before this moment, but these were like some of the first actual wins I feel like I started having in",
-        "zh": "我也不知道这之前我到底是怎么了，但这些算是我觉得自己在这栋房子里真正迎来的头几场",
+        "end": 95.61,
+        "en": "I don't know what was going on with me before this moment, but these were like some of the first actual wins I feel like I started having in this house. Thank the heavens.",
+        "zh": "我也不知道这之前我到底是怎么了，但这些算是我觉得自己在这栋房子里真正迎来的头几场胜利。谢天谢地。",
         "highlights": [
           {
             "text": "going on with me",
             "key": "我当时怎么回事",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "speaker": "Home Vlog",
-        "start": 92.89,
-        "end": 95.61,
-        "en": "this house. Thank the heavens.",
-        "zh": "胜利。谢天谢地。",
-        "highlights": [
+          },
           {
             "text": "Thank the heavens",
             "key": "谢天谢地",
@@ -2568,7 +2263,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 23,
         "speaker": "Home Vlog",
         "start": 95.61,
         "end": 97.44,
@@ -2583,7 +2278,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 24,
         "speaker": "Home Vlog",
         "start": 99.13,
         "end": 103.04,
@@ -2603,7 +2298,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 25,
         "speaker": "Home Vlog",
         "start": 103.61,
         "end": 107.46,
@@ -2623,7 +2318,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 26,
         "speaker": "Home Vlog",
         "start": 107.61,
         "end": 109.12,
@@ -2638,7 +2333,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 27,
         "speaker": "Home Vlog",
         "start": 109.37,
         "end": 111.13,
@@ -2653,7 +2348,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 28,
         "speaker": "Home Vlog",
         "start": 111.13,
         "end": 116.57,
@@ -2668,28 +2363,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 29,
         "speaker": "Home Vlog",
         "start": 116.57,
-        "end": 118.72,
-        "en": "10,000 points out of 10,",
-        "zh": "十分制的话给它一万分，",
+        "end": 120.48,
+        "en": "10,000 points out of 10, honey.",
+        "zh": "十分制的话给它一万分，小宝贝。",
         "highlights": [
           {
             "text": "points out of 10",
             "key": "满分十分中的得分",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 34,
-        "speaker": "Home Vlog",
-        "start": 119.93,
-        "end": 120.48,
-        "en": "honey.",
-        "zh": "小宝贝。",
-        "highlights": [
+          },
           {
             "text": "honey",
             "key": "亲爱的/小宝贝",
@@ -2698,7 +2383,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 30,
         "speaker": "Home Vlog",
         "start": 121.69,
         "end": 123.68,
@@ -2713,7 +2398,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 31,
         "speaker": "Home Vlog",
         "start": 124.57,
         "end": 127.05,
@@ -2728,12 +2413,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 32,
         "speaker": "Home Vlog",
         "start": 127.05,
-        "end": 134.65,
-        "en": "Thank you. So, now that I had a cat, I thought a fun way to celebrate would be to give the cat a stair runner rug that",
-        "zh": "谢谢啦。于是既然养了猫，我觉得一个好玩的庆祝方式就是给猫买一块楼梯走廊地毯，让",
+        "end": 137.93,
+        "en": "Thank you. So, now that I had a cat, I thought a fun way to celebrate would be to give the cat a stair runner rug that he could dig his claws into and rip up.",
+        "zh": "谢谢啦。于是既然养了猫，我觉得一个好玩的庆祝方式就是给猫买一块楼梯走廊地毯，让它可以尽情把爪子抠进去抓着玩。",
         "highlights": [
           {
             "text": "now that",
@@ -2744,31 +2429,16 @@ export const LOCAL_EPISODES = [
             "text": "stair runner rug",
             "key": "楼梯长条地毯",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "speaker": "Home Vlog",
-        "start": 134.65,
-        "end": 137.93,
-        "en": "he could dig his claws into and rip up.",
-        "zh": "它可以尽情把爪子抠进去抓着玩。",
-        "highlights": [
+          },
           {
             "text": "dig his claws into",
             "key": "把爪子抠进去",
             "chip": "gold"
-          },
-          {
-            "text": "rip up",
-            "key": "抓烂/撕扯",
-            "chip": "pink"
           }
         ]
       },
       {
-        "id": 39,
+        "id": 33,
         "speaker": "Home Vlog",
         "start": 137.93,
         "end": 139.21,
@@ -2783,7 +2453,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 34,
         "speaker": "Home Vlog",
         "start": 139.21,
         "end": 140.65,
@@ -2798,7 +2468,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 35,
         "speaker": "Home Vlog",
         "start": 140.65,
         "end": 146.73,
@@ -2813,7 +2483,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 36,
         "speaker": "Home Vlog",
         "start": 146.73,
         "end": 147.6,
@@ -2832,7 +2502,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-home-c1",
-    "number": "EP 171",
+    "number": "EP 172",
     "title": "入住暗调复古老宅：采光难题与同居收纳磨合",
     "speaker": "Home Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -2912,25 +2582,15 @@ export const LOCAL_EPISODES = [
         "id": 4,
         "speaker": "Home Vlog",
         "start": 18.81,
-        "end": 26.57,
-        "en": "The number of hours I have spent just trying to light this place enough in order to film it has probably taken years",
-        "zh": "光是为了拍视频把这屋子打亮，我花掉的时间大概都能折寿好几年",
+        "end": 33.2,
+        "en": "The number of hours I have spent just trying to light this place enough in order to film it has probably taken years off of my life, not to mention the challenge of trying to beautifully decorate a space that has little to no natural light.",
+        "zh": "光是为了拍视频把这屋子打亮，我花掉的时间大概都能折寿好几年了，更别提要在几乎没有自然光的空间里把它布置得美美的，这挑战有多大了。",
         "highlights": [
           {
             "text": "in order to",
             "key": "为了",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "speaker": "Home Vlog",
-        "start": 26.57,
-        "end": 33.2,
-        "en": "off of my life, not to mention the challenge of trying to beautifully decorate a space that has little to no natural light.",
-        "zh": "了，更别提要在几乎没有自然光的空间里把它布置得美美的，这挑战有多大了。",
-        "highlights": [
+          },
           {
             "text": "not to mention",
             "key": "更不用说",
@@ -2944,7 +2604,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
+        "id": 5,
         "speaker": "Home Vlog",
         "start": 33.21,
         "end": 36.41,
@@ -2964,7 +2624,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "speaker": "Home Vlog",
         "start": 36.41,
         "end": 39.69,
@@ -2979,7 +2639,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "Home Vlog",
         "start": 39.69,
         "end": 40.97,
@@ -2994,7 +2654,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Home Vlog",
         "start": 40.97,
         "end": 42.33,
@@ -3009,7 +2669,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Home Vlog",
         "start": 42.33,
         "end": 43.37,
@@ -3024,7 +2684,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Home Vlog",
         "start": 43.37,
         "end": 47.53,
@@ -3039,7 +2699,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Home Vlog",
         "start": 47.53,
         "end": 49.53,
@@ -3054,7 +2714,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Home Vlog",
         "start": 49.53,
         "end": 54.81,
@@ -3069,7 +2729,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Home Vlog",
         "start": 54.81,
         "end": 57.21,
@@ -3084,7 +2744,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Home Vlog",
         "start": 57.21,
         "end": 62.25,
@@ -3104,7 +2764,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Home Vlog",
         "start": 62.25,
         "end": 63.69,
@@ -3119,7 +2779,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Home Vlog",
         "start": 63.69,
         "end": 65.05,
@@ -3134,12 +2794,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Home Vlog",
         "start": 65.05,
-        "end": 72.65,
-        "en": "And while I'm failing to figure out how to design endless pass-through spaces in the background of all this, I got to figure out how to incorporate my",
-        "zh": "而且就在我连那些没完没了的过道连通空间都还没搞定怎么设计的同时，我还得想办法把我",
+        "end": 75.93,
+        "en": "And while I'm failing to figure out how to design endless pass-through spaces in the background of all this, I got to figure out how to incorporate my lovely fiancé's tragic bachelor decor.",
+        "zh": "而且就在我连那些没完没了的过道连通空间都还没搞定怎么设计的同时，我还得想办法把我亲爱未婚夫那惨不忍睹的单身汉家装风格也融入进来。",
         "highlights": [
           {
             "text": "pass-through spaces",
@@ -3150,31 +2810,16 @@ export const LOCAL_EPISODES = [
             "text": "incorporate",
             "key": "融合/纳入",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "speaker": "Home Vlog",
-        "start": 72.65,
-        "end": 75.93,
-        "en": "lovely fiancé's tragic bachelor decor.",
-        "zh": "亲爱未婚夫那惨不忍睹的单身汉家装风格也融入进来。",
-        "highlights": [
+          },
           {
             "text": "fiancé's",
             "key": "未婚夫的",
             "chip": "pink"
-          },
-          {
-            "text": "bachelor decor",
-            "key": "单身汉式家居装饰",
-            "chip": "teal"
           }
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Home Vlog",
         "start": 75.93,
         "end": 76.49,
@@ -3189,7 +2834,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Home Vlog",
         "start": 76.49,
         "end": 77.29,
@@ -3204,7 +2849,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Home Vlog",
         "start": 77.29,
         "end": 77.93,
@@ -3219,7 +2864,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 21,
         "speaker": "Home Vlog",
         "start": 77.93,
         "end": 78.65,
@@ -3234,7 +2879,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 22,
         "speaker": "Home Vlog",
         "start": 78.65,
         "end": 79.77,
@@ -3249,7 +2894,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "Home Vlog",
         "start": 79.77,
         "end": 81.93,
@@ -3264,7 +2909,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "Home Vlog",
         "start": 81.93,
         "end": 82.48,
@@ -3279,12 +2924,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 25,
         "speaker": "Home Vlog",
         "start": 82.73,
-        "end": 90.0,
-        "en": "So, I got to figure out how to turn this historic windowless basement into something cozy, sexy, vibey, while strategically",
-        "zh": "所以我得想办法把这个毫无窗户的百年老宅‘地下室’改造成温馨、性感又有格调的空间，同时还要讲究策略地",
+        "end": 95.69,
+        "en": "So, I got to figure out how to turn this historic windowless basement into something cozy, sexy, vibey, while strategically integrating/burning Justin's belongings without impairing our relationship.",
+        "zh": "所以我得想办法把这个毫无窗户的百年老宅‘地下室’改造成温馨、性感又有格调的空间，同时还要讲究策略地去融合（或者说暗中销毁）Justin 的那些物品，同时还不能伤了我们俩的感情。",
         "highlights": [
           {
             "text": "vibey",
@@ -3295,17 +2940,7 @@ export const LOCAL_EPISODES = [
             "text": "strategically",
             "key": "巧妙有策略地",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "speaker": "Home Vlog",
-        "start": 90.49,
-        "end": 91.04,
-        "en": "integrating/burning",
-        "zh": "去融合（或者说暗中销毁）",
-        "highlights": [
+          },
           {
             "text": "integrating",
             "key": "融合/整合",
@@ -3314,27 +2949,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
-        "speaker": "Home Vlog",
-        "start": 92.49,
-        "end": 95.69,
-        "en": "Justin's belongings without impairing our relationship.",
-        "zh": "Justin 的那些物品，同时还不能伤了我们俩的感情。",
-        "highlights": [
-          {
-            "text": "belongings",
-            "key": "个人物品",
-            "chip": "pink"
-          },
-          {
-            "text": "impairing our relationship",
-            "key": "损害我们的感情",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 30,
+        "id": 26,
         "speaker": "Home Vlog",
         "start": 95.69,
         "end": 98.01,
@@ -3349,7 +2964,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 27,
         "speaker": "Home Vlog",
         "start": 98.01,
         "end": 99.85,
@@ -3364,7 +2979,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 28,
         "speaker": "Home Vlog",
         "start": 99.85,
         "end": 103.29,
@@ -3379,7 +2994,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 29,
         "speaker": "Home Vlog",
         "start": 103.29,
         "end": 108.49,
@@ -3399,7 +3014,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 30,
         "speaker": "Home Vlog",
         "start": 108.49,
         "end": 109.69,
@@ -3414,7 +3029,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 31,
         "speaker": "Home Vlog",
         "start": 109.69,
         "end": 110.8,
@@ -3429,7 +3044,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 32,
         "speaker": "Home Vlog",
         "start": 114.01,
         "end": 120.25,
@@ -3449,7 +3064,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 33,
         "speaker": "Home Vlog",
         "start": 120.25,
         "end": 122.97,
@@ -3464,7 +3079,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 34,
         "speaker": "Home Vlog",
         "start": 122.97,
         "end": 124.97,
@@ -3479,7 +3094,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 35,
         "speaker": "Home Vlog",
         "start": 124.97,
         "end": 129.77,
@@ -3499,28 +3114,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 36,
         "speaker": "Home Vlog",
         "start": 129.77,
-        "end": 137.36,
-        "en": "We needed to do a lot of, like, whose set of pans do we keep and whose, uh",
-        "zh": "我们得做一大堆取舍，比如留谁的那套锅，还有留谁的……呃",
+        "end": 141.93,
+        "en": "We needed to do a lot of, like, whose set of pans do we keep and whose, uh toothbrush holders? I can't think of another item.",
+        "zh": "我们得做一大堆取舍，比如留谁的那套锅，还有留谁的……呃牙刷架？一时半会我想不起别的物件了。",
         "highlights": [
           {
             "text": "set of pans",
             "key": "一套平底锅",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "speaker": "Home Vlog",
-        "start": 138.49,
-        "end": 141.93,
-        "en": "toothbrush holders? I can't think of another item.",
-        "zh": "牙刷架？一时半会我想不起别的物件了。",
-        "highlights": [
+          },
           {
             "text": "toothbrush holders",
             "key": "牙刷架",
@@ -3534,7 +3139,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 37,
         "speaker": "Home Vlog",
         "start": 141.93,
         "end": 144.81,
@@ -3549,7 +3154,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 38,
         "speaker": "Home Vlog",
         "start": 144.81,
         "end": 146.73,
@@ -3568,7 +3173,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-xmas26-c4",
-    "number": "EP 170",
+    "number": "EP 171",
     "title": "圣诞暖心礼物：香薰煮锅、手工刺绣与回忆录食谱",
     "speaker": "Holiday Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -3668,9 +3273,9 @@ export const LOCAL_EPISODES = [
         "id": 6,
         "speaker": "Holiday Vlog",
         "start": 15.52,
-        "end": 23.45,
-        "en": "I feel like that's such a fun thing to just have on, especially if I have people over and like I just want something like nice and cozy and smelling",
-        "zh": "我觉得在家里一直小火煮着特别有仪式感，尤其是有朋友来家里做客，想让屋里暖融融的、闻起来",
+        "end": 24.25,
+        "en": "I feel like that's such a fun thing to just have on, especially if I have people over and like I just want something like nice and cozy and smelling good in my home.",
+        "zh": "我觉得在家里一直小火煮着特别有仪式感，尤其是有朋友来家里做客，想让屋里暖融融的、闻起来香香的时候。",
         "highlights": [
           {
             "text": "have people over",
@@ -3681,17 +3286,7 @@ export const LOCAL_EPISODES = [
             "text": "nice and cozy",
             "key": "温馨舒适",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "speaker": "Holiday Vlog",
-        "start": 23.45,
-        "end": 24.25,
-        "en": "good in my home.",
-        "zh": "香香的时候。",
-        "highlights": [
+          },
           {
             "text": "in my home",
             "key": "在自己家里",
@@ -3700,7 +3295,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "Holiday Vlog",
         "start": 24.25,
         "end": 28.88,
@@ -3715,7 +3310,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Holiday Vlog",
         "start": 28.88,
         "end": 31.2,
@@ -3730,28 +3325,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Holiday Vlog",
         "start": 31.21,
-        "end": 38.73,
-        "en": "It says on here that when you're done with it, you can strain the liquid and add honey and drink it for an",
-        "zh": "上面写着，等煮完之后，你可以把汤汁过滤出来，加点蜂蜜当成",
+        "end": 40.08,
+        "en": "It says on here that when you're done with it, you can strain the liquid and add honey and drink it for an immune-boosting tea.",
+        "zh": "上面写着，等煮完之后，你可以把汤汁过滤出来，加点蜂蜜当成增强免疫力的茶饮来喝。",
         "highlights": [
           {
             "text": "strain the liquid",
             "key": "把液体过滤出来",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "speaker": "Holiday Vlog",
-        "start": 38.73,
-        "end": 40.08,
-        "en": "immune-boosting tea.",
-        "zh": "增强免疫力的茶饮来喝。",
-        "highlights": [
+          },
           {
             "text": "immune-boosting",
             "key": "增强免疫力的",
@@ -3760,7 +3345,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "speaker": "Holiday Vlog",
         "start": 40.08,
         "end": 41.76,
@@ -3775,7 +3360,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "speaker": "Holiday Vlog",
         "start": 41.76,
         "end": 43.65,
@@ -3790,7 +3375,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Holiday Vlog",
         "start": 43.65,
         "end": 47.21,
@@ -3805,7 +3390,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Holiday Vlog",
         "start": 47.21,
         "end": 49.63,
@@ -3820,7 +3405,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Holiday Vlog",
         "start": 49.65,
         "end": 53.05,
@@ -3835,7 +3420,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Holiday Vlog",
         "start": 53.52,
         "end": 54.36,
@@ -3850,7 +3435,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Holiday Vlog",
         "start": 54.36,
         "end": 58.76,
@@ -3865,7 +3450,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Holiday Vlog",
         "start": 58.76,
         "end": 62.04,
@@ -3880,7 +3465,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Holiday Vlog",
         "start": 62.04,
         "end": 67.52,
@@ -3895,7 +3480,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Holiday Vlog",
         "start": 67.52,
         "end": 72.08,
@@ -3910,7 +3495,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Holiday Vlog",
         "start": 72.08,
         "end": 73.17,
@@ -3925,7 +3510,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 21,
         "speaker": "Holiday Vlog",
         "start": 73.17,
         "end": 74.19,
@@ -3940,7 +3525,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 22,
         "speaker": "Holiday Vlog",
         "start": 74.19,
         "end": 78.96,
@@ -3955,7 +3540,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "Holiday Vlog",
         "start": 78.95,
         "end": 83.42,
@@ -3975,28 +3560,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "Holiday Vlog",
         "start": 84.19,
-        "end": 91.79,
-        "en": "And I don't know how exactly I'm getting that home because it is heavy, but I love it so much and it will be coming home to",
-        "zh": "而且我还没想好到底怎么把它运回我家，因为它真的很沉，但我实在太喜欢了，无论如何我都会想办法把它",
+        "end": 92.79,
+        "en": "And I don't know how exactly I'm getting that home because it is heavy, but I love it so much and it will be coming home to me some way, somehow.",
+        "zh": "而且我还没想好到底怎么把它运回我家，因为它真的很沉，但我实在太喜欢了，无论如何我都会想办法把它带回自己家的。",
         "highlights": [
           {
             "text": "getting that home",
             "key": "把那个带回家",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "speaker": "Holiday Vlog",
-        "start": 91.79,
-        "end": 92.79,
-        "en": "me some way, somehow.",
-        "zh": "带回自己家的。",
-        "highlights": [
+          },
           {
             "text": "some way, somehow",
             "key": "千方百计/总会有办法",
@@ -4005,7 +3580,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 25,
         "speaker": "Holiday Vlog",
         "start": 92.79,
         "end": 98.39,
@@ -4025,7 +3600,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 26,
         "speaker": "Holiday Vlog",
         "start": 98.39,
         "end": 100.67,
@@ -4040,7 +3615,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 100.67,
         "end": 102.26,
@@ -4055,7 +3630,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 28,
         "speaker": "Holiday Vlog",
         "start": 102.27,
         "end": 103.51,
@@ -4070,7 +3645,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 29,
         "speaker": "Holiday Vlog",
         "start": 103.51,
         "end": 104.27,
@@ -4085,7 +3660,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 30,
         "speaker": "Holiday Vlog",
         "start": 104.27,
         "end": 106.03,
@@ -4105,7 +3680,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 31,
         "speaker": "Holiday Vlog",
         "start": 106.03,
         "end": 109.87,
@@ -4120,12 +3695,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 32,
         "speaker": "Holiday Vlog",
         "start": 109.87,
-        "end": 117.56,
-        "en": "I love getting a craft or an activity on Christmas that I can either do, like, while I'm home or just like have something fun to do and look forward to",
-        "zh": "我很喜欢在圣诞节收到这种手工或消遣活动类礼物，要么在老家过节时就能动手做，要么至少有个好玩的事可以期待着",
+        "end": 117.87,
+        "en": "I love getting a craft or an activity on Christmas that I can either do, like, while I'm home or just like have something fun to do and look forward to when I get back.",
+        "zh": "我很喜欢在圣诞节收到这种手工或消遣活动类礼物，要么在老家过节时就能动手做，要么至少有个好玩的事可以期待着等回去以后慢慢做。",
         "highlights": [
           {
             "text": "craft or an activity",
@@ -4136,17 +3711,7 @@ export const LOCAL_EPISODES = [
             "text": "look forward to",
             "key": "期待去做",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 36,
-        "speaker": "Holiday Vlog",
-        "start": 117.39,
-        "end": 117.87,
-        "en": "when I get back.",
-        "zh": "等回去以后慢慢做。",
-        "highlights": [
+          },
           {
             "text": "get back",
             "key": "回去/回来",
@@ -4155,7 +3720,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 33,
         "speaker": "Holiday Vlog",
         "start": 117.87,
         "end": 120.39,
@@ -4175,7 +3740,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 34,
         "speaker": "Holiday Vlog",
         "start": 120.39,
         "end": 124.15,
@@ -4195,7 +3760,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 35,
         "speaker": "Holiday Vlog",
         "start": 124.15,
         "end": 130.83,
@@ -4215,7 +3780,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 36,
         "speaker": "Holiday Vlog",
         "start": 130.83,
         "end": 133.15,
@@ -4230,7 +3795,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 37,
         "speaker": "Holiday Vlog",
         "start": 133.15,
         "end": 135.62,
@@ -4245,7 +3810,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 38,
         "speaker": "Holiday Vlog",
         "start": 135.63,
         "end": 136.19,
@@ -4260,7 +3825,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 39,
         "speaker": "Holiday Vlog",
         "start": 136.19,
         "end": 137.03,
@@ -4275,7 +3840,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 44,
+        "id": 40,
         "speaker": "Holiday Vlog",
         "start": 137.03,
         "end": 140.43,
@@ -4290,7 +3855,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 45,
+        "id": 41,
         "speaker": "Holiday Vlog",
         "start": 140.43,
         "end": 145.08,
@@ -4310,7 +3875,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 46,
+        "id": 42,
         "speaker": "Holiday Vlog",
         "start": 144.99,
         "end": 148.67,
@@ -4334,7 +3899,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-xmas26-c3",
-    "number": "EP 169",
+    "number": "EP 170",
     "title": "圣诞礼物开箱：袜子、皇后乐队T恤与护发好物",
     "speaker": "Holiday Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -4424,25 +3989,15 @@ export const LOCAL_EPISODES = [
         "id": 5,
         "speaker": "Holiday Vlog",
         "start": 15.13,
-        "end": 16.04,
-        "en": "They're like this",
-        "zh": "它们的长度大概到这个",
+        "end": 19.81,
+        "en": "They're like this height, and I really, really like these ones.",
+        "zh": "它们的长度大概到这个高度，我真的非常非常喜欢这几双。",
         "highlights": [
           {
             "text": "like this",
             "key": "大概像这样",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "speaker": "Holiday Vlog",
-        "start": 17.01,
-        "end": 19.81,
-        "en": "height, and I really, really like these ones.",
-        "zh": "高度，我真的非常非常喜欢这几双。",
-        "highlights": [
+          },
           {
             "text": "really, really like",
             "key": "真的超级喜欢",
@@ -4451,7 +4006,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "speaker": "Holiday Vlog",
         "start": 19.81,
         "end": 22.72,
@@ -4466,7 +4021,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "Holiday Vlog",
         "start": 22.73,
         "end": 24.53,
@@ -4481,7 +4036,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Holiday Vlog",
         "start": 24.53,
         "end": 25.33,
@@ -4496,7 +4051,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Holiday Vlog",
         "start": 25.33,
         "end": 26.73,
@@ -4511,7 +4066,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Holiday Vlog",
         "start": 26.73,
         "end": 30.68,
@@ -4531,7 +4086,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Holiday Vlog",
         "start": 30.69,
         "end": 34.57,
@@ -4546,7 +4101,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Holiday Vlog",
         "start": 34.57,
         "end": 35.53,
@@ -4561,7 +4116,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Holiday Vlog",
         "start": 35.53,
         "end": 36.89,
@@ -4576,7 +4131,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Holiday Vlog",
         "start": 36.89,
         "end": 42.89,
@@ -4591,7 +4146,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Holiday Vlog",
         "start": 42.89,
         "end": 45.33,
@@ -4606,7 +4161,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Holiday Vlog",
         "start": 45.33,
         "end": 46.29,
@@ -4621,7 +4176,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Holiday Vlog",
         "start": 46.29,
         "end": 47.54,
@@ -4636,7 +4191,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Holiday Vlog",
         "start": 47.53,
         "end": 48.17,
@@ -4651,7 +4206,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Holiday Vlog",
         "start": 48.17,
         "end": 49.45,
@@ -4666,7 +4221,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 20,
         "speaker": "Holiday Vlog",
         "start": 49.45,
         "end": 56.85,
@@ -4686,7 +4241,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 21,
         "speaker": "Holiday Vlog",
         "start": 56.85,
         "end": 61.09,
@@ -4701,7 +4256,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "speaker": "Holiday Vlog",
         "start": 61.09,
         "end": 62.01,
@@ -4716,7 +4271,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 23,
         "speaker": "Holiday Vlog",
         "start": 62.01,
         "end": 63.85,
@@ -4731,7 +4286,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 24,
         "speaker": "Holiday Vlog",
         "start": 63.85,
         "end": 65.37,
@@ -4746,7 +4301,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 25,
         "speaker": "Holiday Vlog",
         "start": 65.37,
         "end": 69.57,
@@ -4761,12 +4316,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 26,
         "speaker": "Holiday Vlog",
         "start": 69.57,
-        "end": 77.17,
-        "en": "From what I understand, I have to put this on when my hair is wet, and then I have to use tension, so like a round brush dryer thing, which I",
-        "zh": "据我了解，要在头发湿的时候喷上它，然后配合拉直的张力，就是用那种圆形吹风梳，我自己",
+        "end": 83.97,
+        "en": "From what I understand, I have to put this on when my hair is wet, and then I have to use tension, so like a round brush dryer thing, which I have, to like set it in, and then it's supposed to just, I don't know, humidity sealant, activated by heat, long-lasting.",
+        "zh": "据我了解，要在头发湿的时候喷上它，然后配合拉直的张力，就是用那种圆形吹风梳，我自己正好有一把，用它定型进去，然后它好像就能防潮锁水、遇热激活，效果很持久。",
         "highlights": [
           {
             "text": "From what I understand",
@@ -4777,31 +4332,16 @@ export const LOCAL_EPISODES = [
             "text": "round brush dryer",
             "key": "圆形吹风卷发梳",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "speaker": "Holiday Vlog",
-        "start": 77.17,
-        "end": 83.97,
-        "en": "have, to like set it in, and then it's supposed to just, I don't know, humidity sealant, activated by heat, long-lasting.",
-        "zh": "正好有一把，用它定型进去，然后它好像就能防潮锁水、遇热激活，效果很持久。",
-        "highlights": [
+          },
           {
             "text": "set it in",
             "key": "定型锁住",
             "chip": "pink"
-          },
-          {
-            "text": "activated by heat",
-            "key": "遇热激活",
-            "chip": "teal"
           }
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 83.97,
         "end": 84.8,
@@ -4816,7 +4356,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "Holiday Vlog",
         "start": 84.81,
         "end": 86.29,
@@ -4831,7 +4371,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 29,
         "speaker": "Holiday Vlog",
         "start": 86.29,
         "end": 87.37,
@@ -4846,7 +4386,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 30,
         "speaker": "Holiday Vlog",
         "start": 87.37,
         "end": 90.37,
@@ -4861,12 +4401,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 31,
         "speaker": "Holiday Vlog",
         "start": 90.37,
-        "end": 98.01,
-        "en": "I've never thought to use mousse because it scared me, like washing my hair and then getting right out of the shower and putting product in my freshly washed hair, but right out of the shower, like my",
-        "zh": "我以前从没想过用慕斯，因为总有点抗拒——刚洗完澡出来就在刚洗净的头发上抹定型产品——但每次刚洗完头，我的",
+        "end": 100.65,
+        "en": "I've never thought to use mousse because it scared me, like washing my hair and then getting right out of the shower and putting product in my freshly washed hair, but right out of the shower, like my hair has absolutely no volume.",
+        "zh": "我以前从没想过用慕斯，因为总有点抗拒——刚洗完澡出来就在刚洗净的头发上抹定型产品——但每次刚洗完头，我的头发就完全没有蓬松感。",
         "highlights": [
           {
             "text": "right out of the shower",
@@ -4877,17 +4417,7 @@ export const LOCAL_EPISODES = [
             "text": "freshly washed hair",
             "key": "刚洗净的头发",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 34,
-        "speaker": "Holiday Vlog",
-        "start": 98.01,
-        "end": 100.65,
-        "en": "hair has absolutely no volume.",
-        "zh": "头发就完全没有蓬松感。",
-        "highlights": [
+          },
           {
             "text": "absolutely no volume",
             "key": "毫无蓬松感",
@@ -4896,7 +4426,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 32,
         "speaker": "Holiday Vlog",
         "start": 100.65,
         "end": 102.53,
@@ -4911,7 +4441,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 33,
         "speaker": "Holiday Vlog",
         "start": 102.53,
         "end": 103.69,
@@ -4926,7 +4456,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 34,
         "speaker": "Holiday Vlog",
         "start": 103.69,
         "end": 110.65,
@@ -4946,7 +4476,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 35,
         "speaker": "Holiday Vlog",
         "start": 110.65,
         "end": 112.05,
@@ -4961,7 +4491,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 36,
         "speaker": "Holiday Vlog",
         "start": 112.05,
         "end": 117.01,
@@ -4976,7 +4506,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 37,
         "speaker": "Holiday Vlog",
         "start": 117.01,
         "end": 118.57,
@@ -4991,7 +4521,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 38,
         "speaker": "Holiday Vlog",
         "start": 118.57,
         "end": 120.53,
@@ -5006,7 +4536,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 39,
         "speaker": "Holiday Vlog",
         "start": 120.53,
         "end": 122.25,
@@ -5021,7 +4551,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 40,
         "speaker": "Holiday Vlog",
         "start": 122.25,
         "end": 124.13,
@@ -5036,7 +4566,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 44,
+        "id": 41,
         "speaker": "Holiday Vlog",
         "start": 124.13,
         "end": 125.05,
@@ -5051,7 +4581,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 45,
+        "id": 42,
         "speaker": "Holiday Vlog",
         "start": 125.05,
         "end": 127.61,
@@ -5066,28 +4596,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 46,
+        "id": 43,
         "speaker": "Holiday Vlog",
         "start": 127.61,
-        "end": 135.37,
-        "en": "And so I was just like, 'Can we run it back this year?' because I... These are so expensive, but I absolutely love this shampoo",
-        "zh": "所以今年我就说：‘今年能再来一套同款吗？’因为这套真的太贵了，但我实在太爱这款洗发水",
+        "end": 138.24,
+        "en": "And so I was just like, 'Can we run it back this year?' because I... These are so expensive, but I absolutely love this shampoo and conditioner, the Davines OI line.",
+        "zh": "所以今年我就说：‘今年能再来一套同款吗？’因为这套真的太贵了，但我实在太爱这款洗发水和护发素了，就是 Davines 的 OI 系列。",
         "highlights": [
           {
             "text": "run it back",
             "key": "再来一次/复购同款",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 47,
-        "speaker": "Holiday Vlog",
-        "start": 135.37,
-        "end": 138.24,
-        "en": "and conditioner, the Davines OI line.",
-        "zh": "和护发素了，就是 Davines 的 OI 系列。",
-        "highlights": [
+          },
           {
             "text": "conditioner",
             "key": "护发素",
@@ -5096,7 +4616,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 48,
+        "id": 44,
         "speaker": "Holiday Vlog",
         "start": 138.69,
         "end": 142.77,
@@ -5111,7 +4631,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 49,
+        "id": 45,
         "speaker": "Holiday Vlog",
         "start": 142.77,
         "end": 145.09,
@@ -5126,7 +4646,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 50,
+        "id": 46,
         "speaker": "Holiday Vlog",
         "start": 145.09,
         "end": 147.17,
@@ -5141,7 +4661,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 51,
+        "id": 47,
         "speaker": "Holiday Vlog",
         "start": 147.17,
         "end": 149.45,
@@ -5156,7 +4676,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 52,
+        "id": 48,
         "speaker": "Holiday Vlog",
         "start": 149.45,
         "end": 150.01,
@@ -5175,7 +4695,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-xmas26-c2",
-    "number": "EP 168",
+    "number": "EP 169",
     "title": "圣诞礼物采购清单：羊绒衫与百搭基础款",
     "speaker": "Holiday Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -5580,54 +5100,29 @@ export const LOCAL_EPISODES = [
         "id": 24,
         "speaker": "Holiday Vlog",
         "start": 72.74,
-        "end": 73.89,
-        "en": "She was like, 'I love that sweater.'",
-        "zh": "她当时就说：‘我好喜欢那件毛衣。’",
+        "end": 79.57,
+        "en": "She was like, 'I love that sweater.' I'm like, 'Yeah, it was supposed to be yours.' It is this absolutely gorgeous cardigan.",
+        "zh": "她当时就说：‘我好喜欢那件毛衣。’我就说：‘对啊，那本来就是要送你的。’这真的是一件超级精致漂亮的开衫。",
         "highlights": [
           {
             "text": "She was like",
             "key": "她当时就说",
             "chip": "pink"
+          },
+          {
+            "text": "supposed to be",
+            "key": "本来应该是",
+            "chip": "teal"
+          },
+          {
+            "text": "absolutely gorgeous",
+            "key": "极其好看/绝美",
+            "chip": "gold"
           }
         ]
       },
       {
         "id": 25,
-        "speaker": "Holiday Vlog",
-        "start": 73.89,
-        "end": 75.45,
-        "en": "I'm like, 'Yeah, it was supposed to be yours.'",
-        "zh": "我就说：‘对啊，那本来就是要送你的。’",
-        "highlights": [
-          {
-            "text": "supposed to be",
-            "key": "本来应该是",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "speaker": "Holiday Vlog",
-        "start": 75.45,
-        "end": 79.57,
-        "en": "It is this absolutely gorgeous cardigan.",
-        "zh": "这真的是一件超级精致漂亮的开衫。",
-        "highlights": [
-          {
-            "text": "absolutely gorgeous",
-            "key": "极其好看/绝美",
-            "chip": "gold"
-          },
-          {
-            "text": "cardigan",
-            "key": "开衫毛衣",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 79.57,
         "end": 82.18,
@@ -5642,7 +5137,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 26,
         "speaker": "Holiday Vlog",
         "start": 82.18,
         "end": 83.98,
@@ -5657,7 +5152,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 83.98,
         "end": 87.22,
@@ -5672,12 +5167,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "Holiday Vlog",
         "start": 87.22,
-        "end": 93.72,
-        "en": "Maybe I'll just bring it home and not, like, wrap it for her, but be like, 'Hey, this is the situation and maybe we can share it.'",
-        "zh": "也许我就直接带回家，不特地给她包起来了，就跟她说：‘嗨，情况就是这样，要不咱俩换着穿吧。’",
+        "end": 96.53,
+        "en": "Maybe I'll just bring it home and not, like, wrap it for her, but be like, 'Hey, this is the situation and maybe we can share it.' I also got this sweater that I'm wearing right now for myself.",
+        "zh": "也许我就直接带回家，不特地给她包起来了，就跟她说：‘嗨，情况就是这样，要不咱俩换着穿吧。’另外我还给自己买了身上穿的这件毛衣。",
         "highlights": [
           {
             "text": "bring it home",
@@ -5688,17 +5183,7 @@ export const LOCAL_EPISODES = [
             "text": "this is the situation",
             "key": "情况就是这样",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "speaker": "Holiday Vlog",
-        "start": 93.72,
-        "end": 96.53,
-        "en": "I also got this sweater that I'm wearing right now for myself.",
-        "zh": "另外我还给自己买了身上穿的这件毛衣。",
-        "highlights": [
+          },
           {
             "text": "wearing right now",
             "key": "现在正穿着",
@@ -5707,7 +5192,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 29,
         "speaker": "Holiday Vlog",
         "start": 96.69,
         "end": 102.25,
@@ -5727,7 +5212,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 30,
         "speaker": "Holiday Vlog",
         "start": 102.25,
         "end": 105.0,
@@ -5742,7 +5227,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 31,
         "speaker": "Holiday Vlog",
         "start": 105.0,
         "end": 108.92,
@@ -5762,7 +5247,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 32,
         "speaker": "Holiday Vlog",
         "start": 108.92,
         "end": 111.07,
@@ -5777,7 +5262,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 33,
         "speaker": "Holiday Vlog",
         "start": 111.07,
         "end": 112.8,
@@ -5792,7 +5277,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 34,
         "speaker": "Holiday Vlog",
         "start": 112.8,
         "end": 116.19,
@@ -5812,7 +5297,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 35,
         "speaker": "Holiday Vlog",
         "start": 116.19,
         "end": 120.56,
@@ -5827,7 +5312,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 36,
         "speaker": "Holiday Vlog",
         "start": 120.56,
         "end": 121.72,
@@ -5842,7 +5327,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 37,
         "speaker": "Holiday Vlog",
         "start": 121.72,
         "end": 122.56,
@@ -5857,7 +5342,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 38,
         "speaker": "Holiday Vlog",
         "start": 122.56,
         "end": 123.75,
@@ -5872,7 +5357,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 39,
         "speaker": "Holiday Vlog",
         "start": 123.75,
         "end": 128.63,
@@ -5892,7 +5377,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 40,
         "speaker": "Holiday Vlog",
         "start": 128.63,
         "end": 131.12,
@@ -5907,12 +5392,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 44,
+        "id": 41,
         "speaker": "Holiday Vlog",
         "start": 131.12,
-        "end": 138.63,
-        "en": "I'm going to put a QR code somewhere here on the screen and you can download Quince's app and they actually have in-app exclusive deals if",
-        "zh": "我会在屏幕这附近放一个二维码，大家可以下载 Quince 的 App，如果你们",
+        "end": 139.24,
+        "en": "I'm going to put a QR code somewhere here on the screen and you can download Quince's app and they actually have in-app exclusive deals if you get the app.",
+        "zh": "我会在屏幕这附近放一个二维码，大家可以下载 Quince 的 App，如果你们下载了 App，里面其实还有应用内专属折扣。",
         "highlights": [
           {
             "text": "QR code",
@@ -5923,17 +5408,7 @@ export const LOCAL_EPISODES = [
             "text": "exclusive deals",
             "key": "专属优惠",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 45,
-        "speaker": "Holiday Vlog",
-        "start": 138.63,
-        "end": 139.24,
-        "en": "you get the app.",
-        "zh": "下载了 App，里面其实还有应用内专属折扣。",
-        "highlights": [
+          },
           {
             "text": "get the app",
             "key": "下载这款应用",
@@ -5942,7 +5417,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 46,
+        "id": 42,
         "speaker": "Holiday Vlog",
         "start": 139.24,
         "end": 140.56,
@@ -5957,7 +5432,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 47,
+        "id": 43,
         "speaker": "Holiday Vlog",
         "start": 140.56,
         "end": 144.6,
@@ -5972,7 +5447,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 48,
+        "id": 44,
         "speaker": "Holiday Vlog",
         "start": 144.6,
         "end": 145.24,
@@ -5987,7 +5462,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 49,
+        "id": 45,
         "speaker": "Holiday Vlog",
         "start": 145.24,
         "end": 147.59,
@@ -6007,7 +5482,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 50,
+        "id": 46,
         "speaker": "Holiday Vlog",
         "start": 147.6,
         "end": 149.95,
@@ -6026,7 +5501,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-xmas26-c1",
-    "number": "EP 167",
+    "number": "EP 168",
     "title": "平安夜派对筹备与惊喜送达的圣诞礼物",
     "speaker": "Holiday Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -6141,9 +5616,9 @@ export const LOCAL_EPISODES = [
         "id": 7,
         "speaker": "Holiday Vlog",
         "start": 16.37,
-        "end": 24.41,
-        "en": "I have a little under 2 hours to get myself ready, figure out what I'm going to wear, and make my yearly charcuterie",
-        "zh": "我还有不到两个小时的时间来收拾自己、想好穿什么，还要做我每年必做的冷切拼盘",
+        "end": 30.13,
+        "en": "I have a little under 2 hours to get myself ready, figure out what I'm going to wear, and make my yearly charcuterie board, which I honestly am honored when I get personally asked to do that every year because it makes me feel good.",
+        "zh": "我还有不到两个小时的时间来收拾自己、想好穿什么，还要做我每年必做的冷切拼盘说实话，每年都被专门点名让我来做这个拼盘，我觉得特别荣幸，心里美滋滋的。",
         "highlights": [
           {
             "text": "figure out",
@@ -6154,17 +5629,7 @@ export const LOCAL_EPISODES = [
             "text": "charcuterie",
             "key": "冷切肉奶酪拼盘",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "speaker": "Holiday Vlog",
-        "start": 24.41,
-        "end": 30.13,
-        "en": "board, which I honestly am honored when I get personally asked to do that every year because it makes me feel good.",
-        "zh": "说实话，每年都被专门点名让我来做这个拼盘，我觉得特别荣幸，心里美滋滋的。",
-        "highlights": [
+          },
           {
             "text": "honored",
             "key": "感到荣幸的",
@@ -6173,7 +5638,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Holiday Vlog",
         "start": 30.13,
         "end": 31.93,
@@ -6188,7 +5653,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Holiday Vlog",
         "start": 31.93,
         "end": 39.09,
@@ -6208,7 +5673,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Holiday Vlog",
         "start": 39.09,
         "end": 39.95,
@@ -6223,7 +5688,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Holiday Vlog",
         "start": 39.95,
         "end": 44.31,
@@ -6238,7 +5703,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Holiday Vlog",
         "start": 44.31,
         "end": 50.83,
@@ -6253,7 +5718,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Holiday Vlog",
         "start": 50.83,
         "end": 55.63,
@@ -6268,7 +5733,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Holiday Vlog",
         "start": 55.63,
         "end": 58.99,
@@ -6283,7 +5748,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Holiday Vlog",
         "start": 58.99,
         "end": 60.11,
@@ -6298,7 +5763,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Holiday Vlog",
         "start": 60.11,
         "end": 65.43,
@@ -6313,7 +5778,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Holiday Vlog",
         "start": 65.43,
         "end": 67.35,
@@ -6328,12 +5793,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Holiday Vlog",
         "start": 67.35,
-        "end": 75.11,
-        "en": "Everybody puts their name in when we get there, and then after we eat, we pick names, and then the gifts are given out in order of",
-        "zh": "大家一到场就把名字放进盒子里，吃完饭后开始抽签，然后礼物就按抽到",
+        "end": 76.51,
+        "en": "Everybody puts their name in when we get there, and then after we eat, we pick names, and then the gifts are given out in order of the names that are pulled.",
+        "zh": "大家一到场就把名字放进盒子里，吃完饭后开始抽签，然后礼物就按抽到名字的先后顺序依次派发。",
         "highlights": [
           {
             "text": "pick names",
@@ -6344,17 +5809,7 @@ export const LOCAL_EPISODES = [
             "text": "given out",
             "key": "分发",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "speaker": "Holiday Vlog",
-        "start": 75.11,
-        "end": 76.51,
-        "en": "the names that are pulled.",
-        "zh": "名字的先后顺序依次派发。",
-        "highlights": [
+          },
           {
             "text": "pulled",
             "key": "被抽出、被抽中",
@@ -6363,7 +5818,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Holiday Vlog",
         "start": 76.51,
         "end": 78.31,
@@ -6378,7 +5833,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Holiday Vlog",
         "start": 78.31,
         "end": 82.99,
@@ -6398,7 +5853,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 21,
         "speaker": "Holiday Vlog",
         "start": 82.99,
         "end": 84.47,
@@ -6413,7 +5868,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 22,
         "speaker": "Holiday Vlog",
         "start": 84.47,
         "end": 88.14,
@@ -6428,7 +5883,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "Holiday Vlog",
         "start": 88.14,
         "end": 90.7,
@@ -6443,7 +5898,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "Holiday Vlog",
         "start": 90.7,
         "end": 92.66,
@@ -6458,7 +5913,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 25,
         "speaker": "Holiday Vlog",
         "start": 92.66,
         "end": 94.69,
@@ -6473,7 +5928,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 26,
         "speaker": "Holiday Vlog",
         "start": 94.82,
         "end": 96.77,
@@ -6488,7 +5943,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 97.38,
         "end": 98.94,
@@ -6503,7 +5958,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "Holiday Vlog",
         "start": 98.94,
         "end": 105.17,
@@ -6523,7 +5978,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 29,
         "speaker": "Holiday Vlog",
         "start": 105.46,
         "end": 108.06,
@@ -6538,7 +5993,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 30,
         "speaker": "Holiday Vlog",
         "start": 108.06,
         "end": 109.7,
@@ -6553,7 +6008,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 31,
         "speaker": "Holiday Vlog",
         "start": 109.7,
         "end": 113.89,
@@ -6568,7 +6023,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 32,
         "speaker": "Holiday Vlog",
         "start": 114.06,
         "end": 117.86,
@@ -6588,28 +6043,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 33,
         "speaker": "Holiday Vlog",
         "start": 117.86,
-        "end": 125.73,
-        "en": "And oh my god, I said a couple vlogs ago that I ordered a suitcase for my brother, and it told me when I ordered it that it would be here",
-        "zh": "天哪，前几支视频里我还提过给弟弟订了个行李箱，下单时系统明明写着能赶在",
+        "end": 127.12,
+        "en": "And oh my god, I said a couple vlogs ago that I ordered a suitcase for my brother, and it told me when I ordered it that it would be here by Christmas Eve.",
+        "zh": "天哪，前几支视频里我还提过给弟弟订了个行李箱，下单时系统明明写着能赶在平安夜之前送到。",
         "highlights": [
           {
             "text": "suitcase",
             "key": "行李箱",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 36,
-        "speaker": "Holiday Vlog",
-        "start": 126.02,
-        "end": 127.12,
-        "en": "by Christmas Eve.",
-        "zh": "平安夜之前送到。",
-        "highlights": [
+          },
           {
             "text": "by Christmas Eve",
             "key": "在平安夜前",
@@ -6618,7 +6063,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 34,
         "speaker": "Holiday Vlog",
         "start": 127.12,
         "end": 129.76,
@@ -6633,7 +6078,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 35,
         "speaker": "Holiday Vlog",
         "start": 129.76,
         "end": 134.72,
@@ -6648,7 +6093,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 36,
         "speaker": "Holiday Vlog",
         "start": 134.72,
         "end": 137.28,
@@ -6668,7 +6113,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 37,
         "speaker": "Holiday Vlog",
         "start": 137.28,
         "end": 138.59,
@@ -6683,7 +6128,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 38,
         "speaker": "Holiday Vlog",
         "start": 139.52,
         "end": 141.88,
@@ -6698,7 +6143,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 39,
         "speaker": "Holiday Vlog",
         "start": 141.88,
         "end": 142.52,
@@ -6713,7 +6158,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 40,
         "speaker": "Holiday Vlog",
         "start": 142.52,
         "end": 143.84,
@@ -6728,7 +6173,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 44,
+        "id": 41,
         "speaker": "Holiday Vlog",
         "start": 143.84,
         "end": 146.64,
@@ -6743,7 +6188,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 45,
+        "id": 42,
         "speaker": "Holiday Vlog",
         "start": 146.64,
         "end": 147.92,
@@ -6758,7 +6203,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 46,
+        "id": 43,
         "speaker": "Holiday Vlog",
         "start": 147.92,
         "end": 149.88,
@@ -6777,7 +6222,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-summer-c4",
-    "number": "EP 166",
+    "number": "EP 167",
     "title": "复古背心与城市漫步时的夏日歌单",
     "speaker": "Summer Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -6817,9 +6262,9 @@ export const LOCAL_EPISODES = [
         "id": 2,
         "speaker": "Summer Vlog",
         "start": 6.33,
-        "end": 13.93,
-        "en": "And the fact that they've lasted throughout all the years and been passed down to me, and it's a tank top, I feel like tank tops are most prone",
-        "zh": "重点是它们穿了这么多年依然完好，还传到了我手里；要知道它只是一件背心，我觉得背心平时最容易",
+        "end": 16.73,
+        "en": "And the fact that they've lasted throughout all the years and been passed down to me, and it's a tank top, I feel like tank tops are most prone to like wear, just speaks to the quality of it.",
+        "zh": "重点是它们穿了这么多年依然完好，还传到了我手里；要知道它只是一件背心，我觉得背心平时最容易磨损了，这正说明它的质量有多好。",
         "highlights": [
           {
             "text": "passed down",
@@ -6830,31 +6275,16 @@ export const LOCAL_EPISODES = [
             "text": "tank top",
             "key": "无袖背心",
             "chip": "gold"
+          },
+          {
+            "text": "wear",
+            "key": "磨损",
+            "chip": "pink"
           }
         ]
       },
       {
         "id": 3,
-        "speaker": "Summer Vlog",
-        "start": 13.93,
-        "end": 16.73,
-        "en": "to like wear, just speaks to the quality of it.",
-        "zh": "磨损了，这正说明它的质量有多好。",
-        "highlights": [
-          {
-            "text": "wear",
-            "key": "磨损",
-            "chip": "pink"
-          },
-          {
-            "text": "speaks to",
-            "key": "足见、说明了",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 4,
         "speaker": "Summer Vlog",
         "start": 16.73,
         "end": 18.29,
@@ -6869,7 +6299,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "speaker": "Summer Vlog",
         "start": 18.29,
         "end": 22.17,
@@ -6889,7 +6319,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
+        "id": 5,
         "speaker": "Summer Vlog",
         "start": 22.17,
         "end": 23.45,
@@ -6904,7 +6334,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "speaker": "Summer Vlog",
         "start": 23.45,
         "end": 26.85,
@@ -6924,7 +6354,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "Summer Vlog",
         "start": 26.85,
         "end": 29.41,
@@ -6939,7 +6369,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Summer Vlog",
         "start": 29.41,
         "end": 34.93,
@@ -6954,7 +6384,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Summer Vlog",
         "start": 34.93,
         "end": 37.25,
@@ -6969,7 +6399,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Summer Vlog",
         "start": 37.25,
         "end": 40.66,
@@ -6989,7 +6419,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Summer Vlog",
         "start": 40.65,
         "end": 44.69,
@@ -7004,7 +6434,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Summer Vlog",
         "start": 44.69,
         "end": 48.01,
@@ -7019,28 +6449,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 13,
         "speaker": "Summer Vlog",
         "start": 48.01,
-        "end": 55.6,
-        "en": "Imagine me, I have my tank top on, my bag on, the sky is blue, it's clear, the weather is 70°, it's perfect,",
-        "zh": "想象一下：我穿着背心、背着包，天空湛蓝清澈，气温七十华氏度（约21℃），完美极了，",
+        "end": 59.93,
+        "en": "Imagine me, I have my tank top on, my bag on, the sky is blue, it's clear, the weather is 70°, it's perfect, and I have the best album soundtracking my power walk to the train station.",
+        "zh": "想象一下：我穿着背心、背着包，天空湛蓝清澈，气温七十华氏度（约21℃），完美极了，耳机里还放着最棒的专辑，为我快步走向地铁站的这段路配上专属背景乐。",
         "highlights": [
           {
             "text": "clear",
             "key": "晴朗清澈的",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "speaker": "Summer Vlog",
-        "start": 55.61,
-        "end": 59.93,
-        "en": "and I have the best album soundtracking my power walk to the train station.",
-        "zh": "耳机里还放着最棒的专辑，为我快步走向地铁站的这段路配上专属背景乐。",
-        "highlights": [
+          },
           {
             "text": "soundtracking",
             "key": "为……配乐",
@@ -7054,12 +6474,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Summer Vlog",
         "start": 59.93,
-        "end": 68.29,
-        "en": "I don't know the technology behind it or any terminology, but the sound quality of the Technics are so",
-        "zh": "我不懂背后的什么黑科技或专业术语，但 Technics 这款耳机的音质",
+        "end": 71.69,
+        "en": "I don't know the technology behind it or any terminology, but the sound quality of the Technics are so much better than any other wireless earbud I've ever used.",
+        "zh": "我不懂背后的什么黑科技或专业术语，但 Technics 这款耳机的音质真的比我用过的任何一款无线耳机都要好太多。",
         "highlights": [
           {
             "text": "terminology",
@@ -7070,17 +6490,7 @@ export const LOCAL_EPISODES = [
             "text": "sound quality",
             "key": "音质",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 17,
-        "speaker": "Summer Vlog",
-        "start": 68.29,
-        "end": 71.69,
-        "en": "much better than any other wireless earbud I've ever used.",
-        "zh": "真的比我用过的任何一款无线耳机都要好太多。",
-        "highlights": [
+          },
           {
             "text": "wireless earbud",
             "key": "无线耳机",
@@ -7089,7 +6499,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 15,
         "speaker": "Summer Vlog",
         "start": 71.69,
         "end": 76.65,
@@ -7109,28 +6519,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 16,
         "speaker": "Summer Vlog",
         "start": 76.65,
-        "end": 84.21,
-        "en": "So, it's not the best with noise cancellation, but what I value is being able to hear music clearly without like really driving the",
-        "zh": "虽然它的降噪不算顶尖，但我看重的是不用拼命把音量",
+        "end": 88.01,
+        "en": "So, it's not the best with noise cancellation, but what I value is being able to hear music clearly without like really driving the volume up, which is what I found I have to do with my AirPods.",
+        "zh": "虽然它的降噪不算顶尖，但我看重的是不用拼命把音量开得很大声就能把音乐听得很清晰，以前用 AirPods 我就总得开大音量。",
         "highlights": [
           {
             "text": "noise cancellation",
             "key": "降噪",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "speaker": "Summer Vlog",
-        "start": 84.21,
-        "end": 88.01,
-        "en": "volume up, which is what I found I have to do with my AirPods.",
-        "zh": "开得很大声就能把音乐听得很清晰，以前用 AirPods 我就总得开大音量。",
-        "highlights": [
+          },
           {
             "text": "volume up",
             "key": "调高音量",
@@ -7139,7 +6539,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 17,
         "speaker": "Summer Vlog",
         "start": 88.01,
         "end": 91.61,
@@ -7159,7 +6559,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 18,
         "speaker": "Summer Vlog",
         "start": 91.61,
         "end": 96.32,
@@ -7179,7 +6579,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 19,
         "speaker": "Summer Vlog",
         "start": 96.37,
         "end": 102.05,
@@ -7194,7 +6594,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 20,
         "speaker": "Summer Vlog",
         "start": 102.05,
         "end": 105.01,
@@ -7209,7 +6609,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 21,
         "speaker": "Summer Vlog",
         "start": 105.01,
         "end": 109.61,
@@ -7224,7 +6624,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 22,
         "speaker": "Summer Vlog",
         "start": 109.61,
         "end": 114.13,
@@ -7239,7 +6639,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 23,
         "speaker": "Summer Vlog",
         "start": 114.13,
         "end": 118.45,
@@ -7254,7 +6654,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 24,
         "speaker": "Summer Vlog",
         "start": 118.45,
         "end": 122.01,
@@ -7269,12 +6669,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 25,
         "speaker": "Summer Vlog",
         "start": 122.01,
-        "end": 129.61,
-        "en": "For a body of work that has so many features on it, I think that Kehlani balances paying homage to the greats",
-        "zh": "作为一张有这么多合作歌手助阵的作品，我觉得 Kehlani 很好地平衡了向前辈致敬与自我表达——",
+        "end": 137.01,
+        "en": "For a body of work that has so many features on it, I think that Kehlani balances paying homage to the greats in her industry, in her genres, while still keeping a piece of herself and her story in every song.",
+        "zh": "作为一张有这么多合作歌手助阵的作品，我觉得 Kehlani 很好地平衡了向前辈致敬与自我表达——既致敬了业内和同流派的传奇人物，又在每首歌里保留了她自己的印记和故事。",
         "highlights": [
           {
             "text": "body of work",
@@ -7285,17 +6685,7 @@ export const LOCAL_EPISODES = [
             "text": "paying homage to",
             "key": "向……致敬",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 30,
-        "speaker": "Summer Vlog",
-        "start": 129.61,
-        "end": 137.01,
-        "en": "in her industry, in her genres, while still keeping a piece of herself and her story in every song.",
-        "zh": "既致敬了业内和同流派的传奇人物，又在每首歌里保留了她自己的印记和故事。",
-        "highlights": [
+          },
           {
             "text": "genres",
             "key": "音乐流派",
@@ -7304,7 +6694,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 26,
         "speaker": "Summer Vlog",
         "start": 137.01,
         "end": 140.57,
@@ -7319,7 +6709,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 27,
         "speaker": "Summer Vlog",
         "start": 140.57,
         "end": 144.25,
@@ -7338,7 +6728,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-summer-c3",
-    "number": "EP 165",
+    "number": "EP 166",
     "title": "夏日通勤包袋里的胶片相机与持妆好物",
     "speaker": "Summer Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -7458,9 +6848,9 @@ export const LOCAL_EPISODES = [
         "id": 7,
         "speaker": "Summer Vlog",
         "start": 21.85,
-        "end": 29.53,
-        "en": "It has two very spacious main pockets, and to match that theme, my friend picked me up a Korea-exclusive",
-        "zh": "它有两个特别宽敞的主袋，为了呼应这个风格，我朋友还帮我买了一只韩国限定的",
+        "end": 33.41,
+        "en": "It has two very spacious main pockets, and to match that theme, my friend picked me up a Korea-exclusive Miffy plushie. This is Melanie in overalls and a backward cap.",
+        "zh": "它有两个特别宽敞的主袋，为了呼应这个风格，我朋友还帮我买了一只韩国限定的米菲毛绒挂件。这其实是穿背带裤、反戴鸭舌帽的梅拉妮。",
         "highlights": [
           {
             "text": "spacious",
@@ -7471,31 +6861,16 @@ export const LOCAL_EPISODES = [
             "text": "picked me up",
             "key": "顺便帮我买了",
             "chip": "pink"
+          },
+          {
+            "text": "plushie",
+            "key": "毛绒玩偶",
+            "chip": "teal"
           }
         ]
       },
       {
         "id": 8,
-        "speaker": "Summer Vlog",
-        "start": 29.53,
-        "end": 33.41,
-        "en": "Miffy plushie. This is Melanie in overalls and a backward cap.",
-        "zh": "米菲毛绒挂件。这其实是穿背带裤、反戴鸭舌帽的梅拉妮。",
-        "highlights": [
-          {
-            "text": "plushie",
-            "key": "毛绒玩偶",
-            "chip": "teal"
-          },
-          {
-            "text": "overalls",
-            "key": "背带裤",
-            "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 9,
         "speaker": "Summer Vlog",
         "start": 33.41,
         "end": 35.08,
@@ -7510,7 +6885,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Summer Vlog",
         "start": 35.37,
         "end": 35.77,
@@ -7525,28 +6900,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Summer Vlog",
         "start": 35.77,
-        "end": 43.37,
-        "en": "When I saw it, I was like, \"Man, am I not going to pay an eBay reseller like $60 to get this right now?\" But then I remembered my friend was in Korea, so I asked",
-        "zh": "我当时看到就心想：“天哪，我岂不是要花六十美元在 eBay 上找黄牛买了吗？”但随即想起朋友刚好在韩国，就拜托",
+        "end": 44.77,
+        "en": "When I saw it, I was like, \"Man, am I not going to pay an eBay reseller like $60 to get this right now?\" But then I remembered my friend was in Korea, so I asked him to pick one up for me.",
+        "zh": "我当时看到就心想：“天哪，我岂不是要花六十美元在 eBay 上找黄牛买了吗？”但随即想起朋友刚好在韩国，就拜托他顺路帮我带了一个。",
         "highlights": [
           {
             "text": "reseller",
             "key": "转售商、黄牛",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "speaker": "Summer Vlog",
-        "start": 43.37,
-        "end": 44.77,
-        "en": "him to pick one up for me.",
-        "zh": "他顺路帮我带了一个。",
-        "highlights": [
+          },
           {
             "text": "pick one up",
             "key": "顺便买一个",
@@ -7555,7 +6920,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "speaker": "Summer Vlog",
         "start": 44.77,
         "end": 45.69,
@@ -7570,7 +6935,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Summer Vlog",
         "start": 45.69,
         "end": 46.37,
@@ -7585,7 +6950,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Summer Vlog",
         "start": 46.37,
         "end": 48.81,
@@ -7600,7 +6965,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Summer Vlog",
         "start": 48.81,
         "end": 54.13,
@@ -7620,7 +6985,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Summer Vlog",
         "start": 54.13,
         "end": 55.61,
@@ -7635,7 +7000,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Summer Vlog",
         "start": 55.61,
         "end": 56.56,
@@ -7650,7 +7015,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Summer Vlog",
         "start": 56.57,
         "end": 58.85,
@@ -7665,7 +7030,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Summer Vlog",
         "start": 58.85,
         "end": 60.21,
@@ -7680,7 +7045,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Summer Vlog",
         "start": 60.21,
         "end": 66.73,
@@ -7700,12 +7065,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Summer Vlog",
         "start": 66.73,
-        "end": 74.33,
-        "en": "So, the quality of their scans can really affect how much editing capacity you have, or if you want something more polished",
-        "zh": "因为底片扫描的质量会直接影响你后期调色的空间，或者你是否想要更加精致",
+        "end": 83.97,
+        "en": "So, the quality of their scans can really affect how much editing capacity you have, or if you want something more polished and finished. There's just something special about shooting on film because you take the photo, you can't look at it, and then you get it developed, and it's like a little present to yourself once you get your scans back.",
+        "zh": "因为底片扫描的质量会直接影响你后期调色的空间，或者你是否想要更加精致有完成度的成片。拍胶片就是有种很特别的感觉：按下快门时看不到照片，等冲扫出来后，就像送给自己一份小礼物，拿到扫描件的那一刻充满惊喜。",
         "highlights": [
           {
             "text": "scans",
@@ -7716,46 +7081,16 @@ export const LOCAL_EPISODES = [
             "text": "polished",
             "key": "精致的、打磨到位的",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "speaker": "Summer Vlog",
-        "start": 74.33,
-        "end": 81.85,
-        "en": "and finished. There's just something special about shooting on film because you take the photo, you can't look at it, and then you get it developed, and it's like a little present to",
-        "zh": "有完成度的成片。拍胶片就是有种很特别的感觉：按下快门时看不到照片，等冲扫出来后，就像送给自己一份小礼物，",
-        "highlights": [
+          },
           {
             "text": "shooting on film",
             "key": "拍胶片",
             "chip": "gold"
-          },
-          {
-            "text": "little present",
-            "key": "小礼物",
-            "chip": "pink"
           }
         ]
       },
       {
-        "id": 24,
-        "speaker": "Summer Vlog",
-        "start": 81.85,
-        "end": 83.97,
-        "en": "yourself once you get your scans back.",
-        "zh": "拿到扫描件的那一刻充满惊喜。",
-        "highlights": [
-          {
-            "text": "scans back",
-            "key": "拿回扫描件",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 25,
+        "id": 21,
         "speaker": "Summer Vlog",
         "start": 83.97,
         "end": 86.01,
@@ -7770,7 +7105,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 22,
         "speaker": "Summer Vlog",
         "start": 86.01,
         "end": 88.85,
@@ -7785,7 +7120,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 23,
         "speaker": "Summer Vlog",
         "start": 88.85,
         "end": 91.73,
@@ -7800,7 +7135,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 24,
         "speaker": "Summer Vlog",
         "start": 91.73,
         "end": 96.49,
@@ -7820,7 +7155,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 25,
         "speaker": "Summer Vlog",
         "start": 96.49,
         "end": 100.41,
@@ -7840,7 +7175,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 26,
         "speaker": "Summer Vlog",
         "start": 100.41,
         "end": 103.2,
@@ -7855,7 +7190,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 27,
         "speaker": "Summer Vlog",
         "start": 103.61,
         "end": 104.21,
@@ -7870,7 +7205,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 28,
         "speaker": "Summer Vlog",
         "start": 104.21,
         "end": 107.41,
@@ -7885,28 +7220,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 29,
         "speaker": "Summer Vlog",
         "start": 107.41,
-        "end": 115.01,
-        "en": "I don't know what they put into this, but I feel like it's Charlotte Tilbury and One/Size put into like the perfect",
-        "zh": "我不知道它里面加了什么神奇成分，但用起来简直就像是把 Charlotte Tilbury 和 One/Size 融合成最完美的",
+        "end": 118.77,
+        "en": "I don't know what they put into this, but I feel like it's Charlotte Tilbury and One/Size put into like the perfect combo because it's light, it smells good.",
+        "zh": "我不知道它里面加了什么神奇成分，但用起来简直就像是把 Charlotte Tilbury 和 One/Size 融合成最完美的组合，因为它质地轻盈，味道也好闻。",
         "highlights": [
           {
             "text": "perfect",
             "key": "完美的",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 34,
-        "speaker": "Summer Vlog",
-        "start": 115.01,
-        "end": 118.77,
-        "en": "combo because it's light, it smells good.",
-        "zh": "组合，因为它质地轻盈，味道也好闻。",
-        "highlights": [
+          },
           {
             "text": "combo",
             "key": "组合、搭配",
@@ -7915,7 +7240,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 30,
         "speaker": "Summer Vlog",
         "start": 118.77,
         "end": 119.65,
@@ -7930,7 +7255,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 31,
         "speaker": "Summer Vlog",
         "start": 119.65,
         "end": 121.73,
@@ -7945,7 +7270,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 32,
         "speaker": "Summer Vlog",
         "start": 121.73,
         "end": 123.49,
@@ -7960,7 +7285,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 33,
         "speaker": "Summer Vlog",
         "start": 123.49,
         "end": 125.21,
@@ -7975,12 +7300,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 34,
         "speaker": "Summer Vlog",
         "start": 125.21,
-        "end": 132.77,
-        "en": "I get like pimples 'cause, you know, I get on my period or like I eat a lot of dairy and like I honestly can't",
-        "zh": "我经常冒痘痘，你知道的，要么赶上生理期，要么吃太多乳制品，而我真的没法",
+        "end": 139.29,
+        "en": "I get like pimples 'cause, you know, I get on my period or like I eat a lot of dairy and like I honestly can't sacrifice dairy. When I do have a pimple or a breakout or a blemish, I find that this combo is chef's kiss.",
+        "zh": "我经常冒痘痘，你知道的，要么赶上生理期，要么吃太多乳制品，而我真的没法戒掉奶制品。所以每当我长痘、爆痘或有瑕疵时，这套遮瑕组合简直绝配。",
         "highlights": [
           {
             "text": "pimples",
@@ -7991,31 +7316,16 @@ export const LOCAL_EPISODES = [
             "text": "dairy",
             "key": "乳制品",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "speaker": "Summer Vlog",
-        "start": 132.77,
-        "end": 139.29,
-        "en": "sacrifice dairy. When I do have a pimple or a breakout or a blemish, I find that this combo is chef's kiss.",
-        "zh": "戒掉奶制品。所以每当我长痘、爆痘或有瑕疵时，这套遮瑕组合简直绝配。",
-        "highlights": [
+          },
           {
             "text": "breakout",
             "key": "爆痘",
             "chip": "gold"
-          },
-          {
-            "text": "chef's kiss",
-            "key": "绝佳、完美（点赞手势）",
-            "chip": "pink"
           }
         ]
       },
       {
-        "id": 41,
+        "id": 35,
         "speaker": "Summer Vlog",
         "start": 139.29,
         "end": 144.37,
@@ -8030,7 +7340,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 36,
         "speaker": "Summer Vlog",
         "start": 144.37,
         "end": 145.69,
@@ -8049,7 +7359,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-summer-c2",
-    "number": "EP 164",
+    "number": "EP 165",
     "title": "科幻世界观与手绘青蛙漫画的阅读推荐",
     "speaker": "Summer Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -8129,9 +7439,9 @@ export const LOCAL_EPISODES = [
         "id": 4,
         "speaker": "Summer Vlog",
         "start": 16.93,
-        "end": 24.12,
-        "en": "And as Jemisin switches between first, second, and third perspective, they slowly peel back each layer of sociopolitical histories,",
-        "zh": "随着作者杰米辛在第一、第二和第三人称视角间切换，她一层层揭开社会政治历史的真相，",
+        "end": 34.25,
+        "en": "And as Jemisin switches between first, second, and third perspective, they slowly peel back each layer of sociopolitical histories, revealing the world and origin of seasons and orogenes, and how it came to be the colonized, the colonizer, the enslaved, the master, the liberated versus the freed.",
+        "zh": "随着作者杰米辛在第一、第二和第三人称视角间切换，她一层层揭开社会政治历史的真相，揭示出“第五季”和“震源师”的世界与起源，以及被殖民者与殖民者、奴隶与主人之间是如何形成的，以及获得解放与被释放之间的区别。",
         "highlights": [
           {
             "text": "perspective",
@@ -8142,51 +7452,16 @@ export const LOCAL_EPISODES = [
             "text": "peel back",
             "key": "揭开、剥开",
             "chip": "gold"
+          },
+          {
+            "text": "revealing",
+            "key": "揭示",
+            "chip": "pink"
           }
         ]
       },
       {
         "id": 5,
-        "speaker": "Summer Vlog",
-        "start": 24.65,
-        "end": 32.16,
-        "en": "revealing the world and origin of seasons and orogenes, and how it came to be the colonized, the colonizer, the enslaved, the master,",
-        "zh": "揭示出“第五季”和“震源师”的世界与起源，以及被殖民者与殖民者、奴隶与主人之间是如何形成的，",
-        "highlights": [
-          {
-            "text": "revealing",
-            "key": "揭示",
-            "chip": "pink"
-          },
-          {
-            "text": "origin",
-            "key": "起源",
-            "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "speaker": "Summer Vlog",
-        "start": 32.37,
-        "end": 34.25,
-        "en": "the liberated versus the freed.",
-        "zh": "以及获得解放与被释放之间的区别。",
-        "highlights": [
-          {
-            "text": "liberated",
-            "key": "获得解放的",
-            "chip": "gold"
-          },
-          {
-            "text": "versus",
-            "key": "对比、与……相对",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 7,
         "speaker": "Summer Vlog",
         "start": 34.25,
         "end": 36.21,
@@ -8201,7 +7476,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 6,
         "speaker": "Summer Vlog",
         "start": 36.21,
         "end": 43.53,
@@ -8216,7 +7491,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 7,
         "speaker": "Summer Vlog",
         "start": 43.53,
         "end": 50.21,
@@ -8236,12 +7511,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 8,
         "speaker": "Summer Vlog",
         "start": 50.21,
-        "end": 57.81,
-        "en": "I love speculative fiction, and yet I don't remember the last time I read a fantasy or sci-fi series, and this",
-        "zh": "我很喜欢推想小说，可我已经不记得上次读奇幻或科幻系列是什么时候了，而这本",
+        "end": 59.73,
+        "en": "I love speculative fiction, and yet I don't remember the last time I read a fantasy or sci-fi series, and this was a great one to re-spark that flame.",
+        "zh": "我很喜欢推想小说，可我已经不记得上次读奇幻或科幻系列是什么时候了，而这本恰好重新点燃了我对这类作品的热情。",
         "highlights": [
           {
             "text": "speculative fiction",
@@ -8252,17 +7527,7 @@ export const LOCAL_EPISODES = [
             "text": "sci-fi",
             "key": "科幻",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "speaker": "Summer Vlog",
-        "start": 57.81,
-        "end": 59.73,
-        "en": "was a great one to re-spark that flame.",
-        "zh": "恰好重新点燃了我对这类作品的热情。",
-        "highlights": [
+          },
           {
             "text": "re-spark",
             "key": "重新点燃",
@@ -8271,28 +7536,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 9,
         "speaker": "Summer Vlog",
         "start": 59.73,
-        "end": 67.85,
-        "en": "And the last book is physical, a graphic novel called A Frog in the Fall (and later on) by Linnea Sterte,",
-        "zh": "最后一本是实体书，是一部名叫《秋日青蛙与后来》的图像小说，作者是 Linnea Sterte，",
+        "end": 70.36,
+        "en": "And the last book is physical, a graphic novel called A Frog in the Fall (and later on) by Linnea Sterte, Peow. I apologize for my pronunciation.",
+        "zh": "最后一本是实体书，是一部名叫《秋日青蛙与后来》的图像小说，作者是 Linnea Sterte，由 Peow 出版。不好意思，我发音可能不准。",
         "highlights": [
           {
             "text": "graphic novel",
             "key": "图像小说",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "speaker": "Summer Vlog",
-        "start": 67.85,
-        "end": 70.36,
-        "en": "Peow. I apologize for my pronunciation.",
-        "zh": "由 Peow 出版。不好意思，我发音可能不准。",
-        "highlights": [
+          },
           {
             "text": "apologize for",
             "key": "为……道歉",
@@ -8306,7 +7561,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 10,
         "speaker": "Summer Vlog",
         "start": 70.77,
         "end": 74.61,
@@ -8321,7 +7576,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 11,
         "speaker": "Summer Vlog",
         "start": 74.61,
         "end": 80.89,
@@ -8341,7 +7596,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 12,
         "speaker": "Summer Vlog",
         "start": 80.89,
         "end": 83.89,
@@ -8356,7 +7611,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 13,
         "speaker": "Summer Vlog",
         "start": 83.89,
         "end": 87.81,
@@ -8376,12 +7631,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 14,
         "speaker": "Summer Vlog",
         "start": 87.81,
-        "end": 95.85,
-        "en": "So, there are parts in the book where there's a mistake in the dialogue, and the author just scratches it out and continues",
-        "zh": "所以书里有些地方对话写错了，作者就直接划掉接着",
+        "end": 101.09,
+        "en": "So, there are parts in the book where there's a mistake in the dialogue, and the author just scratches it out and continues writing. And there's something very charming and honest about that that I enjoyed.",
+        "zh": "所以书里有些地方对话写错了，作者就直接划掉接着往下写。这种处理方式有种特别迷人又真诚的质感，我很喜欢。",
         "highlights": [
           {
             "text": "dialogue",
@@ -8392,17 +7647,7 @@ export const LOCAL_EPISODES = [
             "text": "scratches it out",
             "key": "划掉、涂掉",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 19,
-        "speaker": "Summer Vlog",
-        "start": 95.85,
-        "end": 101.09,
-        "en": "writing. And there's something very charming and honest about that that I enjoyed.",
-        "zh": "往下写。这种处理方式有种特别迷人又真诚的质感，我很喜欢。",
-        "highlights": [
+          },
           {
             "text": "charming",
             "key": "迷人的、有魅力的",
@@ -8411,7 +7656,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 15,
         "speaker": "Summer Vlog",
         "start": 101.09,
         "end": 105.25,
@@ -8426,12 +7671,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 16,
         "speaker": "Summer Vlog",
         "start": 105.25,
-        "end": 113.41,
-        "en": "You can see it comes with a colored sleeve and then exposed binding, and it's these beautiful blue ink",
-        "zh": "你看它外面有个彩色书套，里面是裸脊锁线装订，全书都是这种绝美的蓝墨水",
+        "end": 120.05,
+        "en": "You can see it comes with a colored sleeve and then exposed binding, and it's these beautiful blue ink long landscape drawings of a frog experiencing winter for the first time and leaving home.",
+        "zh": "你看它外面有个彩色书套，里面是裸脊锁线装订，全书都是这种绝美的蓝墨水长幅风景画，讲述一只青蛙第一次经历冬天并离开家的故事。",
         "highlights": [
           {
             "text": "sleeve",
@@ -8442,17 +7687,7 @@ export const LOCAL_EPISODES = [
             "text": "exposed binding",
             "key": "裸脊装订",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 22,
-        "speaker": "Summer Vlog",
-        "start": 113.41,
-        "end": 120.05,
-        "en": "long landscape drawings of a frog experiencing winter for the first time and leaving home.",
-        "zh": "长幅风景画，讲述一只青蛙第一次经历冬天并离开家的故事。",
-        "highlights": [
+          },
           {
             "text": "landscape",
             "key": "风景、横向长幅",
@@ -8461,12 +7696,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 17,
         "speaker": "Summer Vlog",
         "start": 120.05,
-        "end": 128.08,
-        "en": "The frog, aka the main character, is trying to reach a tropical island with these toads who are traveling from the Japanese countryside",
-        "zh": "这只青蛙也就是主角，正试图和几只从日本乡下出发的蟾蜍一起前往一座热带岛屿，",
+        "end": 134.05,
+        "en": "The frog, aka the main character, is trying to reach a tropical island with these toads who are traveling from the Japanese countryside to the ocean and hopefully to this very warm, beautiful climate where winter never comes.",
+        "zh": "这只青蛙也就是主角，正试图和几只从日本乡下出发的蟾蜍一起前往一座热带岛屿，一路奔向大海，希望能去往那个温暖美丽、永远没有冬天的国度。",
         "highlights": [
           {
             "text": "aka",
@@ -8477,17 +7712,7 @@ export const LOCAL_EPISODES = [
             "text": "main character",
             "key": "主角",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 24,
-        "speaker": "Summer Vlog",
-        "start": 128.25,
-        "end": 134.05,
-        "en": "to the ocean and hopefully to this very warm, beautiful climate where winter never comes.",
-        "zh": "一路奔向大海，希望能去往那个温暖美丽、永远没有冬天的国度。",
-        "highlights": [
+          },
           {
             "text": "climate",
             "key": "气候",
@@ -8496,7 +7721,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 18,
         "speaker": "Summer Vlog",
         "start": 134.05,
         "end": 137.53,
@@ -8511,28 +7736,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 19,
         "speaker": "Summer Vlog",
         "start": 137.53,
-        "end": 145.09,
-        "en": "But my favorite panels were definitely these two-page landscape drawings where you can kind of see just like the",
-        "zh": "不过我最喜欢的画面绝对是那些跨页风景长卷，在画面上你能感受到",
+        "end": 147.69,
+        "en": "But my favorite panels were definitely these two-page landscape drawings where you can kind of see just like the expanse of the sky or the horizon.",
+        "zh": "不过我最喜欢的画面绝对是那些跨页风景长卷，在画面上你能感受到天空或地平线那片辽阔无垠的视野。",
         "highlights": [
           {
             "text": "panels",
             "key": "漫画分格/画幅",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "speaker": "Summer Vlog",
-        "start": 145.09,
-        "end": 147.69,
-        "en": "expanse of the sky or the horizon.",
-        "zh": "天空或地平线那片辽阔无垠的视野。",
-        "highlights": [
+          },
           {
             "text": "expanse",
             "key": "辽阔区域、宽广",
@@ -8550,7 +7765,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-summer-c1",
-    "number": "EP 163",
+    "number": "EP 164",
     "title": "纽约夏日好物与阅读心态的成长蜕变",
     "speaker": "Summer Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -8590,9 +7805,9 @@ export const LOCAL_EPISODES = [
         "id": 2,
         "speaker": "Summer Vlog",
         "start": 5.25,
-        "end": 12.93,
-        "en": "I was never a big fan of summer 'cause I wasn't super into like really hot temperatures, but now that I have lived in like DC, now I live in New York, I feel",
-        "zh": "以前我从来不太喜欢夏天，因为不太能忍受太高的气温，但自从在华盛顿住过，现在又搬到纽约，我觉得",
+        "end": 20.69,
+        "en": "I was never a big fan of summer 'cause I wasn't super into like really hot temperatures, but now that I have lived in like DC, now I live in New York, I feel like the city just comes to life when the weather's warm, everyone's out and about, and the energy is just so different.",
+        "zh": "以前我从来不太喜欢夏天，因为不太能忍受太高的气温，但自从在华盛顿住过，现在又搬到纽约，我觉得天气一暖和，整座城市就好像焕发了生机，大家都出门活动，整个氛围截然不同。",
         "highlights": [
           {
             "text": "a big fan of",
@@ -8603,36 +7818,21 @@ export const LOCAL_EPISODES = [
             "text": "super into",
             "key": "特别喜欢、迷恋",
             "chip": "pink"
+          },
+          {
+            "text": "comes to life",
+            "key": "焕发生机",
+            "chip": "teal"
           }
         ]
       },
       {
         "id": 3,
         "speaker": "Summer Vlog",
-        "start": 12.93,
-        "end": 20.69,
-        "en": "like the city just comes to life when the weather's warm, everyone's out and about, and the energy is just so different.",
-        "zh": "天气一暖和，整座城市就好像焕发了生机，大家都出门活动，整个氛围截然不同。",
-        "highlights": [
-          {
-            "text": "comes to life",
-            "key": "焕发生机",
-            "chip": "teal"
-          },
-          {
-            "text": "out and about",
-            "key": "出门活动、四处走动",
-            "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "speaker": "Summer Vlog",
         "start": 20.69,
-        "end": 28.25,
-        "en": "So, now it's my second favorite season after fall, and there's been so many things I've been enjoying that have been prepping me for like",
-        "zh": "所以现在夏天成了我除了秋天之外最喜欢的季节，最近我也爱上了不少好物，帮我告别",
+        "end": 29.69,
+        "en": "So, now it's my second favorite season after fall, and there's been so many things I've been enjoying that have been prepping me for like winter melting away.",
+        "zh": "所以现在夏天成了我除了秋天之外最喜欢的季节，最近我也爱上了不少好物，帮我告别逐渐消融的寒冬。",
         "highlights": [
           {
             "text": "second favorite",
@@ -8643,17 +7843,7 @@ export const LOCAL_EPISODES = [
             "text": "prepping me for",
             "key": "让我为……做好准备",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "speaker": "Summer Vlog",
-        "start": 28.25,
-        "end": 29.69,
-        "en": "winter melting away.",
-        "zh": "逐渐消融的寒冬。",
-        "highlights": [
+          },
           {
             "text": "melting away",
             "key": "渐渐消融、褪去",
@@ -8662,7 +7852,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
+        "id": 4,
         "speaker": "Summer Vlog",
         "start": 29.69,
         "end": 33.01,
@@ -8682,7 +7872,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 5,
         "speaker": "Summer Vlog",
         "start": 33.01,
         "end": 36.93,
@@ -8702,7 +7892,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 6,
         "speaker": "Summer Vlog",
         "start": 36.93,
         "end": 39.81,
@@ -8717,7 +7907,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 7,
         "speaker": "Summer Vlog",
         "start": 39.81,
         "end": 43.25,
@@ -8732,7 +7922,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 8,
         "speaker": "Summer Vlog",
         "start": 43.25,
         "end": 44.57,
@@ -8747,7 +7937,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 9,
         "speaker": "Summer Vlog",
         "start": 44.57,
         "end": 48.13,
@@ -8767,7 +7957,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "speaker": "Summer Vlog",
         "start": 48.13,
         "end": 51.21,
@@ -8782,7 +7972,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "speaker": "Summer Vlog",
         "start": 51.21,
         "end": 53.49,
@@ -8797,7 +7987,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Summer Vlog",
         "start": 53.49,
         "end": 55.92,
@@ -8812,7 +8002,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Summer Vlog",
         "start": 56.17,
         "end": 63.65,
@@ -8827,7 +8017,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Summer Vlog",
         "start": 63.65,
         "end": 65.21,
@@ -8842,28 +8032,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Summer Vlog",
         "start": 65.21,
-        "end": 72.77,
-        "en": "I read so much on my phone because it was convenient to get books that way, and especially at night, and I realized if I'm going",
-        "zh": "但我用手机看书实在太频繁了，毕竟那样找书很方便，尤其是晚上睡前，于是我意识到如果我总是",
+        "end": 79.01,
+        "en": "I read so much on my phone because it was convenient to get books that way, and especially at night, and I realized if I'm going to be reading on my phone, I would rather have a dedicated device, especially since I traveled a lot at the beginning of this year.",
+        "zh": "但我用手机看书实在太频繁了，毕竟那样找书很方便，尤其是晚上睡前，于是我意识到如果我总是用手机看书，我宁愿有一台专门的阅读设备，特别是我今年年初经常出差旅行。",
         "highlights": [
           {
             "text": "convenient",
             "key": "方便的",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "speaker": "Summer Vlog",
-        "start": 72.77,
-        "end": 79.01,
-        "en": "to be reading on my phone, I would rather have a dedicated device, especially since I traveled a lot at the beginning of this year.",
-        "zh": "用手机看书，我宁愿有一台专门的阅读设备，特别是我今年年初经常出差旅行。",
-        "highlights": [
+          },
           {
             "text": "would rather",
             "key": "宁愿",
@@ -8877,7 +8057,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 16,
         "speaker": "Summer Vlog",
         "start": 79.01,
         "end": 80.13,
@@ -8892,7 +8072,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 17,
         "speaker": "Summer Vlog",
         "start": 80.13,
         "end": 81.08,
@@ -8907,7 +8087,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 18,
         "speaker": "Summer Vlog",
         "start": 81.09,
         "end": 83.21,
@@ -8922,7 +8102,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 19,
         "speaker": "Summer Vlog",
         "start": 83.21,
         "end": 85.69,
@@ -8937,7 +8117,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 20,
         "speaker": "Summer Vlog",
         "start": 85.69,
         "end": 86.57,
@@ -8952,7 +8132,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 21,
         "speaker": "Summer Vlog",
         "start": 86.57,
         "end": 89.29,
@@ -8972,7 +8152,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 22,
         "speaker": "Summer Vlog",
         "start": 89.29,
         "end": 91.17,
@@ -8987,7 +8167,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 23,
         "speaker": "Summer Vlog",
         "start": 91.17,
         "end": 93.65,
@@ -9002,28 +8182,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 24,
         "speaker": "Summer Vlog",
         "start": 93.65,
-        "end": 101.25,
-        "en": "It was too expensive for like something I would never use, and also my friend Meg has an e-reader and she downloads fanfiction",
-        "zh": "对我根本用不上的东西来说太贵了；另外我朋友 Meg 也有阅读器，她会下载同人小说",
+        "end": 104.89,
+        "en": "It was too expensive for like something I would never use, and also my friend Meg has an e-reader and she downloads fanfiction from AO3 to read on her e-reader and I'm like, I'm influenced.",
+        "zh": "对我根本用不上的东西来说太贵了；另外我朋友 Meg 也有阅读器，她会下载同人小说从 AO3 上下来传到阅读器里看，我当时就想：我被种草了。",
         "highlights": [
           {
             "text": "fanfiction",
             "key": "同人小说",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "speaker": "Summer Vlog",
-        "start": 101.25,
-        "end": 104.89,
-        "en": "from AO3 to read on her e-reader and I'm like, I'm influenced.",
-        "zh": "从 AO3 上下来传到阅读器里看，我当时就想：我被种草了。",
-        "highlights": [
+          },
           {
             "text": "influenced",
             "key": "被安利、被种草",
@@ -9032,7 +8202,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 25,
         "speaker": "Summer Vlog",
         "start": 104.89,
         "end": 106.24,
@@ -9047,7 +8217,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 26,
         "speaker": "Summer Vlog",
         "start": 106.25,
         "end": 108.89,
@@ -9062,7 +8232,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 27,
         "speaker": "Summer Vlog",
         "start": 108.89,
         "end": 113.69,
@@ -9077,7 +8247,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 28,
         "speaker": "Summer Vlog",
         "start": 113.69,
         "end": 116.49,
@@ -9097,7 +8267,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 29,
         "speaker": "Summer Vlog",
         "start": 116.49,
         "end": 119.53,
@@ -9117,12 +8287,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 30,
         "speaker": "Summer Vlog",
         "start": 119.53,
-        "end": 127.14,
-        "en": "I feel like when I first experienced having representation or relatability in a book because like a character was like me or was like going",
-        "zh": "我觉得当我第一次在书里感受到“群体代表性”或强烈共鸣时——比如有个角色跟我很像，或者正经历着",
+        "end": 131.57,
+        "en": "I feel like when I first experienced having representation or relatability in a book because like a character was like me or was like going through the same thing as me, I didn't know that I was missing that until I had it.",
+        "zh": "我觉得当我第一次在书里感受到“群体代表性”或强烈共鸣时——比如有个角色跟我很像，或者正经历着跟我一样的事情——我才发现，原来拥有它之前我一直缺失了这种体验。",
         "highlights": [
           {
             "text": "representation",
@@ -9133,17 +8303,7 @@ export const LOCAL_EPISODES = [
             "text": "relatability",
             "key": "共鸣感",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 35,
-        "speaker": "Summer Vlog",
-        "start": 127.13,
-        "end": 131.57,
-        "en": "through the same thing as me, I didn't know that I was missing that until I had it.",
-        "zh": "跟我一样的事情——我才发现，原来拥有它之前我一直缺失了这种体验。",
-        "highlights": [
+          },
           {
             "text": "missing that",
             "key": "缺失了那种体验",
@@ -9152,7 +8312,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 31,
         "speaker": "Summer Vlog",
         "start": 131.57,
         "end": 134.01,
@@ -9167,7 +8327,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 32,
         "speaker": "Summer Vlog",
         "start": 134.01,
         "end": 140.29,
@@ -9187,7 +8347,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 33,
         "speaker": "Summer Vlog",
         "start": 140.29,
         "end": 142.97,
@@ -9202,7 +8362,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 34,
         "speaker": "Summer Vlog",
         "start": 142.97,
         "end": 150.57,
@@ -9226,7 +8386,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-5am-c4",
-    "number": "EP 162",
+    "number": "EP 163",
     "title": "戒掉午后咖啡与远程办公的下班边界",
     "speaker": "Routine Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -9692,7 +8852,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-5am-c3",
-    "number": "EP 161",
+    "number": "EP 162",
     "title": "假期后的复工日常与纽约时报插画合作",
     "speaker": "Routine Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -9967,9 +9127,9 @@ export const LOCAL_EPISODES = [
         "id": 16,
         "speaker": "Routine Vlog",
         "start": 51.77,
-        "end": 59.37,
-        "en": "I'm kind of behind now, but it was so good to be on an actual vacation and not be checking my phone or editing",
-        "zh": "虽然现在工作进度有点落后了，但能真真正正去度个假，不用时刻盯着手机或忙着剪辑",
+        "end": 62.01,
+        "en": "I'm kind of behind now, but it was so good to be on an actual vacation and not be checking my phone or editing something and spending hours behind a computer.",
+        "zh": "虽然现在工作进度有点落后了，但能真真正正去度个假，不用时刻盯着手机或忙着剪辑以及一连几个小时坐在电脑前，真的太爽了。",
         "highlights": [
           {
             "text": "kind of behind",
@@ -9980,17 +9140,7 @@ export const LOCAL_EPISODES = [
             "text": "actual vacation",
             "key": "真正的假期",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 17,
-        "speaker": "Routine Vlog",
-        "start": 59.37,
-        "end": 62.01,
-        "en": "something and spending hours behind a computer.",
-        "zh": "以及一连几个小时坐在电脑前，真的太爽了。",
-        "highlights": [
+          },
           {
             "text": "spending hours",
             "key": "花上好几个小时",
@@ -9999,7 +9149,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Routine Vlog",
         "start": 62.01,
         "end": 64.4,
@@ -10019,7 +9169,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Routine Vlog",
         "start": 64.65,
         "end": 66.57,
@@ -10034,7 +9184,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Routine Vlog",
         "start": 66.57,
         "end": 70.09,
@@ -10049,7 +9199,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 20,
         "speaker": "Routine Vlog",
         "start": 70.09,
         "end": 76.93,
@@ -10069,7 +9219,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 21,
         "speaker": "Routine Vlog",
         "start": 76.93,
         "end": 82.89,
@@ -10084,12 +9234,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "speaker": "Routine Vlog",
         "start": 82.89,
-        "end": 90.73,
-        "en": "And I also got to work with Jasmine and took her New York Fashion Week outfits, which I shot for her in her home, and",
-        "zh": "我还和 Jasmine 合作了，把我在她家里为她拍摄的纽约时装周造型拿来",
+        "end": 92.89,
+        "en": "And I also got to work with Jasmine and took her New York Fashion Week outfits, which I shot for her in her home, and create starter packs from those.",
+        "zh": "我还和 Jasmine 合作了，把我在她家里为她拍摄的纽约时装周造型拿来做成了专属的“入门套装”插画。",
         "highlights": [
           {
             "text": "work with",
@@ -10100,17 +9250,7 @@ export const LOCAL_EPISODES = [
             "text": "outfits",
             "key": "穿搭造型",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 24,
-        "speaker": "Routine Vlog",
-        "start": 90.73,
-        "end": 92.89,
-        "en": "create starter packs from those.",
-        "zh": "做成了专属的“入门套装”插画。",
-        "highlights": [
+          },
           {
             "text": "create",
             "key": "创作、制作",
@@ -10119,7 +9259,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "Routine Vlog",
         "start": 92.89,
         "end": 97.2,
@@ -10134,7 +9274,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "Routine Vlog",
         "start": 97.21,
         "end": 101.12,
@@ -10149,7 +9289,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 25,
         "speaker": "Routine Vlog",
         "start": 101.13,
         "end": 102.17,
@@ -10164,7 +9304,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 26,
         "speaker": "Routine Vlog",
         "start": 102.17,
         "end": 107.04,
@@ -10188,7 +9328,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-5am-c2",
-    "number": "EP 160",
+    "number": "EP 161",
     "title": "晨间手账与上班前的越南语打卡",
     "speaker": "Routine Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10318,25 +9458,15 @@ export const LOCAL_EPISODES = [
         "id": 7,
         "speaker": "Routine Vlog",
         "start": 17.05,
-        "end": 24.89,
-        "en": "Usually I'm in my office by 8:30, but by nature of filming everything, it is now 9:20 and before",
-        "zh": "平时我八点半就会进办公室了，但因为要拍摄全过程，现在已经九点二十了，而在",
+        "end": 31.29,
+        "en": "Usually I'm in my office by 8:30, but by nature of filming everything, it is now 9:20 and before I start looking at my emails and actually responding to them, I like to do a Vietnamese lesson on Rosetta Stone.",
+        "zh": "平时我八点半就会进办公室了，但因为要拍摄全过程，现在已经九点二十了，而在我开始看邮件并正式回复之前，我喜欢先在 Rosetta Stone 上学一节越南语课。",
         "highlights": [
           {
             "text": "by nature of",
             "key": "由于……的缘故",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "speaker": "Routine Vlog",
-        "start": 24.89,
-        "end": 31.29,
-        "en": "I start looking at my emails and actually responding to them, I like to do a Vietnamese lesson on Rosetta Stone.",
-        "zh": "我开始看邮件并正式回复之前，我喜欢先在 Rosetta Stone 上学一节越南语课。",
-        "highlights": [
+          },
           {
             "text": "responding to",
             "key": "回复",
@@ -10350,7 +9480,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Routine Vlog",
         "start": 31.29,
         "end": 32.81,
@@ -10365,7 +9495,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Routine Vlog",
         "start": 32.81,
         "end": 38.25,
@@ -10380,7 +9510,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Routine Vlog",
         "start": 38.25,
         "end": 44.97,
@@ -10400,28 +9530,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Routine Vlog",
         "start": 44.97,
-        "end": 52.72,
-        "en": "A good example is that growing up, in my family, to say yes we said yeah, or like correct, but in the north, to",
-        "zh": "举个很好的例子：我从小在家里表示“好的”都说 dạ（音似 yeah），或者说“对”，但在北方，为了",
+        "end": 58.41,
+        "en": "A good example is that growing up, in my family, to say yes we said yeah, or like correct, but in the north, to be polite, you say vâng, and I did not know vâng existed until I started taking Rosetta Stone lessons.",
+        "zh": "举个很好的例子：我从小在家里表示“好的”都说 dạ（音似 yeah），或者说“对”，但在北方，为了表达礼貌会说 vâng，我直到开始学 Rosetta Stone 的课程才知道有 vâng 这个词。",
         "highlights": [
           {
             "text": "growing up",
             "key": "在成长过程中",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "speaker": "Routine Vlog",
-        "start": 52.73,
-        "end": 58.41,
-        "en": "be polite, you say vâng, and I did not know vâng existed until I started taking Rosetta Stone lessons.",
-        "zh": "表达礼貌会说 vâng，我直到开始学 Rosetta Stone 的课程才知道有 vâng 这个词。",
-        "highlights": [
+          },
           {
             "text": "polite",
             "key": "礼貌的",
@@ -10435,7 +9555,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Routine Vlog",
         "start": 58.41,
         "end": 62.57,
@@ -10455,7 +9575,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Routine Vlog",
         "start": 62.57,
         "end": 66.57,
@@ -10475,7 +9595,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Routine Vlog",
         "start": 66.57,
         "end": 74.25,
@@ -10495,7 +9615,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Routine Vlog",
         "start": 74.25,
         "end": 79.85,
@@ -10515,7 +9635,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Routine Vlog",
         "start": 79.85,
         "end": 84.01,
@@ -10535,7 +9655,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Routine Vlog",
         "start": 84.01,
         "end": 90.32,
@@ -10559,7 +9679,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-5am-c1",
-    "number": "EP 159",
+    "number": "EP 160",
     "title": "从夜猫子变早起星人的晨间仪式",
     "speaker": "Routine Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -10684,9 +9804,9 @@ export const LOCAL_EPISODES = [
         "id": 7,
         "speaker": "Routine Vlog",
         "start": 18.81,
-        "end": 26.57,
-        "en": "The truth is my week and life is filled with highs and lows, and getting up at a set time every day doesn't make me a happier, healthier person,",
-        "zh": "说实话，我这一周乃至生活都充满了起起落落，每天在固定时间起床并不会让我变得更快乐、更健康，",
+        "end": 37.05,
+        "en": "The truth is my week and life is filled with highs and lows, and getting up at a set time every day doesn't make me a happier, healthier person, but rather with the longer days and the warmer weather, I've been motivated to get up early so I can practice the habits that bring me a lot of joy. It's the best time to do it in the morning before I start work.",
+        "zh": "说实话，我这一周乃至生活都充满了起起落落，每天在固定时间起床并不会让我变得更快乐、更健康，相反，随着白昼变长、天气转暖，我更有动力早起，去践行那些能带给我很多快乐的习惯。趁着早上开始工作前做这些事是最惬意的。",
         "highlights": [
           {
             "text": "highs and lows",
@@ -10697,46 +9817,16 @@ export const LOCAL_EPISODES = [
             "text": "at a set time",
             "key": "在固定时间",
             "chip": "pink"
+          },
+          {
+            "text": "motivated",
+            "key": "有动力的",
+            "chip": "teal"
           }
         ]
       },
       {
         "id": 8,
-        "speaker": "Routine Vlog",
-        "start": 26.57,
-        "end": 34.18,
-        "en": "but rather with the longer days and the warmer weather, I've been motivated to get up early so I can practice the habits that bring me a lot",
-        "zh": "相反，随着白昼变长、天气转暖，我更有动力早起，去践行那些能带给我很多",
-        "highlights": [
-          {
-            "text": "motivated",
-            "key": "有动力的",
-            "chip": "teal"
-          },
-          {
-            "text": "get up early",
-            "key": "早起",
-            "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "speaker": "Routine Vlog",
-        "start": 34.09,
-        "end": 37.05,
-        "en": "of joy. It's the best time to do it in the morning before I start work.",
-        "zh": "快乐的习惯。趁着早上开始工作前做这些事是最惬意的。",
-        "highlights": [
-          {
-            "text": "before I start work",
-            "key": "开始工作前",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 10,
         "speaker": "Routine Vlog",
         "start": 37.05,
         "end": 40.17,
@@ -10756,7 +9846,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 9,
         "speaker": "Routine Vlog",
         "start": 40.17,
         "end": 47.13,
@@ -10776,7 +9866,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "speaker": "Routine Vlog",
         "start": 47.13,
         "end": 52.09,
@@ -10791,7 +9881,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "speaker": "Routine Vlog",
         "start": 52.09,
         "end": 55.3,
@@ -10811,7 +9901,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Routine Vlog",
         "start": 55.29,
         "end": 61.85,
@@ -10826,7 +9916,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Routine Vlog",
         "start": 61.85,
         "end": 66.0,
@@ -10846,7 +9936,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Routine Vlog",
         "start": 67.25,
         "end": 71.76,
@@ -10866,7 +9956,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Routine Vlog",
         "start": 71.77,
         "end": 74.01,
@@ -10881,7 +9971,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Routine Vlog",
         "start": 74.01,
         "end": 77.93,
@@ -10901,7 +9991,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Routine Vlog",
         "start": 77.93,
         "end": 81.68,
@@ -10921,7 +10011,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Routine Vlog",
         "start": 81.69,
         "end": 83.36,
@@ -10936,7 +10026,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Routine Vlog",
         "start": 88.45,
         "end": 90.64,
@@ -10955,7 +10045,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-paris-c4",
-    "number": "EP 158",
+    "number": "EP 159",
     "title": "巴黎白马庄园入住体验：奢华套房开箱与居家卷发心得",
     "speaker": "Paris Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11431,7 +10521,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-paris-c3",
-    "number": "EP 157",
+    "number": "EP 158",
     "title": "巴黎圣诞季备忘：私藏书单、晚宴穿搭与返乡打包计划",
     "speaker": "Paris Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -11546,25 +10636,15 @@ export const LOCAL_EPISODES = [
         "id": 7,
         "speaker": "Paris Vlog",
         "start": 27.37,
-        "end": 35.13,
-        "en": "I'm going to probably talk about it in a later video because I need a few days to get my thoughts together, but I would highly,",
-        "zh": "我过几天可能会专门拍一期视频聊聊它，因为我需要几天时间整理一下思绪，但我真的强烈、",
+        "end": 37.21,
+        "en": "I'm going to probably talk about it in a later video because I need a few days to get my thoughts together, but I would highly, highly recommend reading this.",
+        "zh": "我过几天可能会专门拍一期视频聊聊它，因为我需要几天时间整理一下思绪，但我真的强烈、强烈推荐大家去读读看。",
         "highlights": [
           {
             "text": "get my thoughts together",
             "key": "理清思绪",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 8,
-        "speaker": "Paris Vlog",
-        "start": 35.13,
-        "end": 37.21,
-        "en": "highly recommend reading this.",
-        "zh": "强烈推荐大家去读读看。",
-        "highlights": [
+          },
           {
             "text": "highly recommend",
             "key": "强烈推荐",
@@ -11573,7 +10653,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "Paris Vlog",
         "start": 37.21,
         "end": 43.44,
@@ -11593,7 +10673,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "Paris Vlog",
         "start": 45.01,
         "end": 47.01,
@@ -11608,7 +10688,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Paris Vlog",
         "start": 47.01,
         "end": 48.76,
@@ -11623,28 +10703,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Paris Vlog",
         "start": 49.59,
-        "end": 57.51,
-        "en": "I need to make myself a little bit more presentable for this afternoon because I'm going to Cheval Blanc, a very,",
-        "zh": "今天下午我得把自己收拾得体面一点，因为我要去巴黎白马庄园酒店，那是一家非常、",
+        "end": 60.55,
+        "en": "I need to make myself a little bit more presentable for this afternoon because I'm going to Cheval Blanc, a very, very nice hotel in the center of Paris.",
+        "zh": "今天下午我得把自己收拾得体面一点，因为我要去巴黎白马庄园酒店，那是一家非常、非常高级的酒店，就在巴黎市中心。",
         "highlights": [
           {
             "text": "presentable",
             "key": "体面的；拿得出手的",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "speaker": "Paris Vlog",
-        "start": 57.51,
-        "end": 60.55,
-        "en": "very nice hotel in the center of Paris.",
-        "zh": "非常高级的酒店，就在巴黎市中心。",
-        "highlights": [
+          },
           {
             "text": "in the center of",
             "key": "在……市中心",
@@ -11653,7 +10723,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "Paris Vlog",
         "start": 60.55,
         "end": 63.95,
@@ -11668,7 +10738,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Paris Vlog",
         "start": 63.95,
         "end": 66.22,
@@ -11683,7 +10753,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Paris Vlog",
         "start": 67.27,
         "end": 71.19,
@@ -11698,7 +10768,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Paris Vlog",
         "start": 71.19,
         "end": 74.39,
@@ -11713,7 +10783,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Paris Vlog",
         "start": 74.39,
         "end": 78.15,
@@ -11733,28 +10803,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Paris Vlog",
         "start": 78.15,
-        "end": 85.81,
-        "en": "Um, I need to figure out what I'm wearing because I want to be comfortable, but I also know",
-        "zh": "嗯，我得琢磨一下穿什么，因为我既想穿得舒服，又知道",
+        "end": 89.13,
+        "en": "Um, I need to figure out what I'm wearing because I want to be comfortable, but I also know that everyone's going to be kind of dressed up.",
+        "zh": "嗯，我得琢磨一下穿什么，因为我既想穿得舒服，又知道大家肯定都会打扮得挺隆重精致。",
         "highlights": [
           {
             "text": "figure out",
             "key": "想清楚；琢磨出",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "speaker": "Paris Vlog",
-        "start": 85.81,
-        "end": 89.13,
-        "en": "that everyone's going to be kind of dressed up.",
-        "zh": "大家肯定都会打扮得挺隆重精致。",
-        "highlights": [
+          },
           {
             "text": "dressed up",
             "key": "盛装打扮",
@@ -11763,7 +10823,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 18,
         "speaker": "Paris Vlog",
         "start": 89.13,
         "end": 92.88,
@@ -11783,7 +10843,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 19,
         "speaker": "Paris Vlog",
         "start": 93.77,
         "end": 101.21,
@@ -11803,7 +10863,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 20,
         "speaker": "Paris Vlog",
         "start": 101.21,
         "end": 106.57,
@@ -11818,7 +10878,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 21,
         "speaker": "Paris Vlog",
         "start": 106.57,
         "end": 109.16,
@@ -11833,7 +10893,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 22,
         "speaker": "Paris Vlog",
         "start": 110.85,
         "end": 111.73,
@@ -11848,7 +10908,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 23,
         "speaker": "Paris Vlog",
         "start": 111.73,
         "end": 113.37,
@@ -11863,7 +10923,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 24,
         "speaker": "Paris Vlog",
         "start": 113.37,
         "end": 117.6,
@@ -11882,7 +10942,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-paris-c2",
-    "number": "EP 156",
+    "number": "EP 157",
     "title": "巴黎冬日独行记：氛围感妆容与汉斯·季默烛光音乐会",
     "speaker": "Paris Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12032,25 +11092,15 @@ export const LOCAL_EPISODES = [
         "id": 9,
         "speaker": "Paris Vlog",
         "start": 31.01,
-        "end": 38.53,
-        "en": "And it has genuinely been one of my favorite things for this winter season because it's so",
-        "zh": "它真心成了我这个冬天最爱的单品之一，因为它真的非常……",
+        "end": 39.08,
+        "en": "And it has genuinely been one of my favorite things for this winter season because it's so nourishing.",
+        "zh": "它真心成了我这个冬天最爱的单品之一，因为它真的非常……滋润。",
         "highlights": [
           {
             "text": "genuinely",
             "key": "真诚地；真心地",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "speaker": "Paris Vlog",
-        "start": 38.53,
-        "end": 39.08,
-        "en": "nourishing.",
-        "zh": "……滋润。",
-        "highlights": [
+          },
           {
             "text": "nourishing",
             "key": "滋养润泽的",
@@ -12059,7 +11109,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 10,
         "speaker": "Paris Vlog",
         "start": 40.21,
         "end": 43.16,
@@ -12074,7 +11124,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 11,
         "speaker": "Paris Vlog",
         "start": 43.95,
         "end": 46.87,
@@ -12089,28 +11139,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 12,
         "speaker": "Paris Vlog",
         "start": 46.87,
-        "end": 49.58,
-        "en": "I get such dry lips",
-        "zh": "我平时嘴唇就很容易干，",
+        "end": 54.66,
+        "en": "I get such dry lips generally, but obviously more so in the winter.",
+        "zh": "我平时嘴唇就很容易干，一年四季都这样，但冬天显然更严重。",
         "highlights": [
           {
             "text": "dry lips",
             "key": "嘴唇干燥",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "speaker": "Paris Vlog",
-        "start": 50.75,
-        "end": 54.66,
-        "en": "generally, but obviously more so in the winter.",
-        "zh": "一年四季都这样，但冬天显然更严重。",
-        "highlights": [
+          },
           {
             "text": "more so",
             "key": "更是如此",
@@ -12119,7 +11159,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "Paris Vlog",
         "start": 54.91,
         "end": 56.95,
@@ -12134,7 +11174,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 14,
         "speaker": "Paris Vlog",
         "start": 56.95,
         "end": 59.55,
@@ -12154,7 +11194,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 15,
         "speaker": "Paris Vlog",
         "start": 59.55,
         "end": 62.82,
@@ -12169,7 +11209,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Paris Vlog",
         "start": 64.23,
         "end": 65.82,
@@ -12184,7 +11224,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Paris Vlog",
         "start": 67.07,
         "end": 74.43,
@@ -12204,7 +11244,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Paris Vlog",
         "start": 74.43,
         "end": 75.55,
@@ -12219,7 +11259,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "speaker": "Paris Vlog",
         "start": 75.55,
         "end": 81.31,
@@ -12234,7 +11274,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "Paris Vlog",
         "start": 81.31,
         "end": 88.22,
@@ -12254,7 +11294,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 21,
         "speaker": "Paris Vlog",
         "start": 88.95,
         "end": 95.51,
@@ -12269,7 +11309,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 22,
         "speaker": "Paris Vlog",
         "start": 95.51,
         "end": 96.59,
@@ -12284,7 +11324,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "Paris Vlog",
         "start": 96.59,
         "end": 101.14,
@@ -12299,7 +11339,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "Paris Vlog",
         "start": 101.99,
         "end": 103.71,
@@ -12314,7 +11354,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 25,
         "speaker": "Paris Vlog",
         "start": 103.71,
         "end": 104.75,
@@ -12329,7 +11369,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 26,
         "speaker": "Paris Vlog",
         "start": 104.75,
         "end": 112.47,
@@ -12349,7 +11389,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "Paris Vlog",
         "start": 112.47,
         "end": 117.07,
@@ -12364,7 +11404,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "Paris Vlog",
         "start": 117.07,
         "end": 118.78,
@@ -12383,7 +11423,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-paris-c1",
-    "number": "EP 155",
+    "number": "EP 156",
     "title": "巴黎冬日护肤求助与爱用彩妆：遮瑕、修容与水光肌秘诀",
     "speaker": "Paris Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -12423,9 +11463,9 @@ export const LOCAL_EPISODES = [
         "id": 2,
         "speaker": "Paris Vlog",
         "start": 4.97,
-        "end": 12.57,
-        "en": "because I've been getting these perpetual spots on this side of my face for the past couple of months, and also around",
-        "zh": "因为过去这几个月，我脸上这一侧老是反复长痘，而且还有这附近也是，",
+        "end": 13.12,
+        "en": "because I've been getting these perpetual spots on this side of my face for the past couple of months, and also around here.",
+        "zh": "因为过去这几个月，我脸上这一侧老是反复长痘，而且还有这附近也是，就是这里。",
         "highlights": [
           {
             "text": "perpetual",
@@ -12436,17 +11476,7 @@ export const LOCAL_EPISODES = [
             "text": "the past couple of months",
             "key": "过去这几个月",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 3,
-        "speaker": "Paris Vlog",
-        "start": 12.57,
-        "end": 13.12,
-        "en": "here.",
-        "zh": "就是这里。",
-        "highlights": [
+          },
           {
             "text": "here",
             "key": "这里",
@@ -12455,12 +11485,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "speaker": "Paris Vlog",
         "start": 14.47,
-        "end": 22.91,
-        "en": "Naturally, I am a side sleeper, and I sleep on this side of my face, so that could be the most obvious explanation, but I've always been a side sleeper",
-        "zh": "我本来就是习惯侧睡的人，而且就是压着这一侧脸睡，按理说这应该是最明显的诱因了，但我一直都是朝这边侧睡的，",
+        "end": 26.18,
+        "en": "Naturally, I am a side sleeper, and I sleep on this side of my face, so that could be the most obvious explanation, but I've always been a side sleeper on this side, and I've never gotten spots here before.",
+        "zh": "我本来就是习惯侧睡的人，而且就是压着这一侧脸睡，按理说这应该是最明显的诱因了，但我一直都是朝这边侧睡的，以前也从来没在这边长过痘啊。",
         "highlights": [
           {
             "text": "side sleeper",
@@ -12471,17 +11501,7 @@ export const LOCAL_EPISODES = [
             "text": "obvious explanation",
             "key": "明显的解释",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "speaker": "Paris Vlog",
-        "start": 22.91,
-        "end": 26.18,
-        "en": "on this side, and I've never gotten spots here before.",
-        "zh": "以前也从来没在这边长过痘啊。",
-        "highlights": [
+          },
           {
             "text": "gotten spots",
             "key": "长痘；起痘",
@@ -12490,7 +11510,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
+        "id": 4,
         "speaker": "Paris Vlog",
         "start": 26.91,
         "end": 31.79,
@@ -12505,7 +11525,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 5,
         "speaker": "Paris Vlog",
         "start": 31.79,
         "end": 35.18,
@@ -12520,43 +11540,23 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 6,
         "speaker": "Paris Vlog",
         "start": 35.21,
-        "end": 36.46,
-        "en": "I'm trying to let it breathe,",
-        "zh": "我现在尽量让皮肤透透气，",
+        "end": 52.87,
+        "en": "I'm trying to let it breathe, but I do, of course, want to put makeup on if I'm going out, which I know isn't the best thing to do, but if you have any advice for getting rid of them... This almost feels",
+        "zh": "我现在尽量让皮肤透透气，不过出门的话，我当然还是想化点妆，我也知道长痘化妆不太好，但如果你们有什么祛痘好办法请告诉我……这摸起来简直",
         "highlights": [
           {
             "text": "let it breathe",
             "key": "让皮肤透透气",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 9,
-        "speaker": "Paris Vlog",
-        "start": 37.47,
-        "end": 45.19,
-        "en": "but I do, of course, want to put makeup on if I'm going out,",
-        "zh": "不过出门的话，我当然还是想化点妆，",
-        "highlights": [
+          },
           {
             "text": "put makeup on",
             "key": "化妆",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 10,
-        "speaker": "Paris Vlog",
-        "start": 45.19,
-        "end": 52.87,
-        "en": "which I know isn't the best thing to do, but if you have any advice for getting rid of them... This almost feels",
-        "zh": "我也知道长痘化妆不太好，但如果你们有什么祛痘好办法请告诉我……这摸起来简直",
-        "highlights": [
+          },
           {
             "text": "getting rid of",
             "key": "摆脱；消除",
@@ -12565,7 +11565,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 7,
         "speaker": "Paris Vlog",
         "start": 52.87,
         "end": 59.39,
@@ -12585,7 +11585,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 8,
         "speaker": "Paris Vlog",
         "start": 59.39,
         "end": 62.3,
@@ -12600,7 +11600,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 9,
         "speaker": "Paris Vlog",
         "start": 62.43,
         "end": 67.15,
@@ -12615,7 +11615,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 10,
         "speaker": "Paris Vlog",
         "start": 67.15,
         "end": 74.28,
@@ -12635,7 +11635,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 11,
         "speaker": "Paris Vlog",
         "start": 74.28,
         "end": 79.47,
@@ -12650,7 +11650,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 12,
         "speaker": "Paris Vlog",
         "start": 80.2,
         "end": 82.35,
@@ -12665,7 +11665,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 13,
         "speaker": "Paris Vlog",
         "start": 82.36,
         "end": 87.15,
@@ -12685,7 +11685,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 14,
         "speaker": "Paris Vlog",
         "start": 87.88,
         "end": 88.96,
@@ -12700,7 +11700,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 15,
         "speaker": "Paris Vlog",
         "start": 88.96,
         "end": 92.24,
@@ -12720,7 +11720,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 16,
         "speaker": "Paris Vlog",
         "start": 92.24,
         "end": 97.36,
@@ -12740,7 +11740,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 17,
         "speaker": "Paris Vlog",
         "start": 97.36,
         "end": 101.24,
@@ -12760,7 +11760,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 18,
         "speaker": "Paris Vlog",
         "start": 101.24,
         "end": 103.55,
@@ -12775,7 +11775,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 19,
         "speaker": "Paris Vlog",
         "start": 104.38,
         "end": 108.54,
@@ -12790,7 +11790,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 20,
         "speaker": "Paris Vlog",
         "start": 108.54,
         "end": 109.38,
@@ -12805,7 +11805,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 21,
         "speaker": "Paris Vlog",
         "start": 109.38,
         "end": 113.53,
@@ -12820,7 +11820,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 22,
         "speaker": "Paris Vlog",
         "start": 114.54,
         "end": 120.7,
@@ -12835,7 +11835,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 23,
         "speaker": "Paris Vlog",
         "start": 120.7,
         "end": 126.02,
@@ -12855,7 +11855,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 24,
         "speaker": "Paris Vlog",
         "start": 126.02,
         "end": 132.01,
@@ -12875,7 +11875,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 25,
         "speaker": "Paris Vlog",
         "start": 133.2,
         "end": 135.1,
@@ -12890,7 +11890,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 26,
         "speaker": "Paris Vlog",
         "start": 135.1,
         "end": 136.94,
@@ -12905,7 +11905,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 27,
         "speaker": "Paris Vlog",
         "start": 136.94,
         "end": 140.38,
@@ -12920,7 +11920,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 28,
         "speaker": "Paris Vlog",
         "start": 140.38,
         "end": 142.89,
@@ -12935,7 +11935,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 29,
         "speaker": "Paris Vlog",
         "start": 145.28,
         "end": 147.64,
@@ -12950,7 +11950,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 30,
         "speaker": "Paris Vlog",
         "start": 147.64,
         "end": 150.08,
@@ -12969,7 +11969,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-zurich-c3",
-    "number": "EP 154",
+    "number": "EP 155",
     "title": "苏黎世独处时光：美术馆大师真迹、圣诞市集与歌剧之夜",
     "speaker": "Zurich Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13184,25 +12184,15 @@ export const LOCAL_EPISODES = [
         "id": 13,
         "speaker": "Zurich Vlog",
         "start": 36.77,
-        "end": 39.52,
-        "en": "A lot of work by Swiss artists, especially Giacometti,",
-        "zh": "还有许多瑞士本土艺术家的作品，尤其是贾科梅蒂，",
+        "end": 44.06,
+        "en": "A lot of work by Swiss artists, especially Giacometti, and Van Goghs and Picassos.",
+        "zh": "还有许多瑞士本土艺术家的作品，尤其是贾科梅蒂，以及梵高和毕加索的真迹。",
         "highlights": [
           {
             "text": "especially",
             "key": "尤其是",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "speaker": "Zurich Vlog",
-        "start": 40.53,
-        "end": 44.06,
-        "en": "and Van Goghs and Picassos.",
-        "zh": "以及梵高和毕加索的真迹。",
-        "highlights": [
+          },
           {
             "text": "Van Goghs",
             "key": "梵高的画作",
@@ -13211,7 +12201,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "Zurich Vlog",
         "start": 45.11,
         "end": 46.99,
@@ -13226,7 +12216,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "Zurich Vlog",
         "start": 46.99,
         "end": 50.07,
@@ -13241,7 +12231,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "Zurich Vlog",
         "start": 50.07,
         "end": 50.79,
@@ -13256,7 +12246,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "Zurich Vlog",
         "start": 50.79,
         "end": 52.26,
@@ -13271,7 +12261,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Zurich Vlog",
         "start": 52.63,
         "end": 54.35,
@@ -13286,7 +12276,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Zurich Vlog",
         "start": 54.35,
         "end": 57.15,
@@ -13301,7 +12291,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 20,
         "speaker": "Zurich Vlog",
         "start": 57.15,
         "end": 59.75,
@@ -13321,7 +12311,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 21,
         "speaker": "Zurich Vlog",
         "start": 59.75,
         "end": 62.46,
@@ -13336,7 +12326,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "speaker": "Zurich Vlog",
         "start": 63.19,
         "end": 65.03,
@@ -13356,7 +12346,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 23,
         "speaker": "Zurich Vlog",
         "start": 65.03,
         "end": 70.7,
@@ -13375,7 +12365,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-zurich-c2",
-    "number": "EP 153",
+    "number": "EP 154",
     "title": "苏黎世老城漫游：城市通票攻略与传奇艺术餐厅探店",
     "speaker": "Zurich Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -13645,25 +12635,15 @@ export const LOCAL_EPISODES = [
         "id": 17,
         "speaker": "Zurich Vlog",
         "start": 47.95,
-        "end": 49.7,
-        "en": "And tomorrow whenever I go to the Kunsthalle,",
-        "zh": "明天我去 Kunsthalle——",
+        "end": 53.87,
+        "en": "And tomorrow whenever I go to the Kunsthalle, Kunsthaus, the art museum, it will also be free.",
+        "zh": "明天我去 Kunsthalle——啊不对，是苏黎世美术馆（Kunsthaus），也是直接免票的。",
         "highlights": [
           {
             "text": "whenever",
             "key": "每当；到时候",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "speaker": "Zurich Vlog",
-        "start": 50.75,
-        "end": 53.87,
-        "en": "Kunsthaus, the art museum, it will also be free.",
-        "zh": "啊不对，是苏黎世美术馆（Kunsthaus），也是直接免票的。",
-        "highlights": [
+          },
           {
             "text": "art museum",
             "key": "艺术博物馆；美术馆",
@@ -13672,7 +12652,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "Zurich Vlog",
         "start": 53.87,
         "end": 57.19,
@@ -13687,7 +12667,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "Zurich Vlog",
         "start": 57.19,
         "end": 59.07,
@@ -13702,7 +12682,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 20,
         "speaker": "Zurich Vlog",
         "start": 59.07,
         "end": 66.86,
@@ -13722,7 +12702,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 21,
         "speaker": "Zurich Vlog",
         "start": 67.51,
         "end": 70.51,
@@ -13737,7 +12717,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "speaker": "Zurich Vlog",
         "start": 70.51,
         "end": 74.39,
@@ -13752,7 +12732,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 23,
         "speaker": "Zurich Vlog",
         "start": 74.39,
         "end": 80.71,
@@ -13772,7 +12752,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 24,
         "speaker": "Zurich Vlog",
         "start": 80.71,
         "end": 83.07,
@@ -13787,7 +12767,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 25,
         "speaker": "Zurich Vlog",
         "start": 83.07,
         "end": 84.31,
@@ -13802,28 +12782,18 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 26,
         "speaker": "Zurich Vlog",
         "start": 84.31,
-        "end": 91.95,
-        "en": "I think sometimes whenever you're a tourist in a city and you're trying to go from place to place and you're on your phone looking at Google Maps,",
-        "zh": "我觉得有时候当你在城市里旅游赶景点，一直低头看手机上的谷歌地图导航时，",
+        "end": 93.82,
+        "en": "I think sometimes whenever you're a tourist in a city and you're trying to go from place to place and you're on your phone looking at Google Maps, you forget to just look up.",
+        "zh": "我觉得有时候当你在城市里旅游赶景点，一直低头看手机上的谷歌地图导航时，往往会忘了抬头看看周围的风景。",
         "highlights": [
           {
             "text": "from place to place",
             "key": "从一个地方赶往另一个地方",
             "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "speaker": "Zurich Vlog",
-        "start": 91.95,
-        "end": 93.82,
-        "en": "you forget to just look up.",
-        "zh": "往往会忘了抬头看看周围的风景。",
-        "highlights": [
+          },
           {
             "text": "look up",
             "key": "抬头看",
@@ -13832,7 +12802,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "Zurich Vlog",
         "start": 93.91,
         "end": 101.89,
@@ -13852,7 +12822,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "Zurich Vlog",
         "start": 101.89,
         "end": 105.04,
@@ -13867,7 +12837,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 29,
         "speaker": "Zurich Vlog",
         "start": 106.69,
         "end": 110.25,
@@ -13882,7 +12852,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 30,
         "speaker": "Zurich Vlog",
         "start": 110.25,
         "end": 115.33,
@@ -13902,7 +12872,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 31,
         "speaker": "Zurich Vlog",
         "start": 115.33,
         "end": 121.01,
@@ -13917,7 +12887,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 32,
         "speaker": "Zurich Vlog",
         "start": 121.01,
         "end": 126.4,
@@ -13932,7 +12902,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 33,
         "speaker": "Zurich Vlog",
         "start": 127.25,
         "end": 131.49,
@@ -13947,7 +12917,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 34,
         "speaker": "Zurich Vlog",
         "start": 131.49,
         "end": 132.72,
@@ -13962,12 +12932,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 35,
         "speaker": "Zurich Vlog",
         "start": 134.29,
-        "end": 141.89,
-        "en": "You're dining with the greats, but I feel Colombe d'Or isn't as... I looked through the window at the restaurant and people are",
-        "zh": "……跟艺术大师名作共进晚餐的氛围，不过我觉得金鸽没那么……我往这家餐厅窗里看了一眼，里面的人都穿得",
+        "end": 143.44,
+        "en": "You're dining with the greats, but I feel Colombe d'Or isn't as... I looked through the window at the restaurant and people are very well dressed.",
+        "zh": "……跟艺术大师名作共进晚餐的氛围，不过我觉得金鸽没那么……我往这家餐厅窗里看了一眼，里面的人都穿得非常讲究体面。",
         "highlights": [
           {
             "text": "dining with the greats",
@@ -13978,17 +12948,7 @@ export const LOCAL_EPISODES = [
             "text": "looked through the window",
             "key": "透过窗户往里看",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "speaker": "Zurich Vlog",
-        "start": 141.89,
-        "end": 143.44,
-        "en": "very well dressed.",
-        "zh": "非常讲究体面。",
-        "highlights": [
+          },
           {
             "text": "well dressed",
             "key": "衣着体面讲究的",
@@ -13997,7 +12957,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 36,
         "speaker": "Zurich Vlog",
         "start": 144.09,
         "end": 149.89,
@@ -14016,7 +12976,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-zurich-c1",
-    "number": "EP 152",
+    "number": "EP 153",
     "title": "苏黎世独行日记：雨雪天里的街角咖啡与美术馆漫步",
     "speaker": "Zurich Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -14246,25 +13206,15 @@ export const LOCAL_EPISODES = [
         "id": 14,
         "speaker": "Zurich Vlog",
         "start": 53.01,
-        "end": 57.22,
-        "en": "Right now it's okay, but apparently it's like a 100% chance of snow or rain",
-        "zh": "现在天气还行，但看预报好像今天百分之百会下雪或者下雨，",
+        "end": 70.55,
+        "en": "Right now it's okay, but apparently it's like a 100% chance of snow or rain today, and tomorrow it's going to be raining all day, which honestly just calls for art galleries, bookstores, coffee shops, which are my three favorite things to do on my own.",
+        "zh": "现在天气还行，但看预报好像今天百分之百会下雪或者下雨，明天还会下一整天雨，老实说，这种天气最适合去逛美术馆、书店、还有咖啡馆——这刚好是我独处时最爱做的三件事。",
         "highlights": [
           {
             "text": "chance of",
             "key": "……的概率/可能性",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "speaker": "Zurich Vlog",
-        "start": 58.19,
-        "end": 65.9,
-        "en": "today, and tomorrow it's going to be raining all day, which honestly just calls for art galleries, bookstores,",
-        "zh": "明天还会下一整天雨，老实说，这种天气最适合去逛美术馆、书店、",
-        "highlights": [
+          },
           {
             "text": "calls for",
             "key": "正适合；正需要",
@@ -14278,22 +13228,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
-        "speaker": "Zurich Vlog",
-        "start": 66.67,
-        "end": 70.55,
-        "en": "coffee shops, which are my three favorite things to do on my own.",
-        "zh": "还有咖啡馆——这刚好是我独处时最爱做的三件事。",
-        "highlights": [
-          {
-            "text": "on my own",
-            "key": "独自一人",
-            "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 17,
+        "id": 15,
         "speaker": "Zurich Vlog",
         "start": 70.55,
         "end": 71.87,
@@ -14308,7 +13243,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 16,
         "speaker": "Zurich Vlog",
         "start": 71.87,
         "end": 73.51,
@@ -14323,7 +13258,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 17,
         "speaker": "Zurich Vlog",
         "start": 73.51,
         "end": 75.03,
@@ -14338,7 +13273,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 18,
         "speaker": "Zurich Vlog",
         "start": 75.03,
         "end": 76.78,
@@ -14357,7 +13292,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-ny6am-c2",
-    "number": "EP 151",
+    "number": "EP 152",
     "title": "冬日宅家送礼指南：双人游戏、Vlog神器与聚会桌游",
     "speaker": "NYC Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -14382,25 +13317,15 @@ export const LOCAL_EPISODES = [
         "id": 1,
         "speaker": "NYC Vlog",
         "start": 0.65,
-        "end": 8.2,
-        "en": "I think it would be such a good gift to like print out photos of whoever you're gifting and then also gift them",
-        "zh": "我觉得把收礼人的照片打印出来，再把打印机一并送给他们，真的是个超棒的礼物，",
+        "end": 13.74,
+        "en": "I think it would be such a good gift to like print out photos of whoever you're gifting and then also gift them the printer so that they can continue to make more memories and add on to their album.",
+        "zh": "我觉得把收礼人的照片打印出来，再把打印机一并送给他们，真的是个超棒的礼物，这样他们就能继续记录更多回忆，不断往相册里添新照片。",
         "highlights": [
           {
             "text": "whoever",
             "key": "无论谁；收礼的那个人",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "speaker": "NYC Vlog",
-        "start": 8.24,
-        "end": 13.74,
-        "en": "the printer so that they can continue to make more memories and add on to their album.",
-        "zh": "这样他们就能继续记录更多回忆，不断往相册里添新照片。",
-        "highlights": [
+          },
           {
             "text": "make more memories",
             "key": "创造更多回忆",
@@ -14414,7 +13339,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "speaker": "NYC Vlog",
         "start": 13.74,
         "end": 14.54,
@@ -14429,7 +13354,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "speaker": "NYC Vlog",
         "start": 14.55,
         "end": 15.35,
@@ -14444,7 +13369,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "speaker": "NYC Vlog",
         "start": 15.35,
         "end": 16.74,
@@ -14459,7 +13384,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 6,
+        "id": 5,
         "speaker": "NYC Vlog",
         "start": 16.74,
         "end": 20.7,
@@ -14474,7 +13399,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "speaker": "NYC Vlog",
         "start": 22.44,
         "end": 23.55,
@@ -14489,7 +13414,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "speaker": "NYC Vlog",
         "start": 23.55,
         "end": 27.55,
@@ -14504,7 +13429,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "speaker": "NYC Vlog",
         "start": 27.55,
         "end": 28.6,
@@ -14519,12 +13444,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "speaker": "NYC Vlog",
         "start": 28.65,
-        "end": 36.44,
-        "en": "Yeah, so the next gift we have is the Nintendo Switch 2, especially during the winter time and holidays when we have friends over or we're just spending time together,",
-        "zh": "好呀，下一个礼物是 Nintendo Switch 2，尤其是冬天和假期朋友来家里做客，或者我们俩待在一起的时候，",
+        "end": 38.63,
+        "en": "Yeah, so the next gift we have is the Nintendo Switch 2, especially during the winter time and holidays when we have friends over or we're just spending time together, we get to play games and just have a good time.",
+        "zh": "好呀，下一个礼物是 Nintendo Switch 2，尤其是冬天和假期朋友来家里做客，或者我们俩待在一起的时候，就可以一起打打游戏，开心放松一下。",
         "highlights": [
           {
             "text": "have friends over",
@@ -14535,17 +13460,7 @@ export const LOCAL_EPISODES = [
             "text": "spending time together",
             "key": "一起共度时光",
             "chip": "teal"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "speaker": "NYC Vlog",
-        "start": 36.44,
-        "end": 38.63,
-        "en": "we get to play games and just have a good time.",
-        "zh": "就可以一起打打游戏，开心放松一下。",
-        "highlights": [
+          },
           {
             "text": "have a good time",
             "key": "玩得开心",
@@ -14554,7 +13469,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "speaker": "NYC Vlog",
         "start": 38.65,
         "end": 40.9,
@@ -14569,7 +13484,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "speaker": "NYC Vlog",
         "start": 40.74,
         "end": 45.64,
@@ -14589,7 +13504,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "speaker": "NYC Vlog",
         "start": 45.65,
         "end": 49.15,
@@ -14604,12 +13519,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 13,
         "speaker": "NYC Vlog",
         "start": 49.15,
-        "end": 55.1,
-        "en": "I think it's a really meaningful gift when someone in your life is thinking about you and wants you to succeed,",
-        "zh": "我觉得如果身边有人记挂着你，真心希望你取得成功，这真的是份很有心意的礼物，",
+        "end": 58.95,
+        "en": "I think it's a really meaningful gift when someone in your life is thinking about you and wants you to succeed, succeed and just like support your dreams and your passion.",
+        "zh": "我觉得如果身边有人记挂着你，真心希望你取得成功，这真的是份很有心意的礼物，希望你成功，并且支持你的梦想和热爱。",
         "highlights": [
           {
             "text": "thinking about you",
@@ -14620,31 +13535,16 @@ export const LOCAL_EPISODES = [
             "text": "succeed",
             "key": "成功",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 16,
-        "speaker": "NYC Vlog",
-        "start": 55.15,
-        "end": 58.95,
-        "en": "succeed and just like support your dreams and your passion.",
-        "zh": "希望你成功，并且支持你的梦想和热爱。",
-        "highlights": [
+          },
           {
             "text": "support your dreams",
             "key": "支持你的梦想",
             "chip": "pink"
-          },
-          {
-            "text": "passion",
-            "key": "热爱；热情",
-            "chip": "teal"
           }
         ]
       },
       {
-        "id": 17,
+        "id": 14,
         "speaker": "NYC Vlog",
         "start": 58.95,
         "end": 64.85,
@@ -14659,7 +13559,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 15,
         "speaker": "NYC Vlog",
         "start": 64.85,
         "end": 67.35,
@@ -14674,7 +13574,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 16,
         "speaker": "NYC Vlog",
         "start": 67.35,
         "end": 68.85,
@@ -14689,7 +13589,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 17,
         "speaker": "NYC Vlog",
         "start": 68.85,
         "end": 72.35,
@@ -14704,7 +13604,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 18,
         "speaker": "NYC Vlog",
         "start": 72.35,
         "end": 75.55,
@@ -14719,7 +13619,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 19,
         "speaker": "NYC Vlog",
         "start": 75.55,
         "end": 80.4,
@@ -14739,7 +13639,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 20,
         "speaker": "NYC Vlog",
         "start": 80.45,
         "end": 83.25,
@@ -14754,7 +13654,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 21,
         "speaker": "NYC Vlog",
         "start": 83.25,
         "end": 86.3,
@@ -14774,7 +13674,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 22,
         "speaker": "NYC Vlog",
         "start": 86.25,
         "end": 87.94,
@@ -14794,7 +13694,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 23,
         "speaker": "NYC Vlog",
         "start": 87.95,
         "end": 91.34,
@@ -14814,7 +13714,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 24,
         "speaker": "NYC Vlog",
         "start": 91.35,
         "end": 96.55,
@@ -14829,7 +13729,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 25,
         "speaker": "NYC Vlog",
         "start": 96.55,
         "end": 99.9,
@@ -14844,7 +13744,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 26,
         "speaker": "NYC Vlog",
         "start": 100.05,
         "end": 105.44,
@@ -14864,7 +13764,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 27,
         "speaker": "NYC Vlog",
         "start": 105.45,
         "end": 110.64,
@@ -14884,7 +13784,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 28,
         "speaker": "NYC Vlog",
         "start": 110.65,
         "end": 112.15,
@@ -14899,7 +13799,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 29,
         "speaker": "NYC Vlog",
         "start": 112.15,
         "end": 114.2,
@@ -14914,7 +13814,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 30,
         "speaker": "NYC Vlog",
         "start": 114.15,
         "end": 116.95,
@@ -14929,7 +13829,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 31,
         "speaker": "NYC Vlog",
         "start": 116.95,
         "end": 120.9,
@@ -14944,7 +13844,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 32,
         "speaker": "NYC Vlog",
         "start": 121.05,
         "end": 121.7,
@@ -14959,7 +13859,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 33,
         "speaker": "NYC Vlog",
         "start": 124.35,
         "end": 126.2,
@@ -14974,7 +13874,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 34,
         "speaker": "NYC Vlog",
         "start": 127.55,
         "end": 129.6,
@@ -14993,7 +13893,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-vlog-ny6am-c1",
-    "number": "EP 150",
+    "number": "EP 151",
     "title": "纽约新婚生活：厨具好物与实用假日礼物清单",
     "speaker": "NYC Vlog",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -15233,9 +14133,9 @@ export const LOCAL_EPISODES = [
         "id": 13,
         "speaker": "NYC Vlog",
         "start": 47.75,
-        "end": 55.25,
-        "en": "I love sweets and desserts and bread and so this is such a beautiful and really nice mixer that we use whenever I want",
-        "zh": "我超爱甜食、甜点和面包，所以这台既好看又好用的搅拌机，我每次想……",
+        "end": 55.95,
+        "en": "I love sweets and desserts and bread and so this is such a beautiful and really nice mixer that we use whenever I want to bake things.",
+        "zh": "我超爱甜食、甜点和面包，所以这台既好看又好用的搅拌机，我每次想……烤东西的时候都会用上它。",
         "highlights": [
           {
             "text": "mixer",
@@ -15246,17 +14146,7 @@ export const LOCAL_EPISODES = [
             "text": "whenever",
             "key": "每当……的时候",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "speaker": "NYC Vlog",
-        "start": 55.25,
-        "end": 55.95,
-        "en": "to bake things.",
-        "zh": "……烤东西的时候都会用上它。",
-        "highlights": [
+          },
           {
             "text": "bake things",
             "key": "烘焙做点心",
@@ -15265,7 +14155,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 14,
         "speaker": "NYC Vlog",
         "start": 55.95,
         "end": 61.04,
@@ -15285,7 +14175,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 15,
         "speaker": "NYC Vlog",
         "start": 61.05,
         "end": 64.15,
@@ -15300,7 +14190,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 16,
         "speaker": "NYC Vlog",
         "start": 64.15,
         "end": 66.71,
@@ -15315,7 +14205,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 17,
         "speaker": "NYC Vlog",
         "start": 67.35,
         "end": 69.16,
@@ -15330,7 +14220,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 18,
         "speaker": "NYC Vlog",
         "start": 69.16,
         "end": 70.71,
@@ -15345,12 +14235,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "speaker": "NYC Vlog",
         "start": 70.85,
-        "end": 78.55,
-        "en": "I would say my most used item here is the Oura Ring 5, but it actually does help me be more mindful of like",
-        "zh": "要说我平时用得最多的就是这枚 Oura 智能戒指了，它确实能帮我更留意自己的……",
+        "end": 81.85,
+        "en": "I would say my most used item here is the Oura Ring 5, but it actually does help me be more mindful of like my sleep, my stress, my activity.",
+        "zh": "要说我平时用得最多的就是这枚 Oura 智能戒指了，它确实能帮我更留意自己的……睡眠、压力还有日常活动量。",
         "highlights": [
           {
             "text": "most used item",
@@ -15361,17 +14251,7 @@ export const LOCAL_EPISODES = [
             "text": "be more mindful of",
             "key": "更留心；更关注",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 21,
-        "speaker": "NYC Vlog",
-        "start": 78.55,
-        "end": 81.85,
-        "en": "my sleep, my stress, my activity.",
-        "zh": "……睡眠、压力还有日常活动量。",
-        "highlights": [
+          },
           {
             "text": "activity",
             "key": "活动量；运动情况",
@@ -15380,7 +14260,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 20,
         "speaker": "NYC Vlog",
         "start": 81.85,
         "end": 87.35,
@@ -15400,7 +14280,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 21,
         "speaker": "NYC Vlog",
         "start": 87.35,
         "end": 91.46,
@@ -15415,7 +14295,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 22,
         "speaker": "NYC Vlog",
         "start": 91.46,
         "end": 97.66,
@@ -15435,7 +14315,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 23,
         "speaker": "NYC Vlog",
         "start": 97.66,
         "end": 102.35,
@@ -15455,7 +14335,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 24,
         "speaker": "NYC Vlog",
         "start": 102.35,
         "end": 106.55,
@@ -15475,7 +14355,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 25,
         "speaker": "NYC Vlog",
         "start": 106.55,
         "end": 113.66,
@@ -15490,7 +14370,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 26,
         "speaker": "NYC Vlog",
         "start": 113.66,
         "end": 116.96,
@@ -15505,7 +14385,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 27,
         "speaker": "NYC Vlog",
         "start": 116.96,
         "end": 118.76,
@@ -15520,12 +14400,12 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 28,
         "speaker": "NYC Vlog",
         "start": 118.76,
-        "end": 126.46,
-        "en": "One of the best sentimental gifts that I received was a photo album that my friends made me for my bachelorette trip and",
-        "zh": "我收到过最走心的礼物之一，就是朋友们在我单身告别旅行时给我做的相册，而且……",
+        "end": 132.35,
+        "en": "One of the best sentimental gifts that I received was a photo album that my friends made me for my bachelorette trip and I cried so much when I received this. Like, when Blair, Salsa Hubby, saw it, he also loved it.",
+        "zh": "我收到过最走心的礼物之一，就是朋友们在我单身告别旅行时给我做的相册，而且……我当时收到的时候哭得稀里哗啦的。Blair 看到之后也特别喜欢。",
         "highlights": [
           {
             "text": "photo album",
@@ -15536,17 +14416,7 @@ export const LOCAL_EPISODES = [
             "text": "bachelorette trip",
             "key": "婚前单身派对旅行",
             "chip": "gold"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "speaker": "NYC Vlog",
-        "start": 126.46,
-        "end": 132.35,
-        "en": "I cried so much when I received this. Like, when Blair, Salsa Hubby, saw it, he also loved it.",
-        "zh": "……我当时收到的时候哭得稀里哗啦的。Blair 看到之后也特别喜欢。",
-        "highlights": [
+          },
           {
             "text": "cried so much",
             "key": "哭得很厉害",
@@ -15555,7 +14425,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 29,
         "speaker": "NYC Vlog",
         "start": 132.35,
         "end": 138.05,
@@ -15575,7 +14445,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
+        "id": 30,
         "speaker": "NYC Vlog",
         "start": 138.05,
         "end": 143.76,
@@ -15599,7 +14469,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-weekvlog-p3-alone",
-    "number": "EP 149",
+    "number": "EP 150",
     "title": "早起聊聊独居生活：如何找到居家办公与独处的平衡感",
     "speaker": "Vlog Girl",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16185,7 +15055,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-weekvlog-p2-outfit",
-    "number": "EP 148",
+    "number": "EP 149",
     "title": "阴雨天的情绪调节：居家放松与出门穿搭挑选日常",
     "speaker": "Vlog Girl",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -16996,7 +15866,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-weekvlog-p1-grocery",
-    "number": "EP 147",
+    "number": "EP 148",
     "title": "独居生活超市采购开箱：分享最爱的日常健康零食",
     "speaker": "Vlog Girl",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -17957,7 +16827,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-ny2027-nyc",
-    "number": "EP 146",
+    "number": "EP 147",
     "title": "纽约时代广场跨年：水晶球倒计时与新年计划 Resolution",
     "speaker": "English Host",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -18473,7 +17343,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-ny2027-london",
-    "number": "EP 145",
+    "number": "EP 146",
     "title": "伦敦跨年之夜：碰杯庆祝、仙女棒与地道新年祝福",
     "speaker": "English Host",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -18974,7 +17844,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-ny2027-dubai-madrid",
-    "number": "EP 144",
+    "number": "EP 145",
     "title": "迪拜与马德里跨年习俗：哈利法塔灯光秀与 12 颗幸运葡萄",
     "speaker": "English Host",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -19510,7 +18380,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-ny2027-sydney-tokyo",
-    "number": "EP 143",
+    "number": "EP 144",
     "title": "悉尼与东京跨年漫游：海港烟花与寺庙 108 声新年钟声",
     "speaker": "English Host",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -20181,7 +19051,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-jennie-csd-p2",
-    "number": "EP 142",
+    "number": "EP 143",
     "title": "Jennie 畅聊美食与穿搭：最爱料理、室内戴墨镜与水豚趣谈",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -20497,7 +19367,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-jennie-csd-p1",
-    "number": "EP 141",
+    "number": "EP 142",
     "title": "Jennie 伦敦炸鸡店约会：初见寒暄、命运观与英式冷幽默",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -20843,7 +19713,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-hailey-bag-p2",
-    "number": "EP 140",
+    "number": "EP 141",
     "title": "Hailey Bieber 护肤分享：日常护肤秘诀、唇部护理与随身好物",
     "speaker": "Hailey Bieber",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21249,7 +20119,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-hailey-bag-p1",
-    "number": "EP 139",
+    "number": "EP 140",
     "title": "翻包 Hailey Bieber 圣罗兰手袋：护手霜、爱用香水与随身日记",
     "speaker": "Hailey Bieber",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -21904,7 +20774,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-rose-19q-p2",
-    "number": "EP 138",
+    "number": "EP 139",
     "title": "Rosé 聊作息与创作：早起鸟还是夜猫子及 MV 幕后趣事",
     "speaker": "Rosé",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -22789,7 +21659,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-rose-19q-p1",
-    "number": "EP 137",
+    "number": "EP 138",
     "title": "Rosé 餐厅快问快答：爱犬 Hank、气味偏好与点单日常",
     "speaker": "Rosé",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -23552,7 +22422,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "new-jw-sauna",
-    "number": "EP 136",
+    "number": "EP 137",
     "title": "王嘉尔趣聊尴尬往事：上海桑拿房奇遇与生活小烦恼",
     "speaker": "Jackson Wang",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -24038,7 +22908,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-90-jennie-wired-autocomplete-p1",
-    "number": "EP 135",
+    "number": "EP 136",
     "title": "Jennie 自答热搜：出道、纽西兰口音与 Marmite",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -24886,7 +23756,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s3-friday",
-    "number": "EP 134",
+    "number": "EP 135",
     "title": "周五晚约闺蜜小聚：独处后的社交平衡与收尾",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -25514,7 +24384,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s2-ordering",
-    "number": "EP 133",
+    "number": "EP 134",
     "title": "让服务员推荐披萨与精酿生啤：完整点单对话",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -26837,7 +25707,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-s2-soho",
-    "number": "EP 132",
+    "number": "EP 133",
     "title": "逛 SoHo 中古店、丢戒指插曲与给新手博主建议",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -27706,7 +26576,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s2-study",
-    "number": "EP 131",
+    "number": "EP 132",
     "title": "进门书房、样板间道具与美式半卫浴 Half Bath",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28088,7 +26958,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s3-avocado",
-    "number": "EP 130",
+    "number": "EP 131",
     "title": "回家做酸面包牛油果吐司：配辣蜂蜜神仙吃法",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -28585,7 +27455,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-s3-kitchen",
-    "number": "EP 129",
+    "number": "EP 130",
     "title": "参观高挑客厅与美式开放式厨房全套家电词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -29527,7 +28397,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-s2-prbox",
-    "number": "EP 128",
+    "number": "EP 129",
     "title": "整理品牌 PR 礼盒与粉丝抽奖开箱分享",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -30430,7 +29300,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-30-s3-tipping",
-    "number": "EP 127",
+    "number": "EP 128",
     "title": "等餐闲聊：在餐厅打工的趣事与美国小费文化",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -31409,7 +30279,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-s2-centralpark",
-    "number": "EP 126",
+    "number": "EP 127",
     "title": "漫步中央公园、写五分钟日记与回应社恐粉丝",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -32433,7 +31303,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-28-s2-sidewalk",
-    "number": "EP 125",
+    "number": "EP 126",
     "title": "纽约人行道、路缘石、9/11 纪念广场与单车道",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -33041,7 +31911,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s3-breakfast",
-    "number": "EP 124",
+    "number": "EP 125",
     "title": "酒店自助早餐、自动售货机与退房告别词汇",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -33732,7 +32602,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-s2-cafe",
-    "number": "EP 123",
+    "number": "EP 124",
     "title": "去最爱咖啡馆办公 & 聊聊自创饰品品牌日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34219,7 +33089,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-26-s2-toppings",
-    "number": "EP 122",
+    "number": "EP 123",
     "title": "Chipotle 柜台选底料、肉类、配菜与加料计价",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -34609,7 +33479,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s3-dinner",
-    "number": "EP 121",
+    "number": "EP 122",
     "title": "居家健康晚餐碗 & 逛二手网站网购高尔夫裙",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -35205,7 +34075,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-s2-gym",
-    "number": "EP 120",
+    "number": "EP 121",
     "title": "酒店健身房与室内泳池：跑步机与泳池安全标识",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -35629,7 +34499,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s2-elevator",
-    "number": "EP 119",
+    "number": "EP 120",
     "title": "坐电梯找房间与刷房卡开门：酒店楼层英文表达",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -35975,7 +34845,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-22-s2-produce",
-    "number": "EP 118",
+    "number": "EP 119",
     "title": "挑成熟香蕉牛油果、青红苹果与超市礼貌问路",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -36504,7 +35374,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s3-laundry",
-    "number": "EP 117",
+    "number": "EP 118",
     "title": "洗衣服与叠衣服实战：洗衣机、烘干机与衣服穿反",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -36807,7 +35677,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-95-sydney-cozy-fall-park-advice",
-    "number": "EP 116",
+    "number": "EP 117",
     "title": "上西城网红咖啡馆测评：南瓜拿铁与杏仁可颂",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -37518,7 +36388,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s4-iron",
-    "number": "EP 115",
+    "number": "EP 116",
     "title": "熨衣服必备词汇：去褶皱、熨衣板与整理完成",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -38028,7 +36898,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s4-bakery",
-    "number": "EP 114",
+    "number": "EP 115",
     "title": "早起自制果昔 & 约闺蜜打卡 Radio Bakery 测评",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -38853,7 +37723,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-54-s3-room",
-    "number": "EP 113",
+    "number": "EP 114",
     "title": "酒店客房设施全介绍：双床、耳塞、客房服务与房价",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -39567,7 +38437,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-s2-kidsroom",
-    "number": "EP 112",
+    "number": "EP 113",
     "title": "主卧全卫浴、独立洗衣房与三楼上下铺儿童房",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40082,7 +38952,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-s5-market",
-    "number": "EP 111",
+    "number": "EP 112",
     "title": "偶遇纽约街头市集：巴西芝士球与 Cava 晚餐",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -40698,7 +39568,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s2-host",
-    "number": "EP 110",
+    "number": "EP 111",
     "title": "餐厅进门领位实战：有预约和没预约怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -41193,7 +40063,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-88-eileen-gu-third-culture-kid",
-    "number": "EP 109",
+    "number": "EP 110",
     "title": "谷爱凌谈第三文化：在两种文化之间长大",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -42021,7 +40891,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s3-drinks",
-    "number": "EP 108",
+    "number": "EP 109",
     "title": "入座点饮品实战：还没想好吃什么怎么优雅说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -42530,7 +41400,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-94-sydney-cozy-fall-morning",
-    "number": "EP 107",
+    "number": "EP 108",
     "title": "纽约秋日早晨：牛油果吐司、乔迁礼物与出门穿搭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -43657,7 +42527,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-84-sydney-store-ask-outfit",
-    "number": "EP 106",
+    "number": "EP 107",
     "title": "店里怎么开口请人帮我挑衣服",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -43856,7 +42726,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-47-trimmed-47-part2",
-    "number": "EP 105",
+    "number": "EP 106",
     "title": "候机吃冰淇淋 & 按登机分组排队刷登机牌登机",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -44256,7 +43126,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-51-trimmed-51-part2",
-    "number": "EP 104",
+    "number": "EP 105",
     "title": "独居公寓采购日：超市买菜、万圣节街景与睡前复盘",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -45243,7 +44113,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-45-trimmed-45-part2",
-    "number": "EP 103",
+    "number": "EP 104",
     "title": "礼貌叫服务员、素食区别与剩菜打包怎么说",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -45704,7 +44574,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-61-trimmed-61-part2",
-    "number": "EP 102",
+    "number": "EP 103",
     "title": "居家吃沙拉、突击大扫除与晚间点涂祛痘日常",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -46228,7 +45098,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s2-datenight",
-    "number": "EP 101",
+    "number": "EP 102",
     "title": "周六约会之夜与母亲节见家人：Tribeca 餐厅与鲜花",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -46610,7 +45480,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s4-menu",
-    "number": "EP 100",
+    "number": "EP 101",
     "title": "看懂英文菜单：食物过敏怎么说与牛排五种熟度",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -47038,7 +45908,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s2-todo",
-    "number": "EP 99",
+    "number": "EP 100",
     "title": "晒太阳情绪变化、写今日 To-do 清单与咖啡馆办公",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -47662,7 +46532,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s3-checkout",
-    "number": "EP 98",
+    "number": "EP 99",
     "title": "超市结账实战：人工收银 vs 自助结账与装车",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -48011,7 +46881,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-4-What-is-imposter-syndrome-and-ho",
-    "number": "EP 97",
+    "number": "EP 98",
     "title": "什么是冒充者综合征？TED-Ed 教你摆脱自我怀疑",
     "speaker": "Elizabeth Cox",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -49129,7 +47999,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-35-s2-mop",
-    "number": "EP 96",
+    "number": "EP 97",
     "title": "扫地拖地地道表达：先 Sweep 再 Mop 与湿拖布",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -49477,7 +48347,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s3-unbox",
-    "number": "EP 95",
+    "number": "EP 96",
     "title": "回家开箱 Rare Beauty 礼盒：腮红、唇线笔与唇蜜",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -49821,7 +48691,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-19-trimmed-19-part3",
-    "number": "EP 94",
+    "number": "EP 95",
     "title": "逛乐高旗舰店 & Bath & Body Works 买香薰结账",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -50424,7 +49294,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-92-blackpink-coachella-stage",
-    "number": "EP 93",
+    "number": "EP 94",
     "title": "BLACKPINK 谈科切拉：台上那一小时有多疯",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -51897,7 +50767,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s5-ordering",
-    "number": "EP 92",
+    "number": "EP 93",
     "title": "西餐厅正式点餐实战：前菜主菜配菜与一起上菜",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -52230,7 +51100,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-85-sydney-second-outfit-ask",
-    "number": "EP 91",
+    "number": "EP 92",
     "title": "逛街请路人帮挑穿搭：偶遇粉丝的真实社交对话",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -52541,7 +51411,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-44-s6-utensils",
-    "number": "EP 90",
+    "number": "EP 91",
     "title": "餐桌餐具词汇与上菜互动：Silverware vs Utensils",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -53110,7 +51980,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-80-Art-Deco-downtown_micro1",
-    "number": "EP 89",
+    "number": "EP 90",
     "title": "漫步美国小镇市中心：建筑风格与街景实用词汇",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -53360,7 +52230,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-86-sydney-bagel-taste-ask",
-    "number": "EP 88",
+    "number": "EP 89",
     "title": "纽约买南瓜贝果：怎么用英语问店员口味与点配料",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -53487,7 +52357,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-27-s3-utensils",
-    "number": "EP 87",
+    "number": "EP 88",
     "title": "快餐店免费水杯、餐具、吸管杯盖与辣酱词汇",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -53877,7 +52747,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-89-eileen-gu-olympics-failure-try",
-    "number": "EP 86",
+    "number": "EP 87",
     "title": "谷爱凌复盘冬奥：最大的失败是不敢尝试",
     "speaker": "Eileen Gu",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -55301,7 +54171,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s3-brunch",
-    "number": "EP 85",
+    "number": "EP 86",
     "title": "免费咖啡、朋友惊喜生日早午餐与健身房解压",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -55864,7 +54734,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-43-trimmed-43-part2",
-    "number": "EP 84",
+    "number": "EP 85",
     "title": "美式街头俚语精讲：正式说法与地道口语对比",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -57896,7 +56766,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s4-grocery",
-    "number": "EP 83",
+    "number": "EP 84",
     "title": "Dunkin' 蛋白拿铁与 Whole Foods 150 刀超市大采购",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -58564,7 +57434,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-7-s3-green",
-    "number": "EP 82",
+    "number": "EP 83",
     "title": "为什么这天不穿绿色会被捏？街头绿色穿搭采访",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -59141,7 +58011,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-9-Learn-How-To-Talk-About-Your-Dai",
-    "number": "EP 81",
+    "number": "EP 82",
     "title": "沉浸式学日常作息英语：跟 Bob 从早到晚演一遍",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -60977,7 +59847,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s5-movie",
-    "number": "EP 80",
+    "number": "EP 81",
     "title": "曼哈顿露天电影院之夜：27 美元升级爆米花体验",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -61285,7 +60155,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-s6-recap",
-    "number": "EP 79",
+    "number": "EP 80",
     "title": "纽约一周开销大复盘：不含房租竟花掉 533 美元",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -61807,7 +60677,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-48-s3-counter",
-    "number": "EP 78",
+    "number": "EP 79",
     "title": "麦当劳柜台点套餐实战：For here or to go?",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -62215,7 +61085,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-50-s4-laundry",
-    "number": "EP 77",
+    "number": "EP 78",
     "title": "第一次去纽约自助洗衣店：把琐事过出浪漫感",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -62910,7 +61780,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-91-jennie-wired-autocomplete-p2",
-    "number": "EP 76",
+    "number": "EP 77",
     "title": "Jennie 自答热搜：昵称、爱犬 Kuma 与走秀初体验",
     "speaker": "Jennie",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -63741,7 +62611,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s2-snack",
-    "number": "EP 75",
+    "number": "EP 76",
     "title": "远离手机心情变好：分享最爱零食与聊聊社媒攀比",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -64351,7 +63221,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-s3-bookstore",
-    "number": "EP 74",
+    "number": "EP 75",
     "title": "纽约最酷的剧本小书店 & 超市买沙拉碗回家做饭",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -64728,7 +63598,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-23-s2-dairy",
-    "number": "EP 73",
+    "number": "EP 74",
     "title": "超市乳制品与冷冻区：全脂/2%/无乳糖牛奶怎么挑",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -65142,7 +64012,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-20-trimmed-20-part1",
-    "number": "EP 72",
+    "number": "EP 73",
     "title": "逛美国超市前半程：散装区、果蔬与生鲜海产",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -66941,7 +65811,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-93-blackpink-trainee-formed",
-    "number": "EP 71",
+    "number": "EP 72",
     "title": "BLACKPINK 谈成团：练习生岁月与回到韩国",
     "speaker": "BLACKPINK",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -68321,7 +67191,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-60-trimmed-60-part1",
-    "number": "EP 70",
+    "number": "EP 71",
     "title": "独处不等于孤独：去咖啡店偶遇粉丝与戒断社媒",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -69082,7 +67952,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-52-trimmed-52-part1",
-    "number": "EP 69",
+    "number": "EP 70",
     "title": "美国街头采访：你是做什么工作的？（职场日常篇）",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -71337,7 +70207,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-36-trimmed-36-part1",
-    "number": "EP 68",
+    "number": "EP 69",
     "title": "美国样板房外观英语：车道、信箱与前廊",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -72105,7 +70975,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-65-trimmed-65-part2",
-    "number": "EP 67",
+    "number": "EP 68",
     "title": "高尔夫趣事、网红贝果测评与华盛顿广场晒太阳",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -72769,7 +71639,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-3-Inside-Emma-Watson-s-Prada-Backp",
-    "number": "EP 66",
+    "number": "EP 67",
     "title": "Emma Watson 翻包记：Vogue 拆解她的随身好物",
     "speaker": "Emma Watson",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -74985,7 +73855,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-29-trimmed-29-part2",
-    "number": "EP 65",
+    "number": "EP 66",
     "title": "纽约街头出行：人行横道、地铁与街头热狗摊",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -75684,7 +74554,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-21-trimmed-21-part2",
-    "number": "EP 64",
+    "number": "EP 65",
     "title": "美国超市结账全流程：纸袋塑料袋、会员卡与刷卡",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -77378,7 +76248,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-37-trimmed-37-part2",
-    "number": "EP 63",
+    "number": "EP 64",
     "title": "认识房产经纪与参观主卧、步入式衣帽间",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -78029,7 +76899,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-40-trimmed-40-part1",
-    "number": "EP 62",
+    "number": "EP 63",
     "title": "纽约忙碌女孩饮食日常：懒人健康果昔与晨间计划",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -78981,7 +77851,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-28-trimmed-28-part1",
-    "number": "EP 61",
+    "number": "EP 62",
     "title": "漫步曼哈顿 Downtown：世贸中心与摩天大楼英语",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -79527,7 +78397,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-42-trimmed-42-part1",
-    "number": "EP 60",
+    "number": "EP 61",
     "title": "你能听懂美国年轻人的俚语吗？辛辛那提好友访谈",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -82574,7 +81444,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-62-s2-lashes",
-    "number": "EP 59",
+    "number": "EP 60",
     "title": "预约美睫师嫁接浓密睫毛：素眼对比与惊艳变身",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -83132,7 +82002,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-62-s1-prep",
-    "number": "EP 58",
+    "number": "EP 59",
     "title": "韩系淡妆变身欧美辣妹：修眉、穿搭与变美前准备",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -83701,7 +82571,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-53-trimmed-53-part2",
-    "number": "EP 57",
+    "number": "EP 58",
     "title": "美国街头采访：不同职业的真实工作时长与故事",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -86570,7 +85440,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-55-trimmed-55-part2",
-    "number": "EP 56",
+    "number": "EP 57",
     "title": "酒店卫浴设施全词汇：洗漱台、吹风机与淋浴间",
     "speaker": "Bob the Canadian",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -87001,7 +85871,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-26-Chipotle-part1",
-    "number": "EP 55",
+    "number": "EP 56",
     "title": "什么是 Tex-Mex？看懂 Chipotle 四大招牌主食",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -87550,7 +86420,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-5-How-to-Start-Any-Conversation-th",
-    "number": "EP 54",
+    "number": "EP 55",
     "title": "高情商开场白：TED 教你如何轻松开启任何对话",
     "speaker": "Chris Fenning",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -90514,7 +89384,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-17-s2-foodcourt",
-    "number": "EP 53",
+    "number": "EP 54",
     "title": "坐扶梯逛美食广场：披萨、Popeyes 与 Chick-fil-A",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -91263,7 +90133,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-69-trimmed-69-micro4",
-    "number": "EP 52",
+    "number": "EP 53",
     "title": "美国竟然不分类垃圾？顺便学地道词 Jaywalking",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -91751,7 +90621,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-39-trimmed-39-part2",
-    "number": "EP 51",
+    "number": "EP 52",
     "title": "周五夜独享冻酸奶：纽约女孩的治愈甜品约会",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -92107,7 +90977,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-25-Living-Alone-Diaries-trimmed",
-    "number": "EP 50",
+    "number": "EP 51",
     "title": "Living Alone Diaries（独居一日三餐与蒜香意面）",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -92552,7 +91422,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-75-Chick-fil-A-fastfood_micro1",
-    "number": "EP 49",
+    "number": "EP 50",
     "title": "Chick-fil-A 柜台点单：鸡肉三明治、鸡块与堂食付款",
     "speaker": "Vanessa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -93286,7 +92156,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-17-trimmed-17-part1",
-    "number": "EP 48",
+    "number": "EP 49",
     "title": "逛美式商场主入口：无障碍坡道、导览图与楼层",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -93949,7 +92819,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-38-trimmed-38-part1",
-    "number": "EP 47",
+    "number": "EP 48",
     "title": "纽约独居消费实录：一杯 9 美元拿铁与日常开销",
     "speaker": "Sydney Serena",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -94394,7 +93264,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-15-trimmed-15-part2",
-    "number": "EP 46",
+    "number": "EP 47",
     "title": "轮胎、刹车、油箱与混动车：车身外观英语",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -94798,7 +93668,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-2-73-Questions-With-Kendall-Jenner",
-    "number": "EP 45",
+    "number": "EP 46",
     "title": "Kendall Jenner 73 问：Vogue 豪宅快问快答",
     "speaker": "Kendall Jenner",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -97980,7 +96850,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-22-trimmed-22-part1",
-    "number": "EP 44",
+    "number": "EP 45",
     "title": "推车进超市：有机 vs 常规蔬果与电子秤称重",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -98576,7 +97446,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-34-s3-mirror",
-    "number": "EP 43",
+    "number": "EP 44",
     "title": "擦镜子与全屋收尾清洁：玻璃水、纸巾与常用动词",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -99114,7 +97984,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-34-s2-table",
-    "number": "EP 42",
+    "number": "EP 43",
     "title": "养宠家庭地毯除味与玻璃茶几擦拭英语表达",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -99543,7 +98413,7 @@ export const LOCAL_EPISODES = [
   },
   {
     "id": "local-34-s1-vacuum",
-    "number": "EP 41",
+    "number": "EP 42",
     "title": "客厅吸尘实用英语：地毯、硬木地板与搬开家具",
     "speaker": "Ariannita la Gringa",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
@@ -100101,689 +98971,32 @@ export const LOCAL_EPISODES = [
     "hlsUrl": "./content/hls/local-34-s1-vacuum/master.m3u8"
   },
   {
-    "id": "local-59-trimmed-59-part2",
-    "number": "EP 40",
-    "title": "西西里陶尔米纳与卡塔尼亚：慢节奏海边度假日记",
+    "id": "local-59-s2-breakfast",
+    "number": "EP 41",
+    "title": "西西里陶尔米纳慢节奏度假：海边早餐与卡塔尼亚漫游",
     "speaker": "Michelle Choi",
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 2,
-    "durationSec": 323,
-    "durationLabel": "05:23",
+    "durationSec": 50,
+    "durationLabel": "00:50",
     "date": "2026/10/07",
     "tags": [
       "文化体验",
       "美食探店"
     ],
     "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
-    "coverImage": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.jpg?v=hd2",
-    "mediaUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.introcut.trimmed.mp4",
-    "audioUrl": "./content/episodes/trimmed/Homebody%20on%20Holiday%20%EF%BD%9C%20a%20summer%20dream%20destination%20recharging%20and%20having%20unlimited%20appetite%20for%20food%21%20%28Part%202%29.introcut.trimmed.m4a",
+    "coverImage": "./content/episodes/trimmed/sicily-s2-breakfast.jpg",
+    "mediaUrl": "./content/episodes/trimmed/sicily-s2-breakfast.mp4",
+    "audioUrl": "./content/episodes/trimmed/sicily-s2-breakfast.m4a",
     "mediaKind": "video",
     "sceneBadge": "文化体验",
-    "skipRanges": [
-      [
-        0.0,
-        0.7
-      ],
-      [
-        2.35,
-        4.2
-      ],
-      [
-        8.9,
-        11.12
-      ],
-      [
-        105.6,
-        120.84
-      ],
-      [
-        132.15,
-        151.64
-      ],
-      [
-        190.34,
-        206.52
-      ],
-      [
-        211.97,
-        218.28
-      ],
-      [
-        223.73,
-        238.68
-      ],
-      [
-        244.13,
-        262.76
-      ],
-      [
-        266.0,
-        270.2
-      ],
-      [
-        275.65,
-        288.44
-      ],
-      [
-        293.71,
-        301.32
-      ],
-      [
-        315.6,
-        323.37
-      ]
-    ],
+    "skipRanges": [],
     "sentences": [
       {
         "id": 1,
-        "start": 0.7,
-        "end": 2.35,
-        "speaker": "Speaker",
-        "en": "All right, we're checked in.",
-        "ipa": "/ɔl raɪt, wir tʃɛkt ɪn./",
-        "zh": "好了，我们办理好入住手续了。",
-        "highlights": [
-          {
-            "text": "checked in",
-            "key": "办理入住",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "start": 4.2,
-        "end": 8.9,
-        "speaker": "Speaker",
-        "en": "I love this like wow.",
-        "ipa": "/aɪ lʌv ðɪs laɪk waʊ./",
-        "zh": "我太喜欢这里了，哇。",
-        "highlights": []
-      },
-      {
-        "id": 3,
-        "start": 11.13,
-        "end": 13.25,
-        "speaker": "Speaker",
-        "en": "Look at our view.",
-        "ipa": "/lʊk æt ˈaʊər vju./",
-        "zh": "看看我们的窗外风景。",
-        "highlights": [
-          {
-            "text": "view",
-            "key": "视野/风景",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 4,
-        "start": 13.29,
-        "end": 14.65,
-        "speaker": "Speaker",
-        "en": "Got a little balcony.",
-        "ipa": "/ɡɑt ə ˈlɪtəl ˈbælkəni./",
-        "zh": "还有一个小阳台。",
-        "highlights": [
-          {
-            "text": "balcony",
-            "key": "balcony",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 5,
-        "start": 14.69,
-        "end": 15.65,
-        "speaker": "Speaker",
-        "en": "Oh my goodness.",
-        "ipa": "/oʊ maɪ ˈɡʊdnəs./",
-        "zh": "天哪。",
-        "highlights": [
-          {
-            "text": "goodness",
-            "key": "goodness",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 6,
-        "start": 15.69,
-        "end": 18.53,
-        "speaker": "Speaker",
-        "en": "It's stunning.",
-        "ipa": "/ɪts ˈstʌnɪŋ./",
-        "zh": "太惊艳了。",
-        "highlights": [
-          {
-            "text": "stunning",
-            "key": "极美的/令人惊叹的",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 7,
-        "start": 18.57,
-        "end": 19.81,
-        "speaker": "Speaker",
-        "en": "Wow.",
-        "ipa": "/waʊ./",
-        "zh": "哇。",
-        "highlights": []
-      },
-      {
-        "id": 8,
-        "start": 19.85,
-        "end": 25.8,
-        "speaker": "Speaker",
-        "en": "Yeah, this is nice.",
-        "ipa": "/jæ, ðɪs ɪz naɪs./",
-        "zh": "是啊，这地方真不错。",
-        "highlights": []
-      },
-      {
-        "id": 9,
-        "start": 25.95,
-        "end": 27.24,
-        "speaker": "Speaker",
-        "en": "Wow.",
-        "ipa": "/waʊ./",
-        "zh": "哇。",
-        "highlights": []
-      },
-      {
-        "id": 10,
-        "start": 27.24,
-        "end": 31.92,
-        "speaker": "Speaker",
-        "en": "Oh my god, I look so nasty.",
-        "ipa": "/oʊ maɪ ɡɑd, aɪ lʊk soʊ ˈnæsti./",
-        "zh": "天哪，我看起来太糟糕了。",
-        "highlights": [
-          {
-            "text": "nasty",
-            "key": "nasty",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 11,
-        "start": 31.96,
-        "end": 34.98,
-        "speaker": "Speaker",
-        "en": "We are all washed up and dressed to go to dinner.",
-        "ipa": "/wi ɑr ɔl wɑʃt ʌp ænd drɛst tu ɡoʊ tu ˈdɪnər./",
-        "zh": "我们都洗漱完毕，盛装准备去吃晚饭了。",
-        "highlights": [
-          {
-            "text": "washed up",
-            "key": "wash up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 12,
-        "start": 35.02,
-        "end": 36.87,
-        "speaker": "Speaker",
-        "en": "Where are we eating today again?",
-        "ipa": "/wɛr ɑr wi ˈitɪŋ təˈdeɪ əˈɡɛn?/",
-        "zh": "我们今天到底要去哪儿吃来着？",
-        "highlights": [
-          {
-            "text": "eating",
-            "key": "eat",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 13,
-        "start": 36.91,
-        "end": 38.98,
-        "speaker": "Speaker",
-        "en": "Is it pasta or fish?",
-        "ipa": "/ɪz ɪt ˈpɑstə ɔr fɪʃ?/",
-        "zh": "是吃意面还是吃鱼？",
-        "highlights": [
-          {
-            "text": "pasta",
-            "key": "pasta",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 14,
-        "start": 39.02,
-        "end": 43.28,
-        "speaker": "Speaker",
-        "en": "It's I think they're known for like a a fish pasta.",
-        "ipa": "/ɪts aɪ θɪŋk ðɛr noʊn fɔr laɪk ə ə fɪʃ ˈpɑstə./",
-        "zh": "我觉得它们好像是以某种鱼类意面出名的。",
-        "highlights": [
-          {
-            "text": "known for",
-            "key": "be known for",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 15,
-        "start": 43.32,
-        "end": 44.19,
-        "speaker": "Speaker",
-        "en": "Actually, you know what?",
-        "ipa": "/ˈæktʃuəli, ju noʊ wʌt?/",
-        "zh": "其实，你知道吗？",
-        "highlights": [
-          {
-            "text": "you know what",
-            "key": "you know what",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 16,
-        "start": 44.23,
-        "end": 45.08,
-        "speaker": "Speaker",
-        "en": "Don't ask me question.",
-        "ipa": "/doʊnt æsk mi ˈkwɛstʃən./",
-        "zh": "别问我问题了。",
-        "highlights": [
-          {
-            "text": "question",
-            "key": "question",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 17,
-        "start": 45.12,
-        "end": 48.96,
-        "speaker": "Speaker",
-        "en": "Okay, we don't know what we were recommended this restaurant by the hotel",
-        "ipa": "/oʊˈkeɪ, wi doʊnt noʊ wʌt wi wɜr ˈrɛkəˌmɛndɪd ðɪs ˈrɛstərənt baɪ ðə hoʊˈtɛl/",
-        "zh": "好吧，我们住的那家酒店向我们推荐了",
-        "highlights": [
-          {
-            "text": "recommended",
-            "key": "recommend",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 18,
-        "start": 48.96,
-        "end": 50.12,
-        "speaker": "Speaker",
-        "en": "that we're staying at.",
-        "ipa": "/ðæt wɜr ˈsteɪɪŋ æt./",
-        "zh": "这家餐厅。",
-        "highlights": []
-      },
-      {
-        "id": 19,
-        "start": 50.16,
-        "end": 52.71,
-        "speaker": "Speaker",
-        "en": "By the way, we're staying at this really beautiful hotel.",
-        "ipa": "/baɪ ðə weɪ, wɜr ˈsteɪɪŋ æt ðɪs ˈrɪli ˈbjutəfəl hoʊˈtɛl./",
-        "zh": "顺便说一句，我们住这家酒店真的很漂亮。",
-        "highlights": [
-          {
-            "text": "By the way",
-            "key": "by the way",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 20,
-        "start": 52.75,
-        "end": 55.2,
-        "speaker": "Speaker",
-        "en": "It's called Hotel Villa Schuler.",
-        "ipa": "/ɪts kɔld hoʊˈtɛl ˈvɪlə ˈʃulər./",
-        "zh": "它叫舒勒别墅酒店。",
-        "highlights": [
-          {
-            "text": "called",
-            "key": "call",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 21,
-        "start": 55.24,
-        "end": 57.39,
-        "speaker": "Speaker",
-        "en": "So stunning.",
-        "ipa": "/soʊ ˈstʌnɪŋ./",
-        "zh": "太惊艳了。",
-        "highlights": [
-          {
-            "text": "stunning",
-            "key": "stunning",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 22,
-        "start": 57.43,
-        "end": 61.32,
-        "speaker": "Speaker",
-        "en": "And this view is breathtaking.",
-        "ipa": "/ænd ðɪs vju ɪz ˈbrɛθˌteɪkɪŋ./",
-        "zh": "而且这景色美得让人窒息。",
-        "highlights": [
-          {
-            "text": "breathtaking",
-            "key": "breathtaking",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 23,
-        "start": 61.36,
-        "end": 65.38,
-        "speaker": "Speaker",
-        "en": "By the way, I am on a girls trip with Kristen.",
-        "ipa": "/baɪ ðə weɪ, aɪ æm ɑn ə ɡɜrlz trɪp wɪð ˈkrɪstən./",
-        "zh": "顺便说一下，我和克里斯滕正在进行闺蜜行。",
-        "highlights": [
-          {
-            "text": "girls trip",
-            "key": "girls trip",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 24,
-        "start": 65.42,
-        "end": 71.33,
-        "speaker": "Speaker",
-        "en": "The last time we had our girls trip was maybe how many years ago?",
-        "ipa": "/ðə læst taɪm wi hæd aʊər ɡɜrlz trɪp wʌz ˈmeɪbi ˈhaʊ ˈmɛni jɪrz əˈɡoʊ?/",
-        "zh": "我们上一次闺蜜行大概是多少年前了？",
-        "highlights": [
-          {
-            "text": "how many years ago",
-            "key": "how many years ago",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 25,
-        "start": 71.37,
-        "end": 73.81,
-        "speaker": "Speaker",
-        "en": "It was 2018.",
-        "ipa": "/ɪt wʌz tuˈθaʊzənd ˈeɪtin./",
-        "zh": "那是2018年。",
-        "highlights": [
-          {
-            "text": "2018",
-            "key": "2018",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 26,
-        "start": 73.85,
-        "end": 74.63,
-        "speaker": "Speaker",
-        "en": "7 years.",
-        "ipa": "",
-        "zh": "整整7年了。",
-        "highlights": [
-          {
-            "text": "7 years",
-            "key": "seven years",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 27,
-        "start": 74.67,
-        "end": 77.19,
-        "speaker": "Speaker",
-        "en": "Dude, it's been a really long time.",
-        "ipa": "/dud, ɪts bɪn ə ˈrɪli lɔŋ taɪm./",
-        "zh": "天呐，真的过去好久了。",
-        "highlights": [
-          {
-            "text": "really long time",
-            "key": "a really long time",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 28,
-        "start": 77.23,
-        "end": 78.12,
-        "speaker": "Speaker",
-        "en": "Oh my goodness.",
-        "ipa": "/oʊ maɪ ˈɡʊdnəs./",
-        "zh": "噢，我的天哪。",
-        "highlights": [
-          {
-            "text": "goodness",
-            "key": "goodness",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 29,
-        "start": 78.16,
-        "end": 81.6,
-        "speaker": "Speaker",
-        "en": "That was like I think we were just finishing up college.",
-        "ipa": "/ðæt wʌz laɪk aɪ θɪŋk wi wɜr dʒʌst ˈfɪnɪʃɪŋ ʌp ˈkɑlɪdʒ./",
-        "zh": "那大概是我觉得我们当时刚读完大学。",
-        "highlights": [
-          {
-            "text": "finishing up",
-            "key": "finish up",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 30,
-        "start": 81.64,
-        "end": 83.6,
-        "speaker": "Speaker",
-        "en": "Oh my god.",
-        "ipa": "/oʊ maɪ ɡɑd./",
-        "zh": "我的天。",
-        "highlights": [
-          {
-            "text": "Oh my god",
-            "key": "oh my god",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 31,
-        "start": 83.64,
-        "end": 84.51,
-        "speaker": "Speaker",
-        "en": "7 years ago.",
-        "ipa": "/ˈsɛvən jɪrz əˈɡoʊ./",
-        "zh": "7年前。",
-        "highlights": [
-          {
-            "text": "ago",
-            "key": "ago",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 32,
-        "start": 84.55,
-        "end": 86.25,
-        "speaker": "Speaker",
-        "en": "I was still in college.",
-        "ipa": "/aɪ wʌz stɪl ɪn ˈkɑlɪdʒ./",
-        "zh": "我当时还在上大学。",
-        "highlights": [
-          {
-            "text": "college",
-            "key": "college",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 33,
-        "start": 86.29,
-        "end": 92.0,
-        "speaker": "Speaker",
-        "en": "We were very long overdue for a girls trip and we are here in Sisley, Italy,",
-        "ipa": "/wi wɜr ˈvɛri lɔŋ ˌoʊvərˈdu fɔr ə ɡɜrlz trɪp ænd wi ɑr hir ɪn ˈsɪsli, ˈɪtəli,/",
-        "zh": "我们的闺蜜行真的是迟到了太久，现在我们来到了意大利西西里，",
-        "highlights": [
-          {
-            "text": "long overdue",
-            "key": "long overdue",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 34,
-        "start": 92.0,
-        "end": 94.56,
-        "speaker": "Speaker",
-        "en": "which is such a dream destination.",
-        "ipa": "/wɪtʃ ɪz sʌtʃ ə drim ˌdɛstəˈneɪʃən./",
-        "zh": "这真是一个梦幻般的旅游目的地。",
-        "highlights": []
-      },
-      {
-        "id": 35,
-        "start": 94.6,
-        "end": 100.32,
-        "speaker": "Speaker",
-        "en": "Should I wear these or these?",
-        "ipa": "/ʃʊd aɪ wɛr ðiz ɔr ðiz?/",
-        "zh": "我是穿这双还是那双？",
-        "highlights": [
-          {
-            "text": "wear",
-            "key": "wear",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 36,
-        "start": 100.36,
-        "end": 102.57,
-        "speaker": "Speaker",
-        "en": "That looks better.",
-        "ipa": "/ðæt lʊks ˈbɛtər./",
-        "zh": "那个看起来更好看。",
-        "highlights": [
-          {
-            "text": "looks better",
-            "key": "look better",
-            "chip": "indigo"
-          }
-        ]
-      },
-      {
-        "id": 37,
-        "start": 102.61,
-        "end": 103.2,
-        "speaker": "Speaker",
-        "en": "Yeah.",
-        "ipa": "/jæ./",
-        "zh": "对。",
-        "highlights": [
-          {
-            "text": "Yeah",
-            "key": "yeah",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 38,
-        "start": 103.24,
-        "end": 105.6,
-        "speaker": "Speaker",
-        "en": "For shoes, I'm going to wear my Dolce.",
-        "ipa": "/fɔr ʃuz, aɪm ˈɡuɪŋ tu wɛr maɪ ˈdoʊtʃeɪ./",
-        "zh": "鞋子的话，我打算穿我的杜嘉班纳。",
-        "highlights": [
-          {
-            "text": "shoes",
-            "key": "shoe",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 39,
-        "start": 120.84,
-        "end": 126.16,
-        "speaker": "Speaker",
-        "en": "This one.",
-        "ipa": "/ðɪs wʌn./",
-        "zh": "就这双。",
-        "highlights": [
-          {
-            "text": "This one",
-            "key": "this one",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 40,
-        "start": 126.2,
-        "end": 132.15,
-        "speaker": "Speaker",
-        "en": "No, no, no, no.",
-        "ipa": "/noʊ, noʊ, noʊ, noʊ./",
-        "zh": "不，不，不，不。",
-        "highlights": [
-          {
-            "text": "No",
-            "key": "no",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 41,
-        "start": 151.64,
-        "end": 153.31,
+        "start": 0.65,
+        "end": 2.32,
         "speaker": "Speaker",
         "en": "Good morning everyone.",
         "ipa": "/ɡʊd ˈmɔrnɪŋ ˈɛvriwʌn./",
@@ -100797,9 +99010,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
-        "start": 153.35,
-        "end": 156.12,
+        "id": 2,
+        "start": 2.36,
+        "end": 5.13,
         "speaker": "Speaker",
         "en": "We are walking over to breakfast right now.",
         "ipa": "/wi ɑr ˈwɔkɪŋ ˈoʊvər tu ˈbrɛkfəst raɪt naʊ./",
@@ -100813,9 +99026,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
-        "start": 156.16,
-        "end": 157.76,
+        "id": 3,
+        "start": 5.17,
+        "end": 6.77,
         "speaker": "Speaker",
         "en": "I'm looking a little swollen.",
         "ipa": "/aɪm ˈlʊkɪŋ ə ˈlɪtəl ˈswoʊlən./",
@@ -100829,9 +99042,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 44,
-        "start": 157.8,
-        "end": 161.92,
+        "id": 4,
+        "start": 6.81,
+        "end": 10.93,
         "speaker": "Speaker",
         "en": "Yesterday we were trying to go to Bambar but the line was too long.",
         "ipa": "/ˈjɛstərˌdeɪ wi wɜr ˈtraɪɪŋ tu ɡoʊ tu ˈbæmbɑr bʌt ðə laɪn wʌz tu lɔŋ./",
@@ -100845,9 +99058,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 45,
-        "start": 161.96,
-        "end": 163.96,
+        "id": 5,
+        "start": 10.97,
+        "end": 12.97,
         "speaker": "Speaker",
         "en": "So we're going to try again today.",
         "ipa": "/soʊ wɜr ˈɡuɪŋ tu traɪ əˈɡɛn təˈdeɪ./",
@@ -100861,9 +99074,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 46,
-        "start": 164.0,
-        "end": 167.41,
+        "id": 6,
+        "start": 13.01,
+        "end": 16.42,
         "speaker": "Speaker",
         "en": "It will probably be very long still.",
         "ipa": "/ɪt wɪl ˈprɑbəbli bi ˈvɛri lɔŋ stɪl./",
@@ -100877,9 +99090,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 47,
-        "start": 167.45,
-        "end": 174.4,
+        "id": 7,
+        "start": 16.46,
+        "end": 23.41,
         "speaker": "Speaker",
         "en": "But today is exciting because we have a boat day planned.",
         "ipa": "/bʌt təˈdeɪ ɪz ɪkˈsaɪtɪŋ bɪˈkəz wi hæv ə boʊt deɪ plænd/",
@@ -100893,9 +99106,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 48,
-        "start": 174.44,
-        "end": 180.0,
+        "id": 8,
+        "start": 23.45,
+        "end": 29.01,
         "speaker": "Speaker",
         "en": "We're able to get seated outdoors, which is nice.",
         "ipa": "/wɪr ˈeɪbəl tu ɡɛt ˈsiṭɪd aʊtˈdɔrz, wɪʧ ɪz naɪs/",
@@ -100909,9 +99122,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 49,
-        "start": 180.04,
-        "end": 185.26,
+        "id": 9,
+        "start": 29.05,
+        "end": 34.27,
         "speaker": "Speaker",
         "en": "I got the lemon and peach, and Kristen got the raspberry and lemon.",
         "ipa": "/aɪ ɡɑt ðə ˈlɛmən ænd piʧ, ænd ˈkrɪstən ɡɑt ðə ˈræzˌbɛri ænd ˈlɛmən/",
@@ -100925,123 +99138,11 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 50,
-        "start": 185.3,
-        "end": 190.34,
+        "id": 10,
+        "start": 34.87,
+        "end": 37.98,
         "speaker": "Speaker",
-        "en": "This is a bio.",
-        "ipa": "/ðɪs ɪz ə ˈbaɪˌoʊ/",
-        "zh": "这是一段个人简介。",
-        "highlights": [
-          {
-            "text": "bio",
-            "key": "bio",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 51,
-        "start": 206.52,
-        "end": 211.97,
-        "speaker": "Speaker",
-        "en": "Oh my god.",
-        "ipa": "/oʊ maɪ ɡɑd/",
-        "zh": "噢我的天哪。",
-        "highlights": [
-          {
-            "text": "Oh my god",
-            "key": "Oh my god",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 52,
-        "start": 218.28,
-        "end": 223.73,
-        "speaker": "Speaker",
-        "en": "More.",
-        "ipa": "/mɔr/",
-        "zh": "更多。",
-        "highlights": [
-          {
-            "text": "More",
-            "key": "More",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 53,
-        "start": 238.68,
-        "end": 244.13,
-        "speaker": "Speaker",
-        "en": "Awesome.",
-        "ipa": "/ˈɔsəm/",
-        "zh": "太棒了。",
-        "highlights": [
-          {
-            "text": "Awesome",
-            "key": "Awesome",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 54,
-        "start": 262.76,
-        "end": 266.0,
-        "speaker": "Speaker",
-        "en": "By myself.",
-        "ipa": "/baɪ maɪˈsɛlf/",
-        "zh": "靠我自己。",
-        "highlights": [
-          {
-            "text": "myself",
-            "key": "myself",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 55,
-        "start": 270.2,
-        "end": 275.65,
-        "speaker": "Speaker",
-        "en": "Okay.",
-        "ipa": "/oʊˈkeɪ/",
-        "zh": "好的。",
-        "highlights": [
-          {
-            "text": "Okay",
-            "key": "Okay",
-            "chip": "pink"
-          }
-        ]
-      },
-      {
-        "id": 56,
-        "start": 288.44,
-        "end": 293.71,
-        "speaker": "Speaker",
-        "en": "I am.",
-        "ipa": "/aɪ æm/",
-        "zh": "我是。",
-        "highlights": [
-          {
-            "text": "I am",
-            "key": "I am",
-            "chip": "orange"
-          }
-        ]
-      },
-      {
-        "id": 57,
-        "start": 301.32,
-        "end": 304.43,
-        "speaker": "Speaker",
-        "en": "Checked out of our hotel here in Terramina.",
+        "en": "Checked out of our hotel here in Taormina.",
         "ipa": "/ʧɛkt aʊt ʌv aʊr hoʊˈtɛl hɪr ɪn tɛrəˈminə/",
         "zh": "我们在陶尔米纳的酒店退房了。",
         "highlights": [
@@ -101053,11 +99154,11 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 58,
-        "start": 304.47,
-        "end": 308.13,
+        "id": 11,
+        "start": 38.02,
+        "end": 41.68,
         "speaker": "Speaker",
-        "en": "Now we're going to spend a few days in Katana.",
+        "en": "Now we're going to spend a few days in Catania.",
         "ipa": "/naʊ wɪr ˈɡoʊɪŋ tu spɛnd ə fju deɪz ɪn kəˈtɑnə/",
         "zh": "现在我们要去卡塔尼亚度过几天。",
         "highlights": [
@@ -101069,9 +99170,9 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 59,
-        "start": 308.5,
-        "end": 315.6,
+        "id": 12,
+        "start": 42.05,
+        "end": 49.15,
         "speaker": "Speaker",
         "en": "The days just felt very long and I like that we didn't have like a strict itinerary.",
         "ipa": "/ðə deɪz ʤʌst fɛlt ˈvɛri lɔŋ ænd aɪ laɪk ðæt wi ˈdɪdənt hæv laɪk ə strɪkt aɪˈtɪnəˌrɛri/",
@@ -101091,7 +99192,438 @@ export const LOCAL_EPISODES = [
       }
     ],
     "level": "初级",
-    "hlsUrl": "./content/hls/local-59-trimmed-59-part2/master.m3u8"
+    "hlsUrl": "./content/hls/local-59-s2-breakfast/master.m3u8?v=20270101hd"
+  },
+  {
+    "id": "local-59-s1-dinner",
+    "number": "EP 40",
+    "title": "西西里海边度假晚餐准备：出门穿搭与约会小对话",
+    "speaker": "Michelle Choi",
+    "speakerAvatar": "./assets/hosts/cici_round.webp",
+    "region": "美国",
+    "difficulty": 2,
+    "durationSec": 71,
+    "durationLabel": "01:11",
+    "date": "2026/10/07",
+    "tags": [
+      "文化体验",
+      "美食探店"
+    ],
+    "coverGradient": "linear-gradient(135deg, #F0D5DC 0%, #C77C8E 100%)",
+    "coverImage": "./content/episodes/trimmed/sicily-s1-dinner.jpg",
+    "mediaUrl": "./content/episodes/trimmed/sicily-s1-dinner.mp4",
+    "audioUrl": "./content/episodes/trimmed/sicily-s1-dinner.m4a",
+    "mediaKind": "video",
+    "sceneBadge": "文化体验",
+    "skipRanges": [],
+    "sentences": [
+      {
+        "id": 1,
+        "start": 0.11,
+        "end": 3.13,
+        "speaker": "Speaker",
+        "en": "We are all washed up and dressed to go to dinner.",
+        "ipa": "/wi ɑr ɔl wɑʃt ʌp ænd drɛst tu ɡoʊ tu ˈdɪnər./",
+        "zh": "我们都洗漱完毕，盛装准备去吃晚饭了。",
+        "highlights": [
+          {
+            "text": "washed up",
+            "key": "wash up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "start": 3.17,
+        "end": 5.02,
+        "speaker": "Speaker",
+        "en": "Where are we eating today again?",
+        "ipa": "/wɛr ɑr wi ˈitɪŋ təˈdeɪ əˈɡɛn?/",
+        "zh": "我们今天到底要去哪儿吃来着？",
+        "highlights": [
+          {
+            "text": "eating",
+            "key": "eat",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "start": 5.06,
+        "end": 7.13,
+        "speaker": "Speaker",
+        "en": "Is it pasta or fish?",
+        "ipa": "/ɪz ɪt ˈpɑstə ɔr fɪʃ?/",
+        "zh": "是吃意面还是吃鱼？",
+        "highlights": [
+          {
+            "text": "pasta",
+            "key": "pasta",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "start": 7.17,
+        "end": 11.43,
+        "speaker": "Speaker",
+        "en": "It's I think they're known for like a a fish pasta.",
+        "ipa": "/ɪts aɪ θɪŋk ðɛr noʊn fɔr laɪk ə ə fɪʃ ˈpɑstə./",
+        "zh": "我觉得它们好像是以某种鱼类意面出名的。",
+        "highlights": [
+          {
+            "text": "known for",
+            "key": "be known for",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "start": 11.47,
+        "end": 12.34,
+        "speaker": "Speaker",
+        "en": "Actually, you know what?",
+        "ipa": "/ˈæktʃuəli, ju noʊ wʌt?/",
+        "zh": "其实，你知道吗？",
+        "highlights": [
+          {
+            "text": "you know what",
+            "key": "you know what",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "start": 12.38,
+        "end": 13.23,
+        "speaker": "Speaker",
+        "en": "Don't ask me question.",
+        "ipa": "/doʊnt æsk mi ˈkwɛstʃən./",
+        "zh": "别问我问题了。",
+        "highlights": [
+          {
+            "text": "question",
+            "key": "question",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "start": 13.27,
+        "end": 17.11,
+        "speaker": "Speaker",
+        "en": "Okay, we don't know what we were recommended this restaurant by the hotel",
+        "ipa": "/oʊˈkeɪ, wi doʊnt noʊ wʌt wi wɜr ˈrɛkəˌmɛndɪd ðɪs ˈrɛstərənt baɪ ðə hoʊˈtɛl/",
+        "zh": "好吧，我们住的那家酒店向我们推荐了",
+        "highlights": [
+          {
+            "text": "recommended",
+            "key": "recommend",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 17.11,
+        "end": 18.27,
+        "speaker": "Speaker",
+        "en": "that we're staying at.",
+        "ipa": "/ðæt wɜr ˈsteɪɪŋ æt./",
+        "zh": "这家餐厅。",
+        "highlights": []
+      },
+      {
+        "id": 9,
+        "start": 18.31,
+        "end": 20.86,
+        "speaker": "Speaker",
+        "en": "By the way, we're staying at this really beautiful hotel.",
+        "ipa": "/baɪ ðə weɪ, wɜr ˈsteɪɪŋ æt ðɪs ˈrɪli ˈbjutəfəl hoʊˈtɛl./",
+        "zh": "顺便说一句，我们住这家酒店真的很漂亮。",
+        "highlights": [
+          {
+            "text": "By the way",
+            "key": "by the way",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "start": 20.9,
+        "end": 23.35,
+        "speaker": "Speaker",
+        "en": "It's called Hotel Villa Schuler.",
+        "ipa": "/ɪts kɔld hoʊˈtɛl ˈvɪlə ˈʃulər./",
+        "zh": "它叫舒勒别墅酒店。",
+        "highlights": [
+          {
+            "text": "called",
+            "key": "call",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 23.39,
+        "end": 25.54,
+        "speaker": "Speaker",
+        "en": "So stunning.",
+        "ipa": "/soʊ ˈstʌnɪŋ./",
+        "zh": "太惊艳了。",
+        "highlights": [
+          {
+            "text": "stunning",
+            "key": "stunning",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "start": 25.58,
+        "end": 29.47,
+        "speaker": "Speaker",
+        "en": "And this view is breathtaking.",
+        "ipa": "/ænd ðɪs vju ɪz ˈbrɛθˌteɪkɪŋ./",
+        "zh": "而且这景色美得让人窒息。",
+        "highlights": [
+          {
+            "text": "breathtaking",
+            "key": "breathtaking",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "start": 29.51,
+        "end": 33.53,
+        "speaker": "Speaker",
+        "en": "By the way, I am on a girls trip with Kristen.",
+        "ipa": "/baɪ ðə weɪ, aɪ æm ɑn ə ɡɜrlz trɪp wɪð ˈkrɪstən./",
+        "zh": "顺便说一下，我和克里斯滕正在进行闺蜜行。",
+        "highlights": [
+          {
+            "text": "girls trip",
+            "key": "girls trip",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "start": 33.57,
+        "end": 39.48,
+        "speaker": "Speaker",
+        "en": "The last time we had our girls trip was maybe how many years ago?",
+        "ipa": "/ðə læst taɪm wi hæd aʊər ɡɜrlz trɪp wʌz ˈmeɪbi ˈhaʊ ˈmɛni jɪrz əˈɡoʊ?/",
+        "zh": "我们上一次闺蜜行大概是多少年前了？",
+        "highlights": [
+          {
+            "text": "how many years ago",
+            "key": "how many years ago",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 39.52,
+        "end": 41.96,
+        "speaker": "Speaker",
+        "en": "It was 2018.",
+        "ipa": "/ɪt wʌz tuˈθaʊzənd ˈeɪtin./",
+        "zh": "那是2018年。",
+        "highlights": [
+          {
+            "text": "2018",
+            "key": "2018",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "start": 42.0,
+        "end": 42.78,
+        "speaker": "Speaker",
+        "en": "7 years.",
+        "ipa": "",
+        "zh": "整整7年了。",
+        "highlights": [
+          {
+            "text": "7 years",
+            "key": "seven years",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "start": 42.82,
+        "end": 45.34,
+        "speaker": "Speaker",
+        "en": "Dude, it's been a really long time.",
+        "ipa": "/dud, ɪts bɪn ə ˈrɪli lɔŋ taɪm./",
+        "zh": "天呐，真的过去好久了。",
+        "highlights": [
+          {
+            "text": "really long time",
+            "key": "a really long time",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "start": 45.38,
+        "end": 46.27,
+        "speaker": "Speaker",
+        "en": "Oh my goodness.",
+        "ipa": "/oʊ maɪ ˈɡʊdnəs./",
+        "zh": "噢，我的天哪。",
+        "highlights": [
+          {
+            "text": "goodness",
+            "key": "goodness",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "start": 46.31,
+        "end": 49.75,
+        "speaker": "Speaker",
+        "en": "That was like I think we were just finishing up college.",
+        "ipa": "/ðæt wʌz laɪk aɪ θɪŋk wi wɜr dʒʌst ˈfɪnɪʃɪŋ ʌp ˈkɑlɪdʒ./",
+        "zh": "那大概是我觉得我们当时刚读完大学。",
+        "highlights": [
+          {
+            "text": "finishing up",
+            "key": "finish up",
+            "chip": "indigo"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "start": 49.79,
+        "end": 51.75,
+        "speaker": "Speaker",
+        "en": "Oh my god.",
+        "ipa": "/oʊ maɪ ɡɑd./",
+        "zh": "我的天。",
+        "highlights": [
+          {
+            "text": "Oh my god",
+            "key": "oh my god",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 51.79,
+        "end": 52.66,
+        "speaker": "Speaker",
+        "en": "7 years ago.",
+        "ipa": "/ˈsɛvən jɪrz əˈɡoʊ./",
+        "zh": "7年前。",
+        "highlights": [
+          {
+            "text": "ago",
+            "key": "ago",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "start": 52.7,
+        "end": 54.4,
+        "speaker": "Speaker",
+        "en": "I was still in college.",
+        "ipa": "/aɪ wʌz stɪl ɪn ˈkɑlɪdʒ./",
+        "zh": "我当时还在上大学。",
+        "highlights": [
+          {
+            "text": "college",
+            "key": "college",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "start": 54.44,
+        "end": 60.15,
+        "speaker": "Speaker",
+        "en": "We were very long overdue for a girls trip and we are here in Sisley, Italy,",
+        "ipa": "/wi wɜr ˈvɛri lɔŋ ˌoʊvərˈdu fɔr ə ɡɜrlz trɪp ænd wi ɑr hir ɪn ˈsɪsli, ˈɪtəli,/",
+        "zh": "我们的闺蜜行真的是迟到了太久，现在我们来到了意大利西西里，",
+        "highlights": [
+          {
+            "text": "long overdue",
+            "key": "long overdue",
+            "chip": "pink"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "start": 60.15,
+        "end": 62.71,
+        "speaker": "Speaker",
+        "en": "which is such a dream destination.",
+        "ipa": "/wɪtʃ ɪz sʌtʃ ə drim ˌdɛstəˈneɪʃən./",
+        "zh": "这真是一个梦幻般的旅游目的地。",
+        "highlights": []
+      },
+      {
+        "id": 25,
+        "start": 62.75,
+        "end": 68.47,
+        "speaker": "Speaker",
+        "en": "Should I wear these or these?",
+        "ipa": "/ʃʊd aɪ wɛr ðiz ɔr ðiz?/",
+        "zh": "我是穿这双还是那双？",
+        "highlights": [
+          {
+            "text": "wear",
+            "key": "wear",
+            "chip": "orange"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "start": 68.51,
+        "end": 70.72,
+        "speaker": "Speaker",
+        "en": "That looks better.",
+        "ipa": "/ðæt lʊks ˈbɛtər./",
+        "zh": "那个看起来更好看。",
+        "highlights": [
+          {
+            "text": "looks better",
+            "key": "look better",
+            "chip": "indigo"
+          }
+        ]
+      }
+    ],
+    "level": "初级",
+    "hlsUrl": "./content/hls/local-59-s1-dinner/master.m3u8?v=20270101hd"
   },
   {
     "id": "local-18-trimmed-18-part2",
