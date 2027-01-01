@@ -1,8 +1,8 @@
 // 沉浸式英语精听与跟读工作台（完整复刻 SayBreeze 全部核心交互）
-import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20261213e';
-import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20261213e';
-import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20261213e';
-import { store, applyThemeVars, showToast, isTrialMode, isCelebrityEpisode, getTrialUnlockedIds, TRIAL_MAX_EPISODES } from './store.js?v=20261219a';
+import { LIBRARIES, THEMES, findEpisodeById, lookupWord, saveCachedWord, isCleanDictEntry } from './data.js?v=20270101e';
+import { VOCAB_ANALYSIS_SIDECAR } from './vocab_analysis_sidecar.js?v=20270101e';
+import { WORD_TIMINGS_SIDECAR } from './word_timings_sidecar.js?v=20270101e';
+import { store, applyThemeVars, showToast, isTrialMode, isCelebrityEpisode, getTrialUnlockedIds, TRIAL_MAX_EPISODES } from './store.js?v=20270101e';
 
 // Justmet · TalkTalk Brand Icon System (Scheme 4: Soft Pill-Ink geometric SVGs)
 const jmIco = (name, sz = 16) => {
@@ -49,8 +49,8 @@ function lookupHighlightWord(h) {
   }
   return null;
 }
-import { speechEngine } from './speech.js?v=20261213e';
-import { openUpsellModal } from './views.js?v=20261213e';
+import { speechEngine } from './speech.js?v=20270101e';
+import { openUpsellModal } from './views.js?v=20270101e';
 
 function escapeHtml(str = '') {
   return String(str)

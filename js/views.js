@@ -1,5 +1,5 @@
 // Just Met 宇宙登录页、宇宙大厅、资料库详情页与素材导入弹窗
-import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20261219a';
+import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20270101e';
 import {
   store,
   showToast,
@@ -10,7 +10,7 @@ import {
   isCelebrityEpisode,
   getTrialUnlockedIds,
   unlockTrialEpisode
-} from './store.js?v=20261219a';
+} from './store.js?v=20270101e';
 
 function escapeHtml(str = '') {
   return String(str)

@@ -22914,8 +22914,8 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "韩国",
     "difficulty": 3,
-    "durationSec": 228,
-    "durationLabel": "03:48",
+    "durationSec": 229,
+    "durationLabel": "03:49",
     "date": "2026/12/05",
     "tags": [
       "访谈演讲"
@@ -41406,7 +41406,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 170,
+    "durationSec": 171,
     "durationLabel": "02:51",
     "date": "2026/12/05",
     "tags": [
@@ -52753,7 +52753,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 3,
-    "durationSec": 306,
+    "durationSec": 307,
     "durationLabel": "05:07",
     "date": "2026/12/05",
     "tags": [
@@ -61786,7 +61786,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "韩国",
     "difficulty": 3,
-    "durationSec": 235,
+    "durationSec": 236,
     "durationLabel": "03:56",
     "date": "2026/12/05",
     "tags": [
@@ -81450,7 +81450,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 2,
-    "durationSec": 288,
+    "durationSec": 145,
     "durationLabel": "02:25",
     "date": "2026/10/27",
     "tags": [
@@ -82008,7 +82008,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 2,
-    "durationSec": 288,
+    "durationSec": 144,
     "durationLabel": "02:24",
     "date": "2026/10/27",
     "tags": [
@@ -90983,7 +90983,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 1,
-    "durationSec": 168,
+    "durationSec": 169,
     "durationLabel": "02:49",
     "date": "2026/09/22",
     "tags": [
@@ -97452,7 +97452,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
-    "durationSec": 443,
+    "durationSec": 157,
     "durationLabel": "02:37",
     "date": "2026/10/28",
     "tags": [
@@ -97990,7 +97990,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
-    "durationSec": 443,
+    "durationSec": 128,
     "durationLabel": "02:08",
     "date": "2026/10/28",
     "tags": [
@@ -98419,7 +98419,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
-    "durationSec": 443,
+    "durationSec": 158,
     "durationLabel": "02:38",
     "date": "2026/10/28",
     "tags": [
@@ -110766,7 +110766,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 79,
     "durationLabel": "01:19",
     "date": "2026/10/05",
     "tags": [
@@ -111286,7 +111286,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 50,
     "durationLabel": "00:50",
     "date": "2026/10/05",
     "tags": [
@@ -111647,7 +111647,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 128,
     "durationLabel": "02:08",
     "date": "2026/10/05",
     "tags": [
@@ -112491,7 +112491,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 151,
     "durationLabel": "02:31",
     "date": "2026/10/05",
     "tags": [
@@ -113368,7 +113368,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 55,
     "durationLabel": "00:55",
     "date": "2026/10/05",
     "tags": [
@@ -113712,7 +113712,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 540,
+    "durationSec": 71,
     "durationLabel": "01:11",
     "date": "2026/10/05",
     "tags": [
@@ -114158,7 +114158,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
-    "durationSec": 179,
+    "durationSec": 88,
     "durationLabel": "01:28",
     "date": "2026/11/25",
     "tags": [
@@ -114558,7 +114558,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "初级",
-    "durationSec": 179,
+    "durationSec": 92,
     "durationLabel": "01:32",
     "date": "2026/11/25",
     "tags": [
@@ -115389,7 +115389,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 4,
-    "durationSec": 311,
+    "durationSec": 167,
     "durationLabel": "02:47",
     "date": "2026/09/10",
     "tags": [
@@ -115915,7 +115915,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 4,
-    "durationSec": 311,
+    "durationSec": 75,
     "durationLabel": "01:15",
     "date": "2026/09/10",
     "tags": [
@@ -116254,7 +116254,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": 4,
-    "durationSec": 311,
+    "durationSec": 64,
     "durationLabel": "01:04",
     "date": "2026/09/10",
     "tags": [
@@ -119062,7 +119062,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 240,
+    "durationSec": 109,
     "durationLabel": "01:49",
     "date": "2026/11/04",
     "tags": [
@@ -119539,7 +119539,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 240,
+    "durationSec": 58,
     "durationLabel": "00:58",
     "date": "2026/11/04",
     "tags": [
@@ -119910,7 +119910,7 @@ export const LOCAL_EPISODES = [
     "speakerAvatar": "./assets/hosts/cici_round.webp",
     "region": "美国",
     "difficulty": "中级",
-    "durationSec": 240,
+    "durationSec": 66,
     "durationLabel": "01:06",
     "date": "2026/11/04",
     "tags": [
