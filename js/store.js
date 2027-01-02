@@ -1,5 +1,5 @@
 // 本地持久化状态管理（登录信息、学习进度、生词本、收藏句、评测记录、偏好设置）
-import { THEMES } from './data.js?v=20270101e';
+import { THEMES } from './data.js?v=20270102a';
 
 export const USER_AVATARS = [
   './assets/avatars/animal_01.png?v=3',
@@ -151,6 +151,11 @@ class Store {
       return false;
     } else {
       this.state.vocabBook.unshift({ key: k, addedAt: new Date().toISOString().slice(0, 10) });
+      const pet = this.getPetState();
+      if (pet.optedIn) {
+        pet.points = (pet.points || 0) + 10;
+        try { window.dispatchEvent(new CustomEvent('jm:pet-reward', { detail: { points: 10, reason: '收藏生词' } })); } catch {}
+      }
       this.notify();
       return true;
     }
@@ -173,6 +178,11 @@ class Store {
     this.state.learnedEpisodes[epId] = !this.state.learnedEpisodes[epId];
     if (this.state.learnedEpisodes[epId]) {
       this.state.episodeProgress[epId] = 100;
+      const pet = this.getPetState();
+      if (pet.optedIn) {
+        pet.points = (pet.points || 0) + 25;
+        try { window.dispatchEvent(new CustomEvent('jm:pet-reward', { detail: { points: 25, reason: '学完 1 期课程' } })); } catch {}
+      }
     }
     this.notify();
     return !!this.state.learnedEpisodes[epId];
@@ -269,6 +279,11 @@ class Store {
 
   saveEvalScore(epId, sentenceId, evalResult) {
     this.state.evalScores[`${epId}:${sentenceId}`] = evalResult;
+    const pet = this.getPetState();
+    if (pet.optedIn) {
+      pet.points = (pet.points || 0) + 15;
+      try { window.dispatchEvent(new CustomEvent('jm:pet-reward', { detail: { points: 15, reason: '完成口语跟读' } })); } catch {}
+    }
     this.notify();
   }
 

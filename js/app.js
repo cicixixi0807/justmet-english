@@ -1,9 +1,10 @@
 // Just Met 宇宙路由与应用启动入口
-import { store, applyThemeVars, showToast, isTrialMode, enableTrialMode, getTrialUnlockedIds, isCelebrityEpisode } from './store.js?v=20270101e';
-import { LIBRARIES } from './data.js?v=20270101e';
-import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20270101e';
-import { renderPracticeWorkspace } from './practice.js?v=20270101e';
-import { mountDarcyCompanion } from './darcy_companion.js?v=20270101e';
+import { store, applyThemeVars, showToast, isTrialMode, enableTrialMode, getTrialUnlockedIds, isCelebrityEpisode } from './store.js?v=20270102a';
+import { LIBRARIES } from './data.js?v=20270102a';
+import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20270102a';
+import { renderPracticeWorkspace } from './practice.js?v=20270102a';
+import { mountDarcyCompanion } from './darcy_companion.js?v=20270102a';
+import { mountPetCompanionOrb } from './pet_companion.js?v=20270102a';
 
 if (new URLSearchParams(window.location.search).get('trial') === '1') {
   enableTrialMode();
@@ -117,7 +118,8 @@ const _initHash = window.location.hash || '';
 if (_initHash && _initHash !== '#' && _initHash !== '#/' && _initHash !== '#/login') {
   verifyProductionSession();
 }
-// F8 & F10: 主学习路径不挂载 Darcy 养成/积分浮层，避免遮挡课程卡与筛选按钮
+// 挂载纯白悬浮陪读小宠物球（可一键收起，不遮挡课程与播放控件）
+mountPetCompanionOrb();
 
 // Restrained Jelly Tap Feedback (cubic-bezier(0.34, 1.56, 0.64, 1), disabled under prefers-reduced-motion)
 const JELLY_SELECTOR = [

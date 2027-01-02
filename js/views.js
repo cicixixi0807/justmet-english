@@ -1,5 +1,6 @@
 // Just Met 宇宙登录页、宇宙大厅、资料库详情页与素材导入弹窗
-import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20270101e';
+import { LIBRARIES, DICTIONARY, UPSELL_PACKS, lookupWord } from './data.js?v=20270102a';
+import { maybeShowPetAdoptionModal, getCompanionAvatarUrl, getCompanionDisplayName, mountPetCompanionOrb } from './pet_companion.js?v=20270102a';
 import {
   store,
   showToast,
@@ -10,7 +11,7 @@ import {
   isCelebrityEpisode,
   getTrialUnlockedIds,
   unlockTrialEpisode
-} from './store.js?v=20270101e';
+} from './store.js?v=20270102a';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -1028,15 +1029,22 @@ export function renderLibraryPage(root, navigate) {
     }
   } catch {}
 
-  // 首次进入板块页 4 步 Darcy 灵动引导气泡（仅展示一次，新用户与试看用户均适用）
+  // 首次登录进入板块页先弹出紧凑精致的宠物领养弹窗，随后自动衔接所选宠物形象的新手引导气泡
+  mountPetCompanionOrb();
   try {
     const TOUR_KEY = 'jm_lib_tour_done_v1';
-    if (localStorage.getItem(TOUR_KEY) !== '1') {
+    const runTourIfNeeded = () => {
+      if (localStorage.getItem(TOUR_KEY) === '1') return;
       setTimeout(() => {
         if (!window.location.hash.startsWith('#/library')) return;
         launchLibraryOnboardingTour(TOUR_KEY);
-      }, 620);
-    }
+      }, 420);
+    };
+    setTimeout(() => {
+      if (!window.location.hash.startsWith('#/library')) return;
+      const showedAdopt = maybeShowPetAdoptionModal(() => runTourIfNeeded());
+      if (!showedAdopt) runTourIfNeeded();
+    }, 520);
   } catch {}
 }
 
@@ -1091,7 +1099,7 @@ function launchLibraryOnboardingTour(storageKey) {
     <div class="tt-tour-bubble" id="tt-tour-bubble" role="dialog" aria-modal="true">
       <div class="tt-tour-arrow" id="tt-tour-arrow"></div>
       <div class="tt-tour-head">
-        <img class="tt-tour-darcy" src="./assets/scenes/darcy_frames/f36.webp" alt="Darcy" />
+        <img class="tt-tour-darcy" src="${getCompanionAvatarUrl()}" alt="${getCompanionDisplayName()}" />
         <div class="tt-tour-head-main">
           <div class="tt-tour-title" id="tt-tour-title"></div>
           <span class="tt-tour-step mono" id="tt-tour-step"></span>

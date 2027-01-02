@@ -1,514 +1,434 @@
-// 陪读小宠物模块（猫狗 4 选 1，自愿领养，注册/首次进入自动弹出，温柔型饥饿提醒）
-import { store } from './store.js?v=20261219a';
+// Justmet · TalkTalk 四宠动态陪伴系统（Darcy / Biscuit / Momo / Luna）
+// 包含：登录后精致领养弹窗、纯白悬浮陪伴球、无框透明动态互动屋、与学习打卡/生词/完课联动的零食币养成闭环
+import { store, showToast, isTrialMode } from './store.js?v=20270102a';
+
+const V = '20270102a';
 
 export const PET_BREEDS = [
   {
     id: 'schnauzer',
-    species: 'dog',
+    defaultName: 'Darcy',
     breedName: '雪纳瑞',
-    tag: '安静坐好的那种朋友，胡子里藏着一点小骄傲。',
-    img: './assets/pets/schnauzer.png?v=1',
-    bubbles: {
-      adopted: [
-        'Hi. 今天开始，我坐这儿就好。',
-        '你想叫我什么？我想听你取的名字。',
-        '你忙你的，我先认一下门。'
-      ],
-      happy: [
-        '谢谢投喂。现在可以一起待一会儿了。',
-        "Belly's full. 胡子都舒展了。",
-        '刚刚那一口，刚刚好。'
-      ],
-      hungry: [
-        '肚子有一点空。你要是也想读一会儿，我们可以一起换口粮。',
-        '不急。只是想告诉你：我还在这儿。',
-        'A little peckish. 你准备好了，我们再开始。'
-      ],
-      checkin: [
-        '今天也来了。Good job，我们又往前走了一点。',
-        '积分入账。我记下了。',
-        '又打卡了。我在旁边，很稳。'
-      ]
+    subtitle: '雪纳瑞 · 贴心暖男',
+    live: {
+      idle: `./assets/pets/darcy_live/darcy_idle.webp?v=${V}`,
+      pat: `./assets/pets/darcy_live/darcy_pat.webp?v=${V}`,
+      celebrate: `./assets/pets/darcy_live/darcy_celebrate.webp?v=${V}`,
+      hungry: `./assets/pets/darcy_live/darcy_hungry.webp?v=${V}`,
+      sleepy: `./assets/pets/darcy_live/darcy_sleepy.webp?v=${V}`
+    },
+    lines: {
+      idle: ['Hi! 今天状态满格，一起跟读 1 期口语吧～', '我在这儿陪你呢，慢慢练就好。'],
+      pat: ['被摸头啦，好开心～亲密度 +2', '嘿嘿，胡子都舒服得翘起来了～'],
+      celebrate: ['太棒了！零食币到账，我为你鼓掌！', '今天也很努力呢，奖励自己一颗小零食～'],
+      hungry: ['肚子有点空…练完 1 期换小零食给我好不好？', '有点饿啦，一起学 5 分钟攒点零食币吧～'],
+      sleepy: ['夜深啦，早点休息，明天继续一起打卡哦～', '有点犯困啦…学完这句就去睡吧～']
     }
   },
   {
     id: 'corgi',
-    species: 'dog',
+    defaultName: 'Biscuit',
     breedName: '柯基',
-    tag: '腿短、心很热，会把最好的位置留给你。',
-    img: './assets/pets/corgi.png?v=1',
-    bubbles: {
-      adopted: [
-        '我来啦。腿是短的，心是热的。',
-        '名字交给你。想好了就叫我。',
-        '这个位置我先占一下，等你。'
-      ],
-      happy: [
-        '吃饱了，可以轻轻摇两下尾巴。',
-        'Mmm，正好。我去垫子上躺一会儿。',
-        'Satisfied. 暂时什么都不缺。'
-      ],
-      hungry: [
-        '有一点想吃东西。你要是想学一会儿，我们一起换口粮？',
-        '我不催。只是在门口转了一小圈。',
-        "Whenever you're ready，我都在。"
-      ],
-      checkin: [
-        '打卡成功。那我可以开心地转一圈。',
-        '又见面了。We did it.',
-        '这一步是我们一起走过来的。'
-      ]
+    subtitle: '柯基 · 元气小太阳',
+    live: {
+      idle: `./assets/pets/corgi_live/corgi_idle.webp?v=${V}`,
+      pat: `./assets/pets/corgi_live/corgi_pat.webp?v=${V}`,
+      celebrate: `./assets/pets/corgi_live/corgi_celebrate.webp?v=${V}`,
+      hungry: `./assets/pets/corgi_live/corgi_hungry.webp?v=${V}`,
+      sleepy: `./assets/pets/corgi_live/corgi_sleepy.webp?v=${V}`
+    },
+    lines: {
+      idle: ['Hi! 今天元气满满，一起开口跟读吧～', '尾巴已经摇起来啦，准备开始学习了吗？'],
+      pat: ['被摸头超开心！亲密度 +2', '再来一下嘛～最喜欢和你贴贴了！'],
+      celebrate: ['耶！双爪欢呼，我们又完成了一步！', '零食币到手，今天也要元气打卡！'],
+      hungry: ['肚子咕噜咕噜响了…学一期换零食好不好？', '有点没力气摇尾巴啦，投喂我一口吧～'],
+      sleepy: ['困得睁不开眼啦…早点睡，明天见～', '打个小盹等你，明天继续加油哦～']
     }
   },
   {
     id: 'orange-cat',
-    species: 'cat',
-    breedName: '橘猫',
-    tag: '心态很稳。你读你的，它晒它的。',
-    img: './assets/pets/orange_cat.png?v=1',
-    bubbles: {
-      adopted: [
-        '哦，是这儿啊。那我先趴一下。',
-        '你想叫我什么都可以。我不着急。',
-        'Hi. 阳光在这边就行。'
-      ],
-      happy: [
-        '吃好了。现在只想慢成一摊。',
-        'Perfect bite. 让我再眯一会儿。',
-        '肚皮朝上，代表很满意。'
-      ],
-      hungry: [
-        '开始想点心了。你读一点，我就能换口粮。',
-        '不吵你。只是从枕头上抬头看了你一眼。',
-        'A little hungry，但还不着急。'
-      ],
-      checkin: [
-        '打卡了？很好。那我再躺回去。',
-        '积分来了。Slow and steady，我们都喜欢。',
-        '今天也见面了。这样就很好。'
-      ]
+    defaultName: 'Momo',
+    breedName: '小蜜蜂橘猫',
+    subtitle: '小蜜蜂橘猫 · 治愈小吃货',
+    live: {
+      idle: `./assets/pets/orange_cat_live/orange_cat_idle.webp?v=${V}`,
+      pat: `./assets/pets/orange_cat_live/orange_cat_pat.webp?v=${V}`,
+      celebrate: `./assets/pets/orange_cat_live/orange_cat_celebrate.webp?v=${V}`,
+      hungry: `./assets/pets/orange_cat_live/orange_cat_hungry.webp?v=${V}`,
+      sleepy: `./assets/pets/orange_cat_live/orange_cat_sleepy.webp?v=${V}`
+    },
+    lines: {
+      idle: ['喵～阳光刚好，一起轻松练一期英语吧～', '小蜜蜂翅膀准备就绪，今天学哪一期呀？'],
+      pat: ['呼噜呼噜…被摸头太治愈啦！亲密度 +2', '眯眼享受中～你继续学，我陪着你。'],
+      celebrate: ['挥爪庆祝！小鱼干和零食币都在向我们招手～', '超厉害！奖励你一个招财猫好运挥爪！'],
+      hungry: ['小肚皮空空啦…跟读一会儿换小零食好不好？', '歪头看你，今天有我的小点心吗？'],
+      sleepy: ['小脑袋点呀点…今晚早点休息哦～', '困啦困啦，明天睡醒继续陪你练口语～']
     }
   },
   {
     id: 'ragdoll',
-    species: 'cat',
+    defaultName: 'Luna',
     breedName: '布偶猫',
-    tag: '软软地靠过来，不吵，只是想待在旁边。',
-    img: './assets/pets/ragdoll.png?v=1',
-    bubbles: {
-      adopted: [
-        '我可以靠过来吗？轻轻的那种。',
-        '名字我想让你来取。取好了，我就在你手边。',
-        'Hello. 我会很安静。'
-      ],
-      happy: [
-        '吃饱了，可以继续靠着你。',
-        "软成一团了。That's a yes.",
-        '心里很安稳。'
-      ],
-      hungry: [
-        '有一点点空。你要是想打卡，我们可以一起换一点口粮。',
-        '我把脸贴过来，不是在催，只是在问。',
-        'Whenever you have a moment，我就在这儿。'
-      ],
-      checkin: [
-        '你来了。我把脑袋放回你手边。',
-        '又往前走了一点点。轻声庆祝就好。',
-        'Check-in done. 我们都在。'
-      ]
+    subtitle: '布偶猫 · 温柔优雅派',
+    live: {
+      idle: `./assets/pets/ragdoll_live/ragdoll_idle.webp?v=${V}`,
+      pat: `./assets/pets/ragdoll_live/ragdoll_pat.webp?v=${V}`,
+      celebrate: `./assets/pets/ragdoll_live/ragdoll_celebrate.webp?v=${V}`,
+      hungry: `./assets/pets/ragdoll_live/ragdoll_hungry.webp?v=${V}`,
+      sleepy: `./assets/pets/ragdoll_live/ragdoll_sleepy.webp?v=${V}`
+    },
+    lines: {
+      idle: ['Hello～安静靠在你身边，慢慢练就好。', '今天的节奏很舒服，一起读几句吧～'],
+      pat: ['轻轻蹭蹭你～亲密度 +2', '好温柔的摸摸头，心里暖暖的。'],
+      celebrate: ['优雅挥爪为你庆祝！零食币 +25 啦～', '又进步了一点点，真为你开心～'],
+      hungry: ['有一点点饿了呢…学完这一期给我点小零食吧？', '轻轻看你一眼，不催你，准备好了再开始～'],
+      sleepy: ['夜深了，早点休息才能保持好状态哦～', '先打个盹啦，明天我们继续不见不散～']
     }
   }
 ];
 
-export const PET_FOODS = [
-  { id: 'daily-bowl', name: '日日口粮', en: 'Daily Bowl', desc: '日常换的主食', cost: 15, fullness: 30 },
-  { id: 'window-biscuits', name: '窗边饼干', en: 'Window Biscuits', desc: '小奖励', cost: 10, fullness: 18 },
-  { id: 'cottage-treats', name: '小屋加餐', en: 'Cottage Treats', desc: '加餐零食', cost: 25, fullness: 50 }
-];
-
-export const PET_REMINDERS = [
-  {
-    title: '{宠物名} 还在原来的位置',
-    body: '不着急。你想来坐一会儿的时候，它就在。'
-  },
-  {
-    title: '有一点想吃东西，但不催你',
-    body: '如果今天也想打卡，口粮可以一起换。不想的话，过一会儿也没关系。'
-  }
-];
-
-function escapeHtml(str = '') {
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;');
+export function getBreedById(id) {
+  return PET_BREEDS.find((b) => b.id === id) || PET_BREEDS[0];
 }
 
-export function getPetBreed(breedId) {
-  return PET_BREEDS.find((b) => b.id === breedId) || PET_BREEDS[0];
-}
-
-export function getPetDisplayName(pet = store.getPetState()) {
-  const custom = (pet.customName || '').trim();
-  return custom || getPetBreed(pet.breedId).breedName;
-}
-
-function fillPetName(tpl, pet) {
-  return tpl.replace(/\{宠物名\}/g, getPetDisplayName(pet));
-}
-
-function pickBubble(breed, category, pet) {
-  const list = breed.bubbles[category] || breed.bubbles.adopted;
-  const raw = list[Math.floor(Math.random() * list.length)];
-  return fillPetName(raw, pet);
-}
-
-function syncHeaderPetButtons() {
+export function getAdoptedPet() {
   const pet = store.getPetState();
-  const breed = getPetBreed(pet.breedId);
-  const name = getPetDisplayName(pet);
-  const hungry = pet.optedIn && pet.fullness <= 30;
-  document.querySelectorAll('.tt-pet-trigger-btn').forEach((btn) => {
-    if (pet.optedIn) {
-      btn.innerHTML = `<img src="${breed.img}" alt="${escapeHtml(name)}" class="tt-pet-mini-av" /><span>${escapeHtml(name)}</span>${hungry ? '<i class="tt-pet-dot" aria-hidden="true"></i>' : ''}`;
-    } else {
-      btn.innerHTML = `<span>🐾 陪读小宠</span>`;
+  if (!pet || !pet.optedIn) return null;
+  const breed = getBreedById(pet.breed);
+  return {
+    ...pet,
+    breedObj: breed,
+    displayName: pet.name || breed.defaultName
+  };
+}
+
+/** 供新手引导气泡等提醒处联动当前领养宠物形象（未领养时默认回落至灵动侧脸 Darcy） */
+export function getCompanionAvatarUrl() {
+  const adopted = getAdoptedPet();
+  if (adopted) return adopted.breedObj.live.idle;
+  return './assets/scenes/darcy_frames/f36.webp';
+}
+
+export function getCompanionDisplayName() {
+  const adopted = getAdoptedPet();
+  return adopted ? adopted.displayName : 'Darcy';
+}
+
+function getBaseMood(pet) {
+  const fullness = pet.fullness ?? 80;
+  if (fullness < 40) return 'hungry';
+  const hr = new Date().getHours();
+  if (hr >= 23 || hr < 6) return 'sleepy';
+  return 'idle';
+}
+
+function getIntimacyLevel(intimacy = 0) {
+  return Math.min(20, Math.floor(intimacy / 40) + 1);
+}
+
+function pickLine(breed, mood) {
+  const arr = breed.lines[mood] || breed.lines.idle;
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+let tempOrbMood = null;
+let tempOrbTimer = null;
+let orbMounted = false;
+
+function flashOrbMood(mood, ms = 4200) {
+  tempOrbMood = mood;
+  if (tempOrbTimer) clearTimeout(tempOrbTimer);
+  refreshPetOrb();
+  tempOrbTimer = setTimeout(() => {
+    tempOrbMood = null;
+    refreshPetOrb();
+  }, ms);
+}
+
+/** 紧凑精致的登录后领养弹窗（桌面 + 手机自适应） */
+export function openPetAdoptionModal(options = {}) {
+  const { onDone, isSwitch = false } = options;
+  if (document.getElementById('jm-pet-adopt-bg')) return;
+
+  const petState = store.getPetState();
+  let selectedId = petState.breed || 'schnauzer';
+
+  const bg = document.createElement('div');
+  bg.id = 'jm-pet-adopt-bg';
+  bg.className = 'jm-pet-modal-bg';
+  bg.innerHTML = `
+    <div class="jm-pet-adopt-card" role="dialog" aria-modal="true">
+      <button type="button" class="jm-pet-close" id="jm-adopt-x" aria-label="关闭">✕</button>
+      <div class="jm-pet-adopt-title">${isSwitch ? '更换你的英语陪读伙伴' : '领养一只你的专属英语陪读伙伴'}</div>
+      <p class="jm-pet-adopt-copy">每次学完课程、跟读或收藏生词，都能攒零食币喂养它；记得常回来看看，别让它饿肚子啦。</p>
+      <div class="jm-pet-adopt-grid" id="jm-adopt-grid">
+        ${PET_BREEDS.map(
+          (b) => `
+          <button type="button" class="jm-pet-choice ${b.id === selectedId ? 'is-sel' : ''}" data-breed="${b.id}">
+            <img src="${b.live.idle}" alt="${b.defaultName}" />
+            <div class="jm-pet-choice-nm">${b.defaultName}</div>
+            <div class="jm-pet-choice-sb">${b.subtitle}</div>
+          </button>
+        `
+        ).join('')}
+      </div>
+      <button type="button" class="jm-pet-primary-btn" id="jm-adopt-confirm">就选它陪我学习 →</button>
+      ${isSwitch ? '' : '<button type="button" class="jm-pet-skip-btn" id="jm-adopt-skip">暂不领养，先去逛课程</button>'}
+    </div>
+  `;
+
+  document.body.appendChild(bg);
+
+  const close = (adopted) => {
+    bg.remove();
+    if (typeof onDone === 'function') onDone(adopted);
+  };
+
+  bg.querySelectorAll('.jm-pet-choice').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedId = btn.dataset.breed;
+      bg.querySelectorAll('.jm-pet-choice').forEach((b) => b.classList.toggle('is-sel', b.dataset.breed === selectedId));
+    });
+  });
+
+  bg.querySelector('#jm-adopt-confirm')?.addEventListener('click', () => {
+    const breed = getBreedById(selectedId);
+    const cur = store.getPetState();
+    store.updatePet({
+      optedIn: true,
+      prompted: true,
+      orbHidden: false,
+      breed: breed.id,
+      name: breed.defaultName,
+      fullness: cur.optedIn ? (cur.fullness ?? 85) : 85,
+      points: cur.optedIn ? (cur.points ?? 60) : Math.max(60, cur.points || 0),
+      intimacy: cur.optedIn ? (cur.intimacy ?? 10) : 10,
+      lastDecayAt: Date.now()
+    });
+    mountPetCompanionOrb();
+    flashOrbMood('celebrate', 4000);
+    showToast(`${breed.defaultName} 已加入你的自习室，随时陪你练口语 🐾`);
+    close(true);
+  });
+
+  const skipHandler = () => {
+    if (!isSwitch) {
+      store.updatePet({ prompted: true });
     }
+    close(false);
+  };
+  bg.querySelector('#jm-adopt-skip')?.addEventListener('click', skipHandler);
+  bg.querySelector('#jm-adopt-x')?.addEventListener('click', skipHandler);
+  bg.addEventListener('click', (e) => {
+    if (e.target === bg) skipHandler();
   });
 }
 
-export function openPetModal({ isOnboarding = false } = {}) {
-  const modalRoot = document.getElementById('modal-root');
-  if (!modalRoot) return;
+/** 首次登录进入板块页时自动触发领养弹窗（返回 true 表示已弹出，调用方可在回调中衔接新手引导） */
+export function maybeShowPetAdoptionModal(onAfterModal) {
+  if (isTrialMode()) return false;
+  const pet = store.getPetState();
+  if (pet.optedIn || pet.prompted) return false;
+  openPetAdoptionModal({ onDone: onAfterModal, isSwitch: false });
+  return true;
+}
 
-  let currentBubble = '';
-  const petInit = store.getPetState();
-  const initBreed = getPetBreed(petInit.breedId);
-  currentBubble = pickBubble(
-    initBreed,
-    isOnboarding ? 'adopted' : (petInit.fullness <= 30 ? 'hungry' : 'happy'),
-    petInit
-  );
+/** 无框透明动态宠物陪伴互动屋弹窗 */
+export function openPetCompanionModal() {
+  const adopted = getAdoptedPet();
+  if (!adopted) {
+    openPetAdoptionModal({ isSwitch: false });
+    return;
+  }
+  if (document.getElementById('jm-pet-room-bg')) return;
 
-  const close = () => {
-    store.updatePet({ onboardingSeen: true });
-    store.pendingPetOnboarding = false;
-    const overlay = document.getElementById('tt-pet-overlay');
-    if (overlay) overlay.remove();
-    syncHeaderPetButtons();
-  };
+  let currentMood = getBaseMood(adopted);
+  let moodTimer = null;
 
-  const render = (bounce = false) => {
-    const pet = store.getPetState();
-    const breed = getPetBreed(pet.breedId);
-    const displayName = getPetDisplayName(pet);
-    const food = PET_FOODS.find((f) => f.id === pet.selectedFoodId) || PET_FOODS[0];
-    const totalFood = Object.values(pet.pantry || {}).reduce((s, n) => s + n, 0);
-    const isHungry = pet.fullness <= 30;
-    const notifGranted = 'Notification' in window && Notification.permission === 'granted';
+  const bg = document.createElement('div');
+  bg.id = 'jm-pet-room-bg';
+  bg.className = 'jm-pet-modal-bg';
 
-    let overlay = document.getElementById('tt-pet-overlay');
-    if (!overlay) {
-      overlay = document.createElement('div');
-      overlay.id = 'tt-pet-overlay';
-      overlay.className = 'tt-pet-overlay';
-      modalRoot.appendChild(overlay);
-    }
+  const renderRoom = () => {
+    const p = getAdoptedPet();
+    if (!p) return;
+    const b = p.breedObj;
+    const fullness = Math.round(p.fullness ?? 80);
+    const intimacy = p.intimacy ?? 10;
+    const lv = getIntimacyLevel(intimacy);
+    const points = p.points ?? 0;
+    const statusText =
+      fullness < 40 ? '有点饿啦' : currentMood === 'sleepy' ? '犯困打盹' : currentMood === 'celebrate' ? '开心庆祝' : '元气满满';
 
-    const showFullRoom = !isOnboarding && pet.optedIn;
-
-    overlay.innerHTML = `
-      <div class="tt-pet-modal" role="dialog" aria-modal="true" aria-label="陪读小宠物">
-        <div class="tt-pet-modal-head">
-          <div>
-            <h3>${isOnboarding ? '选一只陪读小伙伴' : '我的陪读小宠'}</h3>
-            <p>${isOnboarding ? '自愿领养，学习打卡赚积分换口粮，也可以先直接学习' : '学习打卡赚积分 · 兑换口粮投喂 · 随时可收起'}</p>
+    bg.innerHTML = `
+      <div class="jm-pet-room-card" role="dialog" aria-modal="true">
+        <div class="jm-pet-room-head">
+          <div class="jm-pet-room-id">
+            <strong>${p.displayName}</strong>
+            <span class="jm-pet-pill ${fullness < 40 ? 'is-warn' : ''}">${statusText}</span>
           </div>
-          <button type="button" class="tt-pet-close-btn" id="tt-pet-close" aria-label="关闭">✕</button>
+          <div class="jm-pet-room-right">
+            <span class="jm-pet-coin-badge">🍪 ${points} 零食币</span>
+            <button type="button" class="jm-pet-close-inline" id="jm-room-x" aria-label="关闭">✕</button>
+          </div>
         </div>
 
-        <div class="tt-pet-body ${showFullRoom ? 'has-room' : ''}">
-          <div class="tt-pet-stage-col">
-            <div class="tt-pet-stage ${isHungry && pet.optedIn ? 'is-hungry' : ''}">
-              <div class="tt-pet-bubble">${escapeHtml(currentBubble)}</div>
-              <div class="tt-pet-avatar-wrap ${bounce ? 'bounce' : ''}">
-                <img src="${breed.img}" alt="${escapeHtml(displayName)}" />
-              </div>
-              <div class="tt-pet-name-row">
-                <span>${escapeHtml(displayName)}</span>
-                ${(pet.customName || '').trim() ? `<span class="tt-pet-breed-sub">· ${escapeHtml(breed.breedName)}</span>` : ''}
-              </div>
-              <div class="tt-pet-tag">${escapeHtml(breed.tag)}</div>
-            </div>
+        <div class="jm-pet-speech" id="jm-pet-speech">"${pickLine(b, currentMood)}"</div>
 
-            ${showFullRoom ? `
-              <div class="tt-pet-meter">
-                <div class="tt-pet-meter-head">
-                  <span>饱腹度</span>
-                  <strong class="mono">${pet.fullness}%</strong>
-                </div>
-                <div class="tt-pet-meter-track">
-                  <div class="tt-pet-meter-fill" style="width:${pet.fullness}%;"></div>
-                </div>
-              </div>
+        <div class="jm-pet-stage" id="jm-pet-stage" title="点击摸摸头">
+          <img id="jm-pet-live-img" src="${b.live[currentMood]}" alt="${p.displayName}" />
+        </div>
+        <div class="jm-pet-stage-hint">点一下 ${p.displayName} 摸摸头 · 亲密度 +2</div>
 
-              <div class="tt-pet-wallet">
-                <div class="tt-pet-wallet-box">
-                  <div class="tt-pet-wallet-val mono">${pet.points}</div>
-                  <div class="tt-pet-wallet-lbl">学习积分</div>
-                </div>
-                <div class="tt-pet-wallet-box">
-                  <div class="tt-pet-wallet-val mono">${totalFood}</div>
-                  <div class="tt-pet-wallet-lbl">现有口粮（份）</div>
-                </div>
-              </div>
-
-              <div class="tt-pet-food-grid">
-                ${PET_FOODS.map((f) => `
-                  <button type="button" class="tt-pet-food-card ${pet.selectedFoodId === f.id ? 'active' : ''}" data-fid="${f.id}">
-                    <b>${f.name}</b>
-                    <small>${f.en}</small>
-                    <div class="tt-pet-food-meta">
-                      <span class="mono">${f.cost} 分</span>
-                      <span class="mono">余 ${pet.pantry?.[f.id] || 0}</span>
-                    </div>
-                  </button>
-                `).join('')}
-              </div>
-
-              <div class="tt-pet-actions">
-                <button type="button" class="tt-pet-act-btn" id="tt-pet-buy">🥣 ${food.cost} 积分换「${food.name}」</button>
-                <button type="button" class="tt-pet-act-btn feed" id="tt-pet-feed">💛 投喂「${food.name}」</button>
-              </div>
-            ` : ''}
+        <div class="jm-pet-stats">
+          <div class="jm-pet-stat-item">
+            <div class="jm-pet-stat-row"><span>饱腹值</span><strong>${fullness}%</strong></div>
+            <div class="jm-pet-bar"><i style="width:${fullness}%;background:${fullness < 40 ? '#F59E0B' : '#22C55E'}"></i></div>
           </div>
+          <div class="jm-pet-stat-item">
+            <div class="jm-pet-stat-row"><span>亲密度 · Lv.${lv}</span><strong>${intimacy}</strong></div>
+            <div class="jm-pet-bar"><i style="width:${Math.min(100, ((intimacy % 40) / 40) * 100)}%;background:#E25B84"></i></div>
+          </div>
+        </div>
 
-          <div class="tt-pet-picker-col">
-            <div class="tt-pet-section-title">
-              <span>选择品种（4 选 1）</span>
-              <span class="tt-pet-section-sub">领养后自己取名</span>
-            </div>
-
-            <div class="tt-pet-breed-grid">
-              ${PET_BREEDS.map((b) => `
-                <button type="button" class="tt-pet-breed-card ${pet.breedId === b.id ? 'active' : ''}" data-bid="${b.id}">
-                  <img src="${b.img}" alt="${b.breedName}" />
-                  <div>
-                    <b>${b.breedName}</b>
-                    <span>${b.tag}</span>
-                  </div>
-                </button>
-              `).join('')}
-            </div>
-
-            <div class="tt-pet-name-input-row">
-              <input type="text" class="tt-pet-name-input" id="tt-pet-name-input" placeholder="给它取个名字（留空则称呼品种）" value="${escapeHtml(pet.customName || '')}" maxlength="14" />
-              ${!isOnboarding ? `<button type="button" class="tt-pet-pill primary" id="tt-pet-save-name">保存</button>` : ''}
-            </div>
-
-            ${isOnboarding ? `
-              <div class="tt-pet-onboard-foot">
-                <button type="button" class="tt-pet-pill primary lg" id="tt-pet-adopt-confirm">领养它，进入自习室</button>
-                <button type="button" class="tt-pet-pill ghost" id="tt-pet-skip">暂时不养，直接学习</button>
-              </div>
-            ` : `
-              <div class="tt-pet-settings-row">
-                <button type="button" class="tt-pet-pill" id="tt-pet-notif-btn">
-                  ${notifGranted ? '🔔 手机/浏览器提醒已开启' : '🔔 开启饿了轻提醒'}
-                </button>
-                ${pet.optedIn
-                  ? `<button type="button" class="tt-pet-pill ghost" id="tt-pet-pause">暂时不养（收起）</button>`
-                  : `<button type="button" class="tt-pet-pill primary" id="tt-pet-adopt-confirm">开启领养</button>`
-                }
-              </div>
-            `}
+        <div class="jm-pet-actions">
+          <button type="button" class="jm-pet-primary-btn" id="jm-pet-feed">🍪 投喂小零食（-15 币）</button>
+          <div class="jm-pet-sub-acts">
+            <button type="button" class="jm-pet-ghost-btn" id="jm-pet-switch">更换伙伴</button>
+            <button type="button" class="jm-pet-ghost-btn" id="jm-pet-hide">暂时收起悬浮球</button>
           </div>
         </div>
       </div>
     `;
 
-    // Bind events
-    overlay.onclick = (e) => {
-      if (e.target === overlay) close();
-    };
-    overlay.querySelector('#tt-pet-close')?.addEventListener('click', close);
-
-    overlay.querySelectorAll('.tt-pet-breed-card').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const nextBreed = getPetBreed(btn.dataset.bid);
-        const nameInput = overlay.querySelector('#tt-pet-name-input')?.value?.trim() || '';
-        const updated = store.updatePet({
-          breedId: nextBreed.id,
-          customName: nameInput,
-          ...(isOnboarding ? {} : { optedIn: true })
-        });
-        currentBubble = pickBubble(nextBreed, 'adopted', updated);
-        render(true);
-      });
+    bg.querySelector('#jm-room-x')?.addEventListener('click', () => bg.remove());
+    bg.querySelector('#jm-pet-stage')?.addEventListener('click', () => {
+      const cur = store.getPetState();
+      store.updatePet({ intimacy: (cur.intimacy || 0) + 2 });
+      currentMood = 'pat';
+      if (moodTimer) clearTimeout(moodTimer);
+      renderRoom();
+      // Floating +2 heart burst
+      const stage = bg.querySelector('#jm-pet-stage');
+      if (stage) {
+        const fx = document.createElement('span');
+        fx.className = 'jm-pet-float-fx';
+        fx.textContent = '+2 ♥';
+        stage.appendChild(fx);
+        setTimeout(() => fx.remove(), 900);
+      }
+      moodTimer = setTimeout(() => {
+        currentMood = getBaseMood(store.getPetState());
+        if (document.getElementById('jm-pet-room-bg')) renderRoom();
+      }, 3600);
     });
 
-    overlay.querySelectorAll('.tt-pet-food-card').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        store.updatePet({ selectedFoodId: btn.dataset.fid });
-        render(false);
-      });
-    });
-
-    overlay.querySelector('#tt-pet-save-name')?.addEventListener('click', () => {
-      const val = overlay.querySelector('#tt-pet-name-input')?.value?.trim() || '';
-      const updated = store.updatePet({ customName: val });
-      currentBubble = val ? `好，那以后我就叫 ${val}。` : pickBubble(getPetBreed(updated.breedId), 'adopted', updated);
-      render(true);
-      syncHeaderPetButtons();
-    });
-
-    overlay.querySelector('#tt-pet-adopt-confirm')?.addEventListener('click', () => {
-      const val = overlay.querySelector('#tt-pet-name-input')?.value?.trim() || '';
+    bg.querySelector('#jm-pet-feed')?.addEventListener('click', () => {
+      const cur = store.getPetState();
+      const pts = cur.points || 0;
+      if (pts < 15) {
+        showToast('零食币不够啦，去听 1 期课或收藏生词就能攒币哦～');
+        return;
+      }
       store.updatePet({
-        optedIn: true,
-        onboardingSeen: true,
-        customName: val,
+        points: pts - 15,
+        fullness: Math.min(100, (cur.fullness ?? 80) + 25),
+        intimacy: (cur.intimacy || 0) + 8,
         lastDecayAt: Date.now()
       });
-      close();
+      currentMood = 'celebrate';
+      flashOrbMood('celebrate', 4500);
+      if (moodTimer) clearTimeout(moodTimer);
+      renderRoom();
+      showToast(`投喂成功！${p.displayName} 饱腹值 +25%，亲密度 +8 🎉`);
+      moodTimer = setTimeout(() => {
+        currentMood = getBaseMood(store.getPetState());
+        if (document.getElementById('jm-pet-room-bg')) renderRoom();
+      }, 4200);
     });
 
-    overlay.querySelector('#tt-pet-skip')?.addEventListener('click', () => {
-      store.updatePet({ optedIn: false, onboardingSeen: true });
-      close();
-    });
-
-    overlay.querySelector('#tt-pet-pause')?.addEventListener('click', () => {
-      store.updatePet({ optedIn: false, onboardingSeen: true });
-      hidePetHungerBanner();
-      close();
-    });
-
-    overlay.querySelector('#tt-pet-buy')?.addEventListener('click', () => {
-      const cur = store.getPetState();
-      const f = PET_FOODS.find((x) => x.id === cur.selectedFoodId) || PET_FOODS[0];
-      if ((cur.points || 0) < f.cost) {
-        currentBubble = pickBubble(getPetBreed(cur.breedId), 'hungry', cur);
-        render(false);
-        return;
-      }
-      const nextPantry = { ...(cur.pantry || {}) };
-      nextPantry[f.id] = (nextPantry[f.id] || 0) + 1;
-      store.updatePet({ points: cur.points - f.cost, pantry: nextPantry });
-      currentBubble = `换好了一份${f.name} · ${f.en}。`;
-      render(true);
-    });
-
-    overlay.querySelector('#tt-pet-feed')?.addEventListener('click', () => {
-      const cur = store.getPetState();
-      const f = PET_FOODS.find((x) => x.id === cur.selectedFoodId) || PET_FOODS[0];
-      const count = cur.pantry?.[f.id] || 0;
-      if (count <= 0) {
-        currentBubble = `${f.name} 暂时没有存货，先用积分换一份吧。`;
-        render(false);
-        return;
-      }
-      const nextPantry = { ...(cur.pantry || {}) };
-      nextPantry[f.id] = count - 1;
-      const updated = store.updatePet({
-        pantry: nextPantry,
-        fullness: Math.min(100, (cur.fullness || 0) + f.fullness),
-        lastDecayAt: Date.now()
+    bg.querySelector('#jm-pet-switch')?.addEventListener('click', () => {
+      bg.remove();
+      openPetAdoptionModal({
+        isSwitch: true,
+        onDone: () => refreshPetOrb()
       });
-      currentBubble = pickBubble(getPetBreed(updated.breedId), 'happy', updated);
-      hidePetHungerBanner();
-      render(true);
-      syncHeaderPetButtons();
     });
 
-    overlay.querySelector('#tt-pet-notif-btn')?.addEventListener('click', async () => {
-      if (!('Notification' in window)) {
-        currentBubble = '当前浏览器暂不支持系统通知，我会在站内轻轻提醒你。';
-        render(false);
-        return;
-      }
-      const perm = await Notification.requestPermission();
-      const cur = store.getPetState();
-      const b = getPetBreed(cur.breedId);
-      if (perm === 'granted') {
-        const tpl = PET_REMINDERS[0];
-        new Notification(fillPetName(tpl.title, cur), {
-          body: fillPetName(tpl.body, cur),
-          icon: b.img
-        });
-        currentBubble = '提醒已开启。不着急，你想来的时候我都在。';
-      } else {
-        currentBubble = '没关系，我会只在站内轻轻提醒你。';
-      }
-      render(false);
+    bg.querySelector('#jm-pet-hide')?.addEventListener('click', () => {
+      store.updatePet({ orbHidden: true });
+      bg.remove();
+      refreshPetOrb();
+      showToast('已收起宠物悬浮球，随时可点击侧边小标签呼出');
     });
   };
 
-  render(false);
-}
-
-export function maybeTriggerPetOnboarding() {
-  const pet = store.getPetState();
-  if (pet.onboardingSeen && !store.pendingPetOnboarding) return;
-  if (document.getElementById('tt-pet-overlay')) return;
-  setTimeout(() => {
-    const latest = store.getPetState();
-    if (!latest.onboardingSeen || store.pendingPetOnboarding) {
-      openPetModal({ isOnboarding: true });
-    }
-  }, 360);
-}
-
-export function hidePetHungerBanner() {
-  const el = document.getElementById('tt-pet-hungry-banner');
-  if (el) el.remove();
-}
-
-export function checkPetHungerReminder(navigate) {
-  const pet = store.getPetState();
-  if (!pet.optedIn || !pet.onboardingSeen) return;
-  if (pet.fullness > 30) return;
-
-  const now = Date.now();
-  // Remind at most once every 6 hours so it stays gentle and never nags
-  if (now - (pet.lastRemindedAt || 0) < 6 * 3600000) return;
-
-  const tpl = PET_REMINDERS[(pet.reminderIdx || 0) % PET_REMINDERS.length];
-  const title = fillPetName(tpl.title, pet);
-  const body = fillPetName(tpl.body, pet);
-  const breed = getPetBreed(pet.breedId);
-
-  store.updatePet({
-    reminderIdx: (pet.reminderIdx || 0) + 1,
-    lastRemindedAt: now
+  bg.addEventListener('click', (e) => {
+    if (e.target === bg) bg.remove();
   });
 
-  if ('Notification' in window && Notification.permission === 'granted') {
-    try {
-      new Notification(title, { body, icon: breed.img });
-    } catch {}
+  document.body.appendChild(bg);
+  renderRoom();
+}
+
+/** 刷新右下角纯白背景悬浮陪伴球（支持收起为极简小耳标，不遮挡学习区） */
+export function refreshPetOrb() {
+  const hash = window.location.hash || '';
+  const onStudyRoute = hash.startsWith('#/library') || hash.startsWith('#/episode/') || hash.startsWith('#/vocab');
+  let wrap = document.getElementById('jm-pet-orb-wrap');
+
+  if (!onStudyRoute || isTrialMode()) {
+    if (wrap) wrap.style.display = 'none';
+    return;
   }
 
-  hidePetHungerBanner();
-  const banner = document.createElement('div');
-  banner.id = 'tt-pet-hungry-banner';
-  banner.className = 'tt-pet-hungry-banner';
-  banner.innerHTML = `
-    <img src="${breed.img}" alt="${escapeHtml(getPetDisplayName(pet))}" />
-    <div class="tt-pet-hb-txt">
-      <b>${escapeHtml(title)}</b>
-      <span>${escapeHtml(body)}</span>
-    </div>
-    <button type="button" class="tt-pet-pill primary" id="tt-pet-hb-go">看看它</button>
-    <button type="button" class="tt-pet-hb-x" id="tt-pet-hb-close" aria-label="关闭">✕</button>
-  `;
-  document.body.appendChild(banner);
-  requestAnimationFrame(() => banner.classList.add('show'));
+  const adopted = getAdoptedPet();
+  if (!adopted) {
+    if (wrap) wrap.style.display = 'none';
+    return;
+  }
 
-  banner.querySelector('#tt-pet-hb-go')?.addEventListener('click', () => {
-    hidePetHungerBanner();
-    openPetModal({ isOnboarding: false });
-  });
-  banner.querySelector('#tt-pet-hb-close')?.addEventListener('click', hidePetHungerBanner);
+  if (!wrap) {
+    wrap = document.createElement('div');
+    wrap.id = 'jm-pet-orb-wrap';
+    wrap.className = 'jm-pet-orb-wrap';
+    document.body.appendChild(wrap);
+  }
+  wrap.style.display = 'flex';
+  wrap.classList.toggle('is-practice', hash.startsWith('#/episode/'));
+
+  if (adopted.orbHidden) {
+    wrap.innerHTML = `<button type="button" class="jm-pet-mini-tab" id="jm-pet-reopen" title="呼出 ${adopted.displayName}">🐾</button>`;
+    wrap.querySelector('#jm-pet-reopen')?.addEventListener('click', () => {
+      store.updatePet({ orbHidden: false });
+      refreshPetOrb();
+    });
+    return;
+  }
+
+  const mood = tempOrbMood || getBaseMood(adopted);
+  const dotCls = mood === 'hungry' ? 'is-hungry' : mood === 'sleepy' ? 'is-sleepy' : 'is-happy';
+  wrap.innerHTML = `
+    <button type="button" class="jm-pet-orb" id="jm-pet-orb-btn" title="点开看看 ${adopted.displayName}">
+      <img src="${adopted.breedObj.live[mood]}" alt="${adopted.displayName}" />
+      <span class="jm-pet-orb-dot ${dotCls}"></span>
+    </button>
+  `;
+  wrap.querySelector('#jm-pet-orb-btn')?.addEventListener('click', openPetCompanionModal);
+}
+
+export function mountPetCompanionOrb() {
+  if (!orbMounted) {
+    orbMounted = true;
+    window.addEventListener('hashchange', refreshPetOrb);
+    window.addEventListener('jm:pet-reward', (e) => {
+      const { points, reason } = e.detail || {};
+      if (!getAdoptedPet()) return;
+      flashOrbMood('celebrate', 4500);
+      if (points && reason) {
+        showToast(`${reason}，零食币 +${points} 🍪`);
+      }
+    });
+  }
+  refreshPetOrb();
 }
