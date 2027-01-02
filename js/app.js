@@ -83,7 +83,7 @@ function renderRoute() {
   window.location.replace(isTrialMode() ? './design_preview_modules.html?trial=1' : './design_preview_transition.html');
 }
 
-// 线上环境（talktalk.justmetquiz.com）静默校验 30 天免登录会话与 2 台设备同时在线限制
+// 线上环境（talktalk.justmetquiz.com）静默校验 30 天免登录会话与 1 台手机 + 2 台电脑/iPad（共 3 台）同时在线限制
 async function verifyProductionSession() {
   if (isTrialMode()) return;
   const h = window.location.hostname;

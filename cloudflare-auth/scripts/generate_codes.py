@@ -50,7 +50,7 @@ def main():
         for c in codes:
             f.write(
                 f"Justmet · TalkTalk 英语自习室专属激活链接：{args.domain}/?code={c} "
-                f"（如链接打不开，浏览器打开 {args.domain} 输入兑换码：{c}，有效期 {args.days} 天，支持 2 台设备同时在线）\n"
+                f"（如链接打不开，浏览器打开 {args.domain} 输入兑换码：{c}，有效期 {args.days} 天，支持 1 台手机 + 2 台电脑/iPad（共 3 台）同时在线）\n"
             )
 
     print(f"Generated {len(codes)} codes:")
