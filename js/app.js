@@ -1,10 +1,10 @@
 // Just Met 宇宙路由与应用启动入口
-import { store, applyThemeVars, showToast, isTrialMode, enableTrialMode, getTrialUnlockedIds, isCelebrityEpisode } from './store.js?v=20270102a';
-import { LIBRARIES } from './data.js?v=20270102a';
-import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20270102a';
-import { renderPracticeWorkspace } from './practice.js?v=20270102a';
-import { mountDarcyCompanion } from './darcy_companion.js?v=20270102a';
-import { mountPetCompanionOrb } from './pet_companion.js?v=20270102a';
+import { store, applyThemeVars, showToast, isTrialMode, enableTrialMode, getTrialUnlockedIds, isCelebrityEpisode } from './store.js?v=20270102b';
+import { LIBRARIES } from './data.js?v=20270102b';
+import { renderLoginPage, renderStudioPage, renderUniverseHub, renderLibraryPage, renderVocabPage, renderMembershipPage } from './views.js?v=20270102b';
+import { renderPracticeWorkspace } from './practice.js?v=20270102b';
+import { mountDarcyCompanion } from './darcy_companion.js?v=20270102b';
+import { mountPetCompanionOrb } from './pet_companion.js?v=20270102b';
 
 if (new URLSearchParams(window.location.search).get('trial') === '1') {
   enableTrialMode();

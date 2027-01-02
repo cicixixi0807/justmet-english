@@ -5614,11 +5614,10 @@ export const LOCAL_EPISODES = [
       },
       {
         "id": 7,
-        "speaker": "Holiday Vlog",
         "start": 16.37,
-        "end": 30.13,
-        "en": "I have a little under 2 hours to get myself ready, figure out what I'm going to wear, and make my yearly charcuterie board, which I honestly am honored when I get personally asked to do that every year because it makes me feel good.",
-        "zh": "我还有不到两个小时的时间来收拾自己、想好穿什么，还要做我每年必做的冷切拼盘说实话，每年都被专门点名让我来做这个拼盘，我觉得特别荣幸，心里美滋滋的。",
+        "end": 24.65,
+        "en": "I have a little under 2 hours to get myself ready, figure out what I'm going to wear, and make my yearly charcuterie board,",
+        "zh": "我还有不到两个小时的时间来收拾自己、想好穿什么，还要做我每年必做的冷切拼盘，",
         "highlights": [
           {
             "text": "figure out",
@@ -5629,7 +5628,16 @@ export const LOCAL_EPISODES = [
             "text": "charcuterie",
             "key": "冷切肉奶酪拼盘",
             "chip": "gold"
-          },
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "start": 24.65,
+        "end": 30.13,
+        "en": "which I honestly am honored when I get personally asked to do that every year because it makes me feel good.",
+        "zh": "说实话，每年都被专门点名让我来做这个拼盘，我觉得特别荣幸，心里美滋滋的。",
+        "highlights": [
           {
             "text": "honored",
             "key": "感到荣幸的",
@@ -5638,7 +5646,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 8,
+        "id": 9,
         "speaker": "Holiday Vlog",
         "start": 30.13,
         "end": 31.93,
@@ -5653,18 +5661,26 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 9,
-        "speaker": "Holiday Vlog",
+        "id": 10,
         "start": 31.93,
-        "end": 39.09,
-        "en": "I spent the first part of the morning finishing up a video edit that I needed to get up today, and I posted that, and I feel so good.",
-        "zh": "一早上的大半时间我都在赶今天必须发的一支视频剪辑，刚刚发完，整个人神清气爽。",
+        "end": 36.53,
+        "en": "I spent the first part of the morning finishing up a video edit that I needed to get up today,",
+        "zh": "一早上的大半时间我都在赶今天必须发的一支视频剪辑，",
         "highlights": [
           {
             "text": "finishing up",
             "key": "完成、收尾",
             "chip": "gold"
-          },
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "start": 36.53,
+        "end": 39.09,
+        "en": "and I posted that, and I feel so good.",
+        "zh": "刚刚发完，整个人神清气爽。",
+        "highlights": [
           {
             "text": "posted",
             "key": "发布",
@@ -5673,7 +5689,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 10,
+        "id": 12,
         "speaker": "Holiday Vlog",
         "start": 39.09,
         "end": 39.95,
@@ -5688,7 +5704,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 11,
+        "id": 13,
         "speaker": "Holiday Vlog",
         "start": 39.95,
         "end": 44.31,
@@ -5703,7 +5719,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 12,
+        "id": 14,
         "speaker": "Holiday Vlog",
         "start": 44.31,
         "end": 50.83,
@@ -5718,7 +5734,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 13,
+        "id": 15,
         "speaker": "Holiday Vlog",
         "start": 50.83,
         "end": 55.63,
@@ -5733,7 +5749,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 14,
+        "id": 16,
         "speaker": "Holiday Vlog",
         "start": 55.63,
         "end": 58.99,
@@ -5748,7 +5764,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 17,
         "speaker": "Holiday Vlog",
         "start": 58.99,
         "end": 60.11,
@@ -5763,7 +5779,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 18,
         "speaker": "Holiday Vlog",
         "start": 60.11,
         "end": 65.43,
@@ -5778,7 +5794,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 19,
         "speaker": "Holiday Vlog",
         "start": 65.43,
         "end": 67.35,
@@ -5793,18 +5809,26 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
-        "speaker": "Holiday Vlog",
+        "id": 20,
         "start": 67.35,
-        "end": 76.51,
-        "en": "Everybody puts their name in when we get there, and then after we eat, we pick names, and then the gifts are given out in order of the names that are pulled.",
-        "zh": "大家一到场就把名字放进盒子里，吃完饭后开始抽签，然后礼物就按抽到名字的先后顺序依次派发。",
+        "end": 73.19,
+        "en": "Everybody puts their name in when we get there, and then after we eat, we pick names,",
+        "zh": "大家一到场就把名字放进盒子里，吃完饭后开始抽签，",
         "highlights": [
           {
             "text": "pick names",
             "key": "抽签选名字",
             "chip": "pink"
-          },
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "start": 73.19,
+        "end": 76.51,
+        "en": "and then the gifts are given out in order of the names that are pulled.",
+        "zh": "然后礼物就按抽到名字的先后顺序依次派发。",
+        "highlights": [
           {
             "text": "given out",
             "key": "分发",
@@ -5818,7 +5842,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 19,
+        "id": 22,
         "speaker": "Holiday Vlog",
         "start": 76.51,
         "end": 78.31,
@@ -5833,7 +5857,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 20,
+        "id": 23,
         "speaker": "Holiday Vlog",
         "start": 78.31,
         "end": 82.99,
@@ -5853,7 +5877,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 21,
+        "id": 24,
         "speaker": "Holiday Vlog",
         "start": 82.99,
         "end": 84.47,
@@ -5868,7 +5892,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 22,
+        "id": 25,
         "speaker": "Holiday Vlog",
         "start": 84.47,
         "end": 88.14,
@@ -5883,7 +5907,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 23,
+        "id": 26,
         "speaker": "Holiday Vlog",
         "start": 88.14,
         "end": 90.7,
@@ -5898,7 +5922,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 24,
+        "id": 27,
         "speaker": "Holiday Vlog",
         "start": 90.7,
         "end": 92.66,
@@ -5913,7 +5937,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 25,
+        "id": 28,
         "speaker": "Holiday Vlog",
         "start": 92.66,
         "end": 94.69,
@@ -5928,7 +5952,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 26,
+        "id": 29,
         "speaker": "Holiday Vlog",
         "start": 94.82,
         "end": 96.77,
@@ -5943,7 +5967,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 27,
+        "id": 30,
         "speaker": "Holiday Vlog",
         "start": 97.38,
         "end": 98.94,
@@ -5958,7 +5982,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 28,
+        "id": 31,
         "speaker": "Holiday Vlog",
         "start": 98.94,
         "end": 105.17,
@@ -5978,7 +6002,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 29,
+        "id": 32,
         "speaker": "Holiday Vlog",
         "start": 105.46,
         "end": 108.06,
@@ -5993,7 +6017,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 30,
+        "id": 33,
         "speaker": "Holiday Vlog",
         "start": 108.06,
         "end": 109.7,
@@ -6008,7 +6032,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 31,
+        "id": 34,
         "speaker": "Holiday Vlog",
         "start": 109.7,
         "end": 113.89,
@@ -6023,7 +6047,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 32,
+        "id": 35,
         "speaker": "Holiday Vlog",
         "start": 114.06,
         "end": 117.86,
@@ -6043,18 +6067,26 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 33,
-        "speaker": "Holiday Vlog",
+        "id": 36,
         "start": 117.86,
-        "end": 127.12,
-        "en": "And oh my god, I said a couple vlogs ago that I ordered a suitcase for my brother, and it told me when I ordered it that it would be here by Christmas Eve.",
-        "zh": "天哪，前几支视频里我还提过给弟弟订了个行李箱，下单时系统明明写着能赶在平安夜之前送到。",
+        "end": 122.94,
+        "en": "And oh my god, I said a couple vlogs ago that I ordered a suitcase for my brother,",
+        "zh": "天哪，前几支视频里我还提过给弟弟订了个行李箱，",
         "highlights": [
           {
             "text": "suitcase",
             "key": "行李箱",
             "chip": "gold"
-          },
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "start": 122.94,
+        "end": 127.12,
+        "en": "and it told me when I ordered it that it would be here by Christmas Eve.",
+        "zh": "下单时系统明明写着能赶在平安夜之前送到。",
+        "highlights": [
           {
             "text": "by Christmas Eve",
             "key": "在平安夜前",
@@ -6063,7 +6095,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 34,
+        "id": 38,
         "speaker": "Holiday Vlog",
         "start": 127.12,
         "end": 129.76,
@@ -6078,7 +6110,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 35,
+        "id": 39,
         "speaker": "Holiday Vlog",
         "start": 129.76,
         "end": 134.72,
@@ -6093,7 +6125,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 36,
+        "id": 40,
         "speaker": "Holiday Vlog",
         "start": 134.72,
         "end": 137.28,
@@ -6113,7 +6145,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 37,
+        "id": 41,
         "speaker": "Holiday Vlog",
         "start": 137.28,
         "end": 138.59,
@@ -6128,7 +6160,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 38,
+        "id": 42,
         "speaker": "Holiday Vlog",
         "start": 139.52,
         "end": 141.88,
@@ -6143,7 +6175,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 39,
+        "id": 43,
         "speaker": "Holiday Vlog",
         "start": 141.88,
         "end": 142.52,
@@ -6158,7 +6190,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 40,
+        "id": 44,
         "speaker": "Holiday Vlog",
         "start": 142.52,
         "end": 143.84,
@@ -6173,7 +6205,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 41,
+        "id": 45,
         "speaker": "Holiday Vlog",
         "start": 143.84,
         "end": 146.64,
@@ -6188,7 +6220,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 42,
+        "id": 46,
         "speaker": "Holiday Vlog",
         "start": 146.64,
         "end": 147.92,
@@ -6203,7 +6235,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 43,
+        "id": 47,
         "speaker": "Holiday Vlog",
         "start": 147.92,
         "end": 149.88,
@@ -13204,17 +13236,25 @@ export const LOCAL_EPISODES = [
       },
       {
         "id": 14,
-        "speaker": "Zurich Vlog",
         "start": 53.01,
-        "end": 70.55,
-        "en": "Right now it's okay, but apparently it's like a 100% chance of snow or rain today, and tomorrow it's going to be raining all day, which honestly just calls for art galleries, bookstores, coffee shops, which are my three favorite things to do on my own.",
-        "zh": "现在天气还行，但看预报好像今天百分之百会下雪或者下雨，明天还会下一整天雨，老实说，这种天气最适合去逛美术馆、书店、还有咖啡馆——这刚好是我独处时最爱做的三件事。",
+        "end": 61.19,
+        "en": "Right now it's okay, but apparently it's like a 100% chance of snow or rain today, and tomorrow it's going to be raining all day,",
+        "zh": "现在天气还行，但看预报好像今天百分之百会下雪或者下雨，明天还会下一整天雨，",
         "highlights": [
           {
             "text": "chance of",
             "key": "……的概率/可能性",
             "chip": "gold"
-          },
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "start": 61.19,
+        "end": 67.75,
+        "en": "which honestly just calls for art galleries, bookstores, coffee shops,",
+        "zh": "老实说，这种天气最适合去逛美术馆、书店、还有咖啡馆，",
+        "highlights": [
           {
             "text": "calls for",
             "key": "正适合；正需要",
@@ -13228,7 +13268,21 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 15,
+        "id": 16,
+        "start": 67.75,
+        "end": 70.55,
+        "en": "which are my three favorite things to do on my own.",
+        "zh": "这刚好是我独处时最爱做的三件事。",
+        "highlights": [
+          {
+            "text": "on my own",
+            "key": "独自一人",
+            "chip": "gold"
+          }
+        ]
+      },
+      {
+        "id": 17,
         "speaker": "Zurich Vlog",
         "start": 70.55,
         "end": 71.87,
@@ -13243,7 +13297,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 16,
+        "id": 18,
         "speaker": "Zurich Vlog",
         "start": 71.87,
         "end": 73.51,
@@ -13258,7 +13312,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 17,
+        "id": 19,
         "speaker": "Zurich Vlog",
         "start": 73.51,
         "end": 75.03,
@@ -13273,7 +13327,7 @@ export const LOCAL_EPISODES = [
         ]
       },
       {
-        "id": 18,
+        "id": 20,
         "speaker": "Zurich Vlog",
         "start": 75.03,
         "end": 76.78,

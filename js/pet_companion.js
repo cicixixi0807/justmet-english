@@ -1,8 +1,8 @@
 // Justmet · TalkTalk 四宠动态陪伴系统（Darcy / Biscuit / Momo / Luna）
 // 包含：登录后精致领养弹窗、纯白悬浮陪伴球、无框透明动态互动屋、与学习打卡/生词/完课联动的零食币养成闭环
-import { store, showToast, isTrialMode } from './store.js?v=20270102a';
+import { store, showToast, isTrialMode } from './store.js?v=20270102b';
 
-const V = '20270102a';
+const V = '20270102b';
 
 export const PET_BREEDS = [
   {
